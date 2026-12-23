@@ -387,7 +387,7 @@ function photosHtml(c, beside) {
   const one = (p, i, cls, style = '') => `<button type="button" class="${cls}" data-photo="${i}" aria-label="Open picture ${i + 1} of ${list.length}" style="${style}">${picture(p, i ? 'loading="lazy"' : 'fetchpriority="high"')}</button>`;
   const by = list.some(p => p.by === 'site') ? `${list.length > 1 ? 'Photos' : 'Photo'}: <a href="${esc(site)}" ${NEW_TAB}>${esc(host)}</a>${branch ? ', may show another branch' : ''}` : `Photo: ${a.by.link ? `<a href="${esc(a.by.link)}" ${NEW_TAB}>${esc(a.by.text)}</a>` : esc(a.by.text)}`;
   // up to three more stand beside or under the first; when there are more they become a row that slides, with the next one always showing
-  const still_ = rest.length <= 3 ? rest : tall ? rest.slice(0, 2) : [], row = rest.slice(still_.length), each = (list_, from) => list_.map((p, i) => one(p, i + from, '', `--r:${SHAPE(p.r).toFixed(3)}`)).join('');
+  const still_ = rest.length <= 3 ? rest : tall && wide.matches ? rest.slice(0, 2) : [], row = rest.slice(still_.length), each = (list_, from) => list_.map((p, i) => one(p, i + from, '', `--r:${SHAPE(p.r).toFixed(3)}`)).join('');
   return `<figure class="photos${tall ? ' tall' : ''}${rest.length ? '' : ' alone'}" data-n="${list.length}">${one(a, 0, 'first', `--r:${SHAPE(a.r).toFixed(3)}`)}${still_.length ? `<div class="others">${each(still_, 1)}</div>` : !rest.length && tall && beside ? `<div class="beside">${beside}</div>` : ''}${row.length ? `<div class="slide" tabindex="-1">${each(row, 1 + still_.length)}</div>` : ''}<figcaption>${by}</figcaption></figure>`;
 }
 // a few things from its own menu, with the prices it prints and the day they were read. The first six, the rest folded

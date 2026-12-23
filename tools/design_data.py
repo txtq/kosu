@@ -34,6 +34,9 @@ BIG = load('corporate.json'); plain = lambda t: ' ' + re.sub(r'[^a-z0-9]+', ' ',
 out = [c['name'] for c in C if any(f' {b} ' in plain(c['name']) for b in BIG)]; C = [c for c in C if c['name'] not in set(out)]; print(len(out), 'corporate chain shops left out')
 # Edan, Dec 22, 2026: no Staten Island in the app. Its cafes stay in data/, so this one line brings them back
 OUT = {'Staten Island'}; P, C = ([c for c in L if c['boro'] not in OUT] for L in (P, C)); stations = [x for x in stations if not (x[0] < -74.05 and x[1] < 40.65)]
+# a note to ourselves must never be shown as if a reviewer had said it
+odd = [(c['name'], k) for c in P + A for k in ('known', 'why', 'room', 'order', 'says') for t in ([p.get('says') for p in c.get('praise') or []] if k == 'says' else [c.get(k)]) if re.search(r'search results?|snippet|according to (the )?listing|unverified|\bTODO\b', t or '', re.I)]
+if odd: sys.exit(f'research notes left in the text: {odd}')
 dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 open(sys.argv[2], 'w').write(f'// Generated from data/ by tools/design_data.py. Real data, do not edit.\nwindow.CAFES={dump(P)};\nwindow.CITY={dump(C)};\nwindow.STATIONS={dump(stations)};\n')
 print(len(P), 'picks,', len(C), 'others,', len(gone), 'city entries joined to a written-up cafe'); print(gone)
