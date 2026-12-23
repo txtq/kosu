@@ -1,0 +1,854 @@
+[
+  {
+    "name": "SEY Coffee",
+    "address": "18 Grattan St",
+    "borough": "Brooklyn",
+    "neighborhood": "East Williamsburg",
+    "zip": "11206",
+    "lat": 40.705306,
+    "lon": -73.932414,
+    "geocode_label": "18 GRATTAN STREET, Brooklyn, NY, USA",
+    "categories": [
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Skylit micro-roastery famous for very light, Scandinavian-leaning single-origin roasts, with the roasting floor in view of the bar.",
+    "order": "A filter coffee from the rotating single-origin list.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.seycoffee.com/",
+    "sources": [
+      "https://www.seycoffee.com/",
+      "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+      "https://sprudge.com/the-sprudge-guide-to-coffee-in-north-brooklyn-262429.html"
+    ],
+    "open_evidence": "Official site (Dec 2026) lists cafe hours and says the cafe is open while the roastery is closed until 12/28/26; in Time Out's best coffee list updated Oct 2026.",
+    "confidence": "high",
+    "notes": "Often described as Bushwick; the NYC geocoder files the address under Williamsburg. Cafe hours weekdays 7-5, weekends 8-5."
+  },
+  {
+    "name": "La Cabra Roastery",
+    "address": "1329 Willoughby Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Bushwick",
+    "zip": "11237",
+    "lat": 40.706354,
+    "lon": -73.921089,
+    "geocode_label": "1329 WILLOUGHBY AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "nordic",
+      "specialty"
+    ],
+    "features": {
+      "roasts": true,
+      "laptop": true
+    },
+    "known_for": "North American roastery of the Danish coffee company, where you drink bright Nordic-style roasts beside the working roaster.",
+    "order": "Cardamom bun with a filter coffee.",
+    "price": "$$",
+    "since": null,
+    "website": "https://lacabra.com/pages/locations",
+    "sources": [
+      "https://lacabra.com/pages/locations",
+      "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+      "https://sprudge.com/the-sprudge-guide-to-coffee-in-north-brooklyn-262429.html",
+      "https://onlyonepen.substack.com/p/top-10-bushwick-coffee-shops"
+    ],
+    "open_evidence": "Official locations page (Dec 2026) lists the Bushwick roastery with daily 8AM-6PM hours; in Time Out's best coffee list updated Oct 2026.",
+    "confidence": "high",
+    "notes": "Unit #161. La Cabra is a Danish company with three other NYC shops (SoHo, East Village, Chelsea); this is the only roastery. Laptop feature is from a 2025 local blog that mentions a back area for laptops."
+  },
+  {
+    "name": "Devoción",
+    "address": "148 Grand St",
+    "borough": "Brooklyn",
+    "neighborhood": "Williamsburg",
+    "zip": "11249",
+    "lat": 40.71457,
+    "lon": -73.9621,
+    "geocode_label": "148 GRAND STREET, Brooklyn, NY, USA",
+    "categories": [
+      "latin",
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Roaster devoted to farm-fresh Colombian beans, served in a skylit, plant-filled flagship with a street-facing coffee laboratory for cuppings and classes.",
+    "order": "Pour-over or espresso of single-farm Colombian coffee.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.devocion.com/pages/new-york-coffee-shop-williamsburg-brooklyn",
+    "sources": [
+      "https://www.devocion.com/pages/new-york-coffee-shop-williamsburg-brooklyn",
+      "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york"
+    ],
+    "open_evidence": "Official Williamsburg page (Dec 2026) gives 148 Grand St with current hours; in Time Out's best coffee list updated Oct 2026; Google Places listing checked Dec 22, 2026 shows current hours.",
+    "confidence": "high",
+    "notes": "RECENT MOVE: the flagship relocated from 69 Grand St to 148 Grand St; older guides still show 69 Grand. Six NYC cafes in total; this is the flagship."
+  },
+  {
+    "name": "Kettl",
+    "address": "70 Greenpoint Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.729591,
+    "lon": -73.958171,
+    "geocode_label": "70 GREENPOINT AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "tea",
+      "japanese"
+    ],
+    "features": {},
+    "known_for": "Japanese tea specialist that imports directly from growers; the flagship pairs a to-go matcha bar with a six-seat reserved tasting counter and ceramics.",
+    "order": "Matcha to go, or book the tea tasting counter.",
+    "price": "$$",
+    "since": null,
+    "website": "https://kettl.co/pages/locations",
+    "sources": [
+      "https://kettl.co/pages/locations",
+      "https://www.wythehotel.com/neighborhood-guide-japanese-greenpoint"
+    ],
+    "open_evidence": "Official locations page (Dec 2026) lists current hours and 2026 holiday shipping cutoffs.",
+    "confidence": "high",
+    "notes": "Sister shop Kettl Matcha Sen Mon Ten is nearby at 38 Norman Ave; there is also a Los Angeles cafe. Tasting counter is by Resy reservation."
+  },
+  {
+    "name": "ACRE",
+    "address": "64 Meserole Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.726269,
+    "lon": -73.954679,
+    "geocode_label": "64 MESEROLE AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "japanese"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "known_for": "Japanese cafe and general store built around handmade everyday food, fermentation and a garden, with home goods to browse while you wait.",
+    "order": "Hojicha latte, then a karaage bento at lunch.",
+    "price": "$$",
+    "since": null,
+    "website": "http://acrenyc.com/",
+    "sources": [
+      "http://acrenyc.com/",
+      "https://www.wythehotel.com/neighborhood-guide-japanese-greenpoint",
+      "https://www.atly.com/location/ACRE"
+    ],
+    "open_evidence": "Official site lists cafe hours daily 8am-5pm and lunch service; Google Places listing checked Dec 22, 2026 shows current hours (daily 8-5).",
+    "confidence": "high",
+    "notes": "Cafe counter all day; sit-down lunch sets 11-4 (10-4 weekends). Order line is based on recent visitor reviews."
+  },
+  {
+    "name": "As You Like",
+    "address": "428 Humboldt St",
+    "borough": "Brooklyn",
+    "neighborhood": "Williamsburg",
+    "zip": "11211",
+    "lat": 40.716587,
+    "lon": -73.942785,
+    "geocode_label": "428 HUMBOLDT STREET, Brooklyn, NY, USA",
+    "categories": [
+      "japanese",
+      "art"
+    ],
+    "features": {},
+    "known_for": "Japanese-style coffee shop that doubles as a ceramics store, selling work by local potters alongside onigiri, matcha and seasonal drinks.",
+    "order": "Salmon teriyaki onigiri with a matcha latte.",
+    "price": "$$",
+    "since": 2022,
+    "website": "http://www.asyoulike.nyc/",
+    "sources": [
+      "http://www.asyoulike.nyc/",
+      "https://greenpointers.com/2022/08/31/a-new-japanese-coffee-shop-as-you-like-doubles-as-a-ceramics-store"
+    ],
+    "open_evidence": "Official site live with daily 8AM-5PM hours; Google Places listing checked Dec 22, 2026 shows current hours including Dec 24-25, 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "East side of Williamsburg near Graham Ave. Site also advertises occasional evening sake events."
+  },
+  {
+    "name": "Win Son Bakery",
+    "address": "164 Graham Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "East Williamsburg",
+    "zip": "11206",
+    "lat": 40.707225,
+    "lon": -73.942914,
+    "geocode_label": "164 GRAHAM AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "chinese",
+      "dessert"
+    ],
+    "features": {
+      "late": true,
+      "alcohol": true
+    },
+    "known_for": "Taiwanese-American bakery cafe where made-to-order mochi doughnuts and scallion pancake breakfast sandwiches meet French and American baking.",
+    "order": "Millet mochi donut and a scallion pancake BEC.",
+    "price": "$$",
+    "since": 2019,
+    "website": "https://winsonbrooklyn.com/bakery",
+    "sources": [
+      "https://winsonbrooklyn.com/bakery",
+      "https://www.timeout.com/newyork/restaurants/win-son-bakery"
+    ],
+    "open_evidence": "Official site lists current hours for the Graham Ave bakery; Time Out review dated June 2025.",
+    "confidence": "high",
+    "notes": "Open to 9pm Tue-Wed and Sun, 10pm Thu-Sat, 3pm Mon. Second bakery in the East Village (23 2nd Ave); this is the original. The geocoder files the address under Williamsburg."
+  },
+  {
+    "name": "Kinhfolk",
+    "address": "710 Metropolitan Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Williamsburg",
+    "zip": "11211",
+    "lat": 40.714209,
+    "lon": -73.945299,
+    "geocode_label": "710 METROPOLITAN AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "seasia"
+    ],
+    "features": {},
+    "known_for": "Vietnamese coffee shop brewing specialty robusta sourced directly from Vietnam, with house-made syrups; it grew out of a roaming coffee cart.",
+    "order": "Ca phe sua da, or the pandan coconut latte.",
+    "price": "$$",
+    "since": null,
+    "website": "https://kinhfolk.com/",
+    "sources": [
+      "https://kinhfolk.com/",
+      "https://whatnow.com/new-york/restaurants/an-authentic-vietnamese-coffee-concept-is-brewing-in-williamsburg"
+    ],
+    "open_evidence": "Official site lists the storefront address and current hours; Google Places listing checked Dec 22, 2026 shows current hours including Dec 24-25, 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "LIMITED HOURS: open Thursday-Sunday only (Thu-Fri 8:30am-3pm, Sat-Sun 9:30am-4pm). Inside the Umbrella Factory building."
+  },
+  {
+    "name": "Joy Flower Pot",
+    "address": "713 Lorimer St",
+    "borough": "Brooklyn",
+    "neighborhood": "Williamsburg",
+    "zip": "11211",
+    "lat": 40.718166,
+    "lon": -73.950216,
+    "geocode_label": "713 LORIMER STREET, Brooklyn, NY, USA",
+    "categories": [
+      "plants",
+      "seasia"
+    ],
+    "features": {},
+    "known_for": "Florist studio and coffee bar in one room, run by a Vietnam-raised florist who pours Vietnamese coffee among buckets of seasonal stems.",
+    "order": "Vietnamese coffee, plus a bouquet to take home.",
+    "price": "$$",
+    "since": 2026,
+    "website": "https://www.joyflowerpot.com/",
+    "sources": [
+      "https://greenpointers.com/2026/02/04/joy-flower-pot-a-coffee-and-flower-shop-soft-opens-in-williamsburg/",
+      "https://www.joyflowerpot.com/"
+    ],
+    "open_evidence": "Greenpointers reported the soft opening in Feb 2026; Google Places listing checked Dec 22, 2026 shows current hours (daily to 5pm).",
+    "confidence": "high",
+    "notes": "Williamsburg cafe-and-flower shop of a florist whose original floral studio is on the Lower East Side. The website mostly covers the floral business."
+  },
+  {
+    "name": "Peek In Cafe",
+    "address": "80 Franklin St",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.727302,
+    "lon": -73.956905,
+    "geocode_label": "80 FRANKLIN STREET, Brooklyn, NY, USA",
+    "categories": [
+      "korean"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "Modern Korean brunch cafe that turns into a small-plates drinking spot some evenings; known for kimbap, mentaiko baguette and Jeju matcha.",
+    "order": "Jambon kimbap with a Jeju matcha.",
+    "price": "$$",
+    "since": 2026,
+    "website": "https://toast.app/r/peek-in-cafe-80-franklin-street/order",
+    "sources": [
+      "https://toast.app/r/peek-in-cafe-80-franklin-street/order",
+      "https://www.theinfatuation.com/new-york/reviews/peek-in-cafe",
+      "https://greenpointers.com/?p=156876"
+    ],
+    "open_evidence": "Ordering page (Dec 2026) lists current hours and menu; Infatuation listing dated Jan 29, 2026; Google Places listing checked Dec 22, 2026 shows current hours.",
+    "confidence": "medium",
+    "notes": "Closed Mondays; cafe hours 8am-3:30pm, with evening service 5-8:45pm Thu-Sun. Leans toward a brunch restaurant: food runs $12-21. Replaced Cecily in early 2026. No official website found; link is its ordering page."
+  },
+  {
+    "name": "Hidden Grounds Chai & Coffee House",
+    "address": "400 Union Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Williamsburg",
+    "zip": "11211",
+    "lat": 40.712284,
+    "lon": -73.951067,
+    "geocode_label": "400 UNION AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "southasia"
+    ],
+    "features": {},
+    "known_for": "Chai-first coffee house with a long list of spiced chais, New Orleans-style chicory coffee and Indian-inspired sandwiches.",
+    "order": "Masala chai, or Mughal rose chai, with a Bombay sandwich.",
+    "price": "$$",
+    "since": null,
+    "website": "https://order.online/store/hidden-grounds-chai-coffee-house-24893963",
+    "sources": [
+      "https://order.online/store/hidden-grounds-chai-coffee-house-24893963",
+      "https://www.tryperdiem.com/review/hidden-grounds"
+    ],
+    "open_evidence": "Live ordering page with current menu and hours; Google Places listing checked Dec 22, 2026 shows current hours including Dec 24-25, 2026 holiday hours.",
+    "confidence": "medium",
+    "notes": "Small regional group founded in 2013 with other shops in New Jersey and one in the East Village (36 3rd Ave); this is its only Brooklyn shop. No working official website found (hiddengrounds.com is a parked domain), so the link is its ordering page."
+  },
+  {
+    "name": "Kuttley House",
+    "address": "216 Driggs Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.722955,
+    "lon": -73.946856,
+    "geocode_label": "216 DRIGGS AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "mideast"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "known_for": "New Yemeni-run coffee house bringing Yemeni beans and hospitality to Greenpoint, with a large back room and a patio.",
+    "order": "Yemeni coffee, or the pistachio white mocha latte.",
+    "price": "$$",
+    "since": 2026,
+    "website": "https://www.kuttleyhouse.com/",
+    "sources": [
+      "https://greenpointers.com/2026/09/18/new-yemeni-coffee-shop-kuttley-house-soft-opens-in-greenpoint/",
+      "https://kuttleyhousecafe.godaddysites.com/"
+    ],
+    "open_evidence": "Greenpointers reported the soft opening on Sept 10, 2026; Google Places listing checked Dec 22, 2026 shows current hours (open to 8pm daily).",
+    "confidence": "high",
+    "notes": "Independent, single location. kuttleyhouse.com redirects to a GoDaddy-hosted page. Opened Sept 2026, so details may still be settling."
+  },
+  {
+    "name": "Cafe Alula",
+    "address": "252 Franklin St",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.73462,
+    "lon": -73.958143,
+    "geocode_label": "252 FRANKLIN STREET, Brooklyn, NY, USA",
+    "categories": [
+      "mideast"
+    ],
+    "features": {
+      "outdoor": true,
+      "alcohol": true
+    },
+    "known_for": "Lebanese-inspired neighborhood cafe at the quiet north end of Franklin Street, with a garden courtyard and drinks scented with rose and orange blossom.",
+    "order": "Orange blossom chai or rose lemonade.",
+    "price": "$$",
+    "since": 2018,
+    "website": "https://alulabrooklyn.com",
+    "sources": [
+      "https://greenpointers.com/2018/09/12/food-news-franklin-streets-new-lebanese-cafe-annicka-temporarily-closes-greenpoint-supperclubs-more",
+      "https://cremaapp.com/shop/c2313e85-d915-40aa-a060-b79c9ae6775f",
+      "https://greenpointers.com/tag/cafe-alula/"
+    ],
+    "open_evidence": "Greenpointers coverage in Sept 2025 and Feb 2026 refers to its owners as current operators; Google Places listing checked Dec 22, 2026 shows current hours (daily to 6pm).",
+    "confidence": "high",
+    "notes": "Also serves sandwiches, bowls, wine and cocktails. Website address taken from a cafe directory; not opened directly."
+  },
+  {
+    "name": "Balkan Grind",
+    "address": "5 Withers St",
+    "borough": "Brooklyn",
+    "neighborhood": "Williamsburg",
+    "zip": "11211",
+    "lat": 40.71679,
+    "lon": -73.95257,
+    "geocode_label": "5 WITHERS STREET, Brooklyn, NY, USA",
+    "categories": [
+      "mediterranean"
+    ],
+    "features": {},
+    "known_for": "Family-run Balkan coffee shop from two siblings born in Tuzi, Montenegro, built around handmade burek, baklava and Turkish coffee.",
+    "order": "Burek with a Turkish coffee, baklava after.",
+    "price": "$$",
+    "since": 2024,
+    "website": "https://balkangrind.com/",
+    "sources": [
+      "https://balkangrind.com/",
+      "https://greenpointers.com/2024/11/04/balkan-grind-a-new-cafe-with-burek-baklava-and-turkish-coffee-opens-in-williamsburg"
+    ],
+    "open_evidence": "Official site live with online ordering; Google Places listing checked Dec 22, 2026 shows current hours (300 reviews).",
+    "confidence": "high",
+    "notes": "Opened Nov 1, 2024. Visitor reviews describe Turkish coffee brewed in hot sand; the official site does not confirm that in text."
+  },
+  {
+    "name": "Lion's Milk",
+    "address": "104 Roebling St",
+    "borough": "Brooklyn",
+    "neighborhood": "Williamsburg",
+    "zip": "11211",
+    "lat": 40.715943,
+    "lon": -73.955819,
+    "geocode_label": "104 ROEBLING STREET, Brooklyn, NY, USA",
+    "categories": [
+      "mediterranean"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "known_for": "Turkish neighborhood cafe pouring Turkish coffee and salep, with simit, borek and pistachio baklava on the counter and a backyard behind.",
+    "order": "Turkish coffee with potato borek or simit.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.lionsmilkbk.com/",
+    "sources": [
+      "https://www.lionsmilkbk.com/",
+      "https://joe.coffee/locations/ny/brooklyn/lion-s-milk-brooklyn"
+    ],
+    "open_evidence": "Official site (2026) lists current hours for both locations; Google Places listing checked Dec 22, 2026 shows current hours.",
+    "confidence": "high",
+    "notes": "Second location at 148 N 7th St (open later, to 8pm). Backyard is confirmed by customer reviews rather than the site's own text."
+  },
+  {
+    "name": "Fortunato Brothers",
+    "address": "289 Manhattan Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Williamsburg",
+    "zip": "11211",
+    "lat": 40.713766,
+    "lon": -73.946188,
+    "geocode_label": "289 MANHATTAN AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "italian",
+      "oldschool",
+      "dessert"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Family-run Italian pasticceria and caffe opened by three brothers from Italy in 1976, still serving cannoli, cookies, gelato and cappuccino late into the evening.",
+    "order": "Cannoli and a cappuccino; gelato in summer.",
+    "price": "$",
+    "since": 1976,
+    "website": "https://www.fortunatobrothers.com/",
+    "sources": [
+      "https://www.fortunatobrothers.com/",
+      "https://www.fortunatobrothers.com/about"
+    ],
+    "open_evidence": "Official site live (Dec 2026); Google Places listing checked Dec 22, 2026 shows current hours (to 10pm, midnight Fri-Sat).",
+    "confidence": "high",
+    "notes": "In the old Italian section of Williamsburg near Graham Ave."
+  },
+  {
+    "name": "Caffè Panna",
+    "address": "16 Norman Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.724316,
+    "lon": -73.954629,
+    "geocode_label": "16 NORMAN AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "italian",
+      "dessert"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Italian-inspired ice cream and coffee shop churning daily-changing flavors on site, with affogatos, sundaes and Brooklyn-only soft serve and granita.",
+    "order": "An affogato, or a sundae of the day's flavors.",
+    "price": "$$",
+    "since": 2024,
+    "website": "https://www.caffepanna.com/",
+    "sources": [
+      "https://www.caffepanna.com/",
+      "https://greenpointers.com/2024/07/09/caffe-pannas-greenpoint-location-will-open-this-thursday",
+      "https://www.bkmag.com/2024/07/16/caffe-panna/"
+    ],
+    "open_evidence": "Official site (Dec 2026) lists the Greenpoint shop's current hours and promotes a book due April 2027.",
+    "confidence": "high",
+    "notes": "AFTERNOON/EVENING ONLY: Wed-Sun 1:30-9:30pm, closed Mon-Tue. Greenpoint shop opened July 2024 (year taken from the dated headlines of local opening coverage); the original is at 77 Irving Pl in Gramercy. More ice cream parlor than coffee bar."
+  },
+  {
+    "name": "Charlotte Patisserie",
+    "address": "596 Manhattan Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.723107,
+    "lon": -73.950179,
+    "geocode_label": "596 MANHATTAN AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "french",
+      "easteuro",
+      "dessert"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "known_for": "Brother-and-sister patisserie making classic French cakes and tarts in house alongside traditional Polish paczki, a nod to Greenpoint's Polish roots.",
+    "order": "Paczki (rose hip or plum butter) or opera cake.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.charlottepatisserie.com/",
+    "sources": [
+      "https://www.charlottepatisserie.com/",
+      "https://www.timeout.com/newyork/news/beloved-greenpoint-bakery-charlotte-patisserie-is-opening-in-manhattan-this-week-011326"
+    ],
+    "open_evidence": "Official site (Dec 2026) lists current Greenpoint hours; Time Out wrote about it in Jan 2026; Google Places listing checked Dec 22, 2026 shows current hours with Dec 24-26, 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "Greenpoint is the original; a Chelsea shop (78 7th Ave) opened Jan 2026. Has a backyard used for seating and events."
+  },
+  {
+    "name": "Cafe Riviera",
+    "address": "830 Manhattan Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.72867,
+    "lon": -73.953326,
+    "geocode_label": "830 MANHATTAN AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "easteuro",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Long-running Polish bakery cafe on Greenpoint's main street, where locals queue for cheesecake, poppy-seed roll and cheese babka at old-neighborhood prices.",
+    "order": "Sernik (cheesecake) or makowiec with a coffee.",
+    "price": "$",
+    "since": null,
+    "website": "https://joe.coffee/locations/ny/brooklyn/cafe-riviera-greenpoint-brooklyn",
+    "sources": [
+      "https://helpnewyork.com/polish-food-greenpoint-brooklyn-pierogi-borscht-kotlet-schabowy-little-poland-guide/",
+      "https://joe.coffee/locations/ny/brooklyn/cafe-riviera-greenpoint-brooklyn",
+      "https://greenpointers.com/2014/05/29/the-polish-pastry-experience-cafe-riviera-and-a-hidden-gallery-visit"
+    ],
+    "open_evidence": "A 2026 Polish Greenpoint guide lists it as open as of May 2026; Google Places listing checked Dec 22, 2026 shows current hours (daily to 8pm).",
+    "confidence": "high",
+    "notes": "No official website found; the link is a coffee-directory listing. Phone 718-383-8450."
+  },
+  {
+    "name": "Peter Pan Donut & Pastry Shop",
+    "address": "727 Manhattan Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.726052,
+    "lon": -73.95232,
+    "geocode_label": "727 MANHATTAN AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "oldschool",
+      "dessert"
+    ],
+    "features": {
+      "cashonly": true
+    },
+    "known_for": "Decades-old, cash-only doughnut shop with a curved lunch counter, turning out about twenty kinds of hand-made doughnuts from before dawn.",
+    "order": "Honey dip doughnut and a cup of coffee.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.timeout.com/newyork/restaurants/peter-pan-donut-pastry-shop",
+    "sources": [
+      "https://newjersey.news12.com/beloved-greenpoint-doughnut-shop-owner-dies-at-69-leaving-community-in-mourning",
+      "https://www.timeout.com/newyork/restaurants/peter-pan-donut-pastry-shop"
+    ],
+    "open_evidence": "News 12 (July 2026) reported the shop continues after its longtime owner's death; Google Places listing checked Dec 22, 2026 shows current hours with Dec 24-25, 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "Longtime owner Donna Siafakas, who took over in 1993, died in July 2026; staff said the shop will carry on. Opening year not confirmed by a source (reviews say 70+ years). Official site blocks automated access, so the link is Time Out's listing. Opens 4:30am weekdays."
+  },
+  {
+    "name": "Pueblo Querido Coffee Roasters",
+    "address": "195 Greenpoint Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.730567,
+    "lon": -73.951779,
+    "geocode_label": "195 GREENPOINT AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "latin",
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Family-owned Colombian roaster cafe in bright Colombian colors, pairing its own beans with arepas, empanadas and house-made desserts.",
+    "order": "Colombian coffee with a corn arepa or empanada.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.puebloquerido.com/",
+    "sources": [
+      "https://greenpointers.com/2026/10/09/pueblo-querido-to-remain-on-manhattan-avenue-after-court-dismisses-a-rent-lawsuit/",
+      "https://yourbrooklynguide.com/coffee-shops-in-greenpoint/"
+    ],
+    "open_evidence": "Greenpointers (Oct 2026) reports the business operating five locations; Google Places listing checked Dec 22, 2026 shows current hours for 195 Greenpoint Ave (daily to 3:30pm).",
+    "confidence": "high",
+    "notes": "Local group of about five shops; others include 698 Manhattan Ave and 1 Bell Slip in Greenpoint. This entry is the 'Cafe de Colombia' roaster cafe. Official site could not be opened by the fetcher."
+  },
+  {
+    "name": "Abuelita & Rilu",
+    "address": "211 McGuinness Blvd",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.729576,
+    "lon": -73.951364,
+    "geocode_label": "211 MCGUINNESS BOULEVARD, Brooklyn, NY, USA",
+    "categories": [
+      "latin"
+    ],
+    "features": {},
+    "known_for": "Family-run Mexican coffee shop centered on cafe de olla and water-based Mexican hot chocolate, with fresh pastries and cooked breakfast plates.",
+    "order": "Cafe de olla.",
+    "price": "$",
+    "since": 2026,
+    "website": "https://www.abuelitarilu.com/",
+    "sources": [
+      "https://greenpointers.com/2026/11/24/abuelita-rilu-a-new-mexican-cafe-tries-its-luck-on-mcguinness-boulevard/",
+      "https://www.abuelitarilu.com/"
+    ],
+    "open_evidence": "Greenpointers profiled the newly opened cafe on Nov 24, 2026; official site live; Google Places listing checked Dec 22, 2026 shows current hours.",
+    "confidence": "medium",
+    "notes": "Very new (opened autumn 2026) with few reviews so far; recheck before each data refresh."
+  },
+  {
+    "name": "For the Record",
+    "address": "1107 Manhattan Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.736306,
+    "lon": -73.95559,
+    "geocode_label": "1107 MANHATTAN AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "music"
+    ],
+    "features": {
+      "roasts": true,
+      "laptop": true
+    },
+    "known_for": "Independent record shop and cafe that roasts its own beans in the basement and hosts album listening parties, concerts and comedy nights.",
+    "order": "House-roasted espresso while you dig through the vinyl.",
+    "price": "$$",
+    "since": 2021,
+    "website": "https://fortherecordnyc.com/",
+    "sources": [
+      "https://fortherecordnyc.com/",
+      "https://greenpointers.com/2021/10/13/for-the-record-brings-coffee-and-vinyl-to-manhattan-ave",
+      "https://www.brooklynpaper.com/for-the-record-brooklyn-vinyl-community"
+    ],
+    "open_evidence": "Official site lists an Oct 2026 event and an end-of-year sale; Google Places listing checked Dec 22, 2026 shows current hours with Dec 24-25, 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "Sells new and used vinyl plus a Discogs store. Laptop feature is from visitor reviews mentioning outlets and wifi."
+  },
+  {
+    "name": "Last Place on Earth",
+    "address": "531 Graham Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.721319,
+    "lon": -73.947127,
+    "geocode_label": "531 GRAHAM AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "games"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Board game cafe and event room with more than 1,400 games on the shelves, weekly D&D tables, murder mysteries and comedy nights.",
+    "order": "Pot of tea and a table for open play.",
+    "price": "$$",
+    "since": 2020,
+    "website": "https://lastplacebk.com/",
+    "sources": [
+      "https://lastplacebk.com/",
+      "https://greenpointers.com/2025/03/17/last-place-on-earth-celebrates-five-years-of-game-nights-and-good-times-in-greenpoint/"
+    ],
+    "open_evidence": "Official site live (Dec 2026); Greenpointers marked its fifth anniversary in March 2025; Google Places listing checked Dec 22, 2026 shows current hours (to 11pm most nights).",
+    "confidence": "medium",
+    "notes": "DRINKS ARE LIMITED: the official site says teas, sodas and seltzers only (no coffee or alcohol) and that outside food and drink are allowed; a recent visitor review reports about $10 per person for two hours of play. Opens at noon. Has a sister space called 3rd Place from the Sun."
+  },
+  {
+    "name": "Molasses Books",
+    "address": "770 Hart St",
+    "borough": "Brooklyn",
+    "neighborhood": "Bushwick",
+    "zip": "11237",
+    "lat": 40.700618,
+    "lon": -73.923765,
+    "geocode_label": "770 HART STREET, Brooklyn, NY, USA",
+    "categories": [
+      "books"
+    ],
+    "features": {
+      "late": true,
+      "alcohol": true
+    },
+    "known_for": "Tiny used bookshop with a bar counter that pours coffee by day and beer by night, full of people reading and writing until midnight.",
+    "order": "Coffee by day, a cheap beer after dark.",
+    "price": "$",
+    "since": 2012,
+    "website": "https://www.timeout.com/newyork/shopping/molasses-books",
+    "sources": [
+      "https://www.timeout.com/newyork/shopping/molasses-books",
+      "https://onlyonepen.substack.com/p/top-10-bushwick-coffee-shops",
+      "https://nycbookquest.substack.com/p/15-molasses-books"
+    ],
+    "open_evidence": "Reviewed in a Bushwick coffee roundup updated Sept 2025; Google Places listing checked Dec 22, 2026 shows current hours (daily 11am-midnight, 472 reviews).",
+    "confidence": "high",
+    "notes": "Official site could not be opened by the fetcher, so the link is Time Out's listing. A bookstore guide notes a no-laptops-after-8pm rule. 2012 opening year is inferred from 2012 press coverage of the opening; Time Out's listing implies about 2014."
+  },
+  {
+    "name": "Hive Mind Books",
+    "address": "219 Irving Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Bushwick",
+    "zip": "11237",
+    "lat": 40.7011,
+    "lon": -73.917518,
+    "geocode_label": "219 IRVING AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "books",
+      "community"
+    ],
+    "features": {
+      "laptop": true
+    },
+    "known_for": "Queer-focused bookstore and coffee shop stocking LGBTQIA+ authors, run as a sober community space with open mics, writing circles and book clubs.",
+    "order": "Seasonal latte with a Good Batch pastry.",
+    "price": "$$",
+    "since": 2024,
+    "website": "https://www.hivemindbooks.com/",
+    "sources": [
+      "https://patch.com/new-york/brooklyn/browse-extensive-library-lgbtq-authors-new-bk-bookstore-cafe",
+      "https://gaycitynews.com/hive-mind-books-store-brooklyn-community/",
+      "https://www.timeout.com/newyork/news/8-new-niche-bookstores-to-check-out-in-nyc-103025"
+    ],
+    "open_evidence": "Time Out featured it Oct 30, 2025 and Gay City News in late 2025; Google Places listing checked Dec 22, 2026 shows current hours (open daily).",
+    "confidence": "high",
+    "notes": "Coffee from East One Roasters. Opened Oct 2024 after starting as pop-ups in 2021."
+  },
+  {
+    "name": "Jane Motorcycles",
+    "address": "396 Wythe Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "Williamsburg",
+    "zip": "11249",
+    "lat": 40.712558,
+    "lon": -73.966209,
+    "geocode_label": "396 WYTHE AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "hobby"
+    ],
+    "features": {},
+    "known_for": "Custom motorcycle and riding-apparel shop with an espresso bar up front, where you drink coffee among bikes, helmets and leather jackets.",
+    "order": "Cappuccino at the espresso bar.",
+    "price": "$$",
+    "since": 2013,
+    "website": "https://janemotorcycles.com/",
+    "sources": [
+      "https://janemotorcycles.com/",
+      "https://untappedcities.com/grab-espresso-motorcycle-gear-jane-motorcycles-coffee-shop-williamsburg-brooklyn"
+    ],
+    "open_evidence": "Official site live and describes the shop as an espresso shop since 2013; Google Places listing checked Dec 22, 2026 shows current hours (cafe daily from 8am).",
+    "confidence": "high",
+    "notes": "South Williamsburg waterfront side."
+  },
+  {
+    "name": "Flower Cat",
+    "address": "162 Noble St",
+    "borough": "Brooklyn",
+    "neighborhood": "Greenpoint",
+    "zip": "11222",
+    "lat": 40.728677,
+    "lon": -73.953819,
+    "geocode_label": "162 NOBLE STREET, Brooklyn, NY, USA",
+    "categories": [
+      "plants",
+      "community",
+      "art"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "Cafe and flower shop in a 19th-century carriage house, with cat-named drinks, vintage armchairs and a packed calendar of jazz, tarot and book clubs.",
+    "order": "Seasonal Maple Catnog Latte.",
+    "price": "$$",
+    "since": 2023,
+    "website": "https://www.flowercat.nyc/",
+    "sources": [
+      "https://www.flowercat.nyc/visit",
+      "https://www.brownstoner.com/brooklyn-life/greenpoint-cafe-flower-cat-162-noble-street/"
+    ],
+    "open_evidence": "Official visit page lists current hours; profiled by Brooklyn Paper/Brownstoner on Jan 30, 2026; Greenpointers covered the team's expansion plans in Oct 2026.",
+    "confidence": "high",
+    "notes": "Not a cat cafe: cats are the theme, not residents. Open late on Fridays for events (to about 10:30pm); otherwise closes 4-5pm. One 2026 listicle gives a wrong address (67 West St); 162 Noble St is from the official site."
+  },
+  {
+    "name": "The Concrete Jungle",
+    "address": "13 Jefferson St",
+    "borough": "Brooklyn",
+    "neighborhood": "Bushwick",
+    "zip": "11206",
+    "lat": 40.69743,
+    "lon": -73.935046,
+    "geocode_label": "13 JEFFERSON STREET, Brooklyn, NY, USA",
+    "categories": [
+      "plants"
+    ],
+    "features": {},
+    "known_for": "Coffee shop and plant store in one, with houseplants and planters for sale, playground-swing seats and the odd vinyl DJ weekend.",
+    "order": "Turmeric latte or a mocha, from a swing seat.",
+    "price": "$$",
+    "since": null,
+    "website": "https://joe.coffee/locations/ny/brooklyn/the-concrete-jungle-brooklyn",
+    "sources": [
+      "https://onlyonepen.substack.com/p/top-10-bushwick-coffee-shops",
+      "https://joe.coffee/locations/ny/brooklyn/the-concrete-jungle-brooklyn"
+    ],
+    "open_evidence": "Reviewed in a Bushwick coffee roundup updated Sept 2025; Google Places listing checked Dec 22, 2026 shows current hours with Dec 24-27, 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "No official website found; link is a coffee-directory listing. Order line is based on recent visitor reviews."
+  },
+  {
+    "name": "Dun-Well Doughnuts",
+    "address": "222 Montrose Ave",
+    "borough": "Brooklyn",
+    "neighborhood": "East Williamsburg",
+    "zip": "11206",
+    "lat": 40.707374,
+    "lon": -73.940254,
+    "geocode_label": "222 MONTROSE AVENUE, Brooklyn, NY, USA",
+    "categories": [
+      "vegan",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "All-vegan doughnut shop frying handmade yeast doughnuts in rotating flavors, with fair-trade coffee and a quiet room to sit in.",
+    "order": "Whatever doughnut flavors are fresh, with a coffee.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.dunwelldoughnuts.com/",
+    "sources": [
+      "https://www.dunwelldoughnuts.com/",
+      "https://onlyonepen.substack.com/p/top-10-bushwick-coffee-shops"
+    ],
+    "open_evidence": "Official site lists 8am-6pm daily; reviewed in a Bushwick coffee roundup updated Sept 2025; Google Places listing checked Dec 22, 2026 shows current hours (daily 8-6).",
+    "confidence": "high",
+    "notes": "Its former St. Marks Place shop has closed; Montrose Ave is the only location. The geocoder files the address under Williamsburg."
+  }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "cafe-leon-dore",
+  "name": "Café Leon Dore",
+  "status": "open",
+  "fit": "ok",
+  "address": "214 Mulberry St",
+  "zip": "10012",
+  "lat": 40.722111,
+  "lon": -73.99607,
+  "geocode_label": "214 MULBERRY STREET, New York, NY, USA",
+  "website": "https://www.aimeleondore.com/pages/cafe-leon-dore",
+  "corrections": {
+   "categories": "'hobby' is unsupported: this is a fashion-brand cafe, not a hobby venue; keep 'mediterranean' only unless the app has a fashion/retail tag"
+  },
+  "evidence": "The brand's own cafe page (footer dated 2026, Holiday 2026 content) lists the New York cafe at 214 Mulberry St with daily hours and a menu including Freddo Cappuccino, Greek coffee and Greek mountain tea; Yelp listing at the same address shows activity through October 2026.",
+  "sources": [
+   "https://www.aimeleondore.com/pages/cafe-leon-dore",
+   "https://www.yelp.com/biz/caf%C3%A9-leon-dore-new-york",
+   "https://www.mapquest.com/us/new-york/cafe-leon-dore-363951228",
+   "https://www.thenationalherald.com/exploring-nyc-with-eva-discovering-nolitas-chic-greek-cafe-cafe-leon-dore/"
+  ],
+  "sure": true,
+  "note": "Seating is essentially outdoor only: a MapQuest reviewer (Dec 2025) says there is nowhere to sit inside, and a National Herald piece describes a covered seating area outside. Site hours: Mon-Sat 9am-7pm, Sun 9am-6pm."
+ },
+ {
+  "id": "dominique-ansel-bakery",
+  "name": "Dominique Ansel Bakery",
+  "status": "open",
+  "fit": "ok",
+  "address": "189 Spring St",
+  "zip": "10012",
+  "lat": 40.725208,
+  "lon": -74.002924,
+  "geocode_label": "189 SPRING STREET, New York, NY, USA",
+  "website": "https://www.dominiqueanselny.com/",
+  "corrections": {},
+  "evidence": "Official site (last modified Dec 7, 2026) gives 189 Spring St, daily 8am-7pm, and posts Christmas 2026 / New Year 2027 holiday hours; Cronut, DKA, cookie shots and cannelés all appear on it.",
+  "sources": [
+   "https://www.dominiqueanselny.com/",
+   "https://www.nyctourism.com/places/dominique-ansel-bakery-soho"
+  ],
+  "sure": true,
+  "note": "Seating was not stated on the pages opened (NYC Tourism files it as a coffeehouse); opening year 2011 per NYC Tourism if a 'since' is wanted. Closed Dec 25 and Jan 1; closes 5pm Dec 24 and Dec 31."
+ }
+]

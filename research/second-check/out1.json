@@ -1,0 +1,246 @@
+[
+ {
+  "id": "egidio-pastry-shop",
+  "name": "Egidio Pastry Shop",
+  "status": "open",
+  "fit": "ok",
+  "address": "622 E 187th St",
+  "zip": "10458",
+  "lat": 40.854982,
+  "lon": -73.886888,
+  "geocode_label": "622 EAST 187 STREET, Bronx, NY, USA",
+  "website": "https://www.egidiopastry.com",
+  "corrections": {
+   "known_for": "Sicilian cassata is unsupported (not on the shop's online pastry menu); 'tables for lingering' overstates it - The Infatuation describes a single window table with a few seats. Suggest: oldest pastry shop on Arthur Avenue (since 1912), espresso and cappuccino beside cases of cannoli, sfogliatelle and Italian cookies, with a little seating."
+  },
+  "evidence": "Official site is live (address 622 East 187th St, menu with prices, a photo file dated January 2026) and Yelp/Bronx Little Italy merchant listings are active; The Infatuation reviewed it in September 2025 and gives 1912.",
+  "sources": [
+   "https://www.egidiopastry.com",
+   "https://www.egidiopastry.com/menu",
+   "https://www.theinfatuation.com/new-york/reviews/egidio-pastry-shop",
+   "https://www.yelp.com/biz/egidio-pastry-shop-bronx",
+   "https://bronxlittleitaly.com/merchants/pastry/egidio-pastry-shop-2/"
+  ],
+  "sure": true,
+  "note": "No dated late-2026 post found, but nothing suggests closure and the official site is maintained. Seating is limited (window table). Order items confirmed: chocolate mousse cake and rainbow cookies are on the menu; cappuccino per The Infatuation. Eat-in surcharge note in the chunk was not verified."
+ },
+ {
+  "id": "delillo-pastry-shop",
+  "name": "DeLillo Pastry Shop",
+  "status": "open",
+  "fit": "ok",
+  "address": "610 E 187th St",
+  "zip": "10458",
+  "lat": 40.855134,
+  "lon": -73.887317,
+  "geocode_label": "610 EAST 187 STREET, Bronx, NY, USA",
+  "website": "https://www.delillopastryshop.com",
+  "corrections": {
+   "known_for": "Sources say gelato rather than ice cream (NYC Tourism); otherwise supported. Has a summer outdoor patio (features.outdoor could be set true)."
+  },
+  "evidence": "Yelp listing shows 'Updated December 2026'; the shop's own Contact page gives 610 East 187th Street, and a February 2026 Bronx Times feature profiles its pignoli cookies, lobster tails and cannoli.",
+  "sources": [
+   "https://www.delillopastryshop.com/contact-us",
+   "https://www.nyctourism.com/places/delillo-pastry-shop",
+   "https://www.bxtimes.com/nyc-real-little-italy-arthur-avenue-family-shops-keep-tradition-alive/",
+   "https://www.yelp.com/biz/delillos-pastry-shop-bronx",
+   "https://bronxlittleitaly.com/merchants/pastry/de-lillo-pastry-shop/"
+  ],
+  "sure": true,
+  "note": "Founded 1925 per NYC Tourism. One duplicate Yelp page shows 606 E 187th St, but the shop's own site and NYC Tourism both give 610. The site is a Square Online page that renders by JavaScript (loads over https)."
+ },
+ {
+  "id": "prince-coffee-house",
+  "name": "Prince Coffee House",
+  "status": "open",
+  "fit": "ok",
+  "address": "2306 Arthur Ave",
+  "zip": "10458",
+  "lat": 40.853614,
+  "lon": -73.888974,
+  "geocode_label": "2306 ARTHUR AVENUE, Bronx, NY, USA",
+  "website": "https://www.princecoffeehouse.com",
+  "corrections": {
+   "categories": "'mediterranean' is weakly supported: The Infatuation calls it a Turkish coffee shop with a European feel and the Fordham Ram frames it as Italian/European; no source ties it to a specific Mediterranean cuisine. Keep only if the app's category is meant loosely.",
+   "features.outdoor": true
+  },
+  "evidence": "Yelp listing shows 'Updated December 2026' and a Google-derived listing gives daily hours 7am-11pm at 2306 Arthur Ave; address also matches The Infatuation and NYC Tourism.",
+  "sources": [
+   "https://www.yelp.com/biz/prince-coffee-house-bronx",
+   "https://www.theinfatuation.com/new-york/reviews/prince-coffee-house",
+   "https://thefordhamram.com/culture/prince-coffee-house-offers-a-glimpse-of-italian-culture-right-in-our-own-backyard/",
+   "https://shopcoffee.com/coffee-shops/new-york/prince-coffee-house-new-york",
+   "https://bronxlittleitaly.com/merchants/cafes/prince-coffee-house/"
+  ],
+  "sure": true,
+  "note": "Late (to 11pm daily) and laptop (basement quiet room, regulars on laptops) both supported. Outdoor seating is mentioned by the Fordham Ram and listings. Official site is JavaScript-rendered; it fetched over https but showed no text to the fetcher."
+ },
+ {
+  "id": "bledix-gaming-cafe",
+  "name": "Bledix Gaming Cafe",
+  "status": "open",
+  "fit": "ok",
+  "address": "608 E Fordham Rd",
+  "zip": "10458",
+  "lat": 40.858008,
+  "lon": -73.884811,
+  "geocode_label": "608 EAST FORDHAM ROAD, Bronx, NY, USA",
+  "website": "https://www.bledixgamingcafe.com/",
+  "corrections": {
+   "website": "https://www.bledixgamingcafe.com/ (an official site exists; Instagram is @bledixgamingcafe)",
+   "since": 2026
+  },
+  "evidence": "Bronx Times profiled it as a new cafe at 608 E Fordham Rd on July 23, 2026; its own Facebook/Instagram posts from June 2026 give the same address and 'open daily 7 AM - 2 AM', and the Bronx Little Italy BID lists it as a merchant.",
+  "sources": [
+   "https://www.bxtimes.com/bledix-gaming-cafe-creates-a-neighborhood-hangout/",
+   "https://www.bledixgamingcafe.com/",
+   "https://bronxlittleitaly.com/merchants/specialty-stores/bledix-gaming-cafe/",
+   "https://www.instagram.com/reel/DZn033KOeNq/",
+   "https://x.com/BXLittleItaly/status/2059353739266294211"
+  ],
+  "sure": true,
+  "note": "Opened spring 2026 (BID welcome post, then Bronx Times in July calling it new), so since=2026 is an inference from those, not a stated date. One Instagram post lists 12pm-2am, others 7am-2am; late either way. Newest dated evidence found is mid-2026."
+ },
+ {
+  "id": "nefer-bookcafe",
+  "name": "Nefer Bookcafé",
+  "status": "open",
+  "fit": "ok",
+  "address": "694 E 241st St",
+  "zip": "10470",
+  "lat": 40.903406,
+  "lon": -73.850838,
+  "geocode_label": "694 EAST 241 STREET, Bronx, NY, USA",
+  "website": "https://www.neferbookcafe.com",
+  "corrections": {
+   "since": 2025,
+   "features.laptop": "unsupported",
+   "known_for": "'local art' is unsupported; history/nonfiction focus and gatherings are supported (Bronx Times, Aug 2026).",
+   "order": "Site names classic espresso and cappuccino plus house specialty drinks; 'seasonal' is unsupported. Suggest: a house specialty latte or a classic cappuccino."
+  },
+  "evidence": "Official site lists 694 E. 241st Street with Tue-Fri 9-6 and Sat 9-2 hours; the cafe ran ticketed events there in November 2026 (Indigo Hour, Jam & Jelly) and Bronx Times profiled it in August 2026.",
+  "sources": [
+   "https://www.neferbookcafe.com",
+   "https://www.bxtimes.com/nefer-bookcafe-wakefield-much-needed-third-space/",
+   "https://hoodline.com/2026/08/wakefield-bookcafe-s-crown-affair-turns-braids-into-a-block-party/",
+   "https://ma.to/event/indigo-hour-at-nefer-bookcafe-05-nov-2026",
+   "https://aalbc.com/bookstore/Nefer+Bookcafe"
+  ],
+  "sure": true,
+  "note": "Opened July 2025 per Hoodline (owner Lonna Dawson). Listed in the AALBC directory of Black-owned bookstores, which supports the ownership description. Closed Sunday and Monday per its site."
+ },
+ {
+  "id": "the-lit-bar",
+  "name": "The Lit. Bar",
+  "status": "open",
+  "fit": "borderline",
+  "address": "131 Alexander Ave",
+  "zip": "10454",
+  "lat": 40.807264,
+  "lon": -73.927552,
+  "geocode_label": "131 ALEXANDER AVENUE, Bronx, NY, USA",
+  "website": "https://www.thelitbar.com",
+  "corrections": {
+   "known_for": "Tea and hot chocolate are unsupported in the sources checked; a 2026 guide says it serves beer, wine and snacks.",
+   "order": "Unsupported beyond wine/beer; no coffee service found."
+  },
+  "evidence": "A ticketed pop-up was held at The Lit. Bar, 131 Alexander Ave, on December 5, 2026 (Eventbrite and a Bronx events calendar), and 2026 bookstore guides list it at that address as the bookstore-wine bar opened in 2019.",
+  "sources": [
+   "https://bronxcommunityevents.com/events/110",
+   "https://diningout.com/new-york/nyc-best-bookstore-bars/",
+   "https://bestof.bxtimes.com/best-book-store-in-the-bronx/",
+   "https://goshopblack.org/business-spotlight/black-owned-bookstores-in-nyc-a-bronx-and-brooklyn-shopping-guide/"
+  ],
+  "sure": true,
+  "note": "Fit is borderline: a bookstore with a wine/beer bar, not a coffee or tea cafe. Geocoder files the address under Port Morris; every source calls it Mott Haven."
+ },
+ {
+  "id": "mottley-kitchen",
+  "name": "Mottley Kitchen",
+  "status": "open",
+  "fit": "ok",
+  "address": "402 E 140th St",
+  "zip": "10454",
+  "lat": 40.810134,
+  "lon": -73.921693,
+  "geocode_label": "402 EAST 140 STREET, Bronx, NY, USA",
+  "website": "https://www.mottleykitchen.com",
+  "corrections": {},
+  "evidence": "Public events were hosted at Mottley Kitchen, 402 E 140th St, in autumn 2026 (an Eventbrite craft meet-up on September 27, 2026 and a Luma swap in the upstairs room), and 2026 listings give the same address.",
+  "sources": [
+   "https://www.eventbrite.com/e/craft-chat-bring-your-own-craft-tickets-2000321590725",
+   "https://luma.com/ybxmjwls",
+   "https://www.restaurantji.com/ny/bronx/mottley-kitchen-/",
+   "https://gbpcentral.com/certified/mottley-kitchen-mx42twtg32h6"
+  ],
+  "sure": true,
+  "note": ""
+ },
+ {
+  "id": "mae-mae-cafe-plant-shop",
+  "name": "Mae Mae Café & Plant Shop",
+  "status": "open",
+  "fit": "ok",
+  "address": "2417 Third Ave",
+  "zip": "10451",
+  "lat": 40.808823,
+  "lon": -73.930754,
+  "geocode_label": "2417 THIRD AVENUE, Bronx, NY, USA",
+  "website": "https://www.maemaecafe.com",
+  "corrections": {},
+  "evidence": "City health records show an inspection at 2417 3 Avenue on October 17, 2026 (grade A) and a weekly comedy open mic is listed there with its next date December 23, 2026; the cafe's own Facebook description gives Great Performances and Katchkie Farm in Kinderhook.",
+  "sources": [
+   "https://nycrestaurantinspections.com/facility/mae-mae-cafe",
+   "https://www.liveshowsnearme.com/open-mics/mae-mae-cafe-and-plant-shop-comedy-open-mic-bronx",
+   "https://www.facebook.com/maemaecafe/",
+   "https://www.restaurantji.com/ny/new-york/mae-mae-caf-/"
+  ],
+  "sure": true,
+  "note": "Geocoder files the address under Port Morris; the cafe describes itself as Mott Haven."
+ },
+ {
+  "id": "the-boogie-down-grind-cafe",
+  "name": "The Boogie Down Grind Café",
+  "status": "open",
+  "fit": "ok",
+  "address": "868 Hunts Point Ave",
+  "zip": "10474",
+  "lat": 40.818536,
+  "lon": -73.888728,
+  "geocode_label": "868 HUNTS POINT AVENUE, Bronx, NY, USA",
+  "website": "https://www.boogiedowngrind.com",
+  "corrections": {},
+  "evidence": "A listing updated November 26, 2026 shows current hours (Wednesday 7am-10pm) at 868 Hunts Point Ave, event sites list upcoming shows there, and several 2026 directories agree on the address.",
+  "sources": [
+   "https://www.corner.inc/place/psks4v53T7Az",
+   "https://ma.to/venue/boogiedowngrind",
+   "https://venunite.com/ny/venues/boogie-down-grind-bronx-ny",
+   "https://www.restaurantji.com/ny/bronx/boogie-down-grind-caf-/"
+  ],
+  "sure": true,
+  "note": "One directory prints 866 Hunts Point Ave; all others and the event listings use 868."
+ },
+ {
+  "id": "clipper-coffee",
+  "name": "Clipper Coffee",
+  "status": "open",
+  "fit": "ok",
+  "address": "274 City Island Ave",
+  "zip": "10464",
+  "lat": 40.84636,
+  "lon": -73.785907,
+  "geocode_label": "274 CITY ISLAND AVENUE, Bronx, NY, USA",
+  "website": "https://bronxroastingcompany.squarespace.com",
+  "corrections": {},
+  "evidence": "News 12 (July 27, 2026) and Hoodline (July 2026) report the owner's Bronx Roasting Company supplying the cafe on City Island Avenue; the cafe's Facebook page promoted events at 274 City Island Avenue in August 2026 and the City Island Chamber lists a weekly game night there.",
+  "sources": [
+   "https://longisland.news12.com/2026/07/27/made-in-the-bronx-bronx-roasting-company-brings-locally-roasted-coffee-to-city-island/1W7kWxDEAfBZcOuIIqBsHk",
+   "https://hoodline.com/2026/07/wall-street-survivor-s-bronx-bean-bet-wakes-up-city-island-7034885/",
+   "https://www.facebook.com/clippercoffeenyc/",
+   "https://cityislandchamber.org/events/bronx-game-night-cinema-on-the-sound/",
+   "https://nycrestaurantinspections.com/facility/clipper-coffee"
+  ],
+  "sure": true,
+  "note": "Newest dated evidence found is August 2026. The cafe's own Facebook page (facebook.com/clippercoffeenyc) is a more direct official link than the roasting-company site."
+ }
+]

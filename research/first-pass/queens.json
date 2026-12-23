@@ -1,0 +1,896 @@
+[
+  {
+    "name": "Sweetleaf Coffee Roasters",
+    "address": "10-93 Jackson Ave",
+    "borough": "Queens",
+    "neighborhood": "Long Island City",
+    "zip": "11101",
+    "lat": 40.743291,
+    "lon": -73.951684,
+    "geocode_label": "10-93 JACKSON AVENUE, Long Island City, NY, USA",
+    "categories": [
+      "specialty",
+      "music"
+    ],
+    "features": {
+      "roasts": true,
+      "laptop": true
+    },
+    "known_for": "The original Sweetleaf: a salvage-decor corner shop that roasts its own beans, bakes in-house and keeps a back record room spinning vinyl.",
+    "order": "Rocket Fuel, the chicory-and-maple cold brew.",
+    "price": "$$",
+    "since": 2008,
+    "website": "https://www.sweetleafcoffee.com",
+    "sources": [
+      "https://www.sweetleafcoffee.com",
+      "https://sprudge.com/the-sprudge-guide-to-coffee-in-queens-new-york-260396.html"
+    ],
+    "open_evidence": "Official site live in Dec 2026 and lists the Jackson Ave shop; Google listing shows current daily hours; Sprudge Queens guide (Feb 2025).",
+    "confidence": "high",
+    "notes": "Flagship of a four-shop local group (also Center Blvd and Queens Plaza in LIC, plus Greenpoint)."
+  },
+  {
+    "name": "Under Pressure Coffee",
+    "address": "30-19 31st Ave",
+    "borough": "Queens",
+    "neighborhood": "Astoria",
+    "zip": "11106",
+    "lat": 40.764646,
+    "lon": -73.92365,
+    "geocode_label": "30-19 31 AVENUE, Astoria, NY, USA",
+    "categories": [
+      "mediterranean",
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Greek-owned espresso bar that roasts its own European-leaning blend and pours the freddo espresso, freddo cappuccino and frappe Astoria's Greek community grew up on.",
+    "order": "Freddo cappuccino.",
+    "price": "$$",
+    "since": 2019,
+    "website": null,
+    "sources": [
+      "https://www.thenationalherald.com/mike-papadopoulos-on-under-pressures-future-and-win-for-best-cafe-in-astoria/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJJx-OrnpfwokRkL4FUtTiOUM"
+    ],
+    "open_evidence": "National Herald feature dated Jan 29, 2026 describes both Astoria shops operating; Google listing shows current hours (Dec 2026).",
+    "confidence": "high",
+    "notes": "Original shop; a second Astoria branch is at 23-38 31st St. The Whitestone branch closed Jan 1, 2026. No official website confirmed."
+  },
+  {
+    "name": "Little Flower Cafe",
+    "address": "25-35 36th Ave",
+    "borough": "Queens",
+    "neighborhood": "Astoria",
+    "zip": "11106",
+    "lat": 40.757966,
+    "lon": -73.932135,
+    "geocode_label": "25-35 36 AVENUE, Long Island City, NY, USA",
+    "categories": [
+      "southasia",
+      "specialty"
+    ],
+    "features": {},
+    "known_for": "Halal all-day cafe from the family behind Sami's Kabab House, threading Afghan flavors like pink chai, cardamom and firni custard through a specialty coffee menu.",
+    "order": "Afghan pink chai and the firni-filled cardamom doughnut.",
+    "price": "$$",
+    "since": 2022,
+    "website": null,
+    "sources": [
+      "https://www.timeout.com/newyork/restaurants/best-halal-restaurants-in-nyc",
+      "https://patch.com/new-york/astoria-long-island-city/little-flower-new-astoria-coffee-shop-puts-community-forefront",
+      "https://theinfatuation.com/new-york/reviews/little-flower-cafe"
+    ],
+    "open_evidence": "Time Out's halal guide (updated Feb 2026) lists it with current hours; Google listing shows hours and recent reviews (Dec 2026).",
+    "confidence": "high",
+    "notes": "Closes at 4pm daily; pastries often sell out. Geocoder labels this block Long Island City; locals call it Astoria. No official website confirmed."
+  },
+  {
+    "name": "Sweets by Linda",
+    "address": "31-13A Ditmars Blvd",
+    "borough": "Queens",
+    "neighborhood": "Astoria",
+    "zip": "11105",
+    "lat": 40.775934,
+    "lon": -73.910005,
+    "geocode_label": "31-13 DITMARS BOULEVARD, Astoria, NY, USA",
+    "categories": [
+      "mediterranean",
+      "dessert"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Pink-chaired Albanian pastry cafe on Ditmars where house-made burek and Balkan sweets like sheqerpare share the case with European cakes.",
+    "order": "Cheese burek with a coffee, then sheqerpare.",
+    "price": "$",
+    "since": null,
+    "website": null,
+    "sources": [
+      "https://qns.com/2026/02/late-night-cafes-for-ramadan-in-astoria-and-lic/",
+      "https://wanderlog.com/place/details/6987513/sweets-by-linda"
+    ],
+    "open_evidence": "QNS roundup dated Feb 23, 2026 lists it open until 10pm daily; Google listing shows 8am-10pm hours (Dec 2026).",
+    "confidence": "medium",
+    "notes": "Geocoded as 31-13 Ditmars Blvd (the 'A' storefront suffix is not in the city geocoder). The domain sweetsbylindanyc.com redirects to an unrelated site, so no website is listed."
+  },
+  {
+    "name": ":3Coffee Roasters",
+    "address": "30-27 Steinway St",
+    "borough": "Queens",
+    "neighborhood": "Astoria",
+    "zip": "11103",
+    "lat": 40.763087,
+    "lon": -73.915311,
+    "geocode_label": "30-27 STEINWAY STREET, Astoria, NY, USA",
+    "categories": [
+      "latin",
+      "specialty"
+    ],
+    "features": {},
+    "known_for": "Tiny independent coffee bar built around Colombian-sourced beans and house-made Colombian pastries; the Astoria original of a small local group.",
+    "order": "Espresso from Colombian beans with pandebono or a cheese arepa.",
+    "price": "$$",
+    "since": null,
+    "website": null,
+    "sources": [
+      "https://qns.com/2026/08/astoria-3coffee-roasters-halletts-point/",
+      "https://joe.coffee/locations/ny/astoria/3coffee-astoria-astoria"
+    ],
+    "open_evidence": "QNS article dated Aug 5, 2026 covers the brand expanding from its Steinway St original; Google listing shows current hours (Dec 2026).",
+    "confidence": "medium",
+    "notes": "Listed on maps as ':3Coffee | Astoria' (Suite 3). Sister shop in Flatiron and a Halletts Point location announced for 2026. Only about four small tables. No official website confirmed."
+  },
+  {
+    "name": "Château le Woof",
+    "address": "31-01 Vernon Blvd",
+    "borough": "Queens",
+    "neighborhood": "Astoria",
+    "zip": "11106",
+    "lat": 40.76923,
+    "lon": -73.935188,
+    "geocode_label": "31-01 VERNON BOULEVARD, Astoria, NY, USA",
+    "categories": [
+      "animals"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "Self-described first dog cafe in the US: a coffee bar and pet boutique with a separate off-leash play room, across from Socrates Sculpture Park.",
+    "order": "Cappuccino for you, something from the dog menu for them.",
+    "price": "$$",
+    "since": 2015,
+    "website": "https://www.chateaulewoof.com",
+    "sources": [
+      "https://www.chateaulewoof.com",
+      "https://qns.com/2025/07/celebrate-national-kitten-day-queens-cat-cafes/"
+    ],
+    "open_evidence": "Official site lists current hours and services; Google listing shows hours with a Dec 25, 2026 holiday note; named in QNS, July 2025.",
+    "confidence": "high",
+    "notes": "Human-only cafe side and a separate dog side; also grooming and events. Serves beer and wine."
+  },
+  {
+    "name": "Baruir's Coffee",
+    "address": "40-07 Queens Blvd",
+    "borough": "Queens",
+    "neighborhood": "Sunnyside",
+    "zip": "11104",
+    "lat": 40.744189,
+    "lon": -73.923896,
+    "geocode_label": "40-07 QUEENS BOULEVARD, Sunnyside, NY, USA",
+    "categories": [
+      "oldschool",
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Sunnyside roaster founded in 1966 by the Nersesian family, who had roasted coffee in Romania; beans are still roasted in the front window.",
+    "order": "Iced coffee poured over coffee ice cubes.",
+    "price": "$",
+    "since": 1966,
+    "website": null,
+    "sources": [
+      "https://sunnysideshines.org/baruir-coffee/",
+      "https://legalaidnyc.org/news/client-stories-andres-ramirez-fuels-his-neighborhood-at-baruir-coffee/",
+      "https://www.baristamagazine.com/a-coffee-lovers-guide-to-queens-new-york-city/"
+    ],
+    "open_evidence": "Legal Aid Society profile (Mar 2025, updated May 2026) describes the shop renovated with longer hours; Google listing shows current hours.",
+    "confidence": "high",
+    "notes": "Now owned by longtime employee Andres Ramirez. Mostly grab-and-go. Shares a corner building with Melting Cups, so both geocode to the same point. No official website confirmed."
+  },
+  {
+    "name": "Melting Cups",
+    "address": "43-45 40th St",
+    "borough": "Queens",
+    "neighborhood": "Sunnyside",
+    "zip": "11104",
+    "lat": 40.744189,
+    "lon": -73.923896,
+    "geocode_label": "43-45 40 STREET, Sunnyside, NY, USA",
+    "categories": [
+      "art"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "Black-owned cafe that grew out of a coffee cart, with a back lounge and gallery called All the While showing local artists.",
+    "order": "Matcha latte by day; wine or a cocktail on weekend nights.",
+    "price": "$$",
+    "since": 2024,
+    "website": "https://www.instagram.com/meltingcups",
+    "sources": [
+      "https://qns.com/2024/11/sunnysides-new-cafe-and-art-hub-melting-cups-blends-culture-creativity-and-community/",
+      "https://sprudge.com/the-sprudge-guide-to-coffee-in-queens-new-york-260396.html",
+      "https://qns.com/2025/09/the-ultimate-guide-national-coffee-day-in-queens/"
+    ],
+    "open_evidence": "QNS National Coffee Day guide (Sept 29, 2025) and Sprudge (Feb 2025) list it; Google listing shows current hours incl. Fri-Sat evening sessions.",
+    "confidence": "high",
+    "notes": "The back lounge/gallery is laptop-free; laptops are fine up front. Evening bar hours are Friday and Saturday only. Same building as Baruir's, hence identical coordinates."
+  },
+  {
+    "name": "Kora",
+    "address": "45-12 Greenpoint Ave",
+    "borough": "Queens",
+    "neighborhood": "Sunnyside",
+    "zip": "11104",
+    "lat": 40.741777,
+    "lon": -73.919268,
+    "geocode_label": "45-12 GREENPOINT AVENUE, Sunnyside, NY, USA",
+    "categories": [
+      "seasia",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Filipino-inspired bakery that began in its founders' Woodside apartment; the flan-filled donuts and ube bakes still draw weekend lines.",
+    "order": "Leche flan donut and an ube-coconut cookie.",
+    "price": "$$",
+    "since": 2025,
+    "website": "https://www.instagram.com/fromkora/",
+    "sources": [
+      "https://qns.com/2025/03/koras-sweet-debut-sunnyside/",
+      "https://qns.com/2025/10/delicious-desserts-queens-national-dessert-day/"
+    ],
+    "open_evidence": "QNS dessert roundup (Oct 14, 2025) features it; Google listing shows current Wed-Sun hours with Dec 2026 holiday notes.",
+    "confidence": "high",
+    "notes": "Closed Monday and Tuesday; items sell out and the room gets crowded. 2025 is the year the brick-and-mortar shop opened."
+  },
+  {
+    "name": "Bukas Cafe",
+    "address": "56-14 Van Horn St",
+    "borough": "Queens",
+    "neighborhood": "Elmhurst",
+    "zip": "11373",
+    "lat": 40.73255,
+    "lon": -73.876823,
+    "geocode_label": "56-14 VAN HORN STREET, Elmhurst, NY, USA",
+    "categories": [
+      "seasia"
+    ],
+    "features": {},
+    "known_for": "Filipino coffee shop where espresso drinks are finished with shaved heritage salts from the Philippines, alongside ube lattes and adobo melts.",
+    "order": "Ube Eclipse and the adobo jalapeño melt.",
+    "price": "$$",
+    "since": 2026,
+    "website": null,
+    "sources": [
+      "https://qns.com/2026/02/bukas-cafe-filipino-dishes-modern-twist/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJuUvoNABfwokR58IA8uHs--Y"
+    ],
+    "open_evidence": "QNS feature dated Feb 13, 2026 (opened Jan 2026); Google listing shows current hours and a Dec 25, 2026 holiday note.",
+    "confidence": "high",
+    "notes": "Short hours and closed Monday-Tuesday; check before going. Took over the former Pata Cafe space. Also covered by Eater NY. No official website confirmed."
+  },
+  {
+    "name": "969 NYC Coffee",
+    "address": "37-61 80th St",
+    "borough": "Queens",
+    "neighborhood": "Jackson Heights",
+    "zip": "11372",
+    "lat": 40.74783,
+    "lon": -73.885576,
+    "geocode_label": "37-61 80 STREET, Jackson Heights, NY, USA",
+    "categories": [
+      "japanese"
+    ],
+    "features": {},
+    "known_for": "Two-person Japanese cafe run by chef Mitsumine Oda, pairing coffee with heart-shaped onigiri and rice-wrapped onigiri sandwiches.",
+    "order": "Chicken onigiri sandwich with a latte.",
+    "price": "$",
+    "since": null,
+    "website": null,
+    "sources": [
+      "https://www.baristamagazine.com/a-coffee-lovers-guide-to-queens-new-york-city/",
+      "https://www.cbsnews.com/newyork/news/969-nyc-coffee-the-dig",
+      "https://www.google.com/maps/place/?q=place_id:ChIJpVgwCalfwokREU6kmsyAqG8"
+    ],
+    "open_evidence": "Featured in Barista Magazine's Queens guide (2025); Google listing shows current hours and a stream of recent reviews (Dec 2026).",
+    "confidence": "high",
+    "notes": "Closed Thursdays. Bring cash: cards carry a small fee. Tiny and slow when busy; food is made to order. No official website confirmed."
+  },
+  {
+    "name": "Espresso 77",
+    "address": "35-57 77th St",
+    "borough": "Queens",
+    "neighborhood": "Jackson Heights",
+    "zip": "11372",
+    "lat": 40.749557,
+    "lon": -73.888538,
+    "geocode_label": "35-57 77 STREET, Jackson Heights, NY, USA",
+    "categories": [
+      "art"
+    ],
+    "features": {
+      "late": true,
+      "alcohol": true
+    },
+    "known_for": "Jackson Heights' living room: an espresso and wine bar whose Gallery 77 walls rotate local artists and host monthly neighborhood art talks.",
+    "order": "Honey Mint Limonata by day, a glass of wine at night.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.espresso77.com",
+    "sources": [
+      "https://www.espresso77.com",
+      "https://www.nyctourism.com/restaurants/espresso-77",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ8S6sKahfwokRwuI1htqtXOI"
+    ],
+    "open_evidence": "Official site lists current hours and online ordering; Google listing shows it open daily until 11pm (Dec 2026).",
+    "confidence": "high",
+    "notes": "Laptops are steered to a shared work table and outlets are scarce, per recent reviews."
+  },
+  {
+    "name": "Santuario Café",
+    "address": "81-17 37th Ave",
+    "borough": "Queens",
+    "neighborhood": "Jackson Heights",
+    "zip": "11372",
+    "lat": 40.749932,
+    "lon": -73.884816,
+    "geocode_label": "81-17 37 AVENUE, Jackson Heights, NY, USA",
+    "categories": [
+      "latin"
+    ],
+    "features": {},
+    "known_for": "Woman-owned Colombian coffee shop near the 82nd St station, a plant-filled room serving guava-laced drinks and baked empanadas.",
+    "order": "Matcha with guava and a spinach-cheese empanada.",
+    "price": "$$",
+    "since": null,
+    "website": null,
+    "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/santuario-cafe",
+      "https://www.google.com/maps/place/?q=place_id:ChIJi6bairBfwokRHjSqlNyDMuI"
+    ],
+    "open_evidence": "The Infatuation listed it on Aug 19, 2026 as a new opening; Google listing shows current hours and a Dec 25, 2026 holiday note.",
+    "confidence": "medium",
+    "notes": "New in 2026 and closed Sundays. Only one editorial source so far (the Infatuation had not yet visited). No official website confirmed."
+  },
+  {
+    "name": "Cannelle Patisserie",
+    "address": "75-59 31st Ave",
+    "borough": "Queens",
+    "neighborhood": "East Elmhurst",
+    "zip": "11370",
+    "lat": 40.759933,
+    "lon": -73.892345,
+    "geocode_label": "75-59 31 AVENUE, East Elmhurst, NY, USA",
+    "categories": [
+      "french",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Serious French patisserie in a shopping plaza on the Jackson Heights border, known for baguettes, croissants and canelés at neighborhood prices.",
+    "order": "Croissant or pain au chocolat, plus a canelé.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.cannellepatisserie.com",
+    "sources": [
+      "https://www.cannellepatisserie.com",
+      "https://takingthekids.com/?p=89141"
+    ],
+    "open_evidence": "Official site carried Christmas 2026 pre-order notices for this shop; included in an April 2026 Queens bakery list; Google shows current hours.",
+    "confidence": "high",
+    "notes": "Usually described as Jackson Heights. Has tables and free parking. A second Cannelle is in Long Island City."
+  },
+  {
+    "name": "Qahwah Valley",
+    "address": "75-15 37th Ave",
+    "borough": "Queens",
+    "neighborhood": "Jackson Heights",
+    "zip": "11372",
+    "lat": 40.749361,
+    "lon": -73.890396,
+    "geocode_label": "75-15 37 AVENUE, Jackson Heights, NY, USA",
+    "categories": [
+      "mideast"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Roomy, ornate Yemeni coffee house from a two-shop New York group, pouring spiced Adeni chai and Yemeni coffees late into the night, alcohol-free.",
+    "order": "Adeni chai with a slice of sabaya.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.qahwahvalley.com",
+    "sources": [
+      "https://www.qahwahvalley.com",
+      "https://www.atly.com/location/QahwahValleyJacksonHeights",
+      "https://www.google.com/maps/place/?q=place_id:ChIJBVU1FQBfwokRRH8Rd6bPOm0"
+    ],
+    "open_evidence": "Official site confirms a Jackson Heights branch; Google listing shows it open daily to 11pm or later (Dec 2026) with 450+ reviews.",
+    "confidence": "medium",
+    "notes": "The official site names the Jackson Heights branch but prints only the Manhattan address (630 1st Ave); the street address here comes from Google and Atly, which agree."
+  },
+  {
+    "name": "Fang Gourmet Tea",
+    "address": "36-60 Main St",
+    "borough": "Queens",
+    "neighborhood": "Flushing",
+    "zip": "11354",
+    "lat": 40.76156,
+    "lon": -73.831461,
+    "geocode_label": "36-60 MAIN STREET, Flushing, NY, USA",
+    "categories": [
+      "tea",
+      "chinese"
+    ],
+    "features": {},
+    "known_for": "Flushing's connoisseur tea room: staff brew Taiwanese and Chinese teas gongfu-style at the tasting table and explain every leaf and pot.",
+    "order": "A seated tasting of Taiwanese high-mountain oolong.",
+    "price": "$$$",
+    "since": null,
+    "website": "https://www.fangtea.com",
+    "sources": [
+      "https://www.fangtea.com",
+      "https://www.timeout.com/newyork/shopping/fang-gourmet-tea"
+    ],
+    "open_evidence": "Official site (checked Dec 2026) gives this address, daily 10:30am-6pm hours and tasting bookings; Google listing matches.",
+    "confidence": "high",
+    "notes": "First floor, rear of the building. Primarily a tea shop with seated tastings (bookable) and cups to go, not a food cafe. Older guides may show a previous address."
+  },
+  {
+    "name": "Kong Sihk Tong",
+    "address": "42-35 Main St",
+    "borough": "Queens",
+    "neighborhood": "Flushing",
+    "zip": "11355",
+    "lat": 40.754786,
+    "lon": -73.827512,
+    "geocode_label": "42-35 MAIN STREET, Flushing, NY, USA",
+    "categories": [
+      "chinese"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Retro-styled Hong Kong cha chaan teng where milk tea, baked pork chop rice and salted-egg lava French toast anchor an all-day cafe menu.",
+    "order": "Golden lava French toast with Hong Kong milk tea.",
+    "price": "$",
+    "since": null,
+    "website": null,
+    "sources": [
+      "https://theinfatuation.com/new-york/reviews/kong-sikh-tong-flushing",
+      "https://wanderlog.com/place/details/5778265/kong-sihk-tong"
+    ],
+    "open_evidence": "Wanderlog shows Google reviews through May 2026; Google listing shows daily 9am-9pm hours (Dec 2026).",
+    "confidence": "high",
+    "notes": "Suite 1A. A Hong Kong-style cafe-diner, so expect a full savory menu too. Sister shop in Manhattan's Chinatown. No official website confirmed."
+  },
+  {
+    "name": "Kokoro Cat Café",
+    "address": "133-36 37th Ave",
+    "borough": "Queens",
+    "neighborhood": "Flushing",
+    "zip": "11354",
+    "lat": 40.76023,
+    "lon": -73.833779,
+    "geocode_label": "133-36 37 AVENUE, Flushing, NY, USA",
+    "categories": [
+      "animals",
+      "japanese"
+    ],
+    "features": {},
+    "known_for": "Queens' first cat cafe, a Japanese-inspired lounge inside Tangram mall where timed sessions are spent with adoptable rescue cats.",
+    "order": "A 40-minute session; add the Japanese drink package.",
+    "price": "$$$",
+    "since": 2025,
+    "website": "https://www.kokorocatcafe.com",
+    "sources": [
+      "https://www.kokorocatcafe.com/faq",
+      "https://qns.com/2025/07/celebrate-national-kitten-day-queens-cat-cafes/",
+      "https://qns.com/2025/04/queens-first-ever-cat-cafe-tangram-mall-flushing"
+    ],
+    "open_evidence": "Official site lists current hours and booking; Google listing shows daily sessions and 1,600+ reviews (Dec 2026).",
+    "confidence": "high",
+    "notes": "Ground floor of Tangram by the College Point Blvd entrance; one early article used the mall's 39th Ave address. Entry is roughly $20-25 per session; book ahead. Closed 3:20-4pm daily."
+  },
+  {
+    "name": "Florist Bar Co.",
+    "address": "135-18 Northern Blvd",
+    "borough": "Queens",
+    "neighborhood": "Flushing",
+    "zip": "11354",
+    "lat": 40.762564,
+    "lon": -73.832538,
+    "geocode_label": "135-18 NORTHERN BOULEVARD, Flushing, NY, USA",
+    "categories": [
+      "plants"
+    ],
+    "features": {
+      "alcohol": true,
+      "late": true
+    },
+    "known_for": "Flower shop and cafe in one: fresh and preserved blooms sold up front, lattes by day, and a serious whisky bar after dark.",
+    "order": "Crème brûlée latte.",
+    "price": "$$",
+    "since": null,
+    "website": null,
+    "sources": [
+      "https://qns.com/2025/09/the-ultimate-guide-national-coffee-day-in-queens/",
+      "https://www.opentable.com/r/florist-bar-co-queens-county",
+      "https://joe.coffee/locations/ny/flushing/florist-bar-co-flushing"
+    ],
+    "open_evidence": "OpenTable shows diner reviews from July-Sept 2026 and live booking; Google listing shows daily hours (Dec 2026).",
+    "confidence": "high",
+    "notes": "Cafe service runs roughly 8:30am-5pm; evenings it operates as a whisky and cocktail bar. No official website confirmed."
+  },
+  {
+    "name": "Càphê Đen",
+    "address": "134-16 36th Rd",
+    "borough": "Queens",
+    "neighborhood": "Flushing",
+    "zip": "11354",
+    "lat": 40.761329,
+    "lon": -73.833243,
+    "geocode_label": "134-16 36 ROAD, Flushing, NY, USA",
+    "categories": [
+      "seasia"
+    ],
+    "features": {},
+    "known_for": "Small Vietnamese coffee bar in downtown Flushing built on strong Vietnamese brews, condensed-milk cold brew and egg-cream-topped coffee.",
+    "order": "Egg cream Vietnamese coffee.",
+    "price": "$$",
+    "since": null,
+    "website": "https://caphedennyc.com",
+    "sources": [
+      "https://caphedennyc.com",
+      "https://cremaapp.com/shop/b5abc910-37c6-4a50-92a9-849a0f4e7688",
+      "https://joe.coffee/locations/ny/flushing/c-ph-en-flushing"
+    ],
+    "open_evidence": "Official site lists address and hours; Google listing shows current hours and reviews edited as recently as Nov 2026.",
+    "confidence": "high",
+    "notes": "Unit S2. Limited seating; kiosk ordering."
+  },
+  {
+    "name": "Yedang",
+    "address": "210-03 Northern Blvd",
+    "borough": "Queens",
+    "neighborhood": "Bayside",
+    "zip": "11361",
+    "lat": 40.759706,
+    "lon": -73.772674,
+    "geocode_label": "210-03 NORTHERN BOULEVARD, Bayside, NY, USA",
+    "categories": [
+      "korean",
+      "dessert",
+      "tea"
+    ],
+    "features": {},
+    "known_for": "Traditional Korean rice-cake cafe making dozens of kinds of tteok, with old-style patbingsu, red bean porridge and traditional teas.",
+    "order": "Assorted tteok with jujube tea; patbingsu in summer.",
+    "price": "$",
+    "since": null,
+    "website": null,
+    "sources": [
+      "https://api-prod.gothamist.com/arts-entertainment/the-queens-cafe-thats-a-go-to-spot-for-korean-cultural-celebrations",
+      "https://patch.com/new-york/bayside/bayside-cafe-tops-list-nycs-best-asian-dessert-spots"
+    ],
+    "open_evidence": "Gothamist profile dated Jan 28, 2025; Google listing shows daily 9am-6pm hours (Dec 2026).",
+    "confidence": "high",
+    "notes": "At the corner of 210th St. Owner Hee Soon Kim started the business in New Jersey around 2003. No official website confirmed."
+  },
+  {
+    "name": "CoSpire Cafe",
+    "address": "36-28 Bell Blvd",
+    "borough": "Queens",
+    "neighborhood": "Bayside",
+    "zip": "11361",
+    "lat": 40.767176,
+    "lon": -73.773214,
+    "geocode_label": "36-28 BELL BOULEVARD, Bayside, NY, USA",
+    "categories": [
+      "community",
+      "art"
+    ],
+    "features": {},
+    "known_for": "Nonprofit training cafe run by CIDA, where adults with disabilities learn barista and service jobs; the walls show work by artists with disabilities.",
+    "order": "Drip coffee or an iced latte with a house cookie.",
+    "price": "$",
+    "since": null,
+    "website": null,
+    "sources": [
+      "https://qns.com/2026/07/cospire-bayside-inclusivity-adults-disabilities/",
+      "https://patch.com/new-york/queens/calendar/event/20251121/0d818005-257c-47cf-9abe-ee39eae937bb/yuzuade-tasting-week-at-cospire-cafe"
+    ],
+    "open_evidence": "QNS feature dated July 20, 2026; Google listing shows Tue-Sat hours (Dec 2026).",
+    "confidence": "high",
+    "notes": "Closed Sunday and Monday. QNS reports a June 27, 2026 opening, but event listings mention the cafe in late 2025, so the opening year is left blank. No official website confirmed."
+  },
+  {
+    "name": "Tutto Calcio Espresso Bar",
+    "address": "12-44 Clintonville St",
+    "borough": "Queens",
+    "neighborhood": "Whitestone",
+    "zip": "11357",
+    "lat": 40.790008,
+    "lon": -73.812105,
+    "geocode_label": "12-44 CLINTONVILLE STREET, Whitestone, NY, USA",
+    "categories": [
+      "italian"
+    ],
+    "features": {},
+    "known_for": "Soccer-mad Italian espresso bar: stand at the counter with an espresso while a match plays, the way you would in Italy.",
+    "order": "Espresso at the bar with a cannoli.",
+    "price": "$",
+    "since": null,
+    "website": "https://order.toasttab.com/online/tuttocalcio",
+    "sources": [
+      "https://qns.com/2025/09/the-ultimate-guide-national-coffee-day-in-queens/",
+      "https://order.toasttab.com/online/tuttocalcio"
+    ],
+    "open_evidence": "QNS National Coffee Day guide (Sept 29, 2025); Google listing shows daily 7am-8pm hours (Dec 2026).",
+    "confidence": "high",
+    "notes": "Also serves panini, pizza and hot Italian dishes. The website given is its official ordering page."
+  },
+  {
+    "name": "Honey Moon Coffee Shop",
+    "address": "517 Onderdonk Ave",
+    "borough": "Queens",
+    "neighborhood": "Ridgewood",
+    "zip": "11385",
+    "lat": 40.706161,
+    "lon": -73.91041,
+    "geocode_label": "517 ONDERDONK AVENUE, Ridgewood, NY, USA",
+    "categories": [
+      "music",
+      "books",
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Roaster's cafe in a former bodega that doubles as a record shop and used bookstore, with occasional evening shows.",
+    "order": "House-roasted drip coffee and a local pastry.",
+    "price": "$$",
+    "since": null,
+    "website": "https://honeymooncoffee.shop",
+    "sources": [
+      "https://sprudge.com/the-sprudge-guide-to-coffee-in-queens-new-york-260396.html",
+      "https://sprudge.com/build-outs-of-coffee-honey-moon-coffee-in-new-york-city-ny-191132.html"
+    ],
+    "open_evidence": "Sprudge Queens guide (Feb 19, 2025); Google listing shows current hours with Dec 24-25, 2026 holiday notes.",
+    "confidence": "high",
+    "notes": "Records were planned with Sacred Bones and books with Molasses Books, per Sprudge's 2022 preview. Geocoder and maps sometimes write the address as 5-17 Onderdonk Ave."
+  },
+  {
+    "name": "Topos Bookstore Cafe",
+    "address": "788 Woodward Ave",
+    "borough": "Queens",
+    "neighborhood": "Ridgewood",
+    "zip": "11385",
+    "lat": 40.703586,
+    "lon": -73.903701,
+    "geocode_label": "788 WOODWARD AVENUE, Ridgewood, NY, USA",
+    "categories": [
+      "books"
+    ],
+    "features": {},
+    "known_for": "Ridgewood's used bookstore with a coffee counter: browse the secondhand shelves with an espresso drink and a pastry in hand.",
+    "order": "Coffee or tea, a pastry and a used paperback.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.toposbookstore.com",
+    "sources": [
+      "https://qns.com/2025/08/queens-bookstores-literary-treasures",
+      "https://nyctourism.com/shopping/topos-bookstore-cafe/"
+    ],
+    "open_evidence": "QNS bookstore guide (Aug 2025, updated Apr 2026); Google listing shows current hours with Dec 24-25, 2026 holiday notes.",
+    "confidence": "high",
+    "notes": "Sister shop Topos Too (59-22 Myrtle Ave) pours beer and wine. Recent reviewers report no Wi-Fi and mostly sidewalk seating."
+  },
+  {
+    "name": "Rudy's Bakery & Cafe",
+    "address": "905 Seneca Ave",
+    "borough": "Queens",
+    "neighborhood": "Ridgewood",
+    "zip": "11385",
+    "lat": 40.700723,
+    "lon": -73.903742,
+    "geocode_label": "905 SENECA AVENUE, Ridgewood, NY, USA",
+    "categories": [
+      "oldschool",
+      "easteuro",
+      "dessert"
+    ],
+    "features": {
+      "laptop": true
+    },
+    "known_for": "Ridgewood's oldest German bakery, baking since 1934: Black Forest cake, Bienenstich and strudel now sit beside vegan and gluten-free pastries in a sit-down cafe.",
+    "order": "Black Forest cake or Bienenstich with coffee.",
+    "price": "$",
+    "since": 1934,
+    "website": "https://www.rudysbakeryandcafe.com",
+    "sources": [
+      "https://www.rudysbakeryandcafe.com",
+      "https://qns.com/2024/10/ridgewood-rudys-bakery-and-cafe-90th-anniversary",
+      "https://qns.com/2025/10/delicious-desserts-queens-national-dessert-day/"
+    ],
+    "open_evidence": "Official site lists current hours; QNS dessert roundup (Oct 14, 2025) features it; Google listing shows hours (Dec 2026).",
+    "confidence": "high",
+    "notes": "Also listed as Rudy's Pastry Shop; address sometimes written 9-05 Seneca Ave. Owned by Toni Binanti since 1980. QNS notes free Wi-Fi."
+  },
+  {
+    "name": "Martha's Country Bakery",
+    "address": "70-28 Austin St",
+    "borough": "Queens",
+    "neighborhood": "Forest Hills",
+    "zip": "11375",
+    "lat": 40.72039,
+    "lon": -73.846052,
+    "geocode_label": "70-28 AUSTIN STREET, Forest Hills, NY, USA",
+    "categories": [
+      "dessert",
+      "oldschool"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Queens' late-night cake institution: towering layer cakes, pies and cheesecakes by the slice with cappuccino until midnight.",
+    "order": "Berry Napoleon or strawberry shortcake with a cappuccino.",
+    "price": "$$",
+    "since": 1972,
+    "website": "https://www.marthascountrybakery.com",
+    "sources": [
+      "https://www.marthascountrybakery.com/locations",
+      "https://takingthekids.com/?p=89141"
+    ],
+    "open_evidence": "Official site lists the Forest Hills shop; in an April 2026 Queens bakery list; Google listing shows it open to midnight or later (Dec 2026).",
+    "confidence": "high",
+    "notes": "Five-shop local group (also Astoria, Bayside and two in Williamsburg); the Forest Hills shop is used as the Queens flagship. The site shows both 'Est. 1972' and 'since 1969'."
+  },
+  {
+    "name": "La Boulangerie de François",
+    "address": "109-01 72nd Rd",
+    "borough": "Queens",
+    "neighborhood": "Forest Hills",
+    "zip": "11375",
+    "lat": 40.719221,
+    "lon": -73.841755,
+    "geocode_label": "109-01 72 ROAD, Forest Hills, NY, USA",
+    "categories": [
+      "french"
+    ],
+    "features": {},
+    "known_for": "Chef-owner François Danielo's corner boulangerie, with an open kitchen, a communal table and baguettes that anchor the neighborhood's mornings.",
+    "order": "Baguette and the almond croissant.",
+    "price": "$",
+    "since": null,
+    "website": null,
+    "sources": [
+      "https://abc7ny.com/post/neighborhood-eats-customers-love-la-boulangerie-de-franois-forest-hills-queens/15440735/",
+      "https://takingthekids.com/?p=89141",
+      "https://www.google.com/maps/place/?q=place_id:ChIJdUeUG55gwokRmStZ75b3Lj8"
+    ],
+    "open_evidence": "Included in an April 2026 Queens bakery list; ABC7 feature Oct 2024; Google listing shows current hours with Dec 2026 holiday notes.",
+    "confidence": "high",
+    "notes": "No official website confirmed."
+  },
+  {
+    "name": "Red Pipes Cafe",
+    "address": "71-60 Austin St",
+    "borough": "Queens",
+    "neighborhood": "Forest Hills",
+    "zip": "11375",
+    "lat": 40.719233,
+    "lon": -73.842901,
+    "geocode_label": "71-60 AUSTIN STREET, Forest Hills, NY, USA",
+    "categories": [
+      "vegan",
+      "art"
+    ],
+    "features": {},
+    "known_for": "Vegetarian-leaning neighborhood coffeehouse pouring organic Counter Culture coffee, with plenty of vegan food and local artists' work on the walls.",
+    "order": "Organic coffee with a vegan sandwich.",
+    "price": "$$",
+    "since": 2014,
+    "website": "https://www.redpipescafe.com/",
+    "sources": [
+      "https://www.redpipescafe.com/",
+      "https://wanderlog.com/place/details/4570303/red-pipes-cafe",
+      "https://patch.com/new-york/foresthills/locally-owned-organic-coffee-shop-celebrates-5-years-business"
+    ],
+    "open_evidence": "Official site lists hours and ordering; Wanderlog shows reviews into late 2025; Google listing shows current hours (Dec 2026).",
+    "confidence": "high",
+    "notes": "Vegetarian and vegan-friendly rather than strictly vegan (its 2019 menu was fully vegetarian). Also written Red Pipe Cafe."
+  },
+  {
+    "name": "The Panorama of My Silence-Heart Cafe",
+    "address": "84-73 Parsons Blvd",
+    "borough": "Queens",
+    "neighborhood": "Jamaica Hills",
+    "zip": "11432",
+    "lat": 40.712268,
+    "lon": -73.806284,
+    "geocode_label": "84-73 PARSONS BOULEVARD, Jamaica Hills, NY, USA",
+    "categories": [
+      "vegan",
+      "community"
+    ],
+    "features": {},
+    "known_for": "Serene vegetarian cafe opened in 2007 by meditation students of Sri Chinmoy, who named it; flowers, greenery and house specialty lattes.",
+    "order": "Panorama latte with the grilled cheese.",
+    "price": "$$",
+    "since": 2007,
+    "website": "https://www.panoramacafe.org",
+    "sources": [
+      "https://www.panoramacafe.org",
+      "https://wanderlog.com/place/details/464781/the-panorama-of-my-silence-heart-cafe",
+      "https://www.brownstoner.com/queens/jamaica/panorama-of-my-silence-heart-vegetarian-fare-great-coffee-and-world-records/"
+    ],
+    "open_evidence": "Official site lists Tue-Sun 9am-3pm and a recent post-renovation reopening; Wanderlog shows reviews through July 2026; Google hours match.",
+    "confidence": "high",
+    "notes": "Vegetarian with vegan options. Closed Mondays and shuts at 3pm. Commonly listed as Jamaica; the geocoder labels the area Jamaica Hills."
+  },
+  {
+    "name": "Locals Collective",
+    "address": "190 Beach 69th St",
+    "borough": "Queens",
+    "neighborhood": "Arverne",
+    "zip": "11692",
+    "lat": 40.590042,
+    "lon": -73.797348,
+    "geocode_label": "190 BEACH 69 STREET, Arverne, NY, USA",
+    "categories": [
+      "hobby"
+    ],
+    "features": {},
+    "known_for": "Rockaway surf-town cafe run by the Locals Surf School crew, where surfers refuel on coffee, smoothies and breakfast a short walk from the beach.",
+    "order": "Breakfast sandwich and a coffee after a morning surf.",
+    "price": "$$",
+    "since": null,
+    "website": null,
+    "sources": [
+      "https://theinfatuation.com/new-york/guides/rockaway-beach-restaurants",
+      "https://www.google.com/maps/place/?q=place_id:ChIJpS60CuyBt4cRMMA4nfpOab0"
+    ],
+    "open_evidence": "In The Infatuation's Rockaway guide dated Aug 18, 2026; Google listing shows year-round daily hours (Dec 2026).",
+    "confidence": "high",
+    "notes": "Geocoder returned a fallback match for this address, but the label matches and the point agrees with Google's. Closes mid-afternoon. No official website confirmed."
+  },
+  {
+    "name": "Rockaway Beach Bakery",
+    "address": "108-10 Rockaway Beach Dr",
+    "borough": "Queens",
+    "neighborhood": "Rockaway Park",
+    "zip": "11694",
+    "lat": 40.581546,
+    "lon": -73.830139,
+    "geocode_label": "108-10 ROCKAWAY BEACH DRIVE, Rockaway Park, NY, USA",
+    "categories": [
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "The beach's from-scratch bakery, born in 2016 and now on the ground floor of The Rockaway Hotel; croissants and sticky buns close to the sand.",
+    "order": "Ham-and-cheese croissant or guava-cream cheese danish.",
+    "price": "$$",
+    "since": 2016,
+    "website": "https://www.therockawayhotel.com/rockaway-beach-bakery",
+    "sources": [
+      "https://www.therockawayhotel.com/rockaway-beach-bakery",
+      "https://theinfatuation.com/new-york/guides/rockaway-beach-restaurants"
+    ],
+    "open_evidence": "Hotel site lists current hours and Christmas 2026 pre-orders; in The Infatuation's Rockaway guide dated Aug 18, 2026.",
+    "confidence": "high",
+    "notes": "Moved from its original Rockaway Beach Blvd storefront into the hotel, so older guides show a different address. Closes mid-afternoon."
+  }
+]

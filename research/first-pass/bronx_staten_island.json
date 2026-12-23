@@ -1,0 +1,586 @@
+[
+  {
+    "name": "Egidio Pastry Shop",
+    "address": "622 E 187th St",
+    "borough": "Bronx",
+    "neighborhood": "Belmont (Arthur Avenue)",
+    "zip": "10458",
+    "lat": 40.854982,
+    "lon": -73.886888,
+    "geocode_label": "622 EAST 187 STREET, Bronx, NY, USA",
+    "categories": [
+      "italian",
+      "oldschool",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "The oldest pastry shop in the Bronx's Little Italy, pulling espresso beside cases of cannoli, sfogliatelle and Sicilian cassata since 1912, with tables for lingering.",
+    "order": "Cappuccino with chocolate mousse cake; rainbow cookies to take home.",
+    "price": "$$",
+    "since": 1912,
+    "website": "https://www.egidiopastry.com",
+    "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/egidio-pastry-shop",
+      "https://www.egidiopastry.com",
+      "https://www.google.com/maps/place/?q=place_id:ChIJYYDOMof0wokRCEwVvFJcp_w"
+    ],
+    "open_evidence": "Infatuation review published Sept 26, 2025; Google Maps listing checked Dec 22, 2026 shows it operating daily 7am-7pm with recent reviews.",
+    "confidence": "high",
+    "notes": "A recent Google review says there is a surcharge for eating in."
+  },
+  {
+    "name": "DeLillo Pastry Shop",
+    "address": "610 E 187th St",
+    "borough": "Bronx",
+    "neighborhood": "Belmont (Arthur Avenue)",
+    "zip": "10458",
+    "lat": 40.855134,
+    "lon": -73.887317,
+    "geocode_label": "610 EAST 187 STREET, Bronx, NY, USA",
+    "categories": [
+      "italian",
+      "oldschool",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Family-run Italian pastry shop from 1925 with a spacious sit-down caffe: foamy cappuccinos, ice cream and trays of pignoli cookies just off Arthur Avenue.",
+    "order": "Cappuccino with pignoli cookies, a lobster tail or cannoli.",
+    "price": "$",
+    "since": 1925,
+    "website": "https://www.delillopastryshop.com",
+    "sources": [
+      "https://www.bxtimes.com/nyc-real-little-italy-arthur-avenue-family-shops-keep-tradition-alive/",
+      "https://www.nyctourism.com/articles/must-see-belmont-arthur-avenue/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJMz2fyYD0wokRG8MIkdYA4x0"
+    ],
+    "open_evidence": "Profiled in the Bronx Times on Feb 17, 2026; Google Maps listing checked Dec 22, 2026 shows it operating daily.",
+    "confidence": "high",
+    "notes": "Street address taken from the Google Maps listing and confirmed by the NYC geocoder; the official site rendered no text to the fetcher."
+  },
+  {
+    "name": "Prince Coffee House",
+    "address": "2306 Arthur Ave",
+    "borough": "Bronx",
+    "neighborhood": "Belmont (Arthur Avenue)",
+    "zip": "10458",
+    "lat": 40.853614,
+    "lon": -73.888974,
+    "geocode_label": "2306 ARTHUR AVENUE, Bronx, NY, USA",
+    "categories": [
+      "mediterranean"
+    ],
+    "features": {
+      "late": true,
+      "laptop": true
+    },
+    "known_for": "Table-service European coffee house on Arthur Avenue with tin Turkish coffee cups hanging from the ceiling, Viennese cappuccinos, cakes and a basement quiet room for laptops.",
+    "order": "Viennese cappuccino with the coconut Raffaello cake.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.princecoffeehouse.com",
+    "sources": [
+      "https://www.theinfatuation.com/new-york/guides/best-coffee-nyc",
+      "https://www.theinfatuation.com/new-york/reviews/prince-coffee-house",
+      "https://www.theinfatuation.com/new-york/guides/the-arthur-avenue-map",
+      "https://www.google.com/maps/place/?q=place_id:ChIJdW30iX30wokR8IOuXuBul0o"
+    ],
+    "open_evidence": "On The Infatuation's best NYC coffee guide (updated Oct 16, 2025) and Arthur Avenue guide (Nov 7, 2025); Google Maps listing checked Dec 22, 2026 shows 7am-11pm daily.",
+    "confidence": "high",
+    "notes": "The Infatuation describes it as a Turkish coffee shop. It sits at Arthur Ave and Crescent Ave, by the block co-named Skenderbeu Way."
+  },
+  {
+    "name": "Bledix Gaming Cafe",
+    "address": "608 E Fordham Rd",
+    "borough": "Bronx",
+    "neighborhood": "Belmont",
+    "zip": "10458",
+    "lat": 40.858008,
+    "lon": -73.884811,
+    "geocode_label": "608 EAST FORDHAM ROAD, Bronx, NY, USA",
+    "categories": [
+      "games"
+    ],
+    "features": {
+      "late": true,
+      "laptop": true
+    },
+    "known_for": "Tirana-style gaming cafe from an Albanian owner: Lavazza espresso and frappes up front, rentable gaming PCs and consoles behind, a study spot by day and hangout at night.",
+    "order": "Greek frappe or iced matcha latte, with tiramisu.",
+    "price": "$",
+    "since": null,
+    "website": "",
+    "sources": [
+      "https://www.bxtimes.com/bledix-gaming-cafe-creates-a-neighborhood-hangout/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJL8vLCp31wokRN26fVH_t8nk"
+    ],
+    "open_evidence": "Bronx Times feature dated July 23, 2026 calls it new; Google Maps listing checked Dec 22, 2026 shows it operating 7am-2am daily.",
+    "confidence": "high",
+    "notes": "No official website found. Gaming is paid by the hour (the Bronx Times quoted $5 to $8 an hour). Video and PC games, not board games."
+  },
+  {
+    "name": "Nefer Bookcafé",
+    "address": "694 E 241st St",
+    "borough": "Bronx",
+    "neighborhood": "Wakefield",
+    "zip": "10470",
+    "lat": 40.903406,
+    "lon": -73.850838,
+    "geocode_label": "694 EAST 241 STREET, Bronx, NY, USA",
+    "categories": [
+      "books"
+    ],
+    "features": {
+      "laptop": true
+    },
+    "known_for": "Black woman-owned bookstore cafe steps from the Wakefield-241st St station, pairing espresso drinks with shelves strong on history and nonfiction, plus local art and gatherings.",
+    "order": "A seasonal specialty latte or classic cappuccino.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.neferbookcafe.com",
+    "sources": [
+      "https://www.bxtimes.com/nefer-bookcafe-wakefield-much-needed-third-space/",
+      "https://www.neferbookcafe.com",
+      "https://www.google.com/maps/place/?q=place_id:ChIJPZlDYbHzwokRD_54hhgf6TU"
+    ],
+    "open_evidence": "Bronx Times feature dated Aug 3, 2026; official site lists current hours; Google Maps listing checked Dec 22, 2026 shows special hours posted for Dec 24-25, 2026.",
+    "confidence": "high",
+    "notes": "Official site lists Tue-Fri 9-6 and Sat 9-2; Google also shows Monday and Sunday hours, so check before a weekend visit."
+  },
+  {
+    "name": "The Lit. Bar",
+    "address": "131 Alexander Ave",
+    "borough": "Bronx",
+    "neighborhood": "Mott Haven",
+    "zip": "10454",
+    "lat": 40.807264,
+    "lon": -73.927552,
+    "geocode_label": "131 ALEXANDER AVENUE, Bronx, NY, USA",
+    "categories": [
+      "books"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "Independent Mott Haven bookstore that doubles as a wine bar, a widely cited model of the book-bar hybrid, with tea and hot chocolate for non-drinkers.",
+    "order": "A glass of wine, or tea or hot chocolate.",
+    "price": "$$",
+    "since": 2019,
+    "website": "https://www.thelitbar.com",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Lit._Bar",
+      "https://www.thelitbar.com",
+      "https://www.google.com/maps/place/?q=place_id:ChIJdQh4B331wokRnEJsq2jmBfg"
+    ],
+    "open_evidence": "Google Maps listing checked Dec 22, 2026 shows current hours and special hours posted for Dec 24-25, 2026; Wikipedia cites a 2026 USA Today 10Best listing.",
+    "confidence": "high",
+    "notes": "A bookstore and wine bar, not a coffee bar: the drinks are wine, tea and hot chocolate (teas and hot chocolate per recent Google reviews). Limited days (Google shows Tue, Wed, Sat, Sun)."
+  },
+  {
+    "name": "Mottley Kitchen",
+    "address": "402 E 140th St",
+    "borough": "Bronx",
+    "neighborhood": "Mott Haven",
+    "zip": "10454",
+    "lat": 40.810134,
+    "lon": -73.921693,
+    "geocode_label": "402 EAST 140 STREET, Bronx, NY, USA",
+    "categories": [
+      "community"
+    ],
+    "features": {
+      "laptop": true
+    },
+    "known_for": "Big, sunny Mott Haven cafe and catering kitchen that works as the neighborhood's living room, with house-baked pastries, Bronx-made merchandise and a Moroccan-spiced coffee.",
+    "order": "Spiced Moroccan coffee and the rancheros egg sandwich.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.mottleykitchen.com",
+    "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/mottley-kitchen",
+      "https://www.mottleykitchen.com",
+      "https://blogs.baruch.cuny.edu/dollarsandsense/?p=11381",
+      "https://www.google.com/maps/place/?q=place_id:ChIJqWuyfsP1wokRVGQNznSLGU8"
+    ],
+    "open_evidence": "Google Maps listing checked Dec 22, 2026 shows it operating daily with recent reviews; official site says open every day. No dated 2025-2026 article found.",
+    "confidence": "medium",
+    "notes": "Community role (local hiring, children's reading series with Boogie Down Books) is from a 2019 Baruch College article; menu items from a 2023 Infatuation review."
+  },
+  {
+    "name": "Mae Mae Café & Plant Shop",
+    "address": "2417 Third Ave",
+    "borough": "Bronx",
+    "neighborhood": "Mott Haven",
+    "zip": "10451",
+    "lat": 40.808823,
+    "lon": -73.930754,
+    "geocode_label": "2417 THIRD AVENUE, Bronx, NY, USA",
+    "categories": [
+      "vegan",
+      "plants"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "Plant-based cafe that is also a plant shop, run by caterer Great Performances with produce from its own upstate organic farm and a Latin-leaning menu.",
+    "order": "House-baked vegan pastry with coffee; the menu rotates seasonally.",
+    "price": "$$",
+    "since": 2022,
+    "website": "https://www.maemaecafe.com",
+    "sources": [
+      "https://www.maemaecafe.com",
+      "https://www.nyctourism.com/places/mae-mae-cafe-and-plant-shop/",
+      "https://timeout.com/newyork/news/this-cool-new-vegan-cafe-and-plant-store-is-now-open-in-the-bronx-041822",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ7UcN1vJZwokRhdf9LtldRPQ"
+    ],
+    "open_evidence": "Official site lists Mon-Fri 10am-5pm; Google Maps listing checked Dec 22, 2026 shows special hours posted for Dec 24-25, 2026.",
+    "confidence": "high",
+    "notes": "Weekdays only, closed Saturday and Sunday. Wine and cocktails per NYC Tourism; a recent reviewer noted the bar is not always running."
+  },
+  {
+    "name": "The Boogie Down Grind Café",
+    "address": "868 Hunts Point Ave",
+    "borough": "Bronx",
+    "neighborhood": "Hunts Point",
+    "zip": "10474",
+    "lat": 40.818536,
+    "lon": -73.888728,
+    "geocode_label": "868 HUNTS POINT AVENUE, Bronx, NY, USA",
+    "categories": [
+      "community",
+      "music",
+      "art"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "Majora Carter's Hunts Point cafe-bar with a South Bronx hip-hop flavor, built as a neighborhood third space with weekly open mics, art shows and community events.",
+    "order": "Latte or matcha with a grilled cheese; beer and wine too.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.boogiedowngrind.com",
+    "sources": [
+      "https://www.ilovethebronx.com/articles/bxploration-the-boogie-down-grind-cafe-bar",
+      "https://www.boogiedowngrind.com",
+      "https://ma.to/event/open-mic-open-deck-15-aug-2026",
+      "https://www.timeout.com/newyork/bars/the-boogie-down-grind",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ_Y25fgD1wokRWMtstKibsA0"
+    ],
+    "open_evidence": "Bronx Tourism Council article Oct 16, 2025; hosted an open mic on Aug 15, 2026; Google Maps listing checked Dec 22, 2026 shows holiday hours posted for Dec 24-28, 2026.",
+    "confidence": "high",
+    "notes": "Closed Sundays; open late only on Wednesdays (to 10pm) per the official site. Holiday closures posted for late December 2026."
+  },
+  {
+    "name": "Clipper Coffee",
+    "address": "274 City Island Ave",
+    "borough": "Bronx",
+    "neighborhood": "City Island",
+    "zip": "10464",
+    "lat": 40.84636,
+    "lon": -73.785907,
+    "geocode_label": "274 CITY ISLAND AVENUE, Bronx, NY, USA",
+    "categories": [
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "City Island's salty little coffee house brews beans its owner roasts himself as Bronx Roasting Company, sourced from a friend's organic farm in Colombia.",
+    "order": "Cappuccino or cold brew made with the house-roasted Colombian beans.",
+    "price": "$",
+    "since": 2018,
+    "website": "https://bronxroastingcompany.squarespace.com",
+    "sources": [
+      "https://bronx.news12.com/made-in-the-bronx-bronx-roasting-company-brings-locally-roasted-coffee-to-city-island",
+      "https://bronxroastingcompany.squarespace.com/about",
+      "https://www.storyhunt.io/en/articles/best-coffee-in-the-bronx",
+      "https://www.google.com/maps/place/?q=place_id:ChIJKxuOUaSNwokR5tnXxQnrJ74"
+    ],
+    "open_evidence": "News 12 Bronx segment dated July 27, 2026; Google Maps listing checked Dec 22, 2026 shows it operating daily.",
+    "confidence": "high",
+    "notes": "Website given is the owner's roasting company; clippercoffee.com is a parked domain and not the cafe's."
+  },
+  {
+    "name": "La Casa del Caffè",
+    "address": "1036 Morris Park Ave",
+    "borough": "Bronx",
+    "neighborhood": "Morris Park",
+    "zip": "10461",
+    "lat": 40.848503,
+    "lon": -73.854867,
+    "geocode_label": "1036 MORRIS PARK AVENUE, Bronx, NY, USA",
+    "categories": [
+      "italian",
+      "oldschool"
+    ],
+    "features": {
+      "late": true,
+      "cashonly": true
+    },
+    "known_for": "Old-neighborhood Italian espresso bar where owner-barista Anna Agovino pulls shots regulars call the city's best, with Italian news and sports on the TV.",
+    "order": "Espresso, or a cappuccino dusted with cinnamon.",
+    "price": "$",
+    "since": null,
+    "website": "",
+    "sources": [
+      "https://www.storyhunt.io/en/articles/best-coffee-in-the-bronx",
+      "https://www.cbsnews.com/newyork/news/casa-del-caffe-the-dig",
+      "https://www.google.com/maps/place/?q=place_id:ChIJf9QMl6X0wokRESiH2zECSks"
+    ],
+    "open_evidence": "Listed in a Bronx coffee guide dated Jan 27, 2026; Google Maps listing checked Dec 22, 2026 shows it operating with hours to 11pm most nights.",
+    "confidence": "high",
+    "notes": "No official website found. Cash only per the Jan 2026 guide. Opening year not stated; CBS reported in 2021 that the owner had worked there over two decades."
+  },
+  {
+    "name": "Sheza Coffee House",
+    "address": "6050 Riverdale Ave",
+    "borough": "Bronx",
+    "neighborhood": "Riverdale",
+    "zip": "10471",
+    "lat": 40.909905,
+    "lon": -73.90293,
+    "geocode_label": "6050 RIVERDALE AVENUE, Bronx, NY, USA",
+    "categories": [
+      "southasia"
+    ],
+    "features": {},
+    "known_for": "Pakistani-American owner's flower-ceilinged North Riverdale cafe, known for a family-recipe whipped coffee with spiced foam and proper desi chai.",
+    "order": "Whipped coffee with spiced foam, or desi chai.",
+    "price": "$$",
+    "since": 2022,
+    "website": "",
+    "sources": [
+      "https://thesciencesurvey.com/spotlight/2025/07/03/love-at-first-sip-a-profile-of-sheza-coffee-house/",
+      "https://bxtimes.com/new-sheza-coffee-house-riverdale",
+      "https://timeout.com/newyork/news/get-pakistani-style-whipped-coffee-at-this-new-spot-in-the-bronx-051822",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ3clrtL3zwokRhjAz6huLhlU"
+    ],
+    "open_evidence": "Profiled July 3, 2025; Google Maps listing checked Dec 22, 2026 shows it operating daily with recent reviews.",
+    "confidence": "high",
+    "notes": "Original location; a second, newer shop is in Yonkers (outside NYC). Official website not confirmed. One recent review said the whipped coffee was unavailable that day."
+  },
+  {
+    "name": "Teaful",
+    "address": "1780 Grand Concourse",
+    "borough": "Bronx",
+    "neighborhood": "Mount Hope",
+    "zip": "10457",
+    "lat": 40.846228,
+    "lon": -73.908914,
+    "geocode_label": "1780 GRAND CONCOURSE, Bronx, NY, USA",
+    "categories": [
+      "tea"
+    ],
+    "features": {},
+    "known_for": "Small Grand Concourse tea house from a Bronx loose-leaf tea brand, with a long tea menu, house blends and well-regarded matcha in a borough short on tea rooms.",
+    "order": "A pot of house-blend loose-leaf tea, or a matcha latte.",
+    "price": "$",
+    "since": null,
+    "website": "http://www.teafulnyc.com/",
+    "sources": [
+      "http://www.teafulnyc.com/",
+      "https://www.atly.com/location/Teaful",
+      "https://www.google.com/maps/place/?q=place_id:ChIJOZAW3yX1wokRNeZye70At54"
+    ],
+    "open_evidence": "Google Maps listing checked Dec 22, 2026 shows current hours and special hours posted for Dec 24-26, 2026, with recent reviews.",
+    "confidence": "medium",
+    "notes": "No press coverage found; identity rests on its own site (loose-leaf tea, blends, teaware, tea parties) and reviews. Usual hours are weekdays 8-5 and Saturday 10-5, closed Sunday."
+  },
+  {
+    "name": "Every Thing Goes Book Cafe & Neighborhood Stage",
+    "address": "208 Bay St",
+    "borough": "Staten Island",
+    "neighborhood": "Tompkinsville",
+    "zip": "10301",
+    "lat": 40.63691,
+    "lon": -74.076731,
+    "geocode_label": "208 BAY STREET, Staten Island, NY, USA",
+    "categories": [
+      "books",
+      "music",
+      "community"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "known_for": "Three rooms of used books, vinyl and a listening station around a fair-trade coffee counter, with a small stage for open mics, poetry and concerts.",
+    "order": "Equal Exchange fair-trade coffee or one of 30-plus teas.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.etgstores.com/bookcafe/",
+    "sources": [
+      "https://www.etgstores.com/bookcafe/",
+      "https://www.timeout.com/newyork/shopping/every-thing-goes-book-cafe-and-neighborhood-stage",
+      "https://www.google.com/maps/place/?q=place_id:ChIJgxhq0cxPwokRZuoh7C9_G6c"
+    ],
+    "open_evidence": "Official site lists current hours and a notice that it is closed Friday, Dec 25 (Dec 25, 2026 is a Friday); Google Maps listing checked Dec 22, 2026 shows it operating.",
+    "confidence": "high",
+    "notes": "Short hours: official site says Wed-Sat 12-6, later on event nights. Back garden per visitor reviews. The geocoder files the address under Stapleton; it is a short walk from the St. George ferry."
+  },
+  {
+    "name": "The Vintage Tea Parlour",
+    "address": "23 Nelson Ave",
+    "borough": "Staten Island",
+    "neighborhood": "Great Kills",
+    "zip": "10308",
+    "lat": 40.549472,
+    "lon": -74.150534,
+    "geocode_label": "23 NELSON AVENUE, Staten Island, NY, USA",
+    "categories": [
+      "tea"
+    ],
+    "features": {},
+    "known_for": "Reservation-only afternoon tea parlour filled with vintage furniture and decor, serving timed tea services plus tea-leaf readings, bingo nights and a monthly book club.",
+    "order": "Afternoon tea: pot of tea, finger sandwiches, scone, petit fours.",
+    "price": "$$$",
+    "since": null,
+    "website": "http://www.thevintageteaparlour.com/",
+    "sources": [
+      "http://www.thevintageteaparlour.com/",
+      "https://www.opentable.com/r/the-vintage-tea-staten-island",
+      "https://www.google.com/maps/place/?q=place_id:ChIJa7SLVz5LwokR-lfOsjJhAUo"
+    ],
+    "open_evidence": "OpenTable diner reviews from Sept-Oct 2026; official site lists a Dec 19, 2026 event and 2027 dates; Google Maps listing checked Dec 22, 2026 shows holiday hours for Dec 24-25, 2026.",
+    "confidence": "high",
+    "notes": "By reservation only (OpenTable or phone); afternoon tea is $60 per person and seatings run Thu-Sun late morning to early afternoon. Listed on OpenTable as The Vintage Tea."
+  },
+  {
+    "name": "Bünn Café",
+    "address": "1473 Richmond Ave",
+    "borough": "Staten Island",
+    "neighborhood": "Bulls Head",
+    "zip": "10314",
+    "lat": 40.612325,
+    "lon": -74.158984,
+    "geocode_label": "1473 RICHMOND AVENUE, Staten Island, NY, USA",
+    "categories": [
+      "mideast"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Independent Staten Island cafe that sets traditional Yemeni drinks such as qishr, Adeni tea and mulban beside pistachio lattes, matcha and Dubai-chocolate desserts.",
+    "order": "Qishr or Adeni tea; pistachio cream latte for something sweeter.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.toasttab.com/local/order/bunncafe",
+    "sources": [
+      "https://www.toasttab.com/local/order/bunncafe",
+      "https://joe.coffee/locations/ny/staten-island/b-nn-caf-staten-island",
+      "https://www.google.com/maps/place/?q=place_id:ChIJld2ONQBNwokR2eq_1xeT0Z8"
+    ],
+    "open_evidence": "Live Toast ordering page with current menu and daily hours to 9:30pm; Google Maps listing checked Dec 22, 2026 shows it operating with recent reviews. No dated article found.",
+    "confidence": "medium",
+    "notes": "Website given is its official online-ordering page; no standalone site found. Closing time is listed as 9:30pm on Toast and 10pm elsewhere."
+  },
+  {
+    "name": "Bloom Cafe",
+    "address": "1203 Bay St",
+    "borough": "Staten Island",
+    "neighborhood": "Rosebank",
+    "zip": "10305",
+    "lat": 40.614017,
+    "lon": -74.065807,
+    "geocode_label": "1203 BAY STREET, Staten Island, NY, USA",
+    "categories": [
+      "vegan"
+    ],
+    "features": {},
+    "known_for": "Meat-free Rosebank cafe with a clearly marked, mostly vegan breakfast menu and vegan pastries, plus a quiet plant-filled back room.",
+    "order": "Vegan potato, egg and cheese wrap with a Spanish latte.",
+    "price": "$",
+    "since": null,
+    "website": "http://bloomcafesi.com",
+    "sources": [
+      "https://spinach.guide/venues/bloom-cafe-142969/",
+      "https://joe.coffee/locations/ny/staten-island/bloom-cafe-staten-island",
+      "https://www.google.com/maps/place/?q=place_id:ChIJfRVfD0lPwokRSdoVsqFEGRY"
+    ],
+    "open_evidence": "Google Maps listing checked Dec 22, 2026 shows current hours and a special-hours notice for Dec 25, 2026, with recent reviews.",
+    "confidence": "high",
+    "notes": "Vegetarian with many vegan options rather than 100 percent vegan. Closed Mondays; closes mid-afternoon. The geocoder files the address under Shore Acres."
+  },
+  {
+    "name": "On Your Mark Cafe & Chocolatiers",
+    "address": "639 Forest Ave",
+    "borough": "Staten Island",
+    "neighborhood": "West Brighton",
+    "zip": "10310",
+    "lat": 40.630018,
+    "lon": -74.110437,
+    "geocode_label": "639 FOREST AVENUE, Staten Island, NY, USA",
+    "categories": [
+      "community",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Nonprofit cafe and chocolate shop run by On Your Mark, which trains and employs people with developmental disabilities; inexpensive breakfasts up front, a chocolate room in back.",
+    "order": "Coffee and pancakes, then a box of house-made chocolates.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.onyourmark.org",
+    "sources": [
+      "https://www.onyourmark.org",
+      "https://whereyoueat.com/on-your-mark-13152.html",
+      "https://www.google.com/maps/place/?q=place_id:ChIJXaW83m1OwokRNUXp5FIQ-GQ"
+    ],
+    "open_evidence": "The nonprofit's site (footer 2026) lists the Forest Ave shop, a cafe menu and 2026 holiday chocolate boxes; Google Maps listing checked Dec 22, 2026 shows it operating weekdays.",
+    "confidence": "high",
+    "notes": "Weekdays only (roughly 8am to 4 or 5pm), closed weekends. The parent organization uses the names On Your Mark Chocolatiers and On Your Mark Cafe for the same storefront."
+  },
+  {
+    "name": "Flower Lab Coffee",
+    "address": "95 Page Ave",
+    "borough": "Staten Island",
+    "neighborhood": "Pleasant Plains",
+    "zip": "10309",
+    "lat": 40.521946,
+    "lon": -74.234591,
+    "geocode_label": "95 PAGE AVENUE, Staten Island, NY, USA",
+    "categories": [
+      "plants"
+    ],
+    "features": {},
+    "known_for": "South Shore florist and espresso bar in one room, begun in the owner's garage, selling made-to-order bouquets alongside lattes, matcha and coffee-and-flower combos.",
+    "order": "Bumblebee (coffee with fresh orange juice) and a mini bouquet.",
+    "price": "$$",
+    "since": null,
+    "website": "http://www.flowerlabcoffee.com/",
+    "sources": [
+      "https://briefly-prod.herokuapp.com/anchor/NYC_food/story/staten-island-mom-built-a-gourmet-coffee-business-out-of-her-garage-the-flower-lab",
+      "https://joe.coffee/locations/ny/staten-island/flower-lab-coffee-staten-island",
+      "https://www.atly.com/location/FlowerLabCoffee",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ7_EpIwC1w4kRJf9wskan-Y0"
+    ],
+    "open_evidence": "Local news profile dated May 7, 2025; Google Maps listing checked Dec 22, 2026 shows it operating daily with recent reviews.",
+    "confidence": "high",
+    "notes": "The florist side is listed separately as The Flower Lab at the same address. Reviewers say the flower-and-coffee combos depend on a florist being in."
+  },
+  {
+    "name": "Cake Chef's Coffee & Collectibles",
+    "address": "561 Manor Rd",
+    "borough": "Staten Island",
+    "neighborhood": "Castleton Corners",
+    "zip": "10314",
+    "lat": 40.613472,
+    "lon": -74.122029,
+    "geocode_label": "561 MANOR ROAD, Staten Island, NY, USA",
+    "categories": [
+      "hobby",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Bakery cafe inside a multi-level antique store from the family behind Cake Chef; the vintage tables you eat at, and everything around them, are for sale.",
+    "order": "A Cake Chef Danish or fruit tart with coffee.",
+    "price": "$$",
+    "since": 2023,
+    "website": "https://www.coffeeandcollectiblesnyc.com",
+    "sources": [
+      "https://industrym.com/?p=63321",
+      "https://www.coffeeandcollectiblesnyc.com",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ4xqn09FPwokRBU3OizdjyWU"
+    ],
+    "open_evidence": "Google Maps listing checked Dec 22, 2026 shows it operating 8am-8pm daily with recent reviews; official site is live. Latest dated article found is Oct 2023.",
+    "confidence": "medium",
+    "notes": "Sister to Cake Chef and Piece-A-Cake bakeries. Also serves a full breakfast and lunch menu."
+  }
+]

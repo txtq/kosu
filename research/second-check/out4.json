@@ -1,0 +1,496 @@
+[
+ {
+  "id": "hive-mind-books",
+  "name": "Hive Mind Books",
+  "status": "open",
+  "fit": "ok",
+  "address": "219 Irving Ave",
+  "zip": "11237",
+  "lat": 40.7011,
+  "lon": -73.917518,
+  "geocode_label": "219 IRVING AVENUE, Brooklyn, NY, USA",
+  "website": "https://www.hivemindbooks.com/",
+  "corrections": {
+   "order": "unsupported: could not confirm a seasonal latte or Good Batch pastries on a current menu; use a generic line such as 'Coffee or a latte from the counter while you browse'",
+   "notes.roaster": "unsupported: East One Roasters as supplier not confirmed in this check"
+  },
+  "evidence": "Eventbrite organiser page listed seven store events for 10-22 Nov 2026; the shop's own contact page gives 219 Irving Ave, Brooklyn 11237, matching date-idea and coffee-directory listings. Shelf Awareness reported the physical store opening on 28 Oct 2024.",
+  "sources": [
+   "https://www.hivemindbooks.com/contact-hours",
+   "https://www.eventbrite.com/o/hive-mind-books-79929425663",
+   "https://shelf-awareness.com/theshelf/2024-10-28/hive_mind_books_opens_physical_store_in_brooklyn_n.y..html",
+   "https://gaycitynews.com/hive-mind-books-save-queer-bookstore-in-manhattan/",
+   "https://www.instagram.com/p/DCcPqExxJ31/"
+  ],
+  "sure": true,
+  "note": "Shop's own Instagram (Nov 2024) advertises wifi and tables, supporting laptop. In 2026 Hive Mind was also fundraising to take over the Bureau of General Services-Queer Division in Manhattan; Bushwick remains the main store."
+ },
+ {
+  "id": "jane-motorcycles",
+  "name": "Jane Motorcycles",
+  "status": "open",
+  "fit": "ok",
+  "address": "396 Wythe Ave",
+  "zip": "11249",
+  "lat": 40.712558,
+  "lon": -73.966209,
+  "geocode_label": "396 WYTHE AVENUE, Brooklyn, NY, USA",
+  "website": "https://janemotorcycles.com/",
+  "corrections": {},
+  "evidence": "Official site (copyright 2026, dirt-bike lesson content from April 2026, 'Since 2013') lists 396 Wythe Ave, Brooklyn 11249 and describes itself as a motorcycle, apparel and espresso shop; NYC health-inspection records show a Grade A food-service inspection at 396 Wythe Avenue dated 22 Dec 2025, and a 2026 Corner listing describes the espresso bar with limited seating.",
+  "sources": [
+   "https://janemotorcycles.com/",
+   "https://nycrestaurantinspections.com/inspection/jane-motorcycle-20251222-2",
+   "https://www.corner.inc/place/pVynoBMGnhDh",
+   "https://www.restaurantji.com/ny/brooklyn/jane-motorcycles-/"
+  ],
+  "sure": true,
+  "note": "Seating is limited; the official site shows no cafe hours, so hours should not be stated."
+ },
+ {
+  "id": "flower-cat",
+  "name": "Flower Cat",
+  "status": "open",
+  "fit": "ok",
+  "address": "162 Noble St",
+  "zip": "11222",
+  "lat": 40.728677,
+  "lon": -73.953819,
+  "geocode_label": "162 NOBLE STREET, Brooklyn, NY, USA",
+  "website": "https://www.flowercat.nyc/",
+  "corrections": {
+   "order": "Maple Cardamom Latte (the official menu lists this, plus a Honey Lavender Latte and rotating seasonal specials; no 'Maple Catnog Latte' is on it)",
+   "known_for": "'cat-named drinks' is not supported by the current official menu and '19th-century carriage house' was not confirmed; safer: 'Flower shop and cafe in Greenpoint with coffee, wine, vintage seating and Friday-night events for cat lovers'",
+   "categories": "'art' unsupported (could not load the events page to confirm jazz, tarot or book clubs)"
+  },
+  "evidence": "Official site is live with a current priced menu and hours (Mon-Thu 8-4/5, Fri 8-10:30pm or late, Sat 9-5, Sun 9-4) and gives 162 Noble Street, Brooklyn 11222; Yelp listing for 162 Noble St was updated August 2026.",
+  "sources": [
+   "https://www.flowercat.nyc/visit",
+   "https://www.flowercat.nyc/cafe",
+   "https://flowercat.nyc/story",
+   "https://www.yelp.com/biz/flower-cat-brooklyn-2",
+   "https://greenpointers.com/2023/09/22/new-cafe-flower-cat-is-celebrating-florals-and-felines/"
+  ],
+  "sure": true,
+  "note": "Alcohol supported: the official Story page says it offers coffee and wine. Opened 2023 per Greenpointers (Sept 2023). Late only on Fridays, so no 'late' feature. Not a cat cafe."
+ },
+ {
+  "id": "the-concrete-jungle",
+  "name": "The Concrete Jungle - Coffee & Plant Shop",
+  "status": "open",
+  "fit": "ok",
+  "address": "13 Jefferson St",
+  "zip": "11206",
+  "lat": 40.69743,
+  "lon": -73.935046,
+  "geocode_label": "13 JEFFERSON STREET, Brooklyn, NY, USA",
+  "website": "https://www.facebook.com/theconcretejunglenyc/",
+  "corrections": {
+   "order": "unsupported: turmeric latte and mocha not confirmed on a menu; listings mention Dominican coffee, americano and chai. Use e.g. 'A coffee or chai from a swing seat'",
+   "website": "the joe.coffee link is a third-party directory, not an official site; the shop's own Facebook page is the only official presence found"
+  },
+  "evidence": "The shop ran its own Eventbrite event, 'The Jungle Weekender', on 6-8 Nov 2026 at 13 Jefferson St, Brooklyn 11206, and a July 2026 vinyl session is listed at the same address; current directory listings give hours Mon-Fri 7:30am-6pm, Sat-Sun 8:30am-6pm.",
+  "sources": [
+   "https://www.eventbrite.com/e/the-jungle-weekender-coffee-plants-w-free-live-vinyl-dj-live-jazz-tickets-2003318510593",
+   "https://ma.to/event/jungle-boogie-saturdays-11-july-2026",
+   "https://shopcoffee.com/coffee-shops/new-york/the-concrete-jungle-coffee-plant-shop",
+   "https://www.corner.inc/place/pMbbh7uBfZXJ",
+   "https://www.facebook.com/theconcretejunglenyc/"
+  ],
+  "sure": true,
+  "note": "Swing seats, plants for sale and vinyl DJ weekends all confirmed. Website given is the official Facebook page (no own site found)."
+ },
+ {
+  "id": "dun-well-doughnuts",
+  "name": "Dun-Well Doughnuts",
+  "status": "open",
+  "fit": "ok",
+  "address": "222 Montrose Ave",
+  "zip": "11206",
+  "lat": 40.707374,
+  "lon": -73.940254,
+  "geocode_label": "222 MONTROSE AVENUE, Brooklyn, NY, USA",
+  "website": "https://www.dunwelldoughnuts.com/",
+  "corrections": {
+   "since": 2011,
+   "known_for": "'a quiet room to sit in' overstates it: recent reviews describe a little space inside plus outdoor seating"
+  },
+  "evidence": "Official site gives 222 Montrose Avenue, Brooklyn 11206 with daily hours; past-year listings (Restaurantji, Grubhub ordering, HappyCow review, Corner) all show it trading at that address.",
+  "sources": [
+   "https://www.dunwelldoughnuts.com/",
+   "https://www.restaurantji.com/ny/brooklyn/dun-well-doughnuts-/",
+   "https://www.grubhub.com/restaurant/dun-well-doughnuts-222-montrose-ave-brooklyn/2988851/reviews",
+   "https://www.happycow.net/reviews/dun-well-doughnuts-brooklyn-30135/2266003",
+   "https://www.corner.inc/place/pCphL5X2vrKR"
+  ],
+  "sure": true,
+  "note": "Official site content is old (2020 posts) but still lists hours; coffee is from Brooklyn Roasting Company per the site. 'Since 2011' comes from a vegan-guide post, so treat the year as lightly sourced. St. Marks branch closed in 2020."
+ },
+ {
+  "id": "sweetleaf-coffee-roasters",
+  "name": "Sweetleaf Coffee Roasters",
+  "status": "open",
+  "fit": "ok",
+  "address": "10-93 Jackson Ave",
+  "zip": "11101",
+  "lat": 40.743291,
+  "lon": -73.951684,
+  "geocode_label": "10-93 JACKSON AVENUE, Long Island City, NY, USA",
+  "website": "https://www.sweetleafcoffee.com/",
+  "corrections": {
+   "categories": "'music' not verified: the back record room is only attested by a 2018 article, not by a current source",
+   "features.laptop": "unsupported",
+   "known_for": "'bakes in-house' and 'back record room spinning vinyl' not confirmed as current; roasting and Rocket Fuel are confirmed"
+  },
+  "evidence": "Official site is live (copyright 2026, 'Estd 2008', sells Rocket Fuel) and the shop's Instagram posted on 19 May and 22 Nov 2026; Restaurantji and a coffee directory both list the Jackson Avenue shop at 10-93 Jackson Avenue, Long Island City.",
+  "sources": [
+   "https://www.sweetleafcoffee.com/",
+   "https://www.instagram.com/reel/DgC-lQwlGCt/",
+   "https://www.restaurantji.com/ny/long-island-city/sweetleaf-coffee-roasters-/",
+   "https://mycoffeeexplorer.com/shops/sweetleaf-jackson-ave-new-york",
+   "https://www.facebook.com/sweetleaf.lic/"
+  ],
+  "sure": true,
+  "note": "Founded 2008 by Rich Nieto per its Facebook page. Small local group (under 6 shops), so not a chain. The address was not read off the official locations page; it rests on two agreeing listings."
+ },
+ {
+  "id": "under-pressure-coffee",
+  "name": "Under Pressure Coffee",
+  "status": "open",
+  "fit": "ok",
+  "address": "30-19 31st Ave",
+  "zip": "11106",
+  "lat": 40.764646,
+  "lon": -73.92365,
+  "geocode_label": "30-19 31 AVENUE, Astoria, NY, USA",
+  "website": null,
+  "corrections": {
+   "since": "unsupported (2019 not confirmed)",
+   "order": "freddo cappuccino not checked against a menu; keep only if acceptable as a typical Greek-cafe order"
+  },
+  "evidence": "A 2026 National Herald interview with owner Mike Papadopoulos names the two operating shops at 30-19 31st Ave and 23-38 31st St and says the Whitestone branch closed on 1 January; Restaurantji and DoorDash list the 31st Avenue shop at 30-19 31st Ave, Astoria.",
+  "sources": [
+   "https://www.thenationalherald.com/mike-papadopoulos-on-under-pressures-future-and-win-for-best-cafe-in-astoria/",
+   "https://www.restaurantji.com/ny/astoria/under-pressure-espresso-bar-/",
+   "https://order.online/en-US/store/under-pressure-coffee-31st-avenue-23703851",
+   "https://www.top-rated.online/cities/New+York/place/p/2861441/Under+Pressure+Coffee"
+  ],
+  "sure": true,
+  "note": "House-roasted beans confirmed by a listing description. No official website found."
+ },
+ {
+  "id": "little-flower-cafe",
+  "name": "Little Flower Cafe",
+  "status": "open",
+  "fit": "ok",
+  "address": "25-35 36th Ave",
+  "zip": "11106",
+  "lat": 40.757966,
+  "lon": -73.932135,
+  "geocode_label": "25-35 36 AVENUE, Long Island City, NY, USA",
+  "website": null,
+  "corrections": {},
+  "evidence": "A video-guide listing updated 27 Nov 2026 gives 25-35 36th Ave, Astoria, NY 11106 and names the firni donut and Afghan sheer (pink) chai; Restaurantji and other past-year listings give the same address and describe a halal, Afghan American-owned cafe.",
+  "sources": [
+   "https://mio.travel/p/little-flower-cafe",
+   "https://www.restaurantji.com/ny/queens/little-flower-/",
+   "https://starved.io/nyc/restaurant/50162392/little_flower_cafe",
+   "https://patch.com/new-york/astoria-long-island-city/little-flower-new-astoria-coffee-shop-puts-community-forefront",
+   "https://www.theinfatuation.com/new-york/reviews/little-flower-cafe"
+  ],
+  "sure": true,
+  "note": "Sami's Kabab House family link and the 2022 opening rest on 2022 press (Patch, The Infatuation) seen in results but not re-opened. No official website confirmed."
+ },
+ {
+  "id": "sweets-by-linda",
+  "name": "Sweets by Linda",
+  "status": "unverifiable",
+  "fit": "borderline",
+  "address": "31-13A Ditmars Blvd",
+  "zip": "11105",
+  "lat": 40.775934,
+  "lon": -73.910005,
+  "geocode_label": "31-13 DITMARS BOULEVARD, Astoria, NY, USA",
+  "website": null,
+  "corrections": {
+   "features.late": "unsupported (no hours found)",
+   "address": "'31-13A Ditmars Blvd' could not be confirmed from the shop itself or two current sources; sources seen say only 'Ditmars Boulevard, Astoria'",
+   "known_for": "'pink-chaired' and sheqerpare unsupported; sources describe an Albanian-run bakery with made-to-order cheese burek, baklava, kataifi and custom cakes",
+   "order": "cheese burek and coffee supported by a customer review; sheqerpare unsupported"
+  },
+  "evidence": "Only undated aggregator listings (Restaurant Guru, an Albanian business directory, a bakery directory) surfaced in the past year; no dated late-2026 post, article or official page was found, and nothing in the past month.",
+  "sources": [
+   "https://restaurantguru.com/Sweets-by-Linda-New-York",
+   "https://albconnection.com/albanian-cafes-bakeries-new-york-city/",
+   "https://sreebakers.com/find-bakers/sweets-by-linda"
+  ],
+  "sure": false,
+  "note": "Probably still trading (no closure news found), but open status, exact address and seating are not proven. Fit is borderline because sources frame it mainly as a bakery/custom-cake shop. Geocode is for 31-13 Ditmars Blvd (no 'A')."
+ },
+ {
+  "id": "3coffee-roasters",
+  "name": ":3Coffee | Astoria",
+  "status": "open",
+  "fit": "ok",
+  "address": "30-27 Steinway St",
+  "zip": "11103",
+  "lat": 40.763087,
+  "lon": -73.915311,
+  "geocode_label": "30-27 STEINWAY STREET, Astoria, NY, USA",
+  "website": null,
+  "corrections": {
+   "order": "pandebono and cheese arepa not confirmed on a menu; use 'Colombian espresso' alone or verify",
+   "since": "unsupported (none given; leave blank)"
+  },
+  "evidence": "Restaurantji and Restaurant Guru list ':3Coffee | Astoria' at 30-27 Steinway Street Ste 3 with current hours (Mon-Sat 7am-6pm, Sun 8am-4pm), and QNS ran an August 2026 story on the brand's new Halletts Point shop.",
+  "sources": [
+   "https://www.restaurantji.com/ny/queens/3coffee-100-caf-de-colombia-/",
+   "https://qns.com/2026/08/astoria-3coffee-roasters-halletts-point/",
+   "https://manhattanmetro.org/best-matcha-in-astoria",
+   "https://restaurantguru.com/3-Coffee-New-York"
+  ],
+  "sure": true,
+  "note": "Listings use the name ':3Coffee | Astoria' (also '3coffee 100% Café de Colombia'); QNS uses ':3Coffee Roasters'. No official website confirmed."
+ },
+ {
+  "id": "chateau-le-woof",
+  "name": "Château le Woof",
+  "status": "open",
+  "fit": "ok",
+  "address": "31-01 Vernon Blvd",
+  "zip": "11106",
+  "lat": 40.76923,
+  "lon": -73.935188,
+  "geocode_label": "31-01 VERNON BOULEVARD, Astoria, NY, USA",
+  "website": "https://www.chateaulewoof.com/",
+  "corrections": {
+   "features.alcohol": "unsupported (beer and wine not confirmed on the pages checked)",
+   "known_for": "the cafe bills itself as the first dog cafe ('We invented the Dog Café'); press calls it New York's first. Keep 'self-described'."
+  },
+  "evidence": "Official site (copyright 2026, 'female-founded in Queens in 2015') lists 31-01 Vernon Blvd, Astoria, NY 11106, hours Mon-Sat 6am-8pm and Sun 7am-8pm, and events on 12 and 19 Dec 2026; a Corner listing updated 27 Nov 2026 agrees on address and hours.",
+  "sources": [
+   "https://www.chateaulewoof.com/",
+   "https://www.corner.inc/place/pDuXzaeLc564",
+   "https://www.facebook.com/chateaulewoof/",
+   "https://diningout.com/new-york/chateau-le-woof-nyc-dog-cafe/"
+  ],
+  "sure": true,
+  "note": "Opening year 2015 confirmed on the official site. Has outdoor seating per a customer quote on the site."
+ },
+ {
+  "id": "baruirs-coffee",
+  "name": "Baruir's Coffee",
+  "status": "open",
+  "fit": "borderline",
+  "address": "40-07 Queens Blvd",
+  "zip": "11104",
+  "lat": 40.744189,
+  "lon": -73.923896,
+  "geocode_label": "40-07 QUEENS BOULEVARD, Sunnyside, NY, USA",
+  "website": null,
+  "corrections": {
+   "order": "iced coffee over coffee ice cubes not verified",
+   "known_for": "founding family details (Armenian family from Romania) not verified; 'roasting in Sunnyside since 1966' is confirmed by the local BID"
+  },
+  "evidence": "Sunnyside Shines BID listed 'Baruir Coffee Shop, 40-07 Queens Blvd' in its Restaurant Week line-up for 20 April-4 May 2026 and in Taste of Sunnyside 2026 coverage; Restaurantji lists Baruir's Coffee at 40-07 Queens Boulevard.",
+  "sources": [
+   "https://sunnysideshines.org/events/sunnysiderestaurantweek2026/",
+   "https://www.restaurantji.com/ny/sunnyside/baruirs-coffee-/",
+   "https://nelsonaybar.com/blog/missed-the-sold-out-taste-of-sunnyside-heres-how-to-eat-the-lineup-on-your-own-time",
+   "https://sunnysideshines.org/baruir-coffee/"
+  ],
+  "sure": true,
+  "note": "Borderline only because seating could not be confirmed: it is described as mostly grab-and-go roaster/retail. Shares a building (and geocode point) with Melting Cups."
+ },
+ {
+  "id": "melting-cups",
+  "name": "Melting Cups",
+  "status": "open",
+  "fit": "ok",
+  "address": "43-45 40th St",
+  "zip": "11104",
+  "lat": 40.744189,
+  "lon": -73.923896,
+  "geocode_label": "43-45 40 STREET, Sunnyside, NY, USA",
+  "website": "https://www.instagram.com/meltingcups",
+  "corrections": {
+   "features.alcohol": "unsupported (wine/cocktail evenings not confirmed in this check)",
+   "order": "matcha latte and evening wine/cocktails not verified"
+  },
+  "evidence": "Silent Book Club NYC held a Meetup at Melting Cups on Saturday 12 Dec 2026, describing drinks, pastries and a back art-gallery area with couches; QNS/Sunnyside Post (Nov 2024) and a coffee directory place it at 43-45 40th St, Sunnyside.",
+  "sources": [
+   "https://www.meetup.com/silentbookclubnyc/events/317527854/",
+   "https://qns.com/2024/11/sunnysides-new-cafe-and-art-hub-melting-cups-blends-culture-creativity-and-community/",
+   "https://joe.coffee/locations/ny/sunnyside/melting-cups-sunnyside",
+   "https://sprudge.com/the-sprudge-guide-to-coffee-in-queens-new-york-260396.html"
+  ],
+  "sure": true,
+  "note": "Address rests on the 2024 opening coverage plus listings; the Instagram page itself was not opened. Same building as Baruir's."
+ },
+ {
+  "id": "kora",
+  "name": "Kora",
+  "status": "open",
+  "fit": "ok",
+  "address": "45-12 Greenpoint Ave",
+  "zip": "11104",
+  "lat": 40.741777,
+  "lon": -73.919268,
+  "geocode_label": "45-12 GREENPOINT AVENUE, Sunnyside, NY, USA",
+  "website": "https://www.instagram.com/fromkora/",
+  "corrections": {
+   "order": "leche flan donut confirmed as a signature; 'ube-coconut cookie' not verified (sources mention ube donut and chocolate chip cookie)"
+  },
+  "evidence": "Corner (updated 21 Nov 2026) and a video-guide listing (updated 20 Nov 2026) both give 45-12 Greenpoint Ave, Sunnyside, with current hours; QNS covered the brick-and-mortar opening in March 2025.",
+  "sources": [
+   "https://www.corner.inc/place/pq6o5KgSGr24",
+   "https://mio.travel/p/kora",
+   "https://qns.com/2025/03/koras-sweet-debut-sunnyside-bakery-with-filipino-inspired-donuts-opens-first-brick-and-mortar-location/",
+   "https://www.restaurantji.com/ny/queens/kora-/"
+  ],
+  "sure": true,
+  "note": "Primarily a bakery; listed as a bakery cafe. Seating and coffee service were not independently confirmed beyond listings."
+ },
+ {
+  "id": "bukas-cafe",
+  "name": "Bukas Cafe",
+  "status": "open",
+  "fit": "ok",
+  "address": "56-14 Van Horn St",
+  "zip": "11373",
+  "lat": 40.73255,
+  "lon": -73.876823,
+  "geocode_label": "56-14 VAN HORN STREET, Elmhurst, NY, USA",
+  "website": null,
+  "corrections": {
+   "order": "Ube Eclipse and adobo jalapeño melt not verified on a menu",
+   "since": "plausible but only indirectly supported: the city's first inspection on file is 29 Dec 2025"
+  },
+  "evidence": "The NYC restaurant inspection file lists Bukas Cafe (Coffee/Tea) at 56-14 Van Horn St, Elmhurst 11373, and a late-November 2026 video shows the cafe explaining its salted coffee.",
+  "sources": [
+   "https://guide.cantinarooftopnyc.com/restaurants/bukas-cafe-50177019",
+   "https://www.facebook.com/nikolas.kozloff/videos/elmhurst-time-for-salty-coffee-explanation-at-bukas-cafe/2070250613683262/"
+  ],
+  "sure": false,
+  "note": "Open status rests on one dated social video plus the city file; no official page or hours were found, so treat as likely open but lightly evidenced."
+ },
+ {
+  "id": "969-nyc-coffee",
+  "name": "969 NYC Coffee",
+  "status": "open",
+  "fit": "ok",
+  "address": "37-61 80th St",
+  "zip": "11372",
+  "lat": 40.74783,
+  "lon": -73.885576,
+  "geocode_label": "37-61 80 STREET, Jackson Heights, NY, USA",
+  "website": null,
+  "corrections": {
+   "known_for": "chef name (Mitsumine Oda) and 'two-person' not verified in this check",
+   "order": "chicken onigiri sandwich not checked against a menu"
+  },
+  "evidence": "Restaurantji (surfaced in a past-month search) and Foodeist list 969 NYC Coffee as a Japanese coffee shop at 37-61 80th Street, Jackson Heights, and a local high-school paper published a fresh review in its food column.",
+  "sources": [
+   "https://www.restaurantji.com/ny/jackson-heights/969-nyc-coffee-/",
+   "https://foodeist.com/place/969-nyc-coffee",
+   "https://thebeaconfhhs.org/category/beacons-bites/"
+  ],
+  "sure": true,
+  "note": "No official website confirmed. Evidence is listings plus one recent student review, with no closure news found."
+ },
+ {
+  "id": "espresso-77",
+  "name": "Espresso 77",
+  "status": "open",
+  "fit": "ok",
+  "address": "35-57 77th St",
+  "zip": "11372",
+  "lat": 40.749557,
+  "lon": -73.888538,
+  "geocode_label": "35-57 77 STREET, Jackson Heights, NY, USA",
+  "website": "https://www.espresso77.com/",
+  "corrections": {},
+  "evidence": "Official site gives 35-57 77th Street (at 37th Avenue), Jackson Heights, NY 11372 with hours Mon-Wed 7am-10pm and Thu-Sun 7am-11pm; live shows were listed there for 11, 17, 19 and 22 Dec 2026 and a Corner listing was updated 28 Nov 2026.",
+  "sources": [
+   "https://www.espresso77.com/",
+   "https://www.corner.inc/place/pp2dYAQGDBhX",
+   "https://therepressions.substack.com/p/friday-december-11th-at-espresso",
+   "https://www.evntally.com/events/e77-dj-night-new-york-325e6a"
+  ],
+  "sure": true,
+  "note": "Official site confirms the espresso-and-wine-bar format, wine and craft beer, the Honey Mint Limonata, Gallery 77 and the monthly Jackson Heights Art Talks. A 'music' category would also be justified by its regular live shows."
+ },
+ {
+  "id": "santuario-cafe",
+  "name": "Santuario Cafe",
+  "status": "open",
+  "fit": "ok",
+  "address": "81-17 37th Ave",
+  "zip": "11372",
+  "lat": 40.749932,
+  "lon": -73.884816,
+  "geocode_label": "81-17 37 AVENUE, Jackson Heights, NY, USA",
+  "website": null,
+  "corrections": {
+   "since": 2026,
+   "known_for": "'woman-owned', 'plant-filled' and 'guava-laced drinks' unsupported; confirmed: Colombian-inspired cafe with specialty coffee, baked empanadas and Japanese matcha",
+   "order": "matcha and baked empanadas are confirmed in general; the guava matcha and spinach-cheese filling are not"
+  },
+  "evidence": "An openings tracker lists Santuario Cafe at 81-17 37th Avenue as open since August 2026, the NYC health file shows its first inspection there on 29 Aug 2026, and a Jackson Heights community page describes the new Colombian-inspired cafe at that address.",
+  "sources": [
+   "https://www.whatsopening.com/opening/santuario-cafe-queens-ny",
+   "https://nycrestaurantinspections.com/inspection/santuario-cafe-20260829",
+   "https://www.facebook.com/jacksonheightsinsider/posts/new-restaurants-caf%C3%A9s-shopping-and-fitness-studios-have-arrived-in-jackson-heigh/122174877992820127/",
+   "https://www.facebook.com/groups/jacksonheights/permalink/10164527683128965/"
+  ],
+  "sure": true,
+  "note": "New in 2026; nothing dated from the last month surfaced, so worth a re-check before long. No official website confirmed. Sources write the name without the accent."
+ },
+ {
+  "id": "cannelle-patisserie",
+  "name": "Cannelle Patisserie",
+  "status": "open",
+  "fit": "ok",
+  "address": "75-59 31st Ave",
+  "zip": "11370",
+  "lat": 40.759933,
+  "lon": -73.892345,
+  "geocode_label": "75-59 31 AVENUE, East Elmhurst, NY, USA",
+  "website": "https://cannellepatisserie.com/",
+  "corrections": {
+   "neighborhood": "the shop itself calls this location Jackson Heights; the city geocoder files 75-59 31st Ave under East Elmhurst. Either is defensible; 'Jackson Heights' matches the official site"
+  },
+  "evidence": "Official site carries a current notice about pre-orders for 23-25 December and links ordering for the 'Jackson Heights' shop at 75-59 31st Ave; a December 2026 bakery round-up lists the same address.",
+  "sources": [
+   "https://cannellepatisserie.com/",
+   "https://www.toasttab.com/cannelle-patisserie-jackson-heights-75-59-31st-ave",
+   "https://happy-hour.nyc/deals/best-bakery-nyc"
+  ],
+  "sure": true,
+  "note": "Two locations (this one and Long Island City). Specific pastries in the order line were not checked against the menu but are standard for a French patisserie."
+ },
+ {
+  "id": "qahwah-valley",
+  "name": "Qahwah Valley",
+  "status": "open",
+  "fit": "ok",
+  "address": "75-15 37th Ave",
+  "zip": "11372",
+  "lat": 40.749361,
+  "lon": -73.890396,
+  "geocode_label": "75-15 37 AVENUE, Jackson Heights, NY, USA",
+  "website": "https://www.qahwahvalley.com",
+  "corrections": {
+   "features.late": "unsupported (hours not found)",
+   "order": "Adeni chai and sabaya not checked against a menu"
+  },
+  "evidence": "The cafe's own Facebook/Instagram reel from mid-December 2026 lists both shops, 630 1st Ave, New York and 75-15 37th Ave, Jackson Heights, and an Eventbrite event was scheduled at Qahwah Valley Jackson Heights for 19 Dec 2026.",
+  "sources": [
+   "https://www.facebook.com/61563294219213/",
+   "https://www.instagram.com/reel/DgfcczFhZUO/",
+   "https://www.eventbrite.com/o/batabeet-122026000292"
+  ],
+  "sure": true,
+  "note": "Address now confirmed from the cafe's own social posts rather than only Google/Atly. Official site URL not re-loaded in this check."
+ }
+]

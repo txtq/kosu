@@ -1,0 +1,850 @@
+[
+  {
+    "name": "The Hungarian Pastry Shop",
+    "address": "1030 Amsterdam Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Morningside Heights",
+    "zip": "10025",
+    "lat": 40.803503,
+    "lon": -73.963849,
+    "geocode_label": "1030 AMSTERDAM AVENUE, New York, NY, USA",
+    "categories": [
+      "easteuro",
+      "oldschool",
+      "dessert"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "known_for": "Writers' and students' haunt since 1961 across from St. John the Divine: Hungarian and Viennese pastries, refillable coffee and, proudly, no wifi.",
+    "order": "Strudel or carrot cake with a bottomless coffee",
+    "price": "$",
+    "since": 1961,
+    "website": "https://hungarianpastryshop.com/",
+    "sources": [
+      "https://hungarianpastryshop.com/",
+      "https://www.westsiderag.com/2025/11/13/perk-up-the-buzz-on-upper-west-side-coffee-spots",
+      "https://news.columbia.edu/node/10561"
+    ],
+    "open_evidence": "Listed as operating in West Side Rag (Nov 2025) and Columbia News (Aug 2026); official site lists hours.",
+    "confidence": "high",
+    "notes": "No wifi by design. Site lists hours Mon-Fri 7:30am-8:30pm, Sat-Sun 8:30am-8:30pm (footer is old, so reconfirm)."
+  },
+  {
+    "name": "Hex & Co.",
+    "address": "2911 Broadway",
+    "borough": "Manhattan",
+    "neighborhood": "Morningside Heights",
+    "zip": "10025",
+    "lat": 40.806512,
+    "lon": -73.965505,
+    "geocode_label": "2911 B'WAY, New York, NY, USA",
+    "categories": [
+      "games"
+    ],
+    "features": {
+      "late": true,
+      "alcohol": true
+    },
+    "known_for": "Board game cafe beside Columbia with a tabletop library, Magic and RPG nights, a kids' program, coffee and beer until late.",
+    "order": "La Colombe coffee and a table for board games",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.hexnyc.com/",
+    "sources": [
+      "https://www.hexnyc.com/",
+      "https://www.westsiderag.com/2025/11/13/perk-up-the-buzz-on-upper-west-side-coffee-spots"
+    ],
+    "open_evidence": "Official site shows current hours and Dec 2026 holiday notices (closed Dec 25, ticketed NYE).",
+    "confidence": "high",
+    "notes": "This is Hex&Co. West. Sister shops at 1462 1st Ave (Upper East Side) and 801 Broadway (Union Square, outside this area)."
+  },
+  {
+    "name": "Plowshares Coffee Roasters",
+    "address": "1351 Amsterdam Ave",
+    "borough": "Manhattan",
+    "neighborhood": "West Harlem",
+    "zip": "10027",
+    "lat": 40.81374,
+    "lon": -73.955642,
+    "geocode_label": "1351 AMSTERDAM AVENUE, New York, NY, USA",
+    "categories": [
+      "specialty",
+      "music"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Big roastery-cafe where beans are roasted on site on a vintage Probat, with live jazz most Sunday afternoons.",
+    "order": "House-roasted single-origin coffee",
+    "price": "$",
+    "since": null,
+    "website": "https://www.plowsharescoffee.com/",
+    "sources": [
+      "https://www.plowsharescoffee.com/",
+      "https://news.columbia.edu/node/10561",
+      "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating"
+    ],
+    "open_evidence": "Site post dated Dec 17, 2026 (music paused for holidays); in Curious Uptowner Dec 2026 and Columbia News Aug 2026 lists.",
+    "confidence": "high",
+    "notes": "Geocoder files this block under Hamilton Heights; the shop calls it West Harlem. Second cafe at 2730 Broadway. Live music resumes late January 2027."
+  },
+  {
+    "name": "Buunni Coffee",
+    "address": "4961 Broadway",
+    "borough": "Manhattan",
+    "neighborhood": "Inwood",
+    "zip": "10034",
+    "lat": 40.868159,
+    "lon": -73.920548,
+    "geocode_label": "4961 B'WAY, New York, NY, USA",
+    "categories": [
+      "african",
+      "specialty",
+      "community"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Uptown's Ethiopian coffee company: beans from small Ethiopian growers, injera wraps, and a plant-filled room that hosts open mics and local art.",
+    "order": "Ethiopian coffee with an injera wrap",
+    "price": "$",
+    "since": null,
+    "website": "https://www.buunnicoffee.com/",
+    "sources": [
+      "https://www.buunnicoffee.com/pages/locations",
+      "https://theinfatuation.com/new-york/guides/best-coffee-nyc",
+      "https://www.thecuriousuptowner.com/post/all-the-notable-new-restaurants-that-have-recently-opened-in-harlem-and-beyond"
+    ],
+    "open_evidence": "Official locations page lists Inwood with current hours; Infatuation coffee guide (Oct 2025); new Haven Plaza branch opened June 2026.",
+    "confidence": "high",
+    "notes": "Other Buunni cafes: 213 Pinehurst Ave and 711 W 168th St (Washington Heights), plus the Library Cafe at 111 Amsterdam Ave. Inwood closes 4:30pm."
+  },
+  {
+    "name": "Superhet Coffee",
+    "address": "390 Manhattan Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Harlem",
+    "zip": "10026",
+    "lat": 40.805346,
+    "lon": -73.956327,
+    "geocode_label": "390 MANHATTAN AVENUE, New York, NY, USA",
+    "categories": [
+      "specialty",
+      "music"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Self-described heavy metal coffee shop: a tiny counter of band posters and loud guitars with rotating guest roasters and owner-roasted beans.",
+    "order": "A pour-over",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.superhetcoffee.com/",
+    "sources": [
+      "https://www.superhetcoffee.com/",
+      "https://theinfatuation.com/new-york/guides/best-coffee-nyc",
+      "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating"
+    ],
+    "open_evidence": "Curious Uptowner list dated Dec 15, 2026; official site lists current hours; Infatuation guide Oct 2025.",
+    "confidence": "high",
+    "notes": "Short hours: Mon-Tue 7-1, Wed-Fri 7-3, Sat-Sun 9-3."
+  },
+  {
+    "name": "Alice's Tea Cup",
+    "address": "102 W 73rd St",
+    "borough": "Manhattan",
+    "neighborhood": "Upper West Side",
+    "zip": "10023",
+    "lat": 40.77801,
+    "lon": -73.97871,
+    "geocode_label": "102 WEST 73 STREET, New York, NY, USA",
+    "categories": [
+      "tea"
+    ],
+    "features": {},
+    "known_for": "Alice in Wonderland-themed tea house open since 2001, with a long loose-leaf list, scone service and fairy wings for small children.",
+    "order": "Scones with cream and jam and a pot of Alice's blend",
+    "price": "$$$",
+    "since": 2001,
+    "website": "https://www.alicesteacup.com/",
+    "sources": [
+      "https://www.alicesteacup.com/",
+      "https://www.westsiderag.com/2024/08/22/wonderland-lives-on-with-new-owner-of-popular-uws-tea-shop"
+    ],
+    "open_evidence": "Official site is live and taking reservations for Chapter I (fetched Dec 22, 2026).",
+    "confidence": "high",
+    "notes": "This is 'Chapter I'. Sold to a new owner in 2024; the official site now lists only this location."
+  },
+  {
+    "name": "Bird & Branch",
+    "address": "359 W 45th St",
+    "borough": "Manhattan",
+    "neighborhood": "Hell's Kitchen",
+    "zip": "10036",
+    "lat": 40.760335,
+    "lon": -73.990848,
+    "geocode_label": "359 WEST 45 STREET, New York, NY, USA",
+    "categories": [
+      "community",
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Specialty roaster-cafe whose sales fund a job training program for people facing barriers to employment.",
+    "order": "Latte with housemade almond-macadamia milk",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.birdandbranch.com/",
+    "sources": [
+      "https://www.birdandbranch.com/",
+      "https://www.timeout.com/newyork/restaurants/bird-and-branch"
+    ],
+    "open_evidence": "Official site carries a Dec 2026 holiday shipping notice and lists the Hell's Kitchen cafe.",
+    "confidence": "high",
+    "notes": "Second location at Pier 57 in Chelsea (outside this area)."
+  },
+  {
+    "name": "Café Sabarsky",
+    "address": "1048 5th Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Upper East Side",
+    "zip": "10028",
+    "lat": 40.781227,
+    "lon": -73.960228,
+    "geocode_label": "1048 5 AVENUE, New York, NY, USA",
+    "categories": [
+      "easteuro",
+      "art",
+      "dessert"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Viennese kaffeehaus inside the Neue Galerie: dark wood, marble tables, whipped-cream-topped Einspänner and a case of Sachertorte, Klimt torte and strudel.",
+    "order": "Einspänner with Sachertorte or apple strudel",
+    "price": "$$$",
+    "since": null,
+    "website": "https://www.neuegalerie.org/cafes",
+    "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/cafe-sabarsky",
+      "https://blog.resy.com/letter-of-recommendation/cafe-sabarsky-nyc/",
+      "https://www.neuegalerie.org/cafes"
+    ],
+    "open_evidence": "Infatuation review updated Jan 20, 2026; Resy feature modified Jan 16, 2026 with current hours.",
+    "confidence": "high",
+    "notes": "Closed Tuesdays; Monday closes 6pm, Wed-Sun 9pm. Expect a wait at peak times. Serves full Austrian meals as well as coffee and cake."
+  },
+  {
+    "name": "Björk Cafe & Bistro",
+    "address": "58 Park Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Murray Hill",
+    "zip": "10016",
+    "lat": 40.749496,
+    "lon": -73.980094,
+    "geocode_label": "58 PARK AVENUE, New York, NY, USA",
+    "categories": [
+      "nordic"
+    ],
+    "features": {},
+    "known_for": "Swedish cafe-bistro inside Scandinavia House serving meatballs, open-faced rye sandwiches, Nordic desserts and a Christmas Eve julbord.",
+    "order": "Swedish meatballs or an open-faced sandwich on rye",
+    "price": "$$$",
+    "since": null,
+    "website": "https://www.bjorkcafe.com/",
+    "sources": [
+      "https://www.bjorkcafe.com/",
+      "https://www.scandinaviahouse.org/visit/bjork-cafe-bistro/"
+    ],
+    "open_evidence": "Both sites advertise a Dec 24, 2026 julbord and Dec 31 dinner; current hours listed.",
+    "confidence": "high",
+    "notes": "More bistro than coffee bar. Mon and Sun 11am-5pm, Tue-Sat 11am-8pm."
+  },
+  {
+    "name": "Remi43 Flower & Coffee",
+    "address": "810 2nd Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Midtown East",
+    "zip": "10017",
+    "lat": 40.750598,
+    "lon": -73.971299,
+    "geocode_label": "810 2 AVENUE, New York, NY, USA",
+    "categories": [
+      "plants"
+    ],
+    "features": {},
+    "known_for": "Half florist, half cafe: floral lattes arrive with a small matching flower arrangement.",
+    "order": "A floral latte with its matching mini arrangement",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.remi43.com/",
+    "sources": [
+      "https://theinfatuation.com/new-york/reviews/remi-43",
+      "https://theinfatuation.com/new-york/guides/best-coffee-nyc",
+      "https://commercialobserver.com/2026/01/remi-flower-coffee-takes-4k-sf-at-425-park-avenue-south/"
+    ],
+    "open_evidence": "In the Infatuation's best coffee guide (updated Oct 2025); Commercial Observer reported the company expanding in Jan 2026.",
+    "confidence": "high",
+    "notes": "Official site blocks automated fetches, so hours were not confirmed. Sister shop, Remi Flower & Coffee, is on 48th St."
+  },
+  {
+    "name": "The Monkey Cup",
+    "address": "1965 Adam Clayton Powell Jr Blvd",
+    "borough": "Manhattan",
+    "neighborhood": "Harlem",
+    "zip": "10026",
+    "lat": 40.804566,
+    "lon": -73.9511,
+    "geocode_label": "1965 ADAM CLAYTON POWELL JR BOULEVARD, New York, NY, USA",
+    "categories": [
+      "latin",
+      "specialty"
+    ],
+    "features": {},
+    "known_for": "Venezuelan-owned cafe under a tropical canopy with a tree-shaped bookshelf, known for animal latte art and pour-overs.",
+    "order": "Latte with animal foam art, or a pour-over",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.themonkeycup.com/",
+    "sources": [
+      "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+      "https://wanderlog.com/place/details/1993357/the-monkey-cup",
+      "https://www.bhsusa.com/blog/exploring-harlems-coffee-culture-a-journey-through-the-best-cafs/"
+    ],
+    "open_evidence": "Curious Uptowner list dated Dec 15, 2026; customer reviews through Oct 2026.",
+    "confidence": "high",
+    "notes": "Has outdoor seating per Curious Uptowner. Listing hours: daily 7am-6pm."
+  },
+  {
+    "name": "Ginjan Café",
+    "address": "85 E 125th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Harlem",
+    "zip": "10035",
+    "lat": 40.805398,
+    "lon": -73.939271,
+    "geocode_label": "85 EAST 125 STREET, New York, NY, USA",
+    "categories": [
+      "african"
+    ],
+    "features": {},
+    "known_for": "West African cafe started by two brothers from Guinea beside the 125th St Metro-North, built around their spicy ginger juice, bissap and kinkeliba tea.",
+    "order": "Ginjan ginger juice: cold, steamed or as a latte",
+    "price": "$$",
+    "since": null,
+    "website": "http://drinkginjan.com/ginjancafe",
+    "sources": [
+      "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+      "https://theinfatuation.com/new-york/reviews/ginjan-cafe",
+      "https://www.nyctourism.com/places/ginjan-cafe"
+    ],
+    "open_evidence": "Curious Uptowner list dated Dec 15, 2026; also in a Harlem cafe list updated Sept 2026.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "name": "Kaafi",
+    "address": "171 Lenox Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Harlem",
+    "zip": "10026",
+    "lat": 40.80385,
+    "lon": -73.948761,
+    "geocode_label": "171 LENOX AVENUE, New York, NY, USA",
+    "categories": [
+      "southasia",
+      "tea"
+    ],
+    "features": {
+      "laptop": true
+    },
+    "known_for": "Pakistani chai cafe with South Asian indie music on the speakers, pouring traditional and modern chais such as iced Kashmiri chai.",
+    "order": "Kashmiri chai with a house-made samosa",
+    "price": "$$",
+    "since": null,
+    "website": "http://kaafiny.com/",
+    "sources": [
+      "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+      "http://kaafiny.com/",
+      "https://www.theinfatuation.com/new-york/reviews/kaafi-lower-east-side"
+    ],
+    "open_evidence": "Curious Uptowner list dated Dec 15, 2026; Infatuation (May 2026) calls Harlem the original as it opened a second shop.",
+    "confidence": "high",
+    "notes": "Lenox Ave is also signed Malcolm X Blvd (the cafe writes 171 Malcolm X Blvd). Second location at 109 Ludlow St, Lower East Side."
+  },
+  {
+    "name": "Dell'Aria",
+    "address": "232 E 111th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Harlem",
+    "zip": "10029",
+    "lat": 40.793994,
+    "lon": -73.941095,
+    "geocode_label": "232 EAST 111 STREET, New York, NY, USA",
+    "categories": [
+      "italian",
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Italian roastery-cafe with a blue Probat behind the seats: darker Italian-style espresso, moka pot and Neapolitan flip-pot coffee, plus gelato.",
+    "order": "Italian espresso, or the Sicilia moka with spiced almond milk",
+    "price": "$",
+    "since": 2021,
+    "website": "https://dellariacaffe.com/",
+    "sources": [
+      "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+      "https://dailycoffeenews.com/2021/11/04/classic-italian-espresso-meets-modern-methods-at-dellaria-in-new-york-city"
+    ],
+    "open_evidence": "Curious Uptowner list dated Dec 15, 2026 ('open since 2021').",
+    "confidence": "high",
+    "notes": "Website domain taken from Daily Coffee News; not fetched directly."
+  },
+  {
+    "name": "Indomable Coffee",
+    "address": "228 E 116th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Harlem",
+    "zip": "10029",
+    "lat": 40.797274,
+    "lon": -73.939008,
+    "geocode_label": "228 EAST 116 STREET, New York, NY, USA",
+    "categories": [
+      "latin"
+    ],
+    "features": {},
+    "known_for": "Mexican all-day cafe in El Barrio, formerly Don Alejo, for piloncillo-and-cinnamon café de olla, dirty horchata and huevos ahogados.",
+    "order": "Café de olla latte",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.toasttab.com/local/order/indomablecoffee",
+    "sources": [
+      "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+      "https://www.toasttab.com/local/order/indomablecoffee"
+    ],
+    "open_evidence": "Curious Uptowner list dated Dec 15, 2026; live Toast ordering page with hours.",
+    "confidence": "high",
+    "notes": "Renamed from Don Alejo Coffee; the ordering page still shows the old name. Hours Mon-Fri 7am-3:45pm, Sat-Sun 8am-3:45pm."
+  },
+  {
+    "name": "The Studio Cafe",
+    "address": "144 W 125th St",
+    "borough": "Manhattan",
+    "neighborhood": "Harlem",
+    "zip": "10027",
+    "lat": 40.80823,
+    "lon": -73.94768,
+    "geocode_label": "144 WEST 125 STREET, New York, NY, USA",
+    "categories": [
+      "art",
+      "italian"
+    ],
+    "features": {},
+    "known_for": "Cafe on the lower level of the Studio Museum in Harlem, run by neighborhood Italian bakery Settepani.",
+    "order": "Espresso and a bombolone",
+    "price": "$$",
+    "since": 2025,
+    "website": "https://www.studiomuseum.org/visit",
+    "sources": [
+      "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+      "https://www.thecuriousuptowner.com/post/all-the-notable-new-restaurants-that-have-recently-opened-in-harlem-and-beyond",
+      "https://www.studiomuseum.org/visit"
+    ],
+    "open_evidence": "Curious Uptowner list dated Dec 15, 2026; its Oct 2026 roundup says the cafe opened Nov 2025.",
+    "confidence": "high",
+    "notes": "Follows museum days (Wed-Sun 11am-6pm, Fri to 9pm; closed Mon-Tue). The museum's visit page does not say whether cafe entry needs a ticket; price tier is an estimate."
+  },
+  {
+    "name": "The Squared Circle Cafe",
+    "address": "271 W 119th St",
+    "borough": "Manhattan",
+    "neighborhood": "Harlem",
+    "zip": "10026",
+    "lat": 40.806157,
+    "lon": -73.953173,
+    "geocode_label": "271 WEST 119 STREET, New York, NY, USA",
+    "categories": [
+      "hobby"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "Pro wrestling-themed cafe ('coffee meets kayfabe') with championship belts, action figures, wrestler-named dishes and Monday Night RAW watch parties.",
+    "order": "Coffee and the Righteous Burger",
+    "price": "$$",
+    "since": 2026,
+    "website": "https://www.thesquaredcirclecafenyc.com/",
+    "sources": [
+      "https://www.amny.com/lifestyle/eat-and-drink/the-squared-circle-cafe-pro-wrestling-harlem/",
+      "https://www.thecuriousuptowner.com/post/all-the-notable-new-restaurants-that-have-recently-opened-in-harlem-and-beyond",
+      "https://www.thesquaredcirclecafenyc.com/"
+    ],
+    "open_evidence": "amNewYork feature June 2026; in Curious Uptowner's openings roundup updated Oct 29, 2026; site shows 8am-3pm hours.",
+    "confidence": "medium",
+    "notes": "Opened Feb 2026. Weekday daytime hours, with Monday evenings for RAW per amNY. Site's event list stops at June 2026, so reconfirm before publishing."
+  },
+  {
+    "name": "Silvana",
+    "address": "300 W 116th St",
+    "borough": "Manhattan",
+    "neighborhood": "Harlem",
+    "zip": "10026",
+    "lat": 40.804394,
+    "lon": -73.955811,
+    "geocode_label": "300 WEST 116 STREET, New York, NY, USA",
+    "categories": [
+      "music",
+      "mideast"
+    ],
+    "features": {
+      "late": true,
+      "alcohol": true
+    },
+    "known_for": "Street-level cafe with an all-day Middle Eastern menu above a basement room that books three or four live acts most nights.",
+    "order": "Coffee and a fresh pastry upstairs before the live set",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.silvana-nyc.com/",
+    "sources": [
+      "https://www.silvana-nyc.com/",
+      "https://spottedbylocals.com/newyork/silvana"
+    ],
+    "open_evidence": "Official calendar lists shows for Dec 21-27, 2026 and into 2027; cafe hours posted.",
+    "confidence": "high",
+    "notes": "Cafe 9am-10:30pm weekdays, from 10am weekends; downstairs venue runs later. Second source (Spotted by Locals, Apr 2025) was seen in search results but not opened."
+  },
+  {
+    "name": "I Like It Black",
+    "address": "409 W 125th St",
+    "borough": "Manhattan",
+    "neighborhood": "Harlem",
+    "zip": "10027",
+    "lat": 40.811806,
+    "lon": -73.954374,
+    "geocode_label": "409 WEST 125 STREET, New York, NY, USA",
+    "categories": [
+      "community",
+      "specialty"
+    ],
+    "features": {},
+    "known_for": "Black-owned coffee bar from the family behind Make My Cake, rotating beans from Black- and Brown-owned roasters.",
+    "order": "Cold brew with a French toast muffin",
+    "price": "$$",
+    "since": 2021,
+    "website": "https://i-like-it-black-coffee-shop.square.site/",
+    "sources": [
+      "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+      "https://news.columbia.edu/node/10561",
+      "https://www.thecuriousuptowner.com/post/i-like-it-black-a-new-coffee-shop-from-the-make-my-cake-team-opens-in-harlem"
+    ],
+    "open_evidence": "Curious Uptowner list dated Dec 15, 2026; Columbia News list Aug 2026.",
+    "confidence": "high",
+    "notes": "Website address taken from a listing, not fetched. Listing hours: Mon-Fri 8am-3pm, Sat-Sun 9am-3pm."
+  },
+  {
+    "name": "Salento Colombian Coffee & Kitchen",
+    "address": "2112 Amsterdam Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Washington Heights",
+    "zip": "10032",
+    "lat": 40.837903,
+    "lon": -73.938755,
+    "geocode_label": "2112 AMSTERDAM AVENUE, New York, NY, USA",
+    "categories": [
+      "latin"
+    ],
+    "features": {},
+    "known_for": "Plant-filled Colombian cafe for pandebono, buñuelos, corn-crust empanadas and café con leche.",
+    "order": "Beef empanada with café con leche",
+    "price": "$",
+    "since": null,
+    "website": "http://www.salento-ny.com/",
+    "sources": [
+      "https://theinfatuation.com/new-york/reviews/salento",
+      "https://news.columbia.edu/node/10561",
+      "https://www.thecuriousuptowner.com/post/all-the-notable-new-restaurants-that-have-recently-opened-in-harlem-and-beyond",
+      "https://wanderlog.com/place/details/2075742"
+    ],
+    "open_evidence": "Columbia News list Aug 2026; customer reviews through Aug 2026; opened a second shop in Oct 2025.",
+    "confidence": "high",
+    "notes": "Original location. Second shop at 132 Hamilton Pl (West Harlem). Listing hours: daily 8am-8pm."
+  },
+  {
+    "name": "Semicolon Cafe",
+    "address": "9 Edward M Morgan Pl",
+    "borough": "Manhattan",
+    "neighborhood": "Washington Heights",
+    "zip": "10032",
+    "lat": 40.834566,
+    "lon": -73.945043,
+    "geocode_label": "9 EDWARD M MORGAN PLACE, New York, NY, USA",
+    "categories": [
+      "korean",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Korean-influenced cafe near the Columbia medical campus known for thick brioche egg sandwiches, including bulgogi, and bingsoo shaved ice.",
+    "order": "Brioche egg sandwich, then sesame or matcha bingsoo",
+    "price": "$$",
+    "since": null,
+    "website": "http://semicoloncafe.com/",
+    "sources": [
+      "https://theinfatuation.com/new-york/reviews/semicolon",
+      "https://news.columbia.edu/node/10561",
+      "http://semicoloncafe.com/"
+    ],
+    "open_evidence": "Columbia News list dated Aug 20, 2026; official site lists 'NYC Uptown' among current locations.",
+    "confidence": "high",
+    "notes": "Part of a small multi-state group (also Midtown Manhattan, New Jersey, Virginia, Washington state)."
+  },
+  {
+    "name": "Typhoon Cafe",
+    "address": "947 Columbus Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Manhattan Valley",
+    "zip": "10025",
+    "lat": 40.79947,
+    "lon": -73.962367,
+    "geocode_label": "947 COLUMBUS AVENUE, New York, NY, USA",
+    "categories": [
+      "seasia"
+    ],
+    "features": {},
+    "known_for": "Tiny Thai coffee bar using Thai beans: Thai iced coffee, espresso with coconut water or orange juice, and butterfly pea tea.",
+    "order": "Thai iced coffee or the Black Orange",
+    "price": "$$",
+    "since": 2025,
+    "website": "https://www.instagram.com/typhooncafenyc",
+    "sources": [
+      "https://www.westsiderag.com/2025/11/13/perk-up-the-buzz-on-upper-west-side-coffee-spots",
+      "https://www.westsiderag.com/2025/07/02/openings-tacos-cano-bar-boulud-sud-and-epicerie-boulud-the-u-bar-frame-open-streets",
+      "https://cremaapp.com/shop/5106ff15-c3de-4abc-bc53-2c09dbf50c58"
+    ],
+    "open_evidence": "West Side Rag coffee roundup Nov 2025; listing shows customer reviews from recent months of 2026.",
+    "confidence": "medium",
+    "notes": "Opened June 21, 2025. A listing gives hours as Thu-Sun 9am-5pm only, so check before visiting."
+  },
+  {
+    "name": "Little Collins",
+    "address": "708 3rd Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Midtown East",
+    "zip": "10017",
+    "lat": 40.752421,
+    "lon": -73.973761,
+    "geocode_label": "708 3 AVENUE, New York, NY, USA",
+    "categories": [
+      "aussie"
+    ],
+    "features": {},
+    "known_for": "Melbourne-style cafe that has brought Australian coffee and brunch habits to Midtown office blocks for more than a decade.",
+    "order": "The Smash: avocado toast with feta and chili",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.littlecollinsnyc.com/",
+    "sources": [
+      "https://www.littlecollinsnyc.com/",
+      "https://theinfatuation.com/new-york/reviews/little-collins"
+    ],
+    "open_evidence": "Official site live with current hours and menus (fetched Dec 22, 2026).",
+    "confidence": "high",
+    "notes": "Hours Mon 7am-4pm, Tue-Fri 7am-6pm, weekends 7:30am-6pm. Site says it has run for 'a decade and counting'; opening year not confirmed."
+  },
+  {
+    "name": "Grace Street Coffee & Desserts",
+    "address": "17 W 32nd St",
+    "borough": "Manhattan",
+    "neighborhood": "Koreatown",
+    "zip": "10001",
+    "lat": 40.747832,
+    "lon": -73.986505,
+    "geocode_label": "17 WEST 32 STREET, New York, NY, USA",
+    "categories": [
+      "korean",
+      "dessert"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Big late-night Koreatown dessert cafe known for hodduk (Korean donuts), shaved snow, Basque burnt cheesecake and rose milk tea.",
+    "order": "Hodduk and a bowl of shaved snow",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.bygracestreet.com/",
+    "sources": [
+      "https://www.bygracestreet.com/",
+      "https://wanderlog.com/place/details/386568",
+      "https://www.nyctourism.com/restaurants/grace-street-cafe"
+    ],
+    "open_evidence": "Customer reviews through Sept 2026; official site live with hours and menu.",
+    "confidence": "high",
+    "notes": "Hours on the site: Sun-Wed 11am-11pm, Thu to 11:30pm, Fri-Sat to midnight."
+  },
+  {
+    "name": "Cafe Zaiya at Books Kinokuniya",
+    "address": "1073 6th Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Midtown",
+    "zip": "10018",
+    "lat": 40.754138,
+    "lon": -73.98509,
+    "geocode_label": "1073 6 AVENUE, New York, NY, USA",
+    "categories": [
+      "japanese",
+      "books"
+    ],
+    "features": {},
+    "known_for": "Japanese cafe counter on the manga floor of Kinokuniya bookstore by Bryant Park, selling onigiri, bento, sandwiches, pastries and tea.",
+    "order": "Onigiri and a green tea",
+    "price": "$",
+    "since": null,
+    "website": "https://usa.kinokuniya.com/stores-kinokuniya-new-york",
+    "sources": [
+      "https://usa.kinokuniya.com/stores-kinokuniya-new-york",
+      "https://pos.do/en/new-york/restaurant/cafe-zaiya-new-york",
+      "https://www.timeout.com/newyork/shopping/kinokuniya"
+    ],
+    "open_evidence": "Kinokuniya's store page (with Dec 2026 holiday hours) lists a cafe on the 2nd floor; a listing shows a Jan 2025 review.",
+    "confidence": "medium",
+    "notes": "The store page confirms the cafe but not its name; 'Cafe Zaiya' comes from listings. Second floor; cafe hours roughly 11am-7pm."
+  },
+  {
+    "name": "Frenchy Coffee NYC",
+    "address": "129 E 102nd St",
+    "borough": "Manhattan",
+    "neighborhood": "East Harlem",
+    "zip": "10029",
+    "lat": 40.789964,
+    "lon": -73.948191,
+    "geocode_label": "129 EAST 102 STREET, New York, NY, USA",
+    "categories": [
+      "french"
+    ],
+    "features": {},
+    "known_for": "Family-run French cafe by a couple from Évian-les-Bains, baking croissants and madeleines in-house next to a shelf of French groceries.",
+    "order": "Croissant au beurre with a café crème",
+    "price": "$",
+    "since": null,
+    "website": "https://frenchycoffeenyc.com/",
+    "sources": [
+      "https://frenchycoffeenyc.com/",
+      "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+      "https://wanderlog.com/place/details/531658/frenchy-coffee-nyc"
+    ],
+    "open_evidence": "Curious Uptowner list dated Dec 15, 2026; official site lists current hours.",
+    "confidence": "high",
+    "notes": "Hours Mon-Fri 7am-5pm, Sat-Sun 8am-4pm."
+  },
+  {
+    "name": "Cafe Hatou",
+    "address": "875 3rd Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Midtown East",
+    "zip": "10022",
+    "lat": 40.757164,
+    "lon": -73.969218,
+    "geocode_label": "875 3 AVENUE, New York, NY, USA",
+    "categories": [
+      "japanese",
+      "specialty"
+    ],
+    "features": {},
+    "known_for": "Hidden lower-level specialty coffee bar pairing pour-overs and matcha with made-to-order Japanese sandos on shokupan milk bread; weekdays only.",
+    "order": "Egg Sando Supreme with a pour-over",
+    "price": "$$",
+    "since": null,
+    "website": "http://www.cafehatou.com/",
+    "sources": [
+      "http://www.cafehatou.com/",
+      "https://getmatchamaps.com/new-york/shops/cafe-hatou"
+    ],
+    "open_evidence": "Official site (footer 2026) lists current weekday hours and menu.",
+    "confidence": "medium",
+    "notes": "On the lower level of the office building. Closed weekends and holidays; sandos served 11am-2:30pm. No dated 2026 press found."
+  },
+  {
+    "name": "Zibetto Espresso Bar",
+    "address": "1385 6th Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Midtown",
+    "zip": "10019",
+    "lat": 40.764103,
+    "lon": -73.977882,
+    "geocode_label": "1385 6 AVENUE, New York, NY, USA",
+    "categories": [
+      "italian"
+    ],
+    "features": {},
+    "known_for": "Standing-room Italian espresso counter near 56th Street where espresso, cappuccino and shakerato are drunk at the bar, Italian style.",
+    "order": "Espresso at the bar, or a shakerato",
+    "price": "$",
+    "since": null,
+    "website": "https://zibettoespressobar.shop/",
+    "sources": [
+      "https://cremaapp.com/shop/951965da-be05-448a-a3d4-575ac631fe16",
+      "https://www.restaurantji.com/ny/new-york/zibetto-espresso-bar-/",
+      "https://www.timeout.com/newyork/restaurants/zibetto-espresso-bar"
+    ],
+    "open_evidence": "Listing shows current hours and customer reviews from recent months of 2026.",
+    "confidence": "medium",
+    "notes": "No seating. Website address taken from a listing, not fetched. Time Out's old listing says cash only; not reconfirmed."
+  },
+  {
+    "name": "MOKAFÉ",
+    "address": "687 8th Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Times Square",
+    "zip": "10036",
+    "lat": 40.758285,
+    "lon": -73.989435,
+    "geocode_label": "687 8 AVENUE, New York, NY, USA",
+    "categories": [
+      "mideast"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Three-floor Yemeni coffee house near Times Square, open past midnight for coffee and snacks after a show.",
+    "order": "Pistachio latte",
+    "price": "$$",
+    "since": null,
+    "website": "http://www.mymokafe.com/",
+    "sources": [
+      "https://www.timessquarenyc.org/food-beverage/mokafe-coffee-house",
+      "https://www.theinfatuation.com/new-york/reviews/mokafe"
+    ],
+    "open_evidence": "Current Times Square Alliance listing with hours (to 12:30am or later nightly).",
+    "confidence": "medium",
+    "notes": "Part of a Queens-based local mini-chain; this was reported as its fifth NYC shop in 2024, so check it against the chain rule. No dated 2026 article found. Qahwah House (2869 Broadway) and Moka & Co are the other Yemeni options here, but both are national chains."
+  },
+  {
+    "name": "Cabuc Coffee",
+    "address": "1211 Lexington Ave",
+    "borough": "Manhattan",
+    "neighborhood": "Upper East Side",
+    "zip": "10028",
+    "lat": 40.777035,
+    "lon": -73.957176,
+    "geocode_label": "1211 LEXINGTON AVENUE, New York, NY, USA",
+    "categories": [
+      "mediterranean"
+    ],
+    "features": {},
+    "known_for": "Family-run Turkish coffee shop linked to two same-named cafes in Turkey; Turkish coffee with cardamom and cinnamon comes with Turkish delight.",
+    "order": "Turkish coffee with Turkish delight, plus a poğaça",
+    "price": "$$",
+    "since": 2025,
+    "website": null,
+    "sources": [
+      "https://patch.com/new-york/upper-east-side-nyc/new-turkish-coffee-shop-opens-upper-east-side",
+      "https://eastsidefeed.com/food-and-drink/a-new-turkish-coffee-joint-opens-on-lex/",
+      "https://www.eatorbeat.com/nyc/cabuc-coffee-50171119/"
+    ],
+    "open_evidence": "Opened July 2025 (Patch, East Side Feed); city health inspection on record for Oct 8, 2025.",
+    "confidence": "medium",
+    "notes": "No official website or Instagram handle confirmed. Limited seating. Latest dated evidence is Oct 2025, so reconfirm before publishing."
+  }
+]

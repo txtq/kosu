@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NYC cafe finder</title>
+<meta name="description" content="A map and list of niche New York City cafes, sorted by the vibe you want.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+<!--BUILD:CSS-->
+</head>
+<body>
+
+<div class="app">
+
+<section class="panel" aria-label="Cafe finder">
+
+<header class="top">
+  <div class="search">
+    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.6 10.6 14 14" stroke-linecap="round"/></svg>
+    <input id="q" type="search" placeholder="Search any cafe, street, neighborhood or craving" autocomplete="off" aria-label="Search cafes">
+  </div>
+  <div class="countrow"><span class="ask" id="ask">Pick your vibe</span><span class="count" id="count" aria-live="polite">Loading cafes</span></div>
+  <div class="moods" id="moods" role="group" aria-labelledby="ask"></div>
+  <div class="bar" id="boroughs" role="group" aria-label="Borough"></div>
+  <div class="bar">
+    <button class="pill" id="btn-tune" aria-expanded="false" aria-controls="pop-tune">Fine-tune<span class="n" id="n-tune"></span></button>
+    <button class="pill" id="btn-only" aria-pressed="false" hidden>Only matches</button>
+    <button class="pill saved" id="btn-saved" aria-pressed="false">♥ Saved<span class="n" id="n-saved">0</span></button>
+    <button class="pill" id="btn-all" aria-pressed="true" title="Show every licensed coffee and tea shop below the hand-picked ones">Every NYC cafe</button>
+    <button class="pill" id="btn-random">Surprise me</button>
+  </div>
+</header>
+
+<div class="pop" id="pop-tune" hidden></div>
+
+<div class="scroll" id="scroll">
+  <div id="listview">
+    <div class="meta">
+      <div class="sortrow">
+        <span><label for="sort">Sort</label><select id="sort"><option value="best">Best for you</option><option value="rating">Highest rated</option><option value="name">A to Z</option><option value="hood">By neighborhood</option><option value="dist">Nearest to my pin</option><option value="saved">Saved first</option></select></span>
+        <button class="linkbtn" id="btn-clear" hidden>Clear everything</button>
+      </div>
+      <div class="active" id="active"></div>
+    </div>
+    <ul id="list"></ul>
+    <div class="empty" id="empty" hidden>No cafes match that. Try removing a filter, or clear everything.</div>
+    <div class="foot" id="foot"></div>
+  </div>
+
+  <article class="detail" id="detail" hidden></article>
+</div>
+</section>
+
+<section class="mapwrap" id="map" aria-label="Map of cafes">
+  <div id="leaf"></div>
+  <div class="maptools">
+    <button class="pill" id="btn-near">Near me</button>
+    <button class="pill" id="btn-pin" aria-pressed="false">Drop my pin</button>
+    <button class="pill" id="btn-fit">Fit results</button>
+    <button class="pill" id="btn-style">Night map</button>
+  </div>
+  <div class="legend" id="legend" aria-label="Pin colors"></div>
+</section>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+<!--BUILD:DATA-->
+<!--BUILD:SCRIPTS-->
+</body>
+</html>

@@ -1,0 +1,903 @@
+[
+  {
+    "name": "Ferrara Bakery & Cafe",
+    "address": "195 Grand St",
+    "borough": "Manhattan",
+    "neighborhood": "Little Italy",
+    "zip": "10013",
+    "lat": 40.718992,
+    "lon": -73.997109,
+    "geocode_label": "195 GRAND STREET, New York, NY, USA",
+    "categories": [
+      "italian",
+      "oldschool",
+      "dessert"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Little Italy pasticceria and espresso cafe open since 1892, with long cases of cannoli, sfogliatelle, lobster tails, Italian cakes and gelato.",
+    "order": "Hand-filled cannoli or a lobster tail with espresso",
+    "price": "$$",
+    "since": 1892,
+    "website": "https://www.ferraranyc.com/",
+    "sources": [
+      "https://www.ferraranyc.com/",
+      "https://frankiapp.com/business/ferrara-bakery-29954.md",
+      "https://takingthekids.com/?p=90415"
+    ],
+    "open_evidence": "Official site live; Franki listing updated May 2026 with a Dec 2025 visit; named in a 2026 historic-bakeries roundup.",
+    "confidence": "high",
+    "notes": "Late hours (to about midnight) come from a third-party listing; confirm before publishing exact times."
+  },
+  {
+    "name": "Caffe Roma",
+    "address": "385 Broome St",
+    "borough": "Manhattan",
+    "neighborhood": "Little Italy",
+    "zip": "10013",
+    "lat": 40.720236,
+    "lon": -73.996805,
+    "geocode_label": "385 BROOME STREET, New York, NY, USA",
+    "categories": [
+      "italian",
+      "oldschool"
+    ],
+    "features": {},
+    "known_for": "Corner pastry shop at Broome and Mulberry dating to 1891, still serving cannoli, tricolor cookies, housemade gelato and flavored cappuccinos at cafe tables.",
+    "order": "Cannoli with an amaretto cappuccino",
+    "price": "$$",
+    "since": 1891,
+    "website": "https://www.timeout.com/newyork/restaurants/caffe-roma",
+    "sources": [
+      "https://wanderlog.com/place/details/378444/caffe-roma",
+      "https://www.mapquest.com/us/new-york/caffe-roma-272691733",
+      "https://www.timeout.com/newyork/restaurants/caffe-roma"
+    ],
+    "open_evidence": "Wanderlog shows Google reviews dated May-Sep 2026; MapQuest shows a Jan 2026 review.",
+    "confidence": "high",
+    "notes": "No working official website found (cafferomanyc.com did not load); website field is a listing page. Listed as closed Thursdays."
+  },
+  {
+    "name": "Mee Sum Cafe",
+    "address": "26 Pell St",
+    "borough": "Manhattan",
+    "neighborhood": "Chinatown",
+    "zip": "10013",
+    "lat": 40.71503,
+    "lon": -73.998316,
+    "geocode_label": "26 PELL STREET, New York, NY, USA",
+    "categories": [
+      "chinese",
+      "oldschool"
+    ],
+    "features": {
+      "cashonly": true
+    },
+    "known_for": "Tiny Pell Street coffee shop that has fed Chinatown regulars for more than fifty years, opening before dawn for congee, zongzi and cheap rice boxes.",
+    "order": "Salted chicken rice box or a sticky-rice zongzi",
+    "price": "$",
+    "since": null,
+    "website": "https://www.nyctourism.com/places/mee-sum-cafe",
+    "sources": [
+      "https://wanderlog.com/place/details/1098672/mee-sum-cafe",
+      "https://theinfatuation.com/new-york/reviews/mee-sum-cafe",
+      "https://www.nyctourism.com/places/mee-sum-cafe"
+    ],
+    "open_evidence": "Wanderlog shows Google reviews from Apr-Jul 2026 and daily hours.",
+    "confidence": "high",
+    "notes": "No official website; website field is the NYC Tourism listing. A reviewer gives 1967 as the opening year but no primary source confirmed it, so 'since' is null. Food-forward old-school coffee shop rather than an espresso cafe."
+  },
+  {
+    "name": "Kam Hing Coffee Shop",
+    "address": "118 Baxter St",
+    "borough": "Manhattan",
+    "neighborhood": "Chinatown",
+    "zip": "10013",
+    "lat": 40.71806,
+    "lon": -73.999265,
+    "geocode_label": "118 BAXTER STREET, New York, NY, USA",
+    "categories": [
+      "chinese",
+      "dessert",
+      "oldschool"
+    ],
+    "features": {},
+    "known_for": "No-frills Baxter Street counter famous for airy Hong Kong-style paper-wrapped sponge cakes, now in flavors like pandan, ube and black sesame, with milk tea.",
+    "order": "Original sponge cake with a Hong Kong milk tea",
+    "price": "$",
+    "since": null,
+    "website": "https://www.theinfatuation.com/new-york/reviews/kam-hing-coffee-shop",
+    "sources": [
+      "https://wanderlog.com/place/details/116337",
+      "https://www.theinfatuation.com/new-york/reviews/kam-hing-coffee-shop",
+      "https://welcometochinatown.com/guides/cafes-coffee-shops"
+    ],
+    "open_evidence": "Wanderlog shows Google reviews from Jun-Sep 2026; listed in Welcome to Chinatown's cafe guide.",
+    "confidence": "high",
+    "notes": "No official website; website field is The Infatuation review. Open since roughly the mid-1980s per that review (exact year unstated). Sources do not confirm seating, so treat it as mainly a takeout counter."
+  },
+  {
+    "name": "Mabu Cafe",
+    "address": "18 Doyers St",
+    "borough": "Manhattan",
+    "neighborhood": "Chinatown",
+    "zip": "10013",
+    "lat": 40.714708,
+    "lon": -73.997995,
+    "geocode_label": "18 DOYERS STREET, New York, NY, USA",
+    "categories": [
+      "chinese",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Playful Hong Kong cha chaan teng on Doyers Street with mahjong-tile tables downstairs, stuffed French toast, baked macaroni and milk tea over bear-shaped ice.",
+    "order": "Ovaltine French toast with Hong Kong milk tea",
+    "price": "$$",
+    "since": null,
+    "website": "https://theinfatuation.com/new-york/reviews/mabu-cafe",
+    "sources": [
+      "https://theinfatuation.com/new-york/reviews/mabu-cafe",
+      "https://frankiapp.com/business/mabu-cafe-99945.md",
+      "https://www.timeout.com/newyork/restaurants/chinatown-restaurant-guide"
+    ],
+    "open_evidence": "Franki listing updated Nov 2026 with a Sep 2026 visit; in Time Out's Chinatown guide updated Sep 2025.",
+    "confidence": "high",
+    "notes": "No official website located; website field is The Infatuation review. No reservations; expect a line. Hours differ between sources."
+  },
+  {
+    "name": "T Shop",
+    "address": "247 Elizabeth St",
+    "borough": "Manhattan",
+    "neighborhood": "Nolita",
+    "zip": "10012",
+    "lat": 40.723502,
+    "lon": -73.99408,
+    "geocode_label": "247 ELIZABETH STREET, New York, NY, USA",
+    "categories": [
+      "tea",
+      "chinese"
+    ],
+    "features": {},
+    "known_for": "Nolita tasting room for serious loose-leaf tea from Taiwan, China and Korea, where you brew gong fu style at the table.",
+    "order": "Gong fu table service with a Taiwanese oolong",
+    "price": "$$$",
+    "since": null,
+    "website": "https://www.tshopny.com/",
+    "sources": [
+      "https://www.tshopny.com/",
+      "https://wanderlog.com/place/details/2268420",
+      "https://mapquest.com/us/new-york/t-shop-365284107"
+    ],
+    "open_evidence": "Official site sells Spring 2026 harvest teas and takes tasting-room reservations; MapQuest shows a Sep 2025 review.",
+    "confidence": "high",
+    "notes": "Street address comes from two agreeing listings (the site's Visit page would not load). Short hours: listed as Thu-Mon 1-7pm, closed Tue-Wed; reservations advised."
+  },
+  {
+    "name": "Sōrate",
+    "address": "103 Sullivan St",
+    "borough": "Manhattan",
+    "neighborhood": "SoHo",
+    "zip": "10012",
+    "lat": 40.72562,
+    "lon": -74.002814,
+    "geocode_label": "103 SULLIVAN STREET, New York, NY, USA",
+    "categories": [
+      "tea",
+      "japanese",
+      "music"
+    ],
+    "features": {},
+    "known_for": "Serene Japanese teahouse in SoHo built around matcha and hojicha, with tea ceremonies, tastings and occasional vinyl jazz-kissa evenings.",
+    "order": "Whisked ceremonial matcha or a matcha flight",
+    "price": "$$$",
+    "since": null,
+    "website": "https://sorate.co/",
+    "sources": [
+      "https://sorate.co/",
+      "https://resident.com/food-and-drink/2026/12/11/sorate-jazz-kissa-soho",
+      "https://amny.com/lifestyle/eat-and-drink/sorate-teahouse-matcha-soho"
+    ],
+    "open_evidence": "Dec 11 2026 article covers its Jazz Kissa evenings at 103 Sullivan St (Dec 10-19, 2026); official site live.",
+    "confidence": "high",
+    "notes": "Also has a Flatiron teahouse; SoHo is the original. The 'music' tag reflects a December 2026 evening series, so it may not be permanent."
+  },
+  {
+    "name": "Davelle",
+    "address": "102 Suffolk St",
+    "borough": "Manhattan",
+    "neighborhood": "Lower East Side",
+    "zip": "10002",
+    "lat": 40.718537,
+    "lon": -73.986063,
+    "geocode_label": "102 SUFFOLK STREET, New York, NY, USA",
+    "categories": [
+      "japanese"
+    ],
+    "features": {},
+    "known_for": "Pocket-size Japanese kissaten on Suffolk Street serving milk-bread sandos, Napolitan spaghetti, curry and thick matcha French toast alongside slow Kyoto-style cold brew.",
+    "order": "Kyoto-style cold brew with the tamago sando",
+    "price": "$$",
+    "since": 2018,
+    "website": "https://www.davellenewyork.com/",
+    "sources": [
+      "https://www.davellenewyork.com/",
+      "https://www.thelodownny.com/leslog/2018/03/japanese-style-cafe-davelle-opens-at-102-suffolk-st.html",
+      "https://www.timeout.com/newyork/restaurants/davelle"
+    ],
+    "open_evidence": "Official site shows current hours, a 2026 copyright and menu notes dated Sep 2026.",
+    "confidence": "high",
+    "notes": "Very small room; the site also lists a companion shop counter, Davelle Ya, at the same address."
+  },
+  {
+    "name": "Takahachi Bakery",
+    "address": "25 Murray St",
+    "borough": "Manhattan",
+    "neighborhood": "Tribeca",
+    "zip": "10007",
+    "lat": 40.71401,
+    "lon": -74.008201,
+    "geocode_label": "25 MURRAY STREET, New York, NY, USA",
+    "categories": [
+      "japanese",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Japanese bakery-cafe near City Hall turning out mochi anpan, melon pan, cream pan, strawberry daifuku, korokke and katsu sandwiches.",
+    "order": "Mochi anpan or the matcha red bean crepe",
+    "price": "$",
+    "since": null,
+    "website": "https://www.nyctourism.com/places/takahachi-bakery-tribeca/",
+    "sources": [
+      "https://wanderlog.com/place/details/119146/takahachi-bakery",
+      "https://www.nyctourism.com/places/takahachi-bakery-tribeca/",
+      "https://tribecacitizen.com/tag/takahachi-bakery/"
+    ],
+    "open_evidence": "Wanderlog shows Google reviews dated Apr-Sep 2026 and current hours (closed Sundays).",
+    "confidence": "medium",
+    "notes": "Its old domain takahachibakery.com now redirects to an expired-domain page, so the website field is the NYC Tourism listing. Recent reviews indicate it is operating, but an editor should reconfirm."
+  },
+  {
+    "name": "Round K",
+    "address": "78 Canal St",
+    "borough": "Manhattan",
+    "neighborhood": "Lower East Side",
+    "zip": "10002",
+    "lat": 40.715095,
+    "lon": -73.993151,
+    "geocode_label": "78 CANAL STREET, New York, NY, USA",
+    "categories": [
+      "specialty",
+      "korean"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Korean-owned roaster-cafe behind the jet-black Matte Black Latte, renovated in 2026 around pour-overs, a brick-backed bar and a speaker-lined lounge.",
+    "order": "Matte Black Latte (espresso, cacao, coconut ash)",
+    "price": "$$",
+    "since": 2015,
+    "website": "https://www.roundk.com/",
+    "sources": [
+      "https://dailycoffeenews.com/2026/08/18/round-k-comes-full-circle-at-renovated-new-york-cafe/",
+      "https://www.roundk.com/",
+      "https://welcometochinatown.com/news/business-spotlight-round-k-by-sol"
+    ],
+    "open_evidence": "Daily Coffee News profiled the renovated cafe on Aug 18 2026; official site lists 78 Canal St as the flagship.",
+    "confidence": "high",
+    "notes": "Long known as Round K by Sol; the original Round K opened in 2015 at 99 Allen St. Beans are roasted off-site in Brooklyn. Food is now pastries only."
+  },
+  {
+    "name": "Sweet Moment",
+    "address": "106 Mott St",
+    "borough": "Manhattan",
+    "neighborhood": "Chinatown",
+    "zip": "10013",
+    "lat": 40.717577,
+    "lon": -73.996934,
+    "geocode_label": "106 MOTT STREET, New York, NY, USA",
+    "categories": [
+      "korean",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Korean dessert cafe on Mott Street known for foot-tall bingsoo shaved ice built for sharing, plus waffles, macarons and cute cream-topped lattes.",
+    "order": "Matcha strawberry bingsoo to share",
+    "price": "$$$",
+    "since": null,
+    "website": "https://www.timeout.com/newyork/restaurants/sweet-moment",
+    "sources": [
+      "https://www.timeout.com/newyork/restaurants/chinatown-restaurant-guide",
+      "https://frankiapp.com/business/sweet-moment-41458.md",
+      "https://theinfatuation.com/new-york/reviews/sweet-moment"
+    ],
+    "open_evidence": "In Time Out's Chinatown guide updated Sep 2025 with current hours; Franki shows a Mar 2026 visit.",
+    "confidence": "high",
+    "notes": "No official website located; website field is the Time Out page. Hours vary by source; Time Out lists Sun-Thu to 8:30pm, Fri-Sat to 10:30pm."
+  },
+  {
+    "name": "Kopitiam",
+    "address": "151 East Broadway",
+    "borough": "Manhattan",
+    "neighborhood": "Two Bridges",
+    "zip": "10002",
+    "lat": 40.713791,
+    "lon": -73.990896,
+    "geocode_label": "151 EAST B'WAY, New York, NY, USA",
+    "categories": [
+      "seasia"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Walk-in-only Malaysian coffeehouse from chef Kyo Pang serving Nyonya snacks and an all-day breakfast menu in the kopitiam tradition.",
+    "order": "Nasi lemak from the all-day breakfast menu",
+    "price": "$",
+    "since": null,
+    "website": "https://www.kopitiamnyc.com/",
+    "sources": [
+      "https://www.kopitiamnyc.com/",
+      "https://www.timeout.com/newyork/restaurants/chinatown-restaurant-guide",
+      "https://www.timeout.com/newyork/restaurants/kopitiam"
+    ],
+    "open_evidence": "Time Out's Chinatown guide (updated Sep 2025) lists it open daily 10am-10pm; official site live.",
+    "confidence": "high",
+    "notes": "The official site shows two different hour sets (10am-10pm daily in the header, shorter hours in the footer), so verify 'late' before relying on it. Geocoder abbreviates the street as EAST B'WAY."
+  },
+  {
+    "name": "Hi:en From Vietnam",
+    "address": "121 Mott St",
+    "borough": "Manhattan",
+    "neighborhood": "Chinatown",
+    "zip": "10013",
+    "lat": 40.718054,
+    "lon": -73.997214,
+    "geocode_label": "121 MOTT STREET, New York, NY, USA",
+    "categories": [
+      "seasia"
+    ],
+    "features": {},
+    "known_for": "Owner-run Vietnamese coffee counter at Mott and Hester using beans imported from Vietnam, best known for strong coffee over crushed, slushy ice.",
+    "order": "Vietnamese coffee over crushed ice",
+    "price": "$$",
+    "since": 2024,
+    "website": "https://welcometochinatown.com/news/business-spotlight",
+    "sources": [
+      "https://welcometochinatown.com/news/business-spotlight",
+      "https://www.amny.com/lifestyle/eat-and-drink/chinatowns-hien-from-vietnam-vietnamese-flavors"
+    ],
+    "open_evidence": "amNewYork profile dated Dec 25 2025 and a Welcome to Chinatown business spotlight from June 2026.",
+    "confidence": "medium",
+    "notes": "Counter-service coffee window; neither source confirms seating, so it may be takeout only. No official website found; website field is the Welcome to Chinatown spotlight."
+  },
+  {
+    "name": "The Chai Spot",
+    "address": "156 Mott St",
+    "borough": "Manhattan",
+    "neighborhood": "Little Italy",
+    "zip": "10013",
+    "lat": 40.71943,
+    "lon": -73.996069,
+    "geocode_label": "156 MOTT STREET, New York, NY, USA",
+    "categories": [
+      "southasia",
+      "community"
+    ],
+    "features": {
+      "late": true,
+      "laptop": true
+    },
+    "known_for": "Pakistani chai house and social enterprise with a shoes-off cushioned lounge; half of profits fund women and children's programs in Pakistan.",
+    "order": "Kashmiri butter chai with a vegetable samosa",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.thechaispot.com/",
+    "sources": [
+      "https://www.thechaispot.com/",
+      "https://cremaapp.com/shop/249813f5-a549-4141-a343-c4403f89c6cb",
+      "https://www.eatorbeat.com/nyc/the-chai-spot-50084127/",
+      "https://laptopfriendlycafe.com/cafes/new-york/the-chai-spot"
+    ],
+    "open_evidence": "Crema's 2026 listing shows Google reviews from the past 3-6 months and hours to 10pm; city inspection on record Apr 2025.",
+    "confidence": "high",
+    "notes": "Listings place it in Little Italy/Nolita. One listing shows shorter Tuesday hours (1-8pm)."
+  },
+  {
+    "name": "Pi Bakerie",
+    "address": "512 Broome St",
+    "borough": "Manhattan",
+    "neighborhood": "SoHo",
+    "zip": "10013",
+    "lat": 40.723655,
+    "lon": -74.003244,
+    "geocode_label": "512 BROOME STREET, New York, NY, USA",
+    "categories": [
+      "mediterranean"
+    ],
+    "features": {},
+    "known_for": "Greek bakery-cafe in SoHo making traditional pites, bougatsa, koulouri and baklava since 2014, with homestyle moussaka and pastitsio at lunch.",
+    "order": "Bougatsa custard pie or a slice of spanakopita",
+    "price": "$$",
+    "since": 2014,
+    "website": "https://www.pibakerie.com/",
+    "sources": [
+      "https://www.pibakerie.com/",
+      "https://wanderlog.com/place/details/1528290/pi-bakerie"
+    ],
+    "open_evidence": "Wanderlog shows Google reviews dated Apr and Nov 2026; official site lists daily hours.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "name": "Café Leon Dore",
+    "address": "214 Mulberry St",
+    "borough": "Manhattan",
+    "neighborhood": "Nolita",
+    "zip": "10012",
+    "lat": 40.722111,
+    "lon": -73.99607,
+    "geocode_label": "214 MULBERRY STREET, New York, NY, USA",
+    "categories": [
+      "mediterranean",
+      "hobby"
+    ],
+    "features": {},
+    "known_for": "Greek-style cafe attached to the Aimé Leon Dore menswear flagship, serving frothy freddos, Greek coffee, mountain tea and imported Greek snacks.",
+    "order": "Freddo cappuccino",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.aimeleondore.com/pages/cafe-leon-dore",
+    "sources": [
+      "https://www.aimeleondore.com/pages/cafe-leon-dore",
+      "https://frankiapp.com/business/cafe-leon-dore-39123.md",
+      "https://www.storyhunt.io/en/articles/best-coffee-in-soho-nyc"
+    ],
+    "open_evidence": "Brand site lists current hours; Franki shows an Apr 2026 visit; named in a Sep 2026 SoHo coffee guide.",
+    "confidence": "high",
+    "notes": "The brand also runs Café Leon Dore locations in London and Los Angeles; this Mulberry Street cafe is the original."
+  },
+  {
+    "name": "Dominique Ansel Bakery",
+    "address": "189 Spring St",
+    "borough": "Manhattan",
+    "neighborhood": "SoHo",
+    "zip": "10012",
+    "lat": 40.725208,
+    "lon": -74.002924,
+    "geocode_label": "189 SPRING STREET, New York, NY, USA",
+    "categories": [
+      "french",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Chef Dominique Ansel's SoHo bakery, home of the trademarked Cronut, alongside DKA kouign amann, cookie shots, cannelés and other French pastry.",
+    "order": "The Cronut or a DKA kouign amann",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.dominiqueanselny.com/",
+    "sources": [
+      "https://www.dominiqueanselny.com/",
+      "https://www.nyctourism.com/places/dominique-ansel-bakery-soho",
+      "https://timeout.com/newyork/restaurants/dominique-ansel-bakery"
+    ],
+    "open_evidence": "Official site posts daily hours and Thanksgiving-to-New-Year 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "Closed Dec 25 and Jan 1 per the site's 2026 holiday schedule."
+  },
+  {
+    "name": "Kaffe Landskap",
+    "address": "401 Greenwich St",
+    "borough": "Manhattan",
+    "neighborhood": "Tribeca",
+    "zip": "10013",
+    "lat": 40.720922,
+    "lon": -74.009677,
+    "geocode_label": "401 GREENWICH STREET, New York, NY, USA",
+    "categories": [
+      "nordic"
+    ],
+    "features": {},
+    "known_for": "Swedish-run neighborhood kaffe in Tribeca with fika staples: cardamom buns, kladdkaka chocolate cake, and warm glögg in winter.",
+    "order": "Cardamom bun or kladdkaka with coffee",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.kaffelandskap.com/",
+    "sources": [
+      "https://www.kaffelandskap.com/",
+      "https://startpage.mapquest.com/us/new-york/kaffe-landskap-638726508",
+      "https://tribecacitizen.com/2024/12/11/sneak-peek-kaffe-are/"
+    ],
+    "open_evidence": "Official site lists the Tribeca shop at 401 Greenwich with current hours and winter specials; MapQuest shows reviews through Jun 2025.",
+    "confidence": "medium",
+    "notes": "Address needs an editor's eye: the official site and MapQuest say 401 Greenwich St, an older listing shows 275 Greenwich St with reviews into Jun 2026, and Tribeca Citizen reported the same owners opening 'Kaffe Åre' at 397 Greenwich (Greenwich and Beach) in Dec 2024. Two more shops are in Denver."
+  },
+  {
+    "name": "Café Integral",
+    "address": "149 Elizabeth St",
+    "borough": "Manhattan",
+    "neighborhood": "Nolita",
+    "zip": "10012",
+    "lat": 40.720431,
+    "lon": -73.99529,
+    "geocode_label": "149 ELIZABETH STREET, New York, NY, USA",
+    "categories": [
+      "latin",
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Roaster devoted entirely to Nicaraguan coffee, vertically integrated from farm to cup, with a small bar on Elizabeth Street.",
+    "order": "Single-origin Nicaraguan espresso or pour-over",
+    "price": "$$",
+    "since": 2012,
+    "website": "https://www.cafeintegral.com/",
+    "sources": [
+      "https://www.cafeintegral.com/",
+      "https://www.cafeintegral.com/nyc",
+      "https://www.tryperdiem.com/guide/best-coffee-shops-in-soho"
+    ],
+    "open_evidence": "Official site lists the Nolita cafe with daily 8am-4pm hours and references the 2025 harvest.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "name": "Cafe Patoro",
+    "address": "223 Front St",
+    "borough": "Manhattan",
+    "neighborhood": "South Street Seaport",
+    "zip": "10038",
+    "lat": 40.707237,
+    "lon": -74.00232,
+    "geocode_label": "223 FRONT STREET, New York, NY, USA",
+    "categories": [
+      "latin"
+    ],
+    "features": {},
+    "known_for": "Brazilian-style Seaport cafe built around warm pão de queijo cheese bread, with brigadeiro cake and dulce de leche lattes in a country-kitchen room.",
+    "order": "Pão de queijo with a dulce de leche latte",
+    "price": "$$",
+    "since": 2016,
+    "website": "https://toast.app/r/cafe-patoro-223-front-st/order",
+    "sources": [
+      "https://downtownny.com/news/cafe-patoro-seaport-brazilian/",
+      "https://toast.app/r/cafe-patoro-223-front-st/order"
+    ],
+    "open_evidence": "Live Toast ordering page with current hours and winter seasonal drinks; Downtown Alliance profile Oct 2024.",
+    "confidence": "high",
+    "notes": "Ordering page lists it closed on Fridays and open 8am-3:45pm other days. Website field is its ordering page; no separate official site confirmed."
+  },
+  {
+    "name": "Black Fox Coffee",
+    "address": "70 Pine St",
+    "borough": "Manhattan",
+    "neighborhood": "Financial District",
+    "zip": "10005",
+    "lat": 40.706487,
+    "lon": -74.007752,
+    "geocode_label": "70 PINE STREET, New York, NY, USA",
+    "categories": [
+      "aussie",
+      "specialty"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "known_for": "Australian-owned cafe in a 1930s Art Deco tower that rotates beans from respected roasters and is known for a well-regarded flat white.",
+    "order": "Flat white",
+    "price": "$$",
+    "since": 2016,
+    "website": "https://www.blackfoxcoffee.com/",
+    "sources": [
+      "https://www.blackfoxcoffee.com/pages/locations",
+      "https://www.storyhunt.io/en/articles/best-coffee-in-lower-manhattan"
+    ],
+    "open_evidence": "Official locations page lists Pine Street with current hours; in a Jan 2026 Lower Manhattan coffee guide.",
+    "confidence": "high",
+    "notes": "Pine Street is the original; other shops are in Midtown, Hudson Yards and Austin. 'Outdoor' reflects the site's outdoor dining note."
+  },
+  {
+    "name": "Housing Works Bookstore Cafe",
+    "address": "126 Crosby St",
+    "borough": "Manhattan",
+    "neighborhood": "SoHo",
+    "zip": "10012",
+    "lat": 40.724812,
+    "lon": -73.996541,
+    "geocode_label": "126 CROSBY STREET, New York, NY, USA",
+    "categories": [
+      "books",
+      "community"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "Nonprofit secondhand bookstore with a cafe pouring coffee, beer and wine; all profits fund Housing Works' healthcare and homelessness services born of the AIDS crisis.",
+    "order": "Coffee or a beer among the secondhand stacks",
+    "price": "$",
+    "since": null,
+    "website": "https://housingworks.org/locations/bookstore-cafe",
+    "sources": [
+      "https://housingworks.org/locations/bookstore-cafe",
+      "https://www.storyhunt.io/en/articles/best-coffee-in-soho-nyc"
+    ],
+    "open_evidence": "Official page lists current store hours and says the cafe is open with a limited menu; cited in a Sep 2026 SoHo guide.",
+    "confidence": "high",
+    "notes": "Cafe menu is limited; the space sometimes closes for private events."
+  },
+  {
+    "name": "Yu & Me Books",
+    "address": "44 Mulberry St",
+    "borough": "Manhattan",
+    "neighborhood": "Chinatown",
+    "zip": "10013",
+    "lat": 40.714963,
+    "lon": -73.999441,
+    "geocode_label": "44 MULBERRY STREET, New York, NY, USA",
+    "categories": [
+      "books",
+      "community"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "Independent Chinatown bookstore with a cafe-bar in the shop, pairing books with coffee and beer and a busy calendar of community events.",
+    "order": "Coffee or a beer from the cafe-bar",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.yuandmebooks.com/",
+    "sources": [
+      "https://www.yuandmebooks.com/",
+      "https://www.nyctourism.com/places/yu-me-books",
+      "https://lithub.com/inside-yu-and-me-books-manhattans-first-asian-american-woman-owned-bookstore-cafe"
+    ],
+    "open_evidence": "Official site shows current hours (to 11pm Thu-Sat), a 2026 copyright and Year of the Horse promotions.",
+    "confidence": "high",
+    "notes": "Open late only Thursday to Saturday, so 'late' is not flagged. Lit Hub's headline calls it Manhattan's first Asian American woman-owned bookstore cafe (headline seen in search results, article not opened)."
+  },
+  {
+    "name": "P&T Knitwear",
+    "address": "180 Orchard St",
+    "borough": "Manhattan",
+    "neighborhood": "Lower East Side",
+    "zip": "10002",
+    "lat": 40.721757,
+    "lon": -73.987937,
+    "geocode_label": "180 ORCHARD STREET, New York, NY, USA",
+    "categories": [
+      "books"
+    ],
+    "features": {},
+    "known_for": "Family-owned Lower East Side bookstore named for a 1952 knitwear shop, combining a cafe, a podcast studio and author events through the week.",
+    "order": "A coffee from the in-store cafe",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.ptknitwear.com/",
+    "sources": [
+      "https://www.ptknitwear.com/",
+      "https://www.pw.org/literary_places/pt_knitwear",
+      "https://www.eventbrite.com/e/1999226784129/"
+    ],
+    "open_evidence": "Hosted a ticketed author event at 180 Orchard St on Oct 29 2026; Poets & Writers lists daily noon-8pm hours.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "name": "Meow Parlour",
+    "address": "43 Essex St",
+    "borough": "Manhattan",
+    "neighborhood": "Lower East Side",
+    "zip": "10002",
+    "lat": 40.716379,
+    "lon": -73.98965,
+    "geocode_label": "43 ESSEX STREET, New York, NY, USA",
+    "categories": [
+      "animals"
+    ],
+    "features": {},
+    "known_for": "New York's first cat cafe, where a timed reservation lets you lounge with adoptable rescue cats among custom climbing shelves, with cat-themed sweets.",
+    "order": "Cat-shaped baked goods from sister shop Macaron Parlour",
+    "price": "$$$",
+    "since": 2014,
+    "website": "https://www.meowparlour.com/",
+    "sources": [
+      "https://www.meowparlour.com/faq",
+      "https://design-milk.com/whiskers-whimsy-a-visit-to-the-new-meow-parlour-nycs-first-cat-cafe/"
+    ],
+    "open_evidence": "Official FAQ (read Dec 2026) gives the 43 Essex St address, current hours and booking rules.",
+    "confidence": "high",
+    "notes": "Moved from its old 46 Hester St address, which many older articles still show. Entry is by reservation, about $23 for 50 minutes."
+  },
+  {
+    "name": "Remi Flower & Coffee",
+    "address": "130 William St",
+    "borough": "Manhattan",
+    "neighborhood": "Financial District",
+    "zip": "10038",
+    "lat": 40.709108,
+    "lon": -74.006294,
+    "geocode_label": "130 WILLIAM STREET, New York, NY, USA",
+    "categories": [
+      "plants"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "known_for": "Half florist, half espresso bar: a bright shop where bouquets are arranged beside the coffee counter, opening onto a courtyard pocket park.",
+    "order": "Lavender latte, or the Buddy Bud Vase combo",
+    "price": "$$",
+    "since": null,
+    "website": "https://downtownny.com/news/remi-flower-coffee-2025/",
+    "sources": [
+      "https://downtownny.com/news/remi-flower-coffee-2025/",
+      "https://downtownny.com/news/remy-flower-coffee-downtown/",
+      "https://commercialobserver.com/2023/12/combo-coffee-and-flower-shop-remi-opening-financial-district-outpost/"
+    ],
+    "open_evidence": "Downtown Alliance profile dated Aug 2025 gives daily 7am-6pm cafe hours at 130 William St.",
+    "confidence": "medium",
+    "notes": "One of three Remi shops; the original is in Midtown East, so dedupe against the Midtown list. Official website not confirmed; website field is the Downtown Alliance profile."
+  },
+  {
+    "name": "Silence Please",
+    "address": "132 Bowery, Floor 2",
+    "borough": "Manhattan",
+    "neighborhood": "Chinatown",
+    "zip": "10013",
+    "lat": 40.718972,
+    "lon": -73.99497,
+    "geocode_label": "132 BOWERY, New York, NY, USA",
+    "categories": [
+      "music",
+      "tea"
+    ],
+    "features": {},
+    "known_for": "Second-floor Bowery loft where a speaker maker's hi-fi showroom doubles as a listening room, with a record shop and a matcha-and-tea counter.",
+    "order": "Matcha with a hojicha cookie",
+    "price": "$$",
+    "since": null,
+    "website": "https://en.wikipedia.org/wiki/Silence_Please_(company)",
+    "sources": [
+      "https://de.ra.co/events/2580558",
+      "https://www.mapquest.com/us/new-york/silence-please-778319944",
+      "https://www.dezeen.com/?p=2173819",
+      "https://www.atly.com/location/SilencePlease"
+    ],
+    "open_evidence": "Resident Advisor lists a daytime listening session there on Nov 9 2026; visitor reviews through Jan 2026 describe the cafe.",
+    "confidence": "medium",
+    "notes": "Cafe hours are not published in any source read; it is upstairs behind an unmarked-style entrance, so tell users to check its Instagram first. Geocoded to the building (132 Bowery). Official website not confirmed; website field is its Wikipedia page."
+  },
+  {
+    "name": "Happy Medium",
+    "address": "49 Market St",
+    "borough": "Manhattan",
+    "neighborhood": "Two Bridges",
+    "zip": "10002",
+    "lat": 40.711902,
+    "lon": -73.994566,
+    "geocode_label": "49 MARKET STREET, New York, NY, USA",
+    "categories": [
+      "art"
+    ],
+    "features": {},
+    "known_for": "An 'art cafe' where you order a creative activity instead of a meal: pottery painting, watercolor or collage at your table, no experience needed.",
+    "order": "An Art Cafe session: paint pottery or try watercolor",
+    "price": "$$$",
+    "since": null,
+    "website": "https://www.happy-medium.co/",
+    "sources": [
+      "https://www.happy-medium.co/locations",
+      "https://www.timeout.com/newyork/things-to-do/happy-medium",
+      "https://www.happy-medium.co/"
+    ],
+    "open_evidence": "Official locations page (read Dec 2026) lists 49 Market St with booking alongside its Greenpoint studio.",
+    "confidence": "medium",
+    "notes": "It is activity-first: about $28 per person with materials per Time Out (2024). A drinks menu at this location was not confirmed. Second studio at 224 Franklin St, Greenpoint."
+  },
+  {
+    "name": "Rapha New York",
+    "address": "159 Prince St",
+    "borough": "Manhattan",
+    "neighborhood": "SoHo",
+    "zip": "10012",
+    "lat": 40.726114,
+    "lon": -74.001153,
+    "geocode_label": "159 PRINCE STREET, New York, NY, USA",
+    "categories": [
+      "hobby"
+    ],
+    "features": {},
+    "known_for": "Cycling brand's clubhouse where a full cafe sits inside the shop and free group rides roll out before dawn most mornings.",
+    "order": "An espresso after one of the open rides",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.rapha.cc/us/en/clubhouses/new-york",
+    "sources": [
+      "https://www.rapha.cc/us/en/clubhouses/new-york",
+      "https://content.rapha.cc/us/en/clubhouses/new-york"
+    ],
+    "open_evidence": "Official clubhouse page lists current hours and open rides scheduled Dec 22-29 2026.",
+    "confidence": "high",
+    "notes": "Part of a global cycling brand, but this is its only NYC clubhouse. Specific menu items are not listed online."
+  },
+  {
+    "name": "Interlude",
+    "address": "145 Hudson St",
+    "borough": "Manhattan",
+    "neighborhood": "Tribeca",
+    "zip": "10013",
+    "lat": 40.72108,
+    "lon": -74.00869,
+    "geocode_label": "145 HUDSON STREET, New York, NY, USA",
+    "categories": [
+      "specialty",
+      "tea"
+    ],
+    "features": {},
+    "known_for": "Tribeca coffee bar with carefully made espresso and flash brew, ceremonial-grade matcha, loose-leaf tea and pastries baked in house.",
+    "order": "Matcha tonic with a malted chocolate chip cookie",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.interludenyc.com/",
+    "sources": [
+      "https://www.interludenyc.com/visit",
+      "https://theinfatuation.com/new-york/guides/best-coffee-nyc"
+    ],
+    "open_evidence": "Official visit page lists current hours for Hudson St; on The Infatuation's best coffee list updated Oct 2025.",
+    "confidence": "high",
+    "notes": "Second, weekday-only shop at 111 Murray St. The site shows two different closing times for Hudson St."
+  },
+  {
+    "name": "Fasan",
+    "address": "34 Allen St",
+    "borough": "Manhattan",
+    "neighborhood": "Lower East Side",
+    "zip": "10002",
+    "lat": 40.715797,
+    "lon": -73.991673,
+    "geocode_label": "34 ALLEN STREET, New York, NY, USA",
+    "categories": [
+      "specialty"
+    ],
+    "features": {},
+    "known_for": "Tiny owner-run espresso bar on Allen Street with rare beans and inventive signatures such as a red bean latte, espresso cream cold brew and jasmine teas.",
+    "order": "Red bean latte or the espresso cream cold brew",
+    "price": "$$",
+    "since": null,
+    "website": "https://theinfatuation.com/new-york/guides/best-coffee-nyc",
+    "sources": [
+      "https://theinfatuation.com/new-york/guides/best-coffee-nyc",
+      "https://cremaapp.com/shop/b0581e01-a8e4-4b43-aee8-5da78fd7524e",
+      "https://www.mapquest.com/us/new-york/fa-san-785652391"
+    ],
+    "open_evidence": "On The Infatuation's best coffee list (Oct 2025); MapQuest shows reviews through Dec 2025 and Crema shows recent Google reviews.",
+    "confidence": "medium",
+    "notes": "Also written 'Fa San' or 'Fasan Coffee'. No official website found; website field is The Infatuation guide. Listed hours are short (about 10am-5pm). Sits on the Chinatown/LES line."
+  },
+  {
+    "name": "Laughing Man Coffee",
+    "address": "184 Duane St",
+    "borough": "Manhattan",
+    "neighborhood": "Tribeca",
+    "zip": "10013",
+    "lat": 40.717216,
+    "lon": -74.010157,
+    "geocode_label": "184 DUANE STREET, New York, NY, USA",
+    "categories": [
+      "community"
+    ],
+    "features": {},
+    "known_for": "Pocket-size Tribeca cafe co-founded by Hugh Jackman after meeting an Ethiopian farmer; its foundation backs health, housing and education in coffee-growing communities.",
+    "order": "Flat white",
+    "price": "$$",
+    "since": 2011,
+    "website": "https://www.laughingmancoffee.com/",
+    "sources": [
+      "https://www.laughingmancoffee.com/",
+      "https://tribecacitizen.com/tag/laughing-man/",
+      "https://www.storyhunt.io/en/articles/best-coffee-in-lower-manhattan"
+    ],
+    "open_evidence": "Official site lists the 184 Duane St cafe; Tribeca Citizen mentions it running a clothing drive in Jun 2026; in a Jan 2026 coffee guide.",
+    "confidence": "high",
+    "notes": "Very small with limited seating. Founding year 2011 comes from a third-party guide; the official site says only that it began 14 years ago."
+  }
+]

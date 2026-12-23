@@ -1,0 +1,954 @@
+[
+ {
+  "name": "Yafa Cafe",
+  "address": "4415 4th Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Sunset Park",
+  "zip": "11220",
+  "lat": 40.649313,
+  "lon": -74.009128,
+  "geocode_label": "4415 4 AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "mideast",
+   "specialty"
+  ],
+  "features": {},
+  "known_for": "A Sunset Park coffee shop that brews only Yemeni coffees, with cardamom and qishr drinks, Arabic cultural decor and an all-day kitchen.",
+  "order": "Yafai (cardamom espresso) or the pistachio latte.",
+  "price": "$$",
+  "since": null,
+  "website": "https://toast.app/r/yafacafe/order",
+  "sources": [
+   "https://toast.app/r/yafacafe/order",
+   "https://sprudge.com/the-sprudge-guide-to-coffee-in-south-brooklyn-271310.html"
+  ],
+  "open_evidence": "Toast ordering page showed 'Open now' with daily hours (snapshot 16 Dec 2026); Sprudge South Brooklyn guide, Apr 2025.",
+  "confidence": "high",
+  "notes": "Second location in Downtown Brooklyn (505 State St). yafacafe.com is an unrelated Winnipeg restaurant, so the Toast page is given as the link."
+ },
+ {
+  "name": "Bilqis Coffee",
+  "address": "8018 5th Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Bay Ridge",
+  "zip": "11209",
+  "lat": 40.625477,
+  "lon": -74.024565,
+  "geocode_label": "8018 5 AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "mideast",
+   "specialty"
+  ],
+  "features": {
+   "late": true,
+   "laptop": true
+  },
+  "known_for": "A Bay Ridge Yemeni coffee house sourcing beans largely from women growers in Yemen, decorated with hand-drawn murals and open late for the neighborhood.",
+  "order": "Pour-over Yemeni coffee with sabaya, the honey-topped flaky pastry.",
+  "price": "$$",
+  "since": null,
+  "website": "",
+  "sources": [
+   "https://www.brooklynpaper.com/bilquis-coffee-yemen-history-bay-ridge",
+   "https://www.atly.com/location/BilqisCoffee"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours (to 11pm, midnight Fri-Sat) and recent reviews; Brooklyn Paper opening feature.",
+  "confidence": "high",
+  "notes": "No official website found. Brooklyn Paper spells it both Bilquis and Bilqis; storefront listing uses Bilqis. Laptop note comes from visitor reviews."
+ },
+ {
+  "name": "Xin Fa Bakery",
+  "address": "5617 8th Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Sunset Park",
+  "zip": "11220",
+  "lat": 40.637237,
+  "lon": -74.007384,
+  "geocode_label": "5617 8 AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "chinese",
+   "dessert"
+  ],
+  "features": {},
+  "known_for": "The most popular bakery on Sunset Park Chinatown's main drag, where Portuguese-style egg tarts are baked in batches all day.",
+  "order": "Portuguese egg tart, warm, with a milk tea.",
+  "price": "$",
+  "since": null,
+  "website": "",
+  "sources": [
+   "https://away.mta.info/articles/sunset-park-chinatown-brooklyn-food-guide",
+   "https://theinfatuation.com/new-york/reviews/xin-fa-bakery"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours (7:30am-5:30pm daily) and recent reviews; MTA Away guide, Feb 2024.",
+  "confidence": "medium",
+  "notes": "Mostly a grab-and-go bakery counter; seating is limited. No official website found. Geocoder files this block under Borough Park; it is commonly called Sunset Park Chinatown."
+ },
+ {
+  "name": "Like Cafe",
+  "address": "6205 18th Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Bensonhurst",
+  "zip": "11204",
+  "lat": 40.620565,
+  "lon": -73.988361,
+  "geocode_label": "6205 18 AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "chinese"
+  ],
+  "features": {},
+  "known_for": "A Bensonhurst cha chaan teng, the Hong Kong diner-cafe format, with curtain-divided tables, breakfast sets under ten dollars and strong sweet milk tea.",
+  "order": "Hong Kong milk tea with the ham and egg sandwich.",
+  "price": "$",
+  "since": null,
+  "website": "https://toast.app/r/like-cafe-bk-6205-18th-avenue/order",
+  "sources": [
+   "https://theinfatuation.com/new-york/reviews/like-cafe",
+   "https://toast.app/r/like-cafe-bk-6205-18th-avenue/order"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours (11am-8:30pm, closed Tue) and recent reviews; Infatuation review, 2023.",
+  "confidence": "medium",
+  "notes": "A sit-down Hong Kong style cafe with a full menu rather than a coffee bar. Geocoder files this block under Borough Park."
+ },
+ {
+  "name": "Yellow Pear Coffee",
+  "address": "384 7th Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Park Slope",
+  "zip": "11215",
+  "lat": 40.665441,
+  "lon": -73.983064,
+  "geocode_label": "384 7 AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "chinese"
+  ],
+  "features": {},
+  "known_for": "A former pop-up turned Park Slope coffee shop with a Cantonese accent: Ovaltine shakes, pear and jujube tea, pineapple buns and egg tarts.",
+  "order": "Shaken Ovaltine with espresso and a pineapple bun.",
+  "price": "$$",
+  "since": null,
+  "website": "https://www.yellowpearcoffee.com/",
+  "sources": [
+   "https://www.theinfatuation.com/new-york/reviews/yellow-pear-coffee",
+   "https://www.yellowpearcoffee.com/"
+  ],
+  "open_evidence": "Infatuation listing dated Jul 2026; Google Places listing checked 22 Dec 2026 shows current hours including holiday closures for 24-25 Dec 2026.",
+  "confidence": "high",
+  "notes": "Occupies the former second location of Larry's Ca Phe. Google lists it closed Mondays."
+ },
+ {
+  "name": "Sip & Play",
+  "address": "471 5th Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Park Slope",
+  "zip": "11215",
+  "lat": 40.668103,
+  "lon": -73.986879,
+  "geocode_label": "471 5 AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "games"
+  ],
+  "features": {
+   "late": true,
+   "alcohol": true
+  },
+  "known_for": "Park Slope's board game cafe keeps more than 500 games on its shelves and serves bubble tea, coffee and beer to the tables.",
+  "order": "Bubble tea and a sandwich while you play.",
+  "price": "$$",
+  "since": null,
+  "website": "https://www.sipnplaynyc.com/",
+  "sources": [
+   "https://www.sipnplaynyc.com/",
+   "https://www.timeout.com/newyork/things-to-do/board-game-cafes-to-play-catan-and-dnd-in-nyc"
+  ],
+  "open_evidence": "Official site lists current hours (to 11pm, midnight Fri-Sat) and cover fees; Time Out board game cafe list, Dec 2024.",
+  "confidence": "high",
+  "notes": "Cover is $10 per person for three hours ($12 Fri-Sun and holidays) per the official site."
+ },
+ {
+  "name": "The Brooklyn Strategist",
+  "address": "148 Pierrepont St",
+  "borough": "Brooklyn",
+  "neighborhood": "Brooklyn Heights",
+  "zip": "11201",
+  "lat": 40.694456,
+  "lon": -73.991584,
+  "geocode_label": "148 PIERREPONT STREET, Brooklyn, NY, USA",
+  "categories": [
+   "games"
+  ],
+  "features": {
+   "late": true
+  },
+  "known_for": "A community game cafe with walk-in play tables, leagues, tournaments and trading-card nights, plus a kitchen turning out hot food and coffee.",
+  "order": "Coffee and a hot snack from the cafe menu.",
+  "price": "$$",
+  "since": null,
+  "website": "https://www.thebrooklynstrategist.com/",
+  "sources": [
+   "https://www.thebrooklynstrategist.com/",
+   "https://www.timeout.com/newyork/things-to-do/board-game-cafes-to-play-catan-and-dnd-in-nyc"
+  ],
+  "open_evidence": "Official site (copyright 2026) gives the Pierrepont St address and $15 walk-in play; Google Places listing checked 22 Dec 2026 shows current hours (to 11pm daily).",
+  "confidence": "high",
+  "notes": "RELOCATED: Time Out's Dec 2024 list still placed it on Court Street in Carroll Gardens; the official site and Google now give 148 Pierrepont St."
+ },
+ {
+  "name": "Next Move Cafe",
+  "address": "2059 86th St",
+  "borough": "Brooklyn",
+  "neighborhood": "Bensonhurst",
+  "zip": "11214",
+  "lat": 40.603953,
+  "lon": -73.996593,
+  "geocode_label": "2059 86 STREET, Brooklyn, NY, USA",
+  "categories": [
+   "games"
+  ],
+  "features": {
+   "late": true
+  },
+  "known_for": "South Brooklyn's board game cafe: 500-plus titles, weekly Magic, Pokemon and Warhammer nights and monthly strategy tournaments above 86th Street.",
+  "order": "Drinks and snacks; admission covers four hours of play.",
+  "price": "$$",
+  "since": null,
+  "website": "https://www.nextmovecafe.com/",
+  "sources": [
+   "https://www.nextmovecafe.com/",
+   "https://www.timeout.com/newyork/things-to-do/board-game-cafes-to-play-catan-and-dnd-in-nyc"
+  ],
+  "open_evidence": "Official site lists current hours, weekly events and March 2026 tournament results.",
+  "confidence": "high",
+  "notes": "On the 3rd floor; the site says it recently moved there. An older delivery listing used 6 Bay 23rd St. Admission $12 weekdays, $15 weekends. Opens at 2pm most days."
+ },
+ {
+  "name": "Brooklyn Cat Cafe",
+  "address": "76 Montague St",
+  "borough": "Brooklyn",
+  "neighborhood": "Brooklyn Heights",
+  "zip": "11201",
+  "lat": 40.695143,
+  "lon": -73.996443,
+  "geocode_label": "76 MONTAGUE STREET, Brooklyn, NY, USA",
+  "categories": [
+   "animals"
+  ],
+  "features": {},
+  "known_for": "Billed at its 2016 opening as Brooklyn's first permanent cat cafe: an adoption-focused lounge on Montague Street where you book time with rescue cats.",
+  "order": "Reserve a timed visit with the adoptable cats.",
+  "price": "$$",
+  "since": 2016,
+  "website": "https://catcafebk.com/",
+  "sources": [
+   "https://catcafebk.com/",
+   "https://catcafebk.com/visit/",
+   "https://www.dnainfo.com/new-york/20160506/brooklyn-heights/brooklyns-first-permanent-cat-cafe-opens-brooklyn-heights"
+  ],
+  "open_evidence": "Official site (copyright 2026) lists current hours and a reservations page.",
+  "confidence": "high",
+  "notes": "Closed Tue-Wed; 5-7pm is 18+. Admission price is not shown on the site (booking page only), and the site does not list drinks, so treat it as a cat lounge first. Opening year is from 2016 news headlines (DNAinfo, CBS) that were seen but not opened."
+ },
+ {
+  "name": "Cafe con Libros",
+  "address": "724 Prospect Pl",
+  "borough": "Brooklyn",
+  "neighborhood": "Crown Heights",
+  "zip": "11216",
+  "lat": 40.674298,
+  "lon": -73.952568,
+  "geocode_label": "724 PROSPECT PLACE, Brooklyn, NY, USA",
+  "categories": [
+   "books",
+   "community"
+  ],
+  "features": {},
+  "known_for": "An Afro-Latine, woman- and veteran-owned intersectional feminist bookstore and coffee shop on a Crown Heights side street.",
+  "order": "Coffee or matcha with a book from the feminist shelves.",
+  "price": "$",
+  "since": null,
+  "website": "https://www.cafeconlibrosbk.com/",
+  "sources": [
+   "https://www.cafeconlibrosbk.com/",
+   "https://www.nyctourism.com/venues/cafe-con-libros"
+  ],
+  "open_evidence": "Official site lists current hours and book pre-orders running into 2027.",
+  "confidence": "high",
+  "notes": "Short hours: 10am-2pm Mon, Tue, Thu, Fri; 10am-5pm weekends; closed Wed."
+ },
+ {
+  "name": "Liz's Book Bar",
+  "address": "315 Smith St",
+  "borough": "Brooklyn",
+  "neighborhood": "Carroll Gardens",
+  "zip": "11231",
+  "lat": 40.681174,
+  "lon": -73.993951,
+  "geocode_label": "315 SMITH STREET, Brooklyn, NY, USA",
+  "categories": [
+   "books"
+  ],
+  "features": {
+   "late": true,
+   "alcohol": true
+  },
+  "known_for": "Novelist Maura Cheeks's Black-owned bookstore with a bar down one side: espresso and pastries by day, wine, beer and author events at night.",
+  "order": "Coffee by day, a glass of wine by night.",
+  "price": "$$",
+  "since": 2024,
+  "website": "https://www.lizsbookbar.com/",
+  "sources": [
+   "https://www.bkmag.com/2024/06/30/lizs-book-bar/",
+   "https://www.lizsbookbar.com/",
+   "https://brooklyn.news12.com/road-trip-lizs-book-bar-where-books-wine-and-community-meet"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours including holiday hours for 24-25 Dec 2026; official site live.",
+  "confidence": "high",
+  "notes": "A visitor review says laptops are put away after 6pm. Geocoder files this block under Gowanus."
+ },
+ {
+  "name": "BEM | books & more",
+  "address": "373 Lewis Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Bed-Stuy",
+  "zip": "11233",
+  "lat": 40.682683,
+  "lon": -73.934685,
+  "geocode_label": "373 LEWIS AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "books"
+  ],
+  "features": {
+   "alcohol": true
+  },
+  "known_for": "A bookstore devoted to cookbooks and food writing from across the Black diaspora, with a cafe counter, tastings and author events.",
+  "order": "Cappuccino with a Haitian patty.",
+  "price": "$$",
+  "since": 2025,
+  "website": "https://www.bembrooklyn.com/",
+  "sources": [
+   "https://www.timeout.com/newyork/news/this-brooklyn-bookstore-and-cafe-only-stocks-cookbooks-and-memoirs-by-black-authors-121225",
+   "https://www.bembrooklyn.com/"
+  ],
+  "open_evidence": "Time Out feature, 12 Dec 2025 (storefront opened Oct 2025); Google Places listing has recent 2026 reviews.",
+  "confidence": "medium",
+  "notes": "Opening hours are not published on Google or the sources read; check Instagram before visiting. bembrooklyn.com forwards to its Bookshop.org page."
+ },
+ {
+  "name": "Head Hi",
+  "address": "146 Flushing Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Fort Greene",
+  "zip": "11205",
+  "lat": 40.697543,
+  "lon": -73.970975,
+  "geocode_label": "146 FLUSHING AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "art",
+   "books"
+  ],
+  "features": {},
+  "known_for": "An espresso bar inside an art, architecture and design bookshop beside the Navy Yard, with exhibitions, talks, a book club and an annual lamp show.",
+  "order": "Espresso while browsing art and architecture books.",
+  "price": "$",
+  "since": null,
+  "website": "https://www.headhi.net/",
+  "sources": [
+   "https://www.headhi.net/",
+   "https://bedfordandbowery.com/2019/07/coffee-books-and-art-find-a-nook-near-the-navy-yard/"
+  ],
+  "open_evidence": "Official site lists current hours, an Events 2026 page and its holiday closure dates (24-26 Dec, 1 Jan).",
+  "confidence": "high",
+  "notes": "Tue-Fri 8am-4pm, Sat 10am-5pm, closed Sun-Mon. Site also announces a closure 12-16 Jan for a book fair."
+ },
+ {
+  "name": "Brooklyn Tea",
+  "address": "411 Lewis Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Bed-Stuy",
+  "zip": "11233",
+  "lat": 40.681549,
+  "lon": -73.934606,
+  "geocode_label": "411 LEWIS AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "tea"
+  ],
+  "features": {},
+  "known_for": "A Black-owned, Bed-Stuy-born tea room built around a long loose-leaf list, from milk oolong and Kyoto cherry rose sencha to masala chai.",
+  "order": "Cream Earl Grey, the shop's most-ordered tea.",
+  "price": "$$",
+  "since": null,
+  "website": "https://brooklyntea.com/",
+  "sources": [
+   "https://brooklyntea.com/",
+   "https://abc7ny.com/post/brooklyn-tea-puts-focus-community-beyonce-shonda-rhimes-endorse-bed-stuy-shop/16350034/"
+  ],
+  "open_evidence": "Official site (copyright 2026) lists the 411 Lewis Ave tea room as its Brooklyn location.",
+  "confidence": "high",
+  "notes": "Address is from the official site, which lists 411 Lewis Ave as its Brooklyn tea room; other listings may still show an earlier Bed-Stuy address. Also has a JFK Terminal 4 kiosk and an Atlanta tea room."
+ },
+ {
+  "name": "Aoko Matcha",
+  "address": "155 5th Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Park Slope",
+  "zip": "11217",
+  "lat": 40.677885,
+  "lon": -73.979202,
+  "geocode_label": "155 5 AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "tea",
+   "japanese",
+   "dessert"
+  ],
+  "features": {
+   "late": true
+  },
+  "known_for": "A matcha specialist whose gelato comes in five intensities, alongside ceremonial-grade lattes, hojicha mochi parfaits and matcha tiramisu.",
+  "order": "Matcha gelato flight across all five intensities.",
+  "price": "$$$",
+  "since": 2026,
+  "website": "https://www.aokomatcha.com/",
+  "sources": [
+   "https://www.theinfatuation.com/new-york/reviews/aoko-matcha-park-slope",
+   "https://www.aokomatcha.com/",
+   "https://www.gensa.family/new-york-city/news/new-restaurants-bars-bakeries-cafes-and-supermarkets-that-opened-closed-in-our-neighborhoods-in-september-26"
+  ],
+  "open_evidence": "Infatuation listing dated Oct 2026; Google Places listing checked 22 Dec 2026 shows current hours (noon-10:30pm daily) with reviews from the new shop.",
+  "confidence": "high",
+  "notes": "The Infatuation writes the name with a macron (Aokō); the brand's own site uses Aoko. Second location of a two-shop group; the original is in the West Village."
+ },
+ {
+  "name": "Tadaima",
+  "address": "51 35th St",
+  "borough": "Brooklyn",
+  "neighborhood": "Sunset Park",
+  "zip": "11232",
+  "lat": 40.657125,
+  "lon": -74.006418,
+  "geocode_label": "51 35 STREET, Brooklyn, NY, USA",
+  "categories": [
+   "japanese",
+   "dessert"
+  ],
+  "features": {},
+  "known_for": "A one-woman Japanese bakery cafe tucked upstairs in Industry City, making each matcha, hojicha and sesame latte to order beside yuzu-scented cakes.",
+  "order": "Matcha latte with yuzu lemon pound cake.",
+  "price": "$",
+  "since": null,
+  "website": "https://www.tadaimanyc.com",
+  "sources": [
+   "https://frankiapp.com/business/tadaima-49108.md",
+   "https://www.japanculture-nyc.com/blog/tag/TADAIMA",
+   "https://www.tadaimanyc.com"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours including a posted holiday closure for 24-27 Dec 2026, plus recent reviews.",
+  "confidence": "medium",
+  "notes": "Inside Industry City, Building 5, 2nd floor. Open only Thu-Sun with short hours (roughly 9am-2pm Thu-Fri, noon-4pm weekends); sells out and lines can be long. Closed 24-27 Dec 2026."
+ },
+ {
+  "name": "Villabate Alba",
+  "address": "7001 18th Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Bensonhurst",
+  "zip": "11204",
+  "lat": 40.616037,
+  "lon": -73.992925,
+  "geocode_label": "7001 18 AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "italian",
+   "oldschool",
+   "dessert"
+  ],
+  "features": {},
+  "known_for": "The Alaimo family's Sicilian pasticceria, a Bensonhurst landmark since 1979 for cannoli, fried cartocci, cakes and gelato made with flavors imported from Italy.",
+  "order": "Cannoli, cartocci, or gelato in a Sicilian brioche.",
+  "price": "$",
+  "since": 1979,
+  "website": "https://www.villabate.com/",
+  "sources": [
+   "https://www.villabate.com/",
+   "https://family.style/food/villabate-alba-bakery-brooklyn",
+   "https://bklyner.com/villabate-alba-bensonhurst"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours (7am-8pm daily) with recent reviews; official site live.",
+  "confidence": "medium",
+  "notes": "EDITOR CHECK: counter-service pastry shop with espresso and gelato; a review on its own site says there are no tables inside, so it may not meet the sit-down rule."
+ },
+ {
+  "name": "Paneantico Bakery Cafe",
+  "address": "9124 3rd Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Bay Ridge",
+  "zip": "11209",
+  "lat": 40.619507,
+  "lon": -74.033006,
+  "geocode_label": "9124 3 AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "italian"
+  ],
+  "features": {
+   "late": true,
+   "outdoor": true
+  },
+  "known_for": "A busy Bay Ridge corner Italian bakery-cafe with crusty breads, heroes, cannoli and an espresso bar at the back, open from 6am.",
+  "order": "Cannoli and a cappuccino from the back coffee bar.",
+  "price": "$",
+  "since": 2000,
+  "website": "",
+  "sources": [
+   "https://fodors.fodors.com/world/north-america/usa/new-york/new-york-city/restaurants/reviews/paneantico-97899710",
+   "https://bklyner.com/bay-ridges-paneantico-cafe-bakery-home-chocolate-cannoli-six-foot-hero-bensonhurst"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours (6am-9pm daily) with recent reviews.",
+  "confidence": "medium",
+  "notes": "Official website could not be opened, so none is listed. Geocoder files this block under Fort Hamilton."
+ },
+ {
+  "name": "Omonia Cafe",
+  "address": "7612 3rd Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Bay Ridge",
+  "zip": "11209",
+  "lat": 40.630451,
+  "lon": -74.028462,
+  "geocode_label": "7612 3 AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "mediterranean",
+   "dessert"
+  ],
+  "features": {
+   "late": true
+  },
+  "known_for": "The Bay Ridge branch of Astoria's Greek cafe: a huge late-night room with a long pastry case of baklava cheesecake, profiteroles and European-style coffee.",
+  "order": "Baklava cheesecake or pistachio baklava with coffee.",
+  "price": "$$",
+  "since": null,
+  "website": "https://www.omoniacafe.com/",
+  "sources": [
+   "https://www.omoniacafe.com/",
+   "https://brooklynreporter.com/2013/04/opa-for-omonia"
+  ],
+  "open_evidence": "Official site lists the Bay Ridge location; Google Places listing checked 22 Dec 2026 shows current hours (8am-1am, 2am Fri-Sat).",
+  "confidence": "high",
+  "notes": "Listed address is 7612-14 3rd Ave. Small group of three (Astoria original, Bay Ridge, Upper West Side). Full food menu as well as desserts."
+ },
+ {
+  "name": "Masal Cafe",
+  "address": "1901 Emmons Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Sheepshead Bay",
+  "zip": "11235",
+  "lat": 40.583901,
+  "lon": -73.949009,
+  "geocode_label": "1901 EMMONS AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "mediterranean"
+  ],
+  "features": {
+   "late": true
+  },
+  "known_for": "A Turkish cafe in the historic Lundy's building on Sheepshead Bay's Emmons Avenue, for Turkish tea, coffee and syrup-soaked desserts late into the evening.",
+  "order": "Turkish coffee or tea with baklava or kunefe.",
+  "price": "$",
+  "since": null,
+  "website": "https://www.masalcafe.com/",
+  "sources": [
+   "https://www.masalcafe.com/",
+   "https://order.online/store/-213845/"
+  ],
+  "open_evidence": "Live ordering page lists hours 9am-10:45pm and a current menu; official site live.",
+  "confidence": "high",
+  "notes": "Also serves a full Turkish food menu."
+ },
+ {
+  "name": "Güllüoglu Cafe & Bakery",
+  "address": "239 Brighton Beach Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Brighton Beach",
+  "zip": "11235",
+  "lat": 40.576918,
+  "lon": -73.965949,
+  "geocode_label": "239 BRIGHTON BEACH AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "mediterranean",
+   "dessert"
+  ],
+  "features": {
+   "late": true
+  },
+  "known_for": "Brighton Beach's Turkish baklava cafe by the elevated train, carrying the Istanbul Güllüoğlu name, with a long pastry case, simit and a sit-down room.",
+  "order": "Pistachio baklava with Turkish tea and a simit.",
+  "price": "$",
+  "since": null,
+  "website": "https://gulluoglubrooklyn.com",
+  "sources": [
+   "https://cremaapp.com/shop/ad027eb5-a006-49b0-9eea-74c42df21d0d",
+   "https://www.theinfatuation.com/new-york/reviews/gulluoglu-baklava-cafe",
+   "https://www.timeout.com/newyork/restaurants/gulluoglu-baklava-cafe"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours (7am-9pm, later Fri-Sat) with recent reviews; Crema listing gives the same hours.",
+  "confidence": "medium",
+  "notes": "ADDRESS: Google, Crema and WhereYouEat list 239 Brighton Beach Ave; older Infatuation (2021) and Time Out (2012) pages say 231. 239 is used and geocoded. Website is taken from the Crema listing and was not opened."
+ },
+ {
+  "name": "Lips Cafe",
+  "address": "1412 Nostrand Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Flatbush",
+  "zip": "11226",
+  "lat": 40.651913,
+  "lon": -73.949879,
+  "geocode_label": "1412 NOSTRAND AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "latin",
+   "community"
+  ],
+  "features": {
+   "laptop": true
+  },
+  "known_for": "A mother-and-son Little Caribbean coffee shop and art space that doubles as a neighborhood workspace, with open mics and Caribbean plates beside the lattes.",
+  "order": "A sorrel drink with bake and saltfish.",
+  "price": "$",
+  "since": null,
+  "website": "",
+  "sources": [
+   "https://www.theinfatuation.com/new-york/guides/little-caribbean-flatbush-guide-shelley-worrell",
+   "https://www.timeout.com/newyork/news/heres-how-to-spend-a-day-in-black-owned-flatbush-brooklyn-022825"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours (9am-8pm, 6pm Sun) with recent reviews; Time Out Flatbush guide, Feb 2025.",
+  "confidence": "high",
+  "notes": "No official website confirmed. Geocoder files this block under East Flatbush."
+ },
+ {
+  "name": "Antilles Cafe",
+  "address": "1170 Nostrand Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Prospect Lefferts Gardens",
+  "zip": "11225",
+  "lat": 40.658929,
+  "lon": -73.950765,
+  "geocode_label": "1170 NOSTRAND AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "latin"
+  ],
+  "features": {},
+  "known_for": "A Haitian-Dominican cafe and bistro run under the motto One Island, One Love, known for coffee drinks built on caramelized plantain.",
+  "order": "Plantain brulee latte.",
+  "price": "$",
+  "since": null,
+  "website": "https://antillesofbrooklyn.carrd.co/",
+  "sources": [
+   "https://www.timeout.com/newyork/bars/antilles-cafe",
+   "https://antillesofbrooklyn.carrd.co/",
+   "https://www.ojala.mx/en/ojala-en/brooklyns-antilles-cafe-builds-community-across-divides"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours (11am-7pm, closed Wed) with recent reviews; Time Out review lists the same address and hours.",
+  "confidence": "high",
+  "notes": "Also serves food such as a saltfish banh mi and griot."
+ },
+ {
+  "name": "Brooklyn Farmacy & Soda Fountain",
+  "address": "513 Henry St",
+  "borough": "Brooklyn",
+  "neighborhood": "Carroll Gardens",
+  "zip": "11231",
+  "lat": 40.683986,
+  "lon": -73.999223,
+  "geocode_label": "513 HENRY STREET, Brooklyn, NY, USA",
+  "categories": [
+   "dessert"
+  ],
+  "features": {},
+  "known_for": "A soda fountain inside a restored 1920s apothecary, serving house-made sodas, floats, egg creams and outsized ice cream sundaes.",
+  "order": "An egg cream or an ice cream sundae.",
+  "price": "$$",
+  "since": null,
+  "website": "https://www.brooklynfarmacyandsodafountain.com/",
+  "sources": [
+   "https://www.brooklynfarmacyandsodafountain.com/",
+   "https://www.timeout.com/newyork/restaurants/brooklyn-farmacy-soda-fountain"
+  ],
+  "open_evidence": "Official site carries a Fall/Winter 2026-27 menu.",
+  "confidence": "high",
+  "notes": "The fountain itself is a modern business in a 1920s pharmacy interior, so it is not tagged oldschool. Hours are not on the page read."
+ },
+ {
+  "name": "Black Gold Records",
+  "address": "461 Court St",
+  "borough": "Brooklyn",
+  "neighborhood": "Carroll Gardens",
+  "zip": "11231",
+  "lat": 40.677257,
+  "lon": -73.998142,
+  "geocode_label": "461 COURT STREET, Brooklyn, NY, USA",
+  "categories": [
+   "music",
+   "hobby"
+  ],
+  "features": {},
+  "known_for": "A record store that is also a coffee bar: used vinyl, cassettes and collectibles, with its own locally roasted Black Gold blend at the counter.",
+  "order": "A cup of the house Black Gold blend.",
+  "price": "$",
+  "since": null,
+  "website": "https://www.blackgoldbrooklyn.com/",
+  "sources": [
+   "https://www.blackgoldbrooklyn.com/",
+   "https://www.bkmag.com/2026/08/18/why-stores-started-selling-coffee/"
+  ],
+  "open_evidence": "Official site lists current hours and an April 2026 record sale; Brooklyn Magazine feature, Aug 2026.",
+  "confidence": "high",
+  "notes": "Open 7am-8pm weekdays, 8am-8pm weekends per the official site."
+ },
+ {
+  "name": "Clementine Bakery",
+  "address": "395 Classon Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Clinton Hill",
+  "zip": "11238",
+  "lat": 40.687581,
+  "lon": -73.959482,
+  "geocode_label": "395 CLASSON AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "vegan",
+   "dessert"
+  ],
+  "features": {},
+  "known_for": "A fully vegan bakery-cafe on the Clinton Hill and Bed-Stuy border, turning out plant-based pastries, layer cakes, cookies and to-go meals.",
+  "order": "Vegan pastries and a slice of cake.",
+  "price": "$$",
+  "since": null,
+  "website": "https://www.clementinebakery.com/",
+  "sources": [
+   "https://www.clementinebakery.com/",
+   "https://theinfatuation.com/new-york/reviews/clementine-bakery"
+  ],
+  "open_evidence": "Official site (copyright 2025) lists hours of 8:30am-6pm seven days.",
+  "confidence": "medium",
+  "notes": "Not separately checked on Google Places. Geocoder files this block under Bedford-Stuyvesant."
+ },
+ {
+  "name": "L'Appartement 4F",
+  "address": "115 Montague St",
+  "borough": "Brooklyn",
+  "neighborhood": "Brooklyn Heights",
+  "zip": "11201",
+  "lat": 40.695177,
+  "lon": -73.994797,
+  "geocode_label": "115 MONTAGUE STREET, Brooklyn, NY, USA",
+  "categories": [
+   "french"
+  ],
+  "features": {
+   "alcohol": true
+  },
+  "known_for": "A French bakery from the couple behind the mini croissant cereal craze, known for hand-rolled croissants and slow-fermented sourdough, with a natural wine bar some evenings.",
+  "order": "A hand-rolled croissant.",
+  "price": "$$",
+  "since": 2022,
+  "website": "https://www.lappartement4f.com/",
+  "sources": [
+   "https://www.lappartement4f.com/",
+   "https://brooklyneagle.com/articles/2022/05/17/french-bakery-lappartement-4f-opens-in-brooklyn-heights/"
+  ],
+  "open_evidence": "Official site (copyright 2026) lists current bakery and wine bar hours.",
+  "confidence": "high",
+  "notes": "Brooklyn Heights is the original shop; a second bakery is in the West Village. Wine bar L'Apero runs Wed-Sat 6-10pm at the same address; the bakery itself closes by 6pm."
+ },
+ {
+  "name": "Ferrane Bakery",
+  "address": "57 Clark St",
+  "borough": "Brooklyn",
+  "neighborhood": "Brooklyn Heights",
+  "zip": "11201",
+  "lat": 40.69785,
+  "lon": -73.993328,
+  "geocode_label": "57 CLARK STREET, Brooklyn, NY, USA",
+  "categories": [
+   "nordic",
+   "dessert"
+  ],
+  "features": {},
+  "known_for": "A Scandinavian bakery from the team behind a viral Swedish candy shop, weaving East and North African flavors into cardamom buns and princess cake.",
+  "order": "Kanelbulle or a slice of princess cake.",
+  "price": "$$",
+  "since": 2025,
+  "website": "",
+  "sources": [
+   "https://www.timeout.com/newyork/news/the-team-behind-nycs-viral-swedish-candy-store-just-opened-a-bakery-in-brooklyn-heights-071025",
+   "https://nyunews.com/culture/food/2025/10/07/ferrane-bakery-profile/"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours including holiday hours for 24-25 Dec 2026; Time Out feature, Jul 2025.",
+  "confidence": "high",
+  "notes": "Seats about 18. No official website confirmed (ferrane.com is an unrelated company)."
+ },
+ {
+  "name": "Abbotsford Road Coffee Specialists",
+  "address": "499 Van Brunt St",
+  "borough": "Brooklyn",
+  "neighborhood": "Red Hook",
+  "zip": "11231",
+  "lat": 40.673509,
+  "lon": -74.016861,
+  "geocode_label": "499 VAN BRUNT STREET, Brooklyn, NY, USA",
+  "categories": [
+   "specialty",
+   "aussie"
+  ],
+  "features": {
+   "roasts": true,
+   "laptop": true
+  },
+  "known_for": "A working Red Hook roastery with a coffee bar attached, roasting blends inspired by Australian coffee culture and hosting guided tasting sessions.",
+  "order": "A flat white made with the house roast.",
+  "price": "$$",
+  "since": null,
+  "website": "https://abbotsfordroad.com/",
+  "sources": [
+   "https://abbotsfordroad.com/",
+   "https://abbotsfordroad.com/pages/contact",
+   "https://www.bestcoffee.guide/pages/cafe-abbotsford-road-coffee-specialists-us-4559"
+  ],
+  "open_evidence": "Official site (copyright 2026) lists the Red Hook address; Google Places listing checked 22 Dec 2026 has recent cafe reviews.",
+  "confidence": "medium",
+  "notes": "Unit 3A. HOURS CONFLICT: the official contact page says Mon-Fri 9am-6pm, Google says Wed-Sun 9am-5pm; confirm before visiting. Laptop note comes from visitor reviews."
+ },
+ {
+  "name": "Botani Cafe",
+  "address": "173 Lewis Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Bed-Stuy",
+  "zip": "11221",
+  "lat": 40.690711,
+  "lon": -73.936296,
+  "geocode_label": "173 LEWIS AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "plants"
+  ],
+  "features": {
+   "laptop": true
+  },
+  "known_for": "A corner cafe and plant store where houseplants, books and goods from local makers share the room with seasonal lattes and artist pop-ups.",
+  "order": "A seasonal signature latte or matcha.",
+  "price": "$",
+  "since": 2022,
+  "website": "https://andbotani.com/",
+  "sources": [
+   "https://www.brownstoner.com/brooklyn-life/bed-stuy-cafe-plant-store-botani-173-lewis-avenue",
+   "https://cremaapp.com/shop/89bc9440-3bfc-4289-9457-acedb9bd6560"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours including holiday hours for 24-25 Dec 2026; Crema listing gives 8am-6pm daily.",
+  "confidence": "high",
+  "notes": "Website taken from the Crema listing; it could not be opened."
+ },
+ {
+  "name": "Grizzly Coffee & Tea House",
+  "address": "992 Coney Island Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Kensington",
+  "zip": "11230",
+  "lat": 40.633324,
+  "lon": -73.967356,
+  "geocode_label": "992 CONEY ISLAND AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "southasia"
+  ],
+  "features": {
+   "late": true,
+   "laptop": true
+  },
+  "known_for": "A late-night hangout on Coney Island Avenue's Pakistani strip, with swing seats, card games, doodh patti and Kashmiri chai next to the lattes.",
+  "order": "Doodh patti chai with a paratha roll.",
+  "price": "$$",
+  "since": null,
+  "website": "",
+  "sources": [
+   "https://cremaapp.com/shop/65c98c10-5fad-43e3-a3d8-a7ce5f336aa3",
+   "https://app.zabihah.com/restaurants/08dd0b62-3a5f-4fe1-8db9-a7f8b8293365/grizzly-coffee-brooklyn-ny"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours (7am-10pm, midnight on weekends) with recent reviews; Crema listing gives matching hours.",
+  "confidence": "medium",
+  "notes": "No official website found. The chai items come from visitor reviews; Crema confirms paratha and samosas. Reviews of drink quality are mixed."
+ },
+ {
+  "name": "Sonbul",
+  "address": "356 Throop Ave",
+  "borough": "Brooklyn",
+  "neighborhood": "Bed-Stuy",
+  "zip": "11221",
+  "lat": 40.691995,
+  "lon": -73.943015,
+  "geocode_label": "356 THROOP AVENUE, Brooklyn, NY, USA",
+  "categories": [
+   "korean"
+  ],
+  "features": {
+   "late": true
+  },
+  "known_for": "A Korean cafe and kitchen: a quiet coffee shop with Korean breakfast burritos by day that turns into a bibimbap and fried chicken spot some nights.",
+  "order": "Korean breakfast burrito with a coffee.",
+  "price": "$",
+  "since": null,
+  "website": "https://www.sonbulnyc.com/",
+  "sources": [
+   "https://www.sonbulnyc.com/",
+   "https://www.atly.com/location/Sonbul---Korean-Cafe-and-Kitchen"
+  ],
+  "open_evidence": "Official site lists current daytime and evening hours; Google Places listing checked 22 Dec 2026 shows current hours including a holiday closure 23-27 Dec 2026.",
+  "confidence": "medium",
+  "notes": "Styled 'Sonbul - Korean Cafe and Kitchen'. Daytime 7:30am-3pm weekdays, 8am-4pm weekends; kitchen reopens Thu-Sun 5:30-10pm. Closed 23-27 Dec 2026."
+ },
+ {
+  "name": "Principles GI Coffee House",
+  "address": "139 9th St",
+  "borough": "Brooklyn",
+  "neighborhood": "Gowanus",
+  "zip": "11215",
+  "lat": 40.672485,
+  "lon": -73.992615,
+  "geocode_label": "139 9 STREET, Brooklyn, NY, USA",
+  "categories": [
+   "community",
+   "hobby"
+  ],
+  "features": {},
+  "known_for": "A queer-owned, bike-centric activist coffeehouse in a converted garage, with pay-what-you-can coffee, a rotating shelf of roasters and tools for fixing your bike.",
+  "order": "Pay-what-you-can drip coffee, served black.",
+  "price": "$",
+  "since": null,
+  "website": "",
+  "sources": [
+   "https://sprudge.com/the-sprudge-guide-to-coffee-in-south-brooklyn-271310.html",
+   "https://beeancoffee.com/principles-gi-coffee-shop/"
+  ],
+  "open_evidence": "Google Places listing checked 22 Dec 2026 shows current hours (8am to about 5pm daily) with recent reviews; Sprudge South Brooklyn guide, Apr 2025.",
+  "confidence": "high",
+  "notes": "Per Sprudge, espresso drinks are made only with plant-based milk and pour-overs are served black. No official website confirmed."
+ },
+ {
+  "name": "Still Life",
+  "address": "573 Sackett St",
+  "borough": "Brooklyn",
+  "neighborhood": "Gowanus",
+  "zip": "11217",
+  "lat": 40.679345,
+  "lon": -73.98533,
+  "geocode_label": "573 SACKETT STREET, Brooklyn, NY, USA",
+  "categories": [
+   "art"
+  ],
+  "features": {
+   "laptop": true
+  },
+  "known_for": "A coffee house and art space where you can book a self-guided Art Bar session with rotating mediums or sign up for a six-week pottery course.",
+  "order": "Coffee and a pastry with an Art Bar session.",
+  "price": "$$",
+  "since": null,
+  "website": "https://www.stilllifecafe.com/",
+  "sources": [
+   "https://www.stilllifecafe.com/",
+   "https://cremaapp.com/shop/a0ca0616-7182-455a-a079-49a5b028cc8e"
+  ],
+  "open_evidence": "Official site lists 8am-4:30pm daily; Google Places listing checked 22 Dec 2026 shows current hours including holiday hours for 24-25 Dec 2026.",
+  "confidence": "high",
+  "notes": "A visitor review mentions a mix of laptop-free and laptop-friendly tables. Coffee from Partners."
+ }
+]

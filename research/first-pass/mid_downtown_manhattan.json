@@ -1,0 +1,932 @@
+[
+  {
+    "name": "Caffe Reggio",
+    "address": "119 MacDougal St",
+    "borough": "Manhattan",
+    "neighborhood": "Greenwich Village",
+    "zip": "10012",
+    "lat": 40.73032,
+    "lon": -74.000378,
+    "geocode_label": "119 MACDOUGAL STREET, New York, NY, USA",
+    "categories": [
+      "italian",
+      "oldschool"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Greenwich Village's 1927 Italian caffe, crowded with old paintings and an antique 1902 espresso machine, claiming America's first cappuccino and pouring into the small hours.",
+    "order": "The original cappuccino.",
+    "price": "$$",
+    "since": 1927,
+    "website": "https://www.caffereggio.com/",
+    "sources": [
+      "https://www.caffereggio.com/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJr4J2gZFZwokRA2y5p4UfH8I",
+      "https://www.nyctourism.com/places/caffe-reggio-greenwich-village"
+    ],
+    "open_evidence": "Google Maps listing checked 22 Dec 2026 shows it operating daily (9am to 3-4am); no closure reports found in a Dec 2026 search.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "name": "Veniero's Pasticceria & Caffe",
+    "address": "342 E 11th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10003",
+    "lat": 40.729406,
+    "lon": -73.984537,
+    "geocode_label": "342 EAST 11 STREET, New York, NY, USA",
+    "categories": [
+      "italian",
+      "oldschool",
+      "dessert"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "East Village pasticceria dating to 1894, where a sit-down caffe sits behind long cases of Italian pastries, cookies, cakes and gelato.",
+    "order": "A plate of Italian pastries with an espresso.",
+    "price": "$$",
+    "since": 1894,
+    "website": "https://www.venieros.com/",
+    "sources": [
+      "https://www.venieros.com/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ7yAJwJ1ZwokR1Y-x_5Dg434"
+    ],
+    "open_evidence": "Official site (copyright 2026) lists current hours and a Christmas Day early-closing notice; Google Maps listing active Dec 2026.",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "name": "Pasticceria Rocco",
+    "address": "243 Bleecker St",
+    "borough": "Manhattan",
+    "neighborhood": "West Village",
+    "zip": "10014",
+    "lat": 40.730884,
+    "lon": -74.002518,
+    "geocode_label": "243 BLEECKER STREET, New York, NY, USA",
+    "categories": [
+      "italian",
+      "dessert",
+      "oldschool"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Old-school Bleecker Street pastry shop and cafe famous for cannoli piped to order, plus cheesecakes, biscotti and espresso served late into the evening.",
+    "order": "Cannoli filled to order, plus an espresso.",
+    "price": "$$",
+    "since": null,
+    "website": "https://roccos.nyc/",
+    "sources": [
+      "https://roccos.nyc/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ9Tr8spNZwokRK7Th-8nYiQs"
+    ],
+    "open_evidence": "Official site (copyright 2026) lists the Bleecker St shop; Google Maps listing active Dec 2026 with hours to 10pm-midnight.",
+    "confidence": "high",
+    "notes": "Usually cited as opened in 1974 (year not re-verified, so 'since' left null). Also has a Bay Ridge, Brooklyn shop."
+  },
+  {
+    "name": "Bar Pisellino",
+    "address": "52 Grove St",
+    "borough": "Manhattan",
+    "neighborhood": "West Village",
+    "zip": "10014",
+    "lat": 40.73291,
+    "lon": -74.003471,
+    "geocode_label": "52 GROVE STREET, New York, NY, USA",
+    "categories": [
+      "italian"
+    ],
+    "features": {
+      "late": true,
+      "alcohol": true,
+      "outdoor": true
+    },
+    "known_for": "Italian-style bar from the Via Carota team: a quick espresso at the counter by day, spritzes at sidewalk tables on a prime West Village corner by night.",
+    "order": "Espresso at the bar; Aperol spritz later.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.barpisellino.com/",
+    "sources": [
+      "https://www.theinfatuation.com/new-york/reviews/bar-pisellino",
+      "https://www.google.com/maps/place/?q=place_id:ChIJHUufNvVZwokRaO5ke5RQ46c",
+      "https://www.nyctourism.com/places/bar-pisellino"
+    ],
+    "open_evidence": "Infatuation review updated June 2025; Google Maps listing checked 22 Dec 2026 shows 8am-11pm hours with a Dec 25, 2026 holiday closure set.",
+    "confidence": "high",
+    "notes": "More bar than coffee shop after dark; no reservations. Official site blocks automated fetching, so the link was not opened."
+  },
+  {
+    "name": "Hi-Collar",
+    "address": "231 E 9th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10003",
+    "lat": 40.729634,
+    "lon": -73.9878,
+    "geocode_label": "231 EAST 9 STREET, New York, NY, USA",
+    "categories": [
+      "japanese",
+      "specialty"
+    ],
+    "features": {
+      "late": true,
+      "alcohol": true
+    },
+    "known_for": "Japanese kissaten where siphon and hand-brewed coffee, omurice, katsu sandos and hot cakes fill the day before it turns into a sake bar at night.",
+    "order": "Siphon coffee with omurice or hot cakes.",
+    "price": "$$",
+    "since": 2013,
+    "website": "https://www.hi-collar.com/",
+    "sources": [
+      "https://www.hi-collar.com/",
+      "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+      "https://www.google.com/maps/place/?q=place_id:ChIJZyJMS5xZwokR6LR59bMP6s8"
+    ],
+    "open_evidence": "On Time Out's best coffee shops list updated Oct 2026; official site lists daily 11:30am-10pm hours; Google Maps listing active Dec 2026.",
+    "confidence": "high",
+    "notes": "Walk-in only Monday to Wednesday per the site; reservations other days."
+  },
+  {
+    "name": "Cha-An Teahouse",
+    "address": "230 E 9th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10003",
+    "lat": 40.729398,
+    "lon": -73.98818,
+    "geocode_label": "230 EAST 9 STREET, New York, NY, USA",
+    "categories": [
+      "japanese",
+      "tea",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Second-floor Japanese teahouse opened in 2004 by restaurateur Bon Yagi, pairing a serious tea list with Japanese desserts, afternoon tea sets and mochi classes.",
+    "order": "Black sesame creme brulee with a pot of tea.",
+    "price": "$$$",
+    "since": 2004,
+    "website": "https://www.chaanteahouse.com/",
+    "sources": [
+      "https://www.chaanteahouse.com/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJK_ojbpxZwokR6hv_SRNgG9Q",
+      "https://lowermanhattan.macaronikid.com/articles/69aa4c7cdb8bce1d5044c40e/why-cha-an-is-one-of-the-citys-most-serene-dining-experiences"
+    ],
+    "open_evidence": "Google Maps listing checked 22 Dec 2026 shows current hours plus a Dec 25, 2026 holiday closure; official site live.",
+    "confidence": "high",
+    "notes": "Upstairs on the 2nd floor. Closed Tuesday and Wednesday per Google. Sister takeaway shop Cha-An Bonbon is nearby at 238A E 9th St."
+  },
+  {
+    "name": "Setsugekka East Village",
+    "address": "74 E 7th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10003",
+    "lat": 40.727178,
+    "lon": -73.9867,
+    "geocode_label": "74 EAST 7 STREET, New York, NY, USA",
+    "categories": [
+      "tea",
+      "japanese",
+      "art"
+    ],
+    "features": {},
+    "known_for": "Small matcha tea house devoted to Japanese tea ceremony: bowls whisked to order, lessons, tastings and rotating ceramics exhibits.",
+    "order": "A bowl of freshly whisked matcha.",
+    "price": "$$$",
+    "since": null,
+    "website": "https://www.setsugekkany.com/",
+    "sources": [
+      "https://www.setsugekkany.com/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJF1mkwpxZwokRLSwkdI11UfQ"
+    ],
+    "open_evidence": "Official site (copyright 2016-2026) lists December 2026 events and holiday closures for Dec 25 and Jan 1.",
+    "confidence": "high",
+    "notes": "Walk-in only. Closed Monday; Tue-Fri 1-5:30pm, Sat-Sun 10:30am-5:30pm."
+  },
+  {
+    "name": "12 Matcha",
+    "address": "54 Bond St",
+    "borough": "Manhattan",
+    "neighborhood": "NoHo",
+    "zip": "10012",
+    "lat": 40.725924,
+    "lon": -73.992367,
+    "geocode_label": "54 BOND STREET, New York, NY, USA",
+    "categories": [
+      "tea",
+      "japanese"
+    ],
+    "features": {},
+    "known_for": "Design-driven matcha flagship in an 1870s cast-iron NoHo building, where water is filtered through Binchotan charcoal in glass vessels behind the bar; expect a line.",
+    "order": "Matcha latte and the matcha Basque cheesecake.",
+    "price": "$$$",
+    "since": 2025,
+    "website": "https://www.12matcha.com/",
+    "sources": [
+      "https://www.12matcha.com/",
+      "https://www.dezeen.com/2025/07/24/12-matcha-bond-street-manhattan-cigue/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJYQM4uYJZwokRtU7IAZdSHZ0"
+    ],
+    "open_evidence": "Official site copyright 2026; Google Maps listing checked 22 Dec 2026 shows daily 8:30am-5pm hours with a Dec 25, 2026 closure set.",
+    "confidence": "high",
+    "notes": "Queues of 30 minutes or more are common per recent Google reviews."
+  },
+  {
+    "name": "Té Company",
+    "address": "163 W 10th St",
+    "borough": "Manhattan",
+    "neighborhood": "West Village",
+    "zip": "10014",
+    "lat": 40.734592,
+    "lon": -74.001929,
+    "geocode_label": "163 WEST 10 STREET, New York, NY, USA",
+    "categories": [
+      "tea",
+      "chinese"
+    ],
+    "features": {},
+    "known_for": "Quiet walk-in tearoom specializing in Taiwanese oolongs brewed for table service, with small sweet and savory snacks and a cult pineapple linzer cookie.",
+    "order": "A pot of Taiwanese oolong and the pineapple linzer.",
+    "price": "$$$",
+    "since": null,
+    "website": "https://tecompanytea.com/",
+    "sources": [
+      "https://tecompanytea.com/pages/west-village",
+      "https://tecompanytea.com/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ02UqP5RZwokR94y_zTN85qY"
+    ],
+    "open_evidence": "Official site (copyright 2026) lists current West Village tearoom hours; Google Maps listing active Dec 2026.",
+    "confidence": "high",
+    "notes": "Original tearoom. Closed Monday; Tue-Fri 12-6pm, Sat-Sun 11am-6pm; no reservations. A second tearoom is at 314 E 9th St (East Village)."
+  },
+  {
+    "name": "Tea & Sympathy",
+    "address": "108 Greenwich Ave",
+    "borough": "Manhattan",
+    "neighborhood": "West Village",
+    "zip": "10011",
+    "lat": 40.738255,
+    "lon": -74.001896,
+    "geocode_label": "108 GREENWICH AVENUE, New York, NY, USA",
+    "categories": [
+      "tea",
+      "oldschool"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Snug British tearoom and shop pouring proper pots of loose-leaf tea with scones, finger sandwiches and comfort classics like Welsh rarebit and sticky toffee pudding.",
+    "order": "Afternoon tea with scones and finger sandwiches.",
+    "price": "$$$",
+    "since": null,
+    "website": "https://www.teaandsympathy.com/",
+    "sources": [
+      "https://www.teaandsympathy.com/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJxwZIH75ZwokR_A9YYNU38os",
+      "https://www.amny.com/lifestyle/eat-and-drink/tea-and-sympathy-west-village-1-23418521/"
+    ],
+    "open_evidence": "Official site is taking current Christmas hamper orders; Google Maps listing checked 22 Dec 2026 shows daily hours to 9pm.",
+    "confidence": "high",
+    "notes": "Functions as a small British restaurant as well as a tearoom (about seven tables). Commonly cited as open since 1990; year not re-verified, so 'since' left null."
+  },
+  {
+    "name": "Physical GraffiTea",
+    "address": "96 St Marks Pl",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10009",
+    "lat": 40.727225,
+    "lon": -73.98492,
+    "geocode_label": "96 SAINT MARKS PLACE, New York, NY, USA",
+    "categories": [
+      "tea"
+    ],
+    "features": {
+      "nolaptop": true
+    },
+    "known_for": "Loose-leaf tea and herb shop named for the Led Zeppelin album cover shot on this block, with a few seats, plant-milk lattes and no laptops.",
+    "order": "Bourbon Street Vanilla rooibos or a tahini latte.",
+    "price": "$",
+    "since": null,
+    "website": "https://www.physicalgraffitea.com/",
+    "sources": [
+      "https://www.physicalgraffitea.com/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJp0SVFp1ZwokRNuTXqvffxbg"
+    ],
+    "open_evidence": "Google Maps listing checked 22 Dec 2026 shows daily 12-7pm hours and recent reviews; its Square online shop is live. No closure reports on EV Grieve's 2025-2026 closings pages.",
+    "confidence": "medium",
+    "notes": "Small seating area suited to one or two people. Evidence of current operation rests mainly on the Google listing."
+  },
+  {
+    "name": "Lê Phin",
+    "address": "259 E 10th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10009",
+    "lat": 40.728579,
+    "lon": -73.983436,
+    "geocode_label": "259 EAST 10 STREET, New York, NY, USA",
+    "categories": [
+      "seasia",
+      "specialty"
+    ],
+    "features": {},
+    "known_for": "Small Vietnamese cafe built around the phin filter, serving slow-dripped coffee alongside drinks sweetened with house-made pandan syrup.",
+    "order": "Phin-brewed coffee or the pandan latte.",
+    "price": "$$",
+    "since": 2022,
+    "website": "https://www.instagram.com/lephin.nyc/",
+    "sources": [
+      "https://evgrieve.com/2022/03/a-visit-to-le-phin-new-vietnamese-cafe.html",
+      "https://www.theinfatuation.com/new-york/reviews/le-phin",
+      "https://www.google.com/maps/place/?q=place_id:ChIJU_tU6kpZwokR-pX4kn5VSBA"
+    ],
+    "open_evidence": "Google Maps listing checked 22 Dec 2026 shows regular hours plus Dec 24-25, 2026 holiday hours; not on EV Grieve's 2025-2026 closings pages.",
+    "confidence": "high",
+    "notes": "No website found; Instagram handle is from EV Grieve."
+  },
+  {
+    "name": "Librae Bakery",
+    "address": "35 Cooper Sq",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10003",
+    "lat": 40.728089,
+    "lon": -73.990646,
+    "geocode_label": "35 COOPER SQUARE, New York, NY, USA",
+    "categories": [
+      "mideast",
+      "nordic"
+    ],
+    "features": {},
+    "known_for": "Self-described third-culture bakery with Bahraini roots and Danish technique, turning out seasonal laminated pastries, sourdough and coffee on Cooper Square.",
+    "order": "The pistachio croissant with coffee.",
+    "price": "$$",
+    "since": 2022,
+    "website": "https://www.libraebakery.com/",
+    "sources": [
+      "https://www.libraebakery.com/",
+      "https://evgrieve.com/search/label/Librae%20Bakery",
+      "https://www.google.com/maps/place/?q=place_id:ChIJDyCs8UNZwokRaNcdvn_c6jU"
+    ],
+    "open_evidence": "Google Maps listing (1,400+ reviews) checked 22 Dec 2026 shows regular hours with a Dec 25, 2026 closure set; not on EV Grieve's 2025-2026 closings pages.",
+    "confidence": "high",
+    "notes": "Daytime only (closes 4:30-5pm). Expect a line at peak times."
+  },
+  {
+    "name": "Dominique Ansel Workshop",
+    "address": "17 E 27th St",
+    "borough": "Manhattan",
+    "neighborhood": "NoMad",
+    "zip": "10016",
+    "lat": 40.743746,
+    "lon": -73.986349,
+    "geocode_label": "17 EAST 27 STREET, New York, NY, USA",
+    "categories": [
+      "french",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "The Cronut creator's croissant-focused bakery cafe attached to his pastry kitchen, known for laminated pastries, kouign amann and changing weekend specials.",
+    "order": "Kouign amann or a seasonal croissant.",
+    "price": "$$",
+    "since": 2021,
+    "website": "https://www.dominiqueanselny.com/",
+    "sources": [
+      "https://flatironnomad.nyc/2021/07/26/new-neighbor-dominique-ansel-workshop/",
+      "https://www.dominiqueanselny.com/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJo7FBbQdZwokR923ixkRp0xQ"
+    ],
+    "open_evidence": "Google Maps listing checked 22 Dec 2026 shows regular hours with a Dec 25, 2026 closure set; no closure reports found.",
+    "confidence": "high",
+    "notes": "Daytime only (closes 4-5pm). The original Dominique Ansel Bakery is in SoHo, outside this area."
+  },
+  {
+    "name": "Frenchette Bakery at the Whitney",
+    "address": "99 Gansevoort St",
+    "borough": "Manhattan",
+    "neighborhood": "Meatpacking District",
+    "zip": "10014",
+    "lat": 40.739636,
+    "lon": -74.008938,
+    "geocode_label": "99 GANSEVOORT STREET, New York, NY, USA",
+    "categories": [
+      "french",
+      "art"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "Bakery and cafe from the Frenchette team on the Whitney Museum's ground floor, open without a ticket for breads, pastries, pizzettes and wine.",
+    "order": "Pastry and coffee, or a pizzette with wine.",
+    "price": "$$",
+    "since": 2023,
+    "website": "https://whitney.org/visit/dining",
+    "sources": [
+      "https://whitney.org/visit/dining",
+      "https://www.google.com/maps/place/?q=place_id:ChIJk6-JsztZwokR2tg-g-uRBz0",
+      "https://www.theinfatuation.com/new-york/reviews/frenchette-bakery-whitney"
+    ],
+    "open_evidence": "Whitney Museum dining page lists the cafe's Dec 22-31, 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "No museum admission needed. Open late (to 10pm) on Fridays only; Tuesdays bakery menu only. The original Frenchette Bakery is in Tribeca."
+  },
+  {
+    "name": "Lysée",
+    "address": "44 E 21st St",
+    "borough": "Manhattan",
+    "neighborhood": "Flatiron",
+    "zip": "10010",
+    "lat": 40.739099,
+    "lon": -73.988249,
+    "geocode_label": "44 EAST 21 STREET, New York, NY, USA",
+    "categories": [
+      "korean",
+      "french",
+      "dessert"
+    ],
+    "features": {},
+    "known_for": "Korean-French pastry gallery from chef Eunji Lee, where sculptural cakes such as the corn mousse are displayed like artworks and tasting sets can be booked.",
+    "order": "The Corn and the signature Lysee mousse cake.",
+    "price": "$$$",
+    "since": 2022,
+    "website": "https://lyseenyc.com/",
+    "sources": [
+      "https://lyseenyc.com/",
+      "https://timeout.com/newyork/news/a-french-korean-dessert-gallery-just-opened-in-flatiron-063022",
+      "https://www.google.com/maps/place/?q=place_id:ChIJw9h8wGpZwokRitJrDNaSqrg"
+    ],
+    "open_evidence": "Official site lists current hours, holiday specials through 12/31 and 2027 galette des rois pre-orders.",
+    "confidence": "high",
+    "notes": "Primarily a pastry boutique; seating is limited and the sit-down tasting is by reservation."
+  },
+  {
+    "name": "La Cabra",
+    "address": "152 2nd Ave",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10003",
+    "lat": 40.729353,
+    "lon": -73.986664,
+    "geocode_label": "152 2 AVENUE, New York, NY, USA",
+    "categories": [
+      "nordic",
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "East Village bakery of the Danish roaster La Cabra, pairing bright light-roast coffee with a pastry counter that draws lines for cardamom buns and croissants.",
+    "order": "Cardamom bun and a filter coffee.",
+    "price": "$$",
+    "since": null,
+    "website": "https://us.lacabra.com/",
+    "sources": [
+      "https://us.lacabra.com/pages/locations",
+      "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+      "https://www.google.com/maps/place/?q=place_id:ChIJT994RulZwokRdgqQX0zc3QY"
+    ],
+    "open_evidence": "Listed with current hours on the official locations page (copyright 2026) and on Time Out's best coffee shops list updated Oct 2026.",
+    "confidence": "high",
+    "notes": "Other NYC locations: SoHo (284 Lafayette St), Chelsea (515 W 18th St) and a Bushwick roastery."
+  },
+  {
+    "name": "Smør Bakery",
+    "address": "437 E 12th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10009",
+    "lat": 40.729489,
+    "lon": -73.981711,
+    "geocode_label": "437 EAST 12 STREET, New York, NY, USA",
+    "categories": [
+      "nordic"
+    ],
+    "features": {},
+    "known_for": "Nordic bakery from the team behind the Scandinavian restaurant Smor two doors away, baking sourdough loaves and cardamom buns with well-made espresso drinks.",
+    "order": "Cardamom bun and a flat white.",
+    "price": "$$",
+    "since": 2022,
+    "website": "https://www.smorbakery.com/",
+    "sources": [
+      "https://evgrieve.com/2022/08/openings-smr-bakery-on-12th-street.html",
+      "https://www.theinfatuation.com/new-york/reviews/smor-bakery-east-village",
+      "https://www.google.com/maps/place/?q=place_id:ChIJUfxhTaNZwokREQ7ahLkUZR4"
+    ],
+    "open_evidence": "Google Maps listing checked 22 Dec 2026 shows daily 8am-5pm hours with recent reviews; not on EV Grieve's 2025-2026 closings pages.",
+    "confidence": "high",
+    "notes": "Official site loads only via JavaScript, so details came from Google and EV Grieve."
+  },
+  {
+    "name": "Devoción",
+    "address": "25 E 20th St",
+    "borough": "Manhattan",
+    "neighborhood": "Flatiron",
+    "zip": "10003",
+    "lat": 40.739124,
+    "lon": -73.989108,
+    "geocode_label": "25 EAST 20 STREET, New York, NY, USA",
+    "categories": [
+      "latin",
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Colombian-rooted roaster serving unusually fresh coffee, dry-milled in Bogota and roasted in Brooklyn days later, in a plant-filled Flatiron cafe.",
+    "order": "Drip coffee with a guava cheese croissant.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.devocion.com/",
+    "sources": [
+      "https://www.devocion.com/pages/locations",
+      "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+      "https://www.google.com/maps/place/?q=place_id:ChIJH1KZKilZwokRYwSxtHI3_N0"
+    ],
+    "open_evidence": "On Time Out's best coffee shops list updated Oct 2026; Google Maps listing shows Dec 24-26, 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "One of six NYC Devocion cafes (flagship in Williamsburg). Seating is limited at busy times."
+  },
+  {
+    "name": "Citizen of Chelsea",
+    "address": "401 W 25th St",
+    "borough": "Manhattan",
+    "neighborhood": "Chelsea",
+    "zip": "10001",
+    "lat": 40.748108,
+    "lon": -74.00057,
+    "geocode_label": "401 WEST 25 STREET, New York, NY, USA",
+    "categories": [
+      "aussie"
+    ],
+    "features": {},
+    "known_for": "The original shop of an Australian-run all-day cafe group, established in 2016: specialty coffee, avocado toast and hearty breakfast plates in west Chelsea.",
+    "order": "Avocado toast with a specialty coffee.",
+    "price": "$$",
+    "since": 2016,
+    "website": "https://citizenallday.com/",
+    "sources": [
+      "https://citizenallday.com/",
+      "https://www.theinfatuation.com/new-york/reviews/citizens-of-chelsea",
+      "https://www.google.com/maps/place/?q=place_id:ChIJK2fErLBZwokRk6aRBp_yqGI"
+    ],
+    "open_evidence": "Listed as the Chelsea location on the group's current site; Google Maps listing (6,000+ reviews) checked 22 Dec 2026 shows daily hours.",
+    "confidence": "medium",
+    "notes": "Long known as 'Citizens of Chelsea'; the group now brands as Citizen and also has SoHo and Texas locations. Operates as a busy sit-down brunch cafe."
+  },
+  {
+    "name": "Book Club Bar",
+    "address": "197 E 3rd St",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10009",
+    "lat": 40.722996,
+    "lon": -73.983228,
+    "geocode_label": "197 EAST 3 STREET, New York, NY, USA",
+    "categories": [
+      "books"
+    ],
+    "features": {
+      "late": true,
+      "alcohol": true
+    },
+    "known_for": "Independent bookstore with an espresso and cocktail bar inside, running from morning coffee to late-night drinks with frequent readings and events.",
+    "order": "Espresso by day, a house cocktail at night.",
+    "price": "$$",
+    "since": 2019,
+    "website": "https://www.bookclubbar.com/",
+    "sources": [
+      "https://evgrieve.com/2026/06/book-club-bar-reopens-after-spring.html",
+      "https://www.bookclubbar.com/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJwxHj5iBZwokR_pY9e5OhHNs"
+    ],
+    "open_evidence": "EV Grieve reported its reopening on June 6, 2026 after a short refresh, and in-store sales of its cocktail book in Sept 2026; Google shows Dec 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "Closed May 4 to June 6, 2026 for repairs, now reopened. A second location opened in Bushwick in May 2026."
+  },
+  {
+    "name": "Do Not Feed Alligators",
+    "address": "337 Bleecker St",
+    "borough": "Manhattan",
+    "neighborhood": "West Village",
+    "zip": "10014",
+    "lat": 40.733678,
+    "lon": -74.004256,
+    "geocode_label": "337 BLEECKER STREET, New York, NY, USA",
+    "categories": [
+      "specialty"
+    ],
+    "features": {
+      "nolaptop": true
+    },
+    "known_for": "Minimalist Bleecker Street coffee shop with a no-laptop rule, rotating single-origin beans from guest roasters and its own line of books and apparel.",
+    "order": "Pour-over, plus the bread and butter with eggs.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.donotfeedalligators.com/",
+    "sources": [
+      "https://www.donotfeedalligators.com/",
+      "https://www.theinfatuation.com/new-york/reviews/do-not-feed-alligators",
+      "https://www.google.com/maps/place/?q=place_id:ChIJx3Lned1ZwokRHpVK3qlZZMA"
+    ],
+    "open_evidence": "Official site copyright 2026 with new product drops; Google Maps listing (1,100+ reviews) checked 22 Dec 2026 shows current hours.",
+    "confidence": "high",
+    "notes": "Google lists hours to midnight Thursday to Saturday."
+  },
+  {
+    "name": "The Uncommons",
+    "address": "230 Thompson St",
+    "borough": "Manhattan",
+    "neighborhood": "Greenwich Village",
+    "zip": "10012",
+    "lat": 40.729348,
+    "lon": -73.99866,
+    "geocode_label": "230 THOMPSON STREET, New York, NY, USA",
+    "categories": [
+      "games"
+    ],
+    "features": {
+      "late": true,
+      "alcohol": true
+    },
+    "known_for": "Manhattan's first board game cafe: a large library of games to play at your table, Magic: The Gathering nights, and coffee, beer and cider.",
+    "order": "Coffee or a cider with a table game.",
+    "price": "$$",
+    "since": 2013,
+    "website": "https://uncommonsnyc.com/",
+    "sources": [
+      "https://uncommonsnyc.com/",
+      "https://www.timeout.com/newyork/things-to-do/board-game-cafes-to-play-catan-and-dnd-in-nyc",
+      "https://www.google.com/maps/place/?q=place_id:ChIJiWmIvJFZwokRVdr0ZDWdHu4"
+    ],
+    "open_evidence": "Official site lists current hours and weekly events; Google Maps listing (1,600+ reviews) checked 22 Dec 2026 shows it open daily to 11pm or midnight.",
+    "confidence": "high",
+    "notes": "A per-person fee applies to play from the game library; check the site for current rates."
+  },
+  {
+    "name": "Hex & Co. Union Square",
+    "address": "801 Broadway",
+    "borough": "Manhattan",
+    "neighborhood": "Union Square",
+    "zip": "10003",
+    "lat": 40.732847,
+    "lon": -73.991801,
+    "geocode_label": "801 B'WAY, New York, NY, USA",
+    "categories": [
+      "games"
+    ],
+    "features": {
+      "late": true,
+      "alcohol": true
+    },
+    "known_for": "Downtown branch of the city's three-shop board game cafe, with hundreds of games to borrow, trading-card cases and a cafe-bar for long sessions.",
+    "order": "Coffee or a beer while you play.",
+    "price": "$$",
+    "since": 2023,
+    "website": "https://www.hexnyc.com/",
+    "sources": [
+      "https://www.hexnyc.com/",
+      "https://www.timeout.com/newyork/news/this-new-board-game-cafe-near-union-square-is-packed-with-500-games-052623",
+      "https://www.google.com/maps/place/?q=place_id:ChIJhf65m-9ZwokR4Y2x7-DwdmE"
+    ],
+    "open_evidence": "Official site lists Union Square hours (daily 10am-11pm) and holiday 2026 / New Year's 2027 plans.",
+    "confidence": "high",
+    "notes": "Per-person table fee (about $10-20 per recent Google reviews). Other Hex & Co. cafes are uptown at 2911 Broadway and 1462 1st Ave. At the corner of E 11th St."
+  },
+  {
+    "name": "Boris & Horton",
+    "address": "195 Avenue A",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10009",
+    "lat": 40.729338,
+    "lon": -73.981619,
+    "geocode_label": "195 AVENUE A, New York, NY, USA",
+    "categories": [
+      "animals"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "New York's first dog cafe: a regular coffee counter on one side and a dog dining room on the other where pups can roam off leash.",
+    "order": "Coffee and a pastry, plus a dog treat.",
+    "price": "$$",
+    "since": 2018,
+    "website": "https://www.borisandhorton.com/",
+    "sources": [
+      "https://www.borisandhorton.com/",
+      "https://evgrieve.com/search/label/Boris%20%26%20Horton",
+      "https://www.google.com/maps/place/?q=place_id:ChIJG6_BbHZZwokRS6lKU3rCUtk"
+    ],
+    "open_evidence": "EV Grieve described it as open in a Sept 29, 2026 post; official site lists current hours and a holiday lounge; Google shows Dec 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "Closed in Dec 2024 and reopened April 2025 under a new owner. Bringing a dog costs $5 per visit unless you are a member; humans without dogs are welcome."
+  },
+  {
+    "name": "Rosecrans",
+    "address": "7 Greenwich Ave",
+    "borough": "Manhattan",
+    "neighborhood": "West Village",
+    "zip": "10014",
+    "lat": 40.734221,
+    "lon": -74.000004,
+    "geocode_label": "7 GREENWICH AVENUE, New York, NY, USA",
+    "categories": [
+      "plants"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "Half florist, half cafe: order coffee or loose-leaf tea and sit among buckets of flowers and plants while arrangements are made beside you.",
+    "order": "Coffee or loose-leaf tea among the flowers.",
+    "price": "$$",
+    "since": 2019,
+    "website": "https://rosecransnyc.com/",
+    "sources": [
+      "https://theshopkeepers.com/shops/rosecrans",
+      "https://www.google.com/maps/place/?q=place_id:ChIJz7kB_UxZwokR-_QAHH9v3lU",
+      "https://devourtours.com/blog/coffee-shops-in-the-west-village/"
+    ],
+    "open_evidence": "Google Maps listing ('Rosecrans Florist & Cafe') checked 22 Dec 2026 shows daily hours to 9-10pm and recent reviews.",
+    "confidence": "medium",
+    "notes": "Official site could not be fetched (link not verified by opening). Evidence of current operation rests mainly on the Google listing."
+  },
+  {
+    "name": "Abraço",
+    "address": "81 E 7th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10003",
+    "lat": 40.727357,
+    "lon": -73.986157,
+    "geocode_label": "81 EAST 7 STREET, New York, NY, USA",
+    "categories": [
+      "specialty"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "known_for": "East Village espresso bar with a devoted following since 2007, known for strong coffee, house-baked olive oil cake and a lively, sociable room.",
+    "order": "Cortado and a slice of olive oil cake.",
+    "price": "$$",
+    "since": 2007,
+    "website": "https://www.abraconyc.com/",
+    "sources": [
+      "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+      "https://www.google.com/maps/place/?q=place_id:ChIJA9c33pxZwokRzubVjQK9pFM",
+      "https://evgrieve.com/2022/03/indoor-service-is-back-at-abraco.html"
+    ],
+    "open_evidence": "On Time Out's best coffee shops list updated Oct 2026; Google Maps listing shows Dec 24-25, 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "Stays open into the evening Thursday to Saturday. Official site could not be fetched (link not verified by opening)."
+  },
+  {
+    "name": "Ninth Street Espresso",
+    "address": "700 E 9th St",
+    "borough": "Manhattan",
+    "neighborhood": "Alphabet City",
+    "zip": "10009",
+    "lat": 40.725071,
+    "lon": -73.977823,
+    "geocode_label": "700 EAST 9 STREET, New York, NY, USA",
+    "categories": [
+      "specialty"
+    ],
+    "features": {
+      "roasts": true
+    },
+    "known_for": "Pioneering Alphabet City espresso bar and roaster with a famously pared-back menu, no-nonsense service and a loyal neighborhood crowd.",
+    "order": "Espresso with milk, sized to taste.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.ninthstreetespresso.com/",
+    "sources": [
+      "https://www.ninthstreetespresso.com/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJzeWUWndZwokRyAM_ckmcdDY",
+      "https://evgrieve.com/search/label/Ninth%20Street%20Espresso"
+    ],
+    "open_evidence": "Official site copyright 2026; Google Maps listing checked 22 Dec 2026 shows daily 7am-7pm hours plus Dec 24-25, 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "The original shop, at Avenue C. Commonly cited as founded in 2001 (not re-verified, so 'since' left null). A second East Village shop is at 341 E 10th St."
+  },
+  {
+    "name": "Coffee Project New York",
+    "address": "239 E 5th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10003",
+    "lat": 40.727048,
+    "lon": -73.989189,
+    "geocode_label": "239 EAST 5 STREET, New York, NY, USA",
+    "categories": [
+      "specialty"
+    ],
+    "features": {},
+    "known_for": "Tiny original shop of a Malaysian-owned specialty coffee group, with an ambitious pour-over list and nitro cold brew in a sliver of a storefront.",
+    "order": "Nitro cold brew or a single-origin pour-over.",
+    "price": "$$",
+    "since": null,
+    "website": "https://coffeeprojectny.com/",
+    "sources": [
+      "https://www.theinfatuation.com/new-york/guides/nyc-asian-owned-coffee-tea-shops-cafes",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ_dckWptZwokR_LkU9WxPNZ4"
+    ],
+    "open_evidence": "Google Maps listing checked 22 Dec 2026 shows current hours including Dec 22-25, 2026 special hours and recent reviews.",
+    "confidence": "high",
+    "notes": "Closed Mondays. The group has other NYC locations (including Chelsea). Official site link not verified by opening."
+  },
+  {
+    "name": "MUD",
+    "address": "307 E 9th St",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10003",
+    "lat": 40.729111,
+    "lon": -73.986633,
+    "geocode_label": "307 EAST 9 STREET, New York, NY, USA",
+    "categories": [
+      "oldschool"
+    ],
+    "features": {
+      "late": true,
+      "alcohol": true,
+      "outdoor": true
+    },
+    "known_for": "Orange-glowing East Village coffee institution that doubles as an all-day brunch spot, with a back room, beer and wine and its own strong house coffee.",
+    "order": "MUD coffee with the all-day brunch.",
+    "price": "$$",
+    "since": null,
+    "website": "https://www.onmud.com/",
+    "sources": [
+      "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+      "https://www.timeout.com/newyork/restaurants/mud",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ__DxT5xZwokRuMRCGAmQ9-E"
+    ],
+    "open_evidence": "On Time Out's best coffee shops list updated Oct 2026; Google Maps listing shows hours to 11pm plus Dec 24-25, 2026 holiday hours.",
+    "confidence": "high",
+    "notes": "Also called Mudspot. Long-running (commonly dated to the early 2000s; year not re-verified, so 'since' left null). 'Outdoor' is based on Google's beer-garden tag for its back garden."
+  },
+  {
+    "name": "Spot Dessert Bar",
+    "address": "13 St Marks Pl",
+    "borough": "Manhattan",
+    "neighborhood": "East Village",
+    "zip": "10003",
+    "lat": 40.729386,
+    "lon": -73.988923,
+    "geocode_label": "13 ST MARKS PLACE, New York, NY, USA",
+    "categories": [
+      "dessert"
+    ],
+    "features": {
+      "late": true
+    },
+    "known_for": "St. Marks dessert bar serving plated dessert tapas with Asian flavors, like matcha lava cake and a cheesecake potted like a plant, until midnight or later.",
+    "order": "Matcha Lava cake or the Golden Toast.",
+    "price": "$$$",
+    "since": null,
+    "website": "https://www.spotdessertbar.com/",
+    "sources": [
+      "https://www.spotdessertbar.com/",
+      "https://www.google.com/maps/place/?q=place_id:ChIJ0QCeh5tZwokRh9J_3uvSPjU"
+    ],
+    "open_evidence": "Official site (copyright 2026) promotes its Fall/Winter 2026 seasonal menu; Google Maps listing (3,200+ reviews) shows hours to midnight-1am.",
+    "confidence": "high",
+    "notes": "Waits are common in the evening. The brand has other locations outside this area."
+  },
+  {
+    "name": "Kosmic Community Anti Bar & Coffee Shop",
+    "address": "115 Avenue C",
+    "borough": "Manhattan",
+    "neighborhood": "Alphabet City",
+    "zip": "10009",
+    "lat": 40.724459,
+    "lon": -73.978863,
+    "geocode_label": "115 AVENUE C, New York, NY, USA",
+    "categories": [
+      "community"
+    ],
+    "features": {
+      "late": true,
+      "laptop": true
+    },
+    "known_for": "Alcohol-free anti bar and coffee shop with living-room seating, bookshelves, teas, yerba mate and Italian sodas, open past midnight as a sober third space.",
+    "order": "Hibiscus vanilla tea or an Italian soda.",
+    "price": "$$",
+    "since": 2024,
+    "website": "https://kosmiccommunityantibar.com/",
+    "sources": [
+      "https://evgrieve.com/2024/05/the-east-village-full-of-bars-gets-anti.html",
+      "https://ma.to/venue/kosmiccommunityantibar",
+      "https://www.google.com/maps/place/?q=place_id:ChIJw0_igYBZwokRXYWWgT-1JJ8"
+    ],
+    "open_evidence": "Google Maps listing checked 22 Dec 2026 shows hours to midnight-2am plus Dec 24-25, 2026 holiday hours; event listings ran in April 2026.",
+    "confidence": "medium",
+    "notes": "Opens in the afternoon (2pm weekdays, noon Thu-Sun per Google). Website address taken from an events listing, not opened."
+  }
+]
