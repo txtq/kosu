@@ -1,0 +1,30 @@
+/* Every drawing does one small thing when it is pointed at, opened or landed on: add .go to its svg (Site.go does, and takes it off).
+   Shared by all of them: tip (and its pour), steam (and drip, the same downwards), roll, open, sway, slide, squash. Transforms and opacity only, each under
+   600 ms, ending exactly where it began. A part may set: --lean, --deep, --wide, --sx, --sy, --by, --far, --i (its turn), --rest (0: unseen at rest),
+   --u (one step, 1px of a 24 wide drawing; 0 turns it on the spot). */
+.ic { overflow: visible; display: block }
+svg g[class^=g-] { transform-box: view-box }
+
+@media (prefers-reduced-motion: no-preference) {
+  .go :is(.g-tip, .g-pour, .g-steam, .g-drip, .g-roll, .g-open, .g-sway, .g-squash, .g-slide) { animation: calc(var(--arrive) * 1.16) var(--glide) calc(var(--i, 0) * var(--stagger)) backwards }
+  .go .g-tip { animation-name: g-tip } .go .g-pour { animation-name: g-pour } .go .g-steam { animation-name: g-steam } .go .g-drip { animation-name: g-drip }
+  .go .g-roll { animation-name: g-roll } .go .g-open { animation-name: g-open } .go .g-sway { animation-name: g-sway } .go .g-squash { animation-name: g-squash } .go .g-slide { animation-name: g-slide }
+}
+
+/* leans over, holds while it pours, swings back a little too far */
+@keyframes g-tip { 34%, 58% { transform: rotate(var(--lean)) } 82% { transform: rotate(calc(var(--lean) * -.18)) } }
+@keyframes g-pour { 0%, 30% { opacity: 0; transform: translateY(calc(var(--u, 1px) * -1)) scale(.3) } 42% { opacity: 1; transform: none; animation-timing-function: cubic-bezier(.5, 0, 1, .7) } 72% { opacity: 1; transform: translateY(calc(var(--u, 1px) * 5)) } 78%, 100% { opacity: 0; transform: translateY(calc(var(--u, 1px) * 6)) scale(1.300, .4) } }
+/* curls up and away, and a new curl grows where it was */
+@keyframes g-steam { 0% { opacity: var(--rest) } 45% { opacity: 0; transform: translateY(calc(var(--u, 1px) * -4)) scale(.75, 1.150) } 46% { opacity: 0; transform: translateY(calc(var(--u, 1px) * 3)) scale(.6) } 78% { opacity: 1; transform: translateY(calc(var(--u, 1px) * -.8)) } 100% { opacity: var(--rest) } }
+/* falls, and the next one swells above it */
+@keyframes g-drip { 0% { animation-timing-function: cubic-bezier(.5, 0, 1, .7) } 36% { opacity: 1; transform: translateY(calc(var(--u, 1px) * 4)) } 42% { opacity: 0; transform: translateY(calc(var(--u, 1px) * 5)) scale(1.300, .4) } 43% { opacity: 0; transform: translateY(calc(var(--u, 1px) * -2)) scale(.2) } 80% { opacity: 1; transform: scale(1.120) } }
+/* a small hop with one full turn in it, landing with weight */
+@keyframes g-roll { 45% { transform: translateY(calc(var(--u, 1px) * -2.500)) rotate(200deg) } 78% { transform: rotate(372deg) } 100% { transform: rotate(360deg) } }
+/* shuts most of the way, then falls open */
+@keyframes g-open { 34% { transform: scale(var(--sx), var(--sy)) } 74% { transform: scale(calc(1.070 - .07 * var(--sx)), 1.040) } }
+/* a breeze: there, back, and still */
+@keyframes g-sway { 24% { transform: rotate(calc(var(--by, 1) * -11deg)) } 54% { transform: rotate(calc(var(--by, 1) * 8deg)) } 80% { transform: rotate(calc(var(--by, 1) * -3deg)) } }
+/* pushed along a counter: away, then back to your place and a touch past it */
+@keyframes g-slide { 38% { transform: translateX(calc(var(--u, 1px) * var(--far, -6))) } 78% { transform: translateX(calc(var(--u, 1px) * var(--far, -6) * -.12)) } }
+/* gives under a finger and springs back. With --deep near 0 it is a blink */
+@keyframes g-squash { 32% { transform: scale(var(--wide, 1.080), var(--deep)) } 66% { transform: scale(calc(2 - var(--wide, 1.080)), calc(1.150 - .15 * var(--deep))) } 84% { transform: scale(1.010, .985) } }
