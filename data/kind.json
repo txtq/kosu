@@ -186,7 +186,16 @@
 "clockface-coffee": "cafe",
 "devocion-williamsburg": "roastery",
 "porto-rico-importing-co": "takeout",
-"hancock-cafe": "cafe"
+"hancock-cafe": "cafe",
+"sundays-off-cafe": "espresso",
+"dukagjini-burek": "bakery",
+"same-time-tomorrow": "cafe",
+"cocina-consuelo": "kitchen",
+"ngatso-cafe": "cafe",
+"el-cafe-at-ora": "cafe",
+"la-gran-uruguaya": "bakery",
+"letys-bakery": "pastry",
+"kunst-coffee-haus": "cafe"
 },
 "fallback": {
 "specialty": "espresso",

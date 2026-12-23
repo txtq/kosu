@@ -151,5 +151,14 @@
 "clockface-coffee": {"size": "tiny", "seats": "bench and tables outside", "setting": "blue corrugated metal front, old tile floor, walk-up window", "line": "Tiny blue metal-fronted shop with a bench and tables outside"},
 "devocion-williamsburg": {"size": "large", "seats": "sofas, tables and a counter", "sound": "lively", "stay": "linger", "setting": "skylight, brick, plant wall, leather sofas", "line": "Big skylit brick room with leather sofas and a wall of plants"},
 "porto-rico-importing-co": {"size": "counter", "seats": "a bench or two outside", "stay": "quick", "setting": "sacks of beans, tea jars, tin ceiling", "line": "Old bean and tea shop with a to-go counter, no seats inside"},
-"hancock-cafe": {"size": "small", "seats": "booths at the back", "light": "soft", "stay": "linger", "setting": "rough plaster, dark wood, purple and black floor", "line": "Small laptop-free room below the street, with books and records"}
+"hancock-cafe": {"size": "small", "seats": "booths at the back", "light": "soft", "stay": "linger", "setting": "rough plaster, dark wood, purple and black floor", "line": "Small laptop-free room below the street, with books and records"},
+"sundays-off-cafe": {"size": "counter", "seats": "outside only", "setting": "near Pelham Bay Park", "line": "Tiny coffee counter with seats outside only"},
+"dukagjini-burek": {"size": "small", "seats": "a few tables", "setting": "looks like an old pizza parlor", "line": "Plain little burek shop with a few tables"},
+"same-time-tomorrow": {"seats": "couches, bistro tables and a standing bar", "stay": "linger", "setting": "back lounge with vintage couches and art", "line": "Coffee bar with a vintage lounge, art and books"},
+"cocina-consuelo": {"size": "small", "setting": "sunny yellow and bright blue", "line": "Small, colorful Mexican kitchen for breakfast and lunch"},
+"ngatso-cafe": {"sound": "easy", "stay": "laptop tables, board games", "setting": "Tibetan trinkets and games", "line": "Calm Tibetan cafe with board games and laptop tables"},
+"el-cafe-at-ora": {"setting": "working flower shop", "line": "Coffee bar with seats among the flowers in a florist's shop"},
+"la-gran-uruguaya": {"sound": "lively", "setting": "football keepsakes, mate cups, flags and televisions", "line": "Busy Uruguayan bakery cafe with football on the screens"},
+"letys-bakery": {"line": "Neighborhood Italian pastry shop and cafe with loyal regulars"},
+"kunst-coffee-haus": {"seats": "two levels, small tables, outside", "setting": "plants everywhere, up to the ceiling", "line": "Two-level Bayside coffee house overgrown with plants"}
 }
