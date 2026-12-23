@@ -181,6 +181,7 @@ window.Words = (() => {
           days.forEach(d => { week[d] = more_ && week[d] ? [...week[d], [from, to]] : [[from, to]]; }); days = []; some = true;
         }
       }
+      if (days.some(d => !week[d])) return null; // days named without a full time ("Sat-Sun from 8am") are not days it is closed
     }
     const hm = t => String(Math.floor(t / 60) % 24).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0');
     return some ? Object.fromEntries(Object.entries(week).filter(([, s]) => s.length).map(([d, s]) => [DAYS[d], s.map(([a, b]) => hm(a) + '-' + hm(b)).join(',')])) : null;
