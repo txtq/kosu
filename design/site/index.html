@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>kosu.</title>
+<meta name="description" content="A map and list for finding good cafes in New York.">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-title" content="kosu.">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.css">
+<link rel="stylesheet" href="signs.css">
+<link rel="stylesheet" href="gestures.css">
+<link rel="stylesheet" href="map.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="quiz.css">
+<script src="../kit/data.js"></script>
+<script>for (const c of CITY) c.had = { cats: c.cats, feat: c.feat }; // core.js empties these two; words.js puts them back</script>
+<script src="../kit/core.js"></script>
+<script src="../kit/more.js"></script>
+<script src="types.js"></script>
+<script src="signs.js"></script>
+<script src="words.js"></script>
+</head>
+<body class="view-list" data-view="list">
+
+<main class="left" id="left">
+  <header class="head" id="head">
+    <div class="topline">
+      <!-- the logo: design/logo/chosen/bird-small.svg and wordmark.svg, unchanged; each letter is its own path so it can move. The head bobs once when the page opens; under the mouse the bird hops and flaps, and the letters rise one after another as if a train went by under them -->
+      <a class="mark" id="mark" href="./" aria-label="kosu. Back to the first view">
+        <svg class="m-bird" viewBox="0 0 16 16" aria-hidden="true"><path class="m-wing" fill="#1f4fd8" d="M.9 4.2L9 7.5A5.6 5.6 0 0 1 6.6 15A8 8 0 0 1 .9 4.2Z"/><path class="m-neck" fill="#f364a2" d="M9 7.5V4A3.4 3.4 0 0 1 15.8 4H14V8A7 7 0 0 1 6.6 15A5.6 5.6 0 0 0 9 7.5Z"/></svg>
+        <svg class="m-word" viewBox="-0.6 -36.6 428.2 139.2" fill="currentColor" aria-hidden="true"><path style="--i:0" d="M0 -36H35V42L55 0H79.9V9A64 64 0 0 0 79.9 91V100H55L35 58V100H0Z"/><path style="--i:1" d="M77 50a52 52 0 1 1 104 0a52 52 0 1 1 -104 0ZM110 50a19 19 0 1 0 38 0a19 19 0 1 0 -38 0Z"/><path style="--i:2" d="M221.5 -2H274.5V22H233.5A8 8 0 0 0 233.5 38H245.5A32 32 0 0 1 277.5 70V70A32 32 0 0 1 245.5 102H176.4V93A64 64 0 0 0 186.5 78H233.5A8 8 0 0 0 233.5 62H221.5A32 32 0 0 1 189.5 30V30A32 32 0 0 1 221.5 -2Z"/><path style="--i:3" d="M289.5 0H323.5V64A12 12 0 0 0 347.5 64V0H381.5V56A46 46 0 0 1 289.5 56Z"/><path style="--i:4" d="M389 82a19 19 0 1 1 38 0a19 19 0 1 1 -38 0Z"/></svg>
+      </a>
+      <form class="search" id="search" role="search">
+        <label for="q" data-icon="search"><span class="sr">Search cafes</span></label>
+        <input id="q" type="search" placeholder="Search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+        <button type="button" class="icon" id="q-clear" aria-label="Clear search" data-icon="close" hidden></button>
+      </form>
+      <button type="button" class="bar" id="filter-open" aria-expanded="false" aria-controls="filter" data-icon="filter"><span>Filter</span><b id="filter-n" hidden></b></button>
+    </div>
+    <div class="tuck" id="tuck">
+      <div class="types" id="types" role="group" aria-label="Types of cafe"></div>
+      <div class="kinds" id="kinds" role="group" aria-label="Kinds" hidden></div>
+      <div class="titleline">
+        <h1 id="title" tabindex="-1"></h1>
+        <div class="choice" id="choice" role="dialog" aria-label="Choose a place" hidden></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="list" id="list" tabindex="-1">
+    <ol class="rows" id="rows" aria-label="Cafes"></ol>
+    <div id="after"></div>
+  </div>
+
+  <section class="filter" id="filter" aria-label="Filter" hidden></section>
+  <div class="pages" id="pages"></div>
+</main>
+
+<!-- the big easy buttons: along the top of the map on a wide screen, under the thumb on a phone -->
+<nav class="tools" id="tools" aria-label="Tools">
+  <button type="button" id="t-view"><i></i><span>Map</span></button>
+  <button type="button" id="t-near" aria-pressed="false"><i data-icon="near"></i><span>Near me</span></button>
+  <button type="button" id="t-luck"><i data-icon="surprise"></i><span>Surprise me</span></button>
+  <button type="button" id="t-quiz" aria-label="Take the quiz"><i data-icon="quiz"></i><span><span class="long">Take the quiz</span><span class="short">Quiz</span></span></button>
+  <button type="button" id="t-saved" aria-pressed="false"><i data-icon="saved"></i><span>Saved</span><b id="saved-n" hidden></b></button>
+</nav>
+
+<!-- the map lies under everything at full width; the panel only covers a part of it -->
+<section class="mapside" id="mapside" aria-label="Map">
+  <div id="map"></div>
+  <div class="map-tools" id="map-tools"></div>
+</section>
+
+<div class="peek" id="peek" hidden></div>
+<div class="notice" id="notice" role="status"></div>
+<p class="sr" id="told" role="status"></p>
+<dialog class="viewer" id="viewer" aria-label="Photos"></dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.js"></script>
+<script src="pigeon.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>

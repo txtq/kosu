@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>I want a good cafe anywhere in New York</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar" hidden></div>
+<main id="page">
+  <section id="home">
+    <h1 id="sentence" class="first"></h1>
+    <div id="under"></div>
+    <div id="choose" hidden></div>
+    <div id="results">
+      <div id="band" class="slot"></div>
+      <div id="answers"></div>
+      <div id="more"></div>
+    </div>
+  </section>
+  <article id="detail" hidden></article>
+</main>
+<aside id="side" class="slot" aria-label="Map"></aside>
+<div id="map"><div id="canvas"></div><p id="mapnote" hidden></p><button id="grow" type="button"><span>Open map</span></button>
+  <button id="cityon" type="button" aria-pressed="false"></button></div>
+<div id="peek" hidden></div>
+<button id="tomap" class="low" type="button" hidden></button>
+<a id="godir" class="low" target="_blank" rel="noopener" hidden>Directions</a>
+<p id="say" role="status" class="unseen"></p>
+<script src="../kit/data.js"></script>
+<script src="../kit/core.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signs: The City</title>
+<link rel="stylesheet" href="signs.css">
+<style>
+  body { margin: 0; padding: 32px 28px 60px; background: #fff; color: #14181b; font: 400 17px/1.45 Overpass, Arial, sans-serif; -webkit-font-smoothing: antialiased }
+  h1.t { font-size: 34px; line-height: 1.1; margin: 0 0 6px } .lead { max-width: 640px; margin: 0 0 26px; color: #56616a }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 30px } button { font: 700 16px/1 Overpass, Arial, sans-serif; color: inherit; background: #eef2f4; border: 0; border-radius: 4px; padding: 15px 16px 11px; min-height: 44px; cursor: pointer } button[aria-pressed=true] { background: #14181b; color: #fff }
+  button:focus-visible { outline: 3px solid #14181b; outline-offset: 2px }
+  #wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--w, 653px)), var(--w, 653px))); gap: 44px 34px } article { width: min(100%, var(--w, 653px)) }
+  article header { display: flex; justify-content: space-between; align-items: end; gap: 12px; margin-bottom: 14px } h2 { font-size: 20px; line-height: 1.2; margin: 0 } h2 small { display: block; font-weight: 400; font-size: 16px; color: #56616a } .why { margin: 10px 0 0; max-width: 60ch }
+  .names { display: flex; gap: 4px }
+</style>
+</head>
+<body>
+<h1 class="t">The City</h1>
+<p class="lead">Seven signs New York built for itself, one for each family of cafe. Same place, same size, same reading order: name, kind and area, score, corner.</p>
+<div class="bar" id="bar"><button data-w="653">Panel 653</button><button data-w="760">760</button><button data-w="517">517</button><button data-w="350">Phone 350</button><button id="all">Play all</button></div>
+<div id="wall"></div>
+<script src="signs.js"></script>
+<script>
+const SHOW = [
+  ['coffee', 'Serious coffee', 'Cast iron sidewalk lights', 'Iron and glass from the old workshop streets, lit from the cellar. For people who treat coffee as engineering.', [
+    ['SEY Coffee', 'Serious coffee in East Williamsburg', ['Grattan St', 'Morgan Av'], 4.6], ['Abraço', 'Serious coffee in the East Village', ['E 7 St', '1 Av'], 4.1]]],
+  ['tea', 'Tea & matcha', 'Tile mosaic name tablet', 'Fired clay and glaze, set by hand one piece at a time. A teapot is made of the same things, and takes the same patience.', [
+    ['Té Company', 'Tea room in the West Village', ['W 10 St', 'Waverly Pl'], 5], ['Setsugekka East Village', 'Matcha in the East Village', ['E 7 St', '1 Av'], 4.5]]],
+  ['sweet', 'Sweet tooth', 'Glazed terracotta', 'A hundred years ago the city iced its buildings: shells, beads and scallops out of a mould. It is pastry work in clay.', [
+    ['Dominique Ansel Bakery', 'French pastry in SoHo', ['Spring St', 'Sullivan St'], 4.3], ["L'Appartement 4F", 'French bakery in Brooklyn Heights', ['Montague St', 'Henry St'], 4.4]]],
+  ['old', 'Old New York', 'Painted brick wall', 'The old name still up on the side of the building, a fire escape throwing its shadow over it. These places outlasted the paint.', [
+    ["Veniero's Pasticceria & Caffe", 'Italian cafe in the East Village', ['E 11 St', '1 Av'], 4.5], ['Caffe Reggio', 'Italian cafe in Greenwich Village', ['MacDougal St', 'W 3 St'], 3.5]]],
+  ['world', 'Around the world', 'Destination roll', 'The roll in the front of a train runs past everywhere else before it stops where you are going.', [
+    ['The Hungarian Pastry Shop', 'Hungarian cafe in Morningside Heights', ['Amsterdam Av', 'W 111 St'], 4.4], ['Phê', 'Vietnamese cafe in Chinatown', ['Forsyth St', 'Hester St'], null], ['Kam Hing Coffee Shop', 'Chinese cafe in Chinatown', ['Baxter St', 'Canal St'], 4.7], ['Church of Sweden Cafe', 'Nordic cafe in Midtown East', ['E 48 St', '5 Av'], null], ['Yafa Cafe', 'Yemeni coffee in Sunset Park', ['4 Av', '44 St'], 4.5]]],
+  ['todo', 'Something to do', 'Street closed for play', 'The city has closed streets for play since 1914. A plank across the road and a plate you cannot miss: something is on.', [
+    ['The Uncommons', 'Board games in Greenwich Village', ['Thompson St', 'W 3 St'], 4.5], ['The Lot Radio Kiosk', 'Live radio in Greenpoint', ['Nassau Av', 'Banker St'], null]]],
+  ['cause', 'Good cause', 'Bronze plaque', 'How the city says thank you. The bronze goes green and the letters stay bright where hands touch them.', [
+    ['Principles GI Coffee House', 'Community cafe in Gowanus', ['9 St', '2 Av'], 4.8], ['Moss Café', 'Community cafe in Riverdale', ['Johnson Av', 'W 235 St'], null]]]
+];
+const wall = document.getElementById('wall'), all = [];
+CitySigns.ready.then(() => {
+  for (const [type, label, made, why, names] of SHOW) {
+    const a = document.createElement('article'); a.innerHTML = `<header><h2>${label.replace('&', '&amp;')}<small>${made}</small></h2><div class="names"><button class="next">Next name</button><button class="again">Play</button></div></header><div class="s"></div><p class="why">${why}</p>`; wall.append(a);
+    const el = a.querySelector('.s'); let i = 0; const set = still => { const [name, line, corner, score] = names[i]; CitySigns.sign(el, { type, name, line, corner, score, still }); };
+    a.querySelector('.next').onclick = () => { i = (i + 1) % names.length; set(); }; a.querySelector('.again').onclick = () => CitySigns.play(el); all.push({ el, set, a, pick: (n, still) => { i = n % names.length; set(still); } });
+  }
+  const w = n => { document.body.style.setProperty('--w', n + 'px'); document.querySelectorAll('[data-w]').forEach(b => b.setAttribute('aria-pressed', b.dataset.w == n)); all.forEach(x => x.set(true)); };
+  document.getElementById('bar').onclick = e => { const n = e.target.dataset.w; if (n) w(n); else if (e.target.id === 'all') all.forEach(x => CitySigns.play(x.el)); };
+  window.WALL = { all, w }; const q = new URLSearchParams(location.search); w(q.get('w') || (innerWidth < 700 ? 350 : 653)); if (q.has('n')) all.forEach(x => x.pick(+q.get('n'), true));
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,2035 @@
+{
+ "keep": [
+  {
+   "id": "yafa-cafe",
+   "name": "Yafa Cafe",
+   "addr": "4415 4th Ave",
+   "boro": "Brooklyn",
+   "hood": "Sunset Park",
+   "zip": "11220",
+   "lat": 40.649671,
+   "lon": -74.009225,
+   "cats": [
+    "mideast",
+    "specialty"
+   ],
+   "feat": [
+    "laptop",
+    "roasts"
+   ],
+   "known": "A Yemeni coffee shop that brews only coffee grown in Yemen, with cardamom drinks, books and art on brick walls, and a kitchen that cooks all day.",
+   "order": "Pistachio cappuccino with cardamom",
+   "since": null,
+   "web": "https://toast.app/r/yafacafe/order",
+   "instagram": null,
+   "phone": "347-578-1376",
+   "why": "It pairs coffee grown only in Yemen with a proper hot kitchen, and two separate guides describe it as a room to settle into.",
+   "room": "Long room with plenty of tables, wifi, and a front area with books, plants and wicker chairs.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-south-brooklyn-271310.html",
+     "year": 2025,
+     "says": "Yemeni coffees roasted in house, a cozy and stylish room, and an all-day kitchen."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Bryan Kim",
+     "url": "https://www.theinfatuation.com/new-york/reviews/yafa-cafe",
+     "year": 2020
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-06-22",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "lips-cafe",
+   "name": "Lips Cafe",
+   "addr": "1412 Nostrand Ave",
+   "boro": "Brooklyn",
+   "hood": "Flatbush",
+   "zip": "11226",
+   "lat": 40.652054,
+   "lon": -73.949718,
+   "cats": [
+    "latin",
+    "community"
+   ],
+   "feat": [
+    "laptop"
+   ],
+   "known": "A mother-and-son Little Caribbean coffee shop and art space where lattes share the menu with bake and saltfish, with pop-ups and shows on the side.",
+   "order": "Oat milk latte with bake and saltfish",
+   "since": 2019,
+   "web": "https://www.lipscafebk.com/",
+   "instagram": "lipscafe__",
+   "phone": "646-617-3715",
+   "why": "Neighbourhood writers and Time Out both send people here for the food and the welcome as much as for the coffee.",
+   "room": "Spacious cafe and art space that works for meeting a friend.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Morgan Carter and Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+     "year": 2026,
+     "says": "Listed among the best coffee shops in the city."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Shelley Worrell",
+     "url": "https://www.theinfatuation.com/new-york/reviews/lips-cafe",
+     "year": 2021
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": null,
+     "url": "https://www.bkmag.com/2024/03/08/at-lips-cafe-community-is-as-strong-as-the-coffee/",
+     "year": 2024,
+     "says": "A profile that rates the sense of community as highly as the coffee."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+    "date": "2026-10-08",
+    "what": "Listed as a current pick in the Time Out coffee guide"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "antilles-cafe",
+   "name": "Antilles Cafe",
+   "addr": "1170 Nostrand Ave",
+   "boro": "Brooklyn",
+   "hood": "Prospect Lefferts Gardens",
+   "zip": "11225",
+   "lat": 40.658929,
+   "lon": -73.950765,
+   "cats": [
+    "latin"
+   ],
+   "feat": [],
+   "known": "A small Haitian and Dominican cafe run by two old friends, where saltfish goes into a banh mi and caramelized plantain syrup goes into the latte.",
+   "order": "Plantain brulee latte and the saltfish banh mi",
+   "since": 2024,
+   "web": "https://antillesofbrooklyn.carrd.co/",
+   "instagram": "antillesofbrooklyn",
+   "phone": null,
+   "why": "A Time Out critic gave it four stars out of five for food and drinks that blend two island kitchens.",
+   "room": null,
+   "best_time": null,
+   "price": "Drinks $5 to $11, food $9 to $15 (Time Out, October 2026)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/bars/antilles-cafe",
+     "year": 2026,
+     "says": "Four of five stars: loved the saltfish banh mi, plantain latte and griot, but found portions small."
+    },
+    {
+     "source": "Ojala",
+     "author": null,
+     "url": "https://www.ojala.mx/en/ojala-en/brooklyns-antilles-cafe-builds-community-across-divides",
+     "year": null,
+     "says": "A reported visit on how the cafe brings Haitian and Dominican neighbours together."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.timeout.com/newyork/bars/antilles-cafe",
+    "date": "2026-10-06",
+    "what": "Time Out review of a current visit"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "brooklyn-farmacy-soda-fountain",
+   "name": "Brooklyn Farmacy & Soda Fountain",
+   "addr": "513 Henry St",
+   "boro": "Brooklyn",
+   "hood": "Carroll Gardens",
+   "zip": "11231",
+   "lat": 40.684034,
+   "lon": -73.999441,
+   "cats": [
+    "dessert",
+    "oldschool"
+   ],
+   "feat": [
+    "alcohol"
+   ],
+   "known": "A brother and sister run this soda fountain inside a restored 1920s apothecary, making egg creams, floats, malts and very large ice cream sundaes.",
+   "order": "Chocolate egg cream or the Potato Head sundae",
+   "since": null,
+   "web": "https://www.brooklynfarmacyandsodafountain.com/",
+   "instagram": "brooklynfarmacy",
+   "phone": "718-522-6260",
+   "why": "Time Out gave it five stars, and the egg cream and the old pharmacy room are what visitors keep naming.",
+   "room": "Old tiled floor, walls of wooden apothecary drawers and a vintage soda fountain counter.",
+   "best_time": null,
+   "price": null,
+   "hours": "Daily 2pm to 10pm",
+   "hours_src": "https://www.brooklynfarmacyandsodafountain.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/brooklyn-farmacy-soda-fountain",
+     "year": 2026,
+     "says": "Five of five stars for the egg creams, inventive sundaes and the old apothecary room."
+    },
+    {
+     "source": "ABC7 Localish",
+     "author": "Quentin Tice",
+     "url": "https://abc7.com/videoClip/17295722/",
+     "year": 2025,
+     "says": "Puts its egg cream at the top and notes it won a national egg cream contest."
+    },
+    {
+     "source": "Spoon University",
+     "author": "Casey Clark",
+     "url": "https://spoonuniversity.com/school/hofstra/take-a-trip-back-in-time-at-brooklyn-farmacy-soda-fountain/",
+     "year": null,
+     "says": "Names the s'mores sundae a favorite and praises the sweet and salty Mr. Potato Head."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.timeout.com/newyork/restaurants/brooklyn-farmacy-soda-fountain",
+    "date": "2026-07-27",
+    "what": "Time Out review of a current visit"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "lappartement-4f",
+   "name": "L'Appartement 4F",
+   "addr": "115 Montague St",
+   "boro": "Brooklyn",
+   "hood": "Brooklyn Heights",
+   "zip": "11201",
+   "lat": 40.694952,
+   "lon": -73.994872,
+   "cats": [
+    "french"
+   ],
+   "feat": [
+    "alcohol"
+   ],
+   "known": "A French couple's bakery that grew out of their apartment, known for hand-rolled croissants and sourdough, with a natural wine bar in the same rooms at night.",
+   "order": "Raspberry almond croissant or tahini chocolate chip cookie",
+   "since": 2022,
+   "web": "https://www.lappartement4f.com/",
+   "instagram": "lappartement4f",
+   "phone": "347-599-0006",
+   "why": "The croissants still make critics' best lists years after the opening rush, and there are seats upstairs.",
+   "room": "Counter downstairs with simple wooden chairs upstairs.",
+   "best_time": null,
+   "price": "Tahini chocolate chip cookie $4 (Washington Square News, March 2025)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-croissants-nyc",
+     "year": 2026
+    },
+    {
+     "source": "Washington Square News",
+     "author": "Christobelle Rudes",
+     "url": "https://nyunews.com/culture/dining/2025/03/05/lappartement/",
+     "year": 2025,
+     "says": "Loved the light raspberry almond croissant and the nutty, salty tahini cookie."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-11-10",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "ferrane-bakery",
+   "name": "Ferrane Bakery",
+   "addr": "57 Clark St",
+   "boro": "Brooklyn",
+   "hood": "Brooklyn Heights",
+   "zip": "11201",
+   "lat": 40.697691,
+   "lon": -73.993869,
+   "cats": [
+    "nordic",
+    "african"
+   ],
+   "feat": [],
+   "known": "A Swedish bakery whose founders have Moroccan and Eritrean roots, making soft cardamom and vanilla buns to go with East African coffee.",
+   "order": "Cardamom bun",
+   "since": 2025,
+   "web": "https://ferranebakery.com/",
+   "instagram": "ferranebakery",
+   "phone": "646-339-2134",
+   "why": "Two food writers separately single out the cardamom baking, and one keeps going back for it.",
+   "room": "Has plenty of seating and a window onto the bakers at work.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Washington Square News",
+     "author": "Christobelle Rudes",
+     "url": "https://nyunews.com/culture/food/2025/10/07/ferrane-bakery-profile/",
+     "year": 2025,
+     "says": "Praises the soft cardamom and vanilla buns and the East African coffee."
+    },
+    {
+     "source": "The Takeout",
+     "author": "Joe Hoeffner",
+     "url": "https://www.thetakeout.com/2046138/local-bakeries-always-visit-in-nyc/",
+     "year": 2025,
+     "says": "One of five city bakeries he always returns to, for the cardamom cinnamon rolls without icing."
+    },
+    {
+     "source": "Brooklyn Bridge Parents",
+     "author": null,
+     "url": "https://brooklynbridgeparents.com/favorite-bakeries-in-our-neighborhoods-in-brooklyn/",
+     "year": null,
+     "says": "Calls the cardamom bun the thing not to miss."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-11-19",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "brooklyn-tea",
+   "name": "Brooklyn Tea",
+   "addr": "411 Lewis Ave",
+   "boro": "Brooklyn",
+   "hood": "Bed-Stuy",
+   "zip": "11233",
+   "lat": 40.681451,
+   "lon": -73.934734,
+   "cats": [
+    "tea"
+   ],
+   "feat": [],
+   "known": "A Black-owned tea room run by a certified tea sommelier and his wife, with more than 50 loose teas and a wall of jars you are invited to smell first.",
+   "order": "Cream Earl Grey, or ask to smell the jars and choose",
+   "since": 2019,
+   "web": "https://brooklyntea.com/",
+   "instagram": "brooklyntea",
+   "phone": "770-891-7032",
+   "why": "The owners walk you through the jars and help you choose, which won over one writer who disliked tea.",
+   "room": "Indoor seating, modern decor and free wifi, with a wall of tea jars by the door.",
+   "best_time": null,
+   "price": null,
+   "hours": "Daily 8am to 6pm, takeout only on Tuesday",
+   "hours_src": "https://brooklyntea.com/pages/brooklyn-tearoom-lewis",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "WhereItzAt",
+     "author": "Christopher Williams",
+     "url": "https://gowhereitzat.com/?p=13535",
+     "year": null,
+     "says": "Came in disliking tea, was walked through the jars, and found a lasting favorite."
+    },
+    {
+     "source": "Black-Owned Brooklyn",
+     "author": "Cynthia Giwa",
+     "url": "https://www.blackownedbrooklyn.com/stories/brooklyn-tea",
+     "year": null,
+     "says": "Describes a calm, communal room, good pastries and an interactive smelling wall."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-06-19",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "cafe-con-libros",
+   "name": "Cafe con Libros",
+   "addr": "724 Prospect Pl",
+   "boro": "Brooklyn",
+   "hood": "Crown Heights",
+   "zip": "11216",
+   "lat": 40.674417,
+   "lon": -73.952294,
+   "cats": [
+    "books",
+    "community"
+   ],
+   "feat": [],
+   "known": "A feminist bookshop and coffee counter founded by Kalima DeSuze, with book clubs and shelves mostly by and about women.",
+   "order": "Coffee with a book from the feminist shelves",
+   "since": 2017,
+   "web": "https://www.cafeconlibrosbk.com/",
+   "instagram": "cafeconlibros_bk",
+   "phone": "347-460-2838",
+   "why": "The book selection and the regulars who talk to each other are why local writers keep recommending it.",
+   "room": null,
+   "best_time": "Weekends, when it stays open until 5pm",
+   "price": null,
+   "hours": "Mon, Tue, Thu, Fri 10am to 2pm; Sat and Sun 10am to 5pm",
+   "hours_src": "https://www.cafeconlibrosbk.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Untapped New York",
+     "author": null,
+     "url": "https://untappedcities.com/2022/12/20/nyc-coziest-coffee-shops/4/",
+     "year": 2022,
+     "says": "Among its ten coziest coffee shops; a must for people who love both books and coffee."
+    },
+    {
+     "source": "Brownstoner",
+     "author": null,
+     "url": "https://www.brownstoner.com/brooklyn-life/crown-heights-bookstore-cafe-con-libros-724-prospect-place-feminist-bookclub-kalima-desuze",
+     "year": null,
+     "says": "A reported visit on how the shop serves both coffee and community."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-07-27",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "lizs-book-bar",
+   "name": "Liz's Book Bar",
+   "addr": "315 Smith St",
+   "boro": "Brooklyn",
+   "hood": "Carroll Gardens",
+   "zip": "11231",
+   "lat": 40.681286,
+   "lon": -73.994133,
+   "cats": [
+    "books"
+   ],
+   "feat": [
+    "late",
+    "alcohol"
+   ],
+   "known": "Novelist Maura Cheeks runs this bookshop with a bar along one side: coffee and Bien Cuit pastries by day, French and Italian wine and readings at night.",
+   "order": "Coffee by day, a glass of wine by night",
+   "since": 2024,
+   "web": "https://www.lizsbookbar.com/",
+   "instagram": null,
+   "phone": "215-605-1903",
+   "why": "Several guides pick it as a place to actually sit and read, and it moves easily from morning coffee to evening wine.",
+   "room": null,
+   "best_time": "Mornings for quiet reading or writing",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "DiningOut New York",
+     "author": "Julia Rittenberg",
+     "url": "https://diningout.com/new-york/nyc-best-bookstore-bars/",
+     "year": 2026,
+     "says": "Picks it among the best bookstore bars and calls it a loved neighbourhood fixture."
+    },
+    {
+     "source": "Rec League",
+     "author": "lexiesanon",
+     "url": "https://recleague.com/lexiesanon/r/121322-lizs-book-bar-in",
+     "year": null,
+     "says": "Recommends it for quiet wine, card games and mornings of writing."
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Hannah Berman",
+     "url": "https://www.bkmag.com/2024/06/30/lizs-book-bar/",
+     "year": 2024,
+     "says": "Visited at opening and profiled the owner and the room."
+    }
+   ],
+   "open_proof": {
+    "url": "https://diningout.com/new-york/nyc-best-bookstore-bars/",
+    "date": "2026-06-08",
+    "what": "Listed as open in a guide updated June 20, 2026"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "principles-gi-coffee-house",
+   "name": "Principles GI Coffee House",
+   "addr": "139 9th St",
+   "boro": "Brooklyn",
+   "hood": "Gowanus",
+   "zip": "11215",
+   "lat": 40.672258,
+   "lon": -73.992663,
+   "cats": [
+    "community",
+    "specialty"
+   ],
+   "feat": [],
+   "known": "A queer-owned, bike-minded coffeehouse in a garage, with pay-what-you-can coffee, a changing list of small roasters and a corner for fixing your bike.",
+   "order": "A pour-over, served black by house rule",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "347-218-4290",
+   "why": "It serves coffee from very good small roasters at whatever price you can pay, in a room built for neighbours.",
+   "room": "Large room with a bike repair area, bathrooms and wifi open to anyone, and a garage door raised in warm weather.",
+   "best_time": "Warm days, when the garage door is up",
+   "price": "Pay what you can (Sprudge, April 2025)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-south-brooklyn-271310.html",
+     "year": 2025,
+     "says": "Praises the rotating small roasters, pay-what-you-can coffee and strong point of view."
+    },
+    {
+     "source": "Spokes Stack",
+     "author": null,
+     "url": "https://spokesstack.substack.com/p/katies-living-room",
+     "year": null,
+     "says": "A cyclist's interview with owner Katie Bishop that treats the shop as a shared living room."
+    },
+    {
+     "source": "Brooklyn Bridge Parents",
+     "author": null,
+     "url": "https://brooklynbridgeparents.com/best-brooklyn-coffee-shops-for-quiet-work/",
+     "year": null,
+     "says": "Says cyclists love it and lists the no-tipping rule and constant events."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-07-24",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  }
+ ],
+ "drop": [
+  {
+   "id": "bilqis-coffee",
+   "name": "Bilqis Coffee",
+   "reason": "Open and promising, but only one real endorsement found (Brooklyn Paper, January 2025). Worth another look once a second writer covers it."
+  },
+  {
+   "id": "yellow-pear-coffee",
+   "name": "Yellow Pear Coffee",
+   "reason": "Opened July 2026. The Infatuation page says its writers had not visited yet, so nobody independent has vouched for it."
+  },
+  {
+   "id": "sip-play",
+   "name": "Sip & Play",
+   "reason": "A board game venue first. The coverage is about the games, and nothing found praises the coffee or food."
+  },
+  {
+   "id": "the-brooklyn-strategist",
+   "name": "The Brooklyn Strategist",
+   "reason": "A game club with a snack kitchen. No independent praise for it as a cafe was found."
+  },
+  {
+   "id": "next-move-cafe",
+   "name": "Next Move Cafe",
+   "reason": "An admission-based game venue. Coverage is about the games, and no recent sign of it as a cafe was found."
+  },
+  {
+   "id": "brooklyn-cat-cafe",
+   "name": "Brooklyn Cat Cafe",
+   "reason": "You book it for the rescue cats, not as a cafe, and its score is 4.0 from 188 votes. The theme alone does not clear the bar."
+  },
+  {
+   "id": "aoko-matcha",
+   "name": "Aoko Matcha",
+   "reason": "A second branch of a matcha brand. The Infatuation page for this shop was not based on a visit, and no second endorsement was found."
+  },
+  {
+   "id": "omonia-cafe",
+   "name": "Omonia Cafe",
+   "reason": "Score of 3.0 from 453 Yelp votes and no recent critic or local writer recommending it. Age and size are not enough."
+  },
+  {
+   "id": "masal-cafe",
+   "name": "Masal Cafe",
+   "reason": "Sources are only its own site and an ordering page. No independent writer praising it was found, which fits the owner's own view."
+  },
+  {
+   "id": "black-gold-records",
+   "name": "Black Gold Records",
+   "reason": "A good record shop, but the praise found is for the records and decor. The coffee is secondary, and nobody found recommends it as a cafe."
+  },
+  {
+   "id": "botani-cafe",
+   "name": "Botani Cafe",
+   "reason": "Pleasant plant shop and cafe, still open, but only opening coverage and directory pages were found, not two people recommending it."
+  },
+  {
+   "id": "still-life",
+   "name": "Still Life",
+   "reason": "Sources are its own site and a directory. It has a high score but no independent endorsement with a reason was found."
+  }
+ ],
+ "add": [
+  {
+   "name": "Welcome Home",
+   "addr": "1047 Bedford Ave",
+   "boro": "Brooklyn",
+   "hood": "Bed-Stuy",
+   "zip": "11216",
+   "lat": 40.688139,
+   "lon": -73.954851,
+   "cats": [
+    "dessert",
+    "french"
+   ],
+   "feat": [],
+   "known": "Two bakers who met at L'Appartement 4F run this green corner bakery, filling the counter with flaky savory pastries, corn cookies and focaccia sandwiches.",
+   "order": "Mortadella focaccia after 11am, or the corn cookie",
+   "since": 2024,
+   "web": "https://www.welcomehomebk.com/",
+   "instagram": null,
+   "phone": "914-960-3979",
+   "why": "Brooklyn Magazine and The Infatuation both name it among the best newer bakeries, and one says it keeps improving.",
+   "room": "All-green room with a counter in the window and a mural of baked goods.",
+   "best_time": "After 11am for sandwiches",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2026/06/08/best-bakeries-brooklyn/",
+     "year": 2026,
+     "says": "Warm corner spot; loves anything laminated, the bread pudding and the mortadella focaccia."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+     "year": 2026
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-08-17",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Brooklyn Granary & Mill",
+   "addr": "240 Huntington St",
+   "boro": "Brooklyn",
+   "hood": "Gowanus",
+   "zip": "11231",
+   "lat": 40.67487,
+   "lon": -73.99665,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "A bakery under its own stone flour mill, run by a former Blue Hill at Stone Barns baker, serving whole grain breads and a biscuit-scone filled with ham.",
+   "order": "Biscone with ham and butter",
+   "since": 2025,
+   "web": "https://brooklyngranaryandmill.com/",
+   "instagram": "brooklyngranaryandmill",
+   "phone": null,
+   "why": "The flour is milled upstairs, and two writers independently traveled for the same split biscone and loved it.",
+   "room": "Bright, clean ground floor in a new building by the canal.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon to Sat 7:30am to 3:30pm; Sun 8am to 3pm (closed Dec 25 to Jan 2)",
+   "hours_src": "https://brooklyngranaryandmill.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/brooklyn-granary-mill",
+     "year": 2025
+    },
+    {
+     "source": "Eat This NY",
+     "author": "Brian Hoffman",
+     "url": "https://eatthisny.com/?p=27315",
+     "year": null,
+     "says": "Made the ham biscone his dish of the week and found the trip well worth it."
+    }
+   ],
+   "open_proof": {
+    "url": "https://brooklyngranaryandmill.com/",
+    "date": "2026-12-22",
+    "what": "Own site shows current hours and a holiday closing with a January 3 reopening"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Saint Street Cakes",
+   "addr": "86 S Portland Ave",
+   "boro": "Brooklyn",
+   "hood": "Fort Greene",
+   "zip": "11217",
+   "lat": 40.686962,
+   "lon": -73.974583,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Morgan Knight's Fort Greene cake shop sells tall slices and small piped cakes any day of the week, so you do not need a birthday to stop in.",
+   "order": "Almond, pistachio and raspberry cake by the slice",
+   "since": null,
+   "web": "https://saintstreetcakes.com/",
+   "instagram": "saintstreetcakes",
+   "phone": "347-569-5395",
+   "why": "Two critics send people here for a slice on an ordinary day, and the cookies make a best-of list too.",
+   "room": null,
+   "best_time": null,
+   "price": "Mini cake $30 (The Infatuation, July 2025)",
+   "hours": "Weekdays 10am to 7pm; weekends 10am to 4pm",
+   "hours_src": "https://saintstreetcakes.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2026/06/08/best-bakeries-brooklyn/",
+     "year": 2026,
+     "says": "The best place in Brooklyn for a slice on a random day; loves the almond pistachio raspberry."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/saint-street-cakes",
+     "year": 2025
+    }
+   ],
+   "open_proof": {
+    "url": "https://saintstreetcakes.com/",
+    "date": "2026-12-22",
+    "what": "Own site shows shop hours and says January custom orders are open"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Dolly's",
+   "addr": "53 Rockaway Ave",
+   "boro": "Brooklyn",
+   "hood": "Bed-Stuy",
+   "zip": "11233",
+   "lat": 40.681304,
+   "lon": -73.911428,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "A tiny bakery and coffee shop with a changing case of honey buns, giant cookies and ube morning buns, plus a cheesesteak egg sandwich on sesame milk bread.",
+   "order": "Cheesesteak egg sandwich and a honey bun",
+   "since": null,
+   "web": "https://www.dollysbk.com/",
+   "instagram": "dollysbk",
+   "phone": "347-543-2981",
+   "why": "Time Out ranked it first among the city's bakeries, and three separate writers praise the breakfast sandwich or the buns.",
+   "room": null,
+   "best_time": "Early, before it sells out; check Instagram for that day's menu",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/dollys",
+     "year": 2026,
+     "says": "Four of five stars for surprising bakes, breakfast sandwiches and soft serve sundaes."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/dollys",
+     "year": 2025
+    },
+    {
+     "source": "Crumbs of NYC",
+     "author": "Madeline Marcella",
+     "url": "https://nycornowhere.substack.com/p/the-bakery-boom",
+     "year": 2025,
+     "says": "Includes it among the new bakeries worth seeking out."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-12-04",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Vato",
+   "addr": "226 7th Ave",
+   "boro": "Brooklyn",
+   "hood": "Park Slope",
+   "zip": "11215",
+   "lat": 40.670138,
+   "lon": -73.978879,
+   "cats": [
+    "latin"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "The daytime spot from the Corima team, pressing sourdough flour tortillas each day for northern Mexican burritos, with conchas and cinnamon rolls beside them.",
+   "order": "Bean and cheese burrito and a yuzu custard concha",
+   "since": 2025,
+   "web": null,
+   "instagram": null,
+   "phone": "915-408-0578",
+   "why": "Three critics agree on the tortillas and on the pastry, a rare double for one small counter.",
+   "room": "Mostly takeaway, with a few seats inside and a backyard.",
+   "best_time": "When there is no line; otherwise expect a short wait",
+   "price": "10 flour tortillas for $10 (The Infatuation, March 2026)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/vato",
+     "year": 2026,
+     "says": "Four of five stars; soft daily tortillas, a standout cinnamon roll and crackly conchas."
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2026/06/08/best-bakeries-brooklyn/",
+     "year": 2026,
+     "says": "The best pairing of breakfast burrito and concha he has eaten."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/vato",
+     "year": 2026
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-10-03",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Diljan Bakery",
+   "addr": "330 Hicks St",
+   "boro": "Brooklyn",
+   "hood": "Brooklyn Heights",
+   "zip": "11201",
+   "lat": 40.691348,
+   "lon": -73.99771,
+   "cats": [
+    "southasia",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "A tiny Afghan bakery from the Little Flower Cafe team and baker Bryan Ford, with hot naan, flavored cream cheeses and saffron cream croissants.",
+   "order": "Saffron Shah pastry, or naan with cream cheese",
+   "since": 2025,
+   "web": null,
+   "instagram": "diljanbakery",
+   "phone": "718-873-1280",
+   "why": "Three food writers each fell for something different on a short menu, from the naan to the milk fudge.",
+   "room": "Very small with few seats; the line moves.",
+   "best_time": null,
+   "price": "Sheer pira $10 (Eat This NY, seen December 2026)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Chowhound",
+     "author": "Amber Sutherland-Namako",
+     "url": "https://www.chowhound.com/2179494/new-york-city-bakery-worth-the-wait/",
+     "year": 2026,
+     "says": "Says it is worth the wait for the saffron pastry and the halwa sticky bun."
+    },
+    {
+     "source": "Eat This NY",
+     "author": "Brian Hoffman",
+     "url": "https://eatthisny.com/?p=27493",
+     "year": null,
+     "says": "Singles out the sheer pira, an Afghan milk fudge topped with custard."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/diljan",
+     "year": 2025
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.chowhound.com/2179494/new-york-city-bakery-worth-the-wait/",
+    "date": "2026-05-23",
+    "what": "Chowhound account of a visit"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Miolin Bakery",
+   "addr": "422 7th Ave",
+   "boro": "Brooklyn",
+   "hood": "Park Slope",
+   "zip": "11215",
+   "lat": 40.663974,
+   "lon": -73.984021,
+   "cats": [
+    "french",
+    "dessert"
+   ],
+   "feat": [
+    "nolaptop"
+   ],
+   "known": "Claudio and Pamela Miolin's dark marble corner bakery makes striped fruit croissants, twice-baked almond croissants and filled kouign amann on Wednesdays.",
+   "order": "Twice-baked almond croissant; kouign amann on Wednesday",
+   "since": 2024,
+   "web": "https://www.miolinbakery.com/",
+   "instagram": "miolinbakery",
+   "phone": "917-376-4666",
+   "why": "Its croissants have won over Time Out, The Infatuation and a national critic's list, and it is still a family shop.",
+   "room": "Small, with a few tables in sunny windows. No laptops.",
+   "best_time": "From 8am, before the best croissants go",
+   "price": null,
+   "hours": "Tue to Fri 8am to 3pm; Sat and Sun 8am to 2pm; closed Mon",
+   "hours_src": "https://www.miolinbakery.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/miolin-bakery",
+     "year": 2026,
+     "says": "Four of five stars; a real contender for the best croissants in Park Slope."
+    },
+    {
+     "source": "Patch, on a New York Times list",
+     "author": null,
+     "url": "https://patch.com/new-york/parkslope/park-slope-bakery-has-one-nyc-s-best-croissants-report-says",
+     "year": 2025,
+     "says": "Reports that Mahira Rivers put it among the 21 best croissants in the city."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.miolinbakery.com/",
+    "date": "2026-12-22",
+    "what": "Own site posts holiday closing dates and a January 2 return to normal hours"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Four & Twenty Blackbirds",
+   "addr": "439 3rd Ave",
+   "boro": "Brooklyn",
+   "hood": "Gowanus",
+   "zip": "11215",
+   "lat": 40.67204,
+   "lon": -73.990172,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "A pie shop started by two sisters from South Dakota, selling slices of salty honey, lemon chess and seasonal fruit pie at long shared tables.",
+   "order": "A slice of Salty Honey pie",
+   "since": null,
+   "web": "https://birdsblack.com/",
+   "instagram": "birdsblack",
+   "phone": "718-499-2917",
+   "why": "The salty honey slice is one thing done very well, and critics are still naming it in 2026.",
+   "room": "Comfortable communal tables that invite a second slice.",
+   "best_time": null,
+   "price": "Pie slices under $7 (The Infatuation, November 2026)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/best-bakeries-in-NYC",
+     "year": 2026,
+     "says": "Four of five stars; loves the floral, savory salty honey custard and the communal tables."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Allie Conti",
+     "url": "https://www.theinfatuation.com/new-york/reviews/four-twenty-blackbirds",
+     "year": 2026
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/reviews/four-twenty-blackbirds",
+    "date": "2026-11-23",
+    "what": "Infatuation review of the open shop"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Thea",
+   "addr": "17 Greene Ave",
+   "boro": "Brooklyn",
+   "hood": "Fort Greene",
+   "zip": "11238",
+   "lat": 40.685927,
+   "lon": -73.972607,
+   "cats": [
+    "mediterranean",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "A small bakery from chef Tomer Blechman of Miss Ada and Theodora, with tahini banana bread, bourekas and savory babka baked beside the coffee.",
+   "order": "Kataifi croissant if there is one, or tahini banana bread",
+   "since": 2024,
+   "web": null,
+   "instagram": null,
+   "phone": "786-719-8393",
+   "why": "A Brooklyn Magazine critic ranked it second in the borough and called one croissant probably his best pastry of that year.",
+   "room": null,
+   "best_time": "Before 8am for the full choice",
+   "price": "Kataifi croissant $6, tahini banana bread $3.75 (Brooklyn Magazine, September 2024)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/03/brooklyn-bites-eight-great-new-school-bakeries-in-the-borough/",
+     "year": 2024,
+     "says": "Ranked second in Brooklyn; probably his best single pastry of the year was the kataifi croissant."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/thea-bakery",
+     "year": 2024
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-07-16",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Je T'aime Patisserie",
+   "addr": "471 Marcus Garvey Blvd",
+   "boro": "Brooklyn",
+   "hood": "Bed-Stuy",
+   "zip": "11216",
+   "lat": 40.680772,
+   "lon": -73.937597,
+   "cats": [
+    "french",
+    "dessert"
+   ],
+   "feat": [
+    "laptop"
+   ],
+   "known": "Jatee Kearsley's Black-owned French bakery makes creme brulee tarts and quiche all week and saves its wildest filled croissants for the weekend.",
+   "order": "Creme brulee tart; special croissants on weekends",
+   "since": 2023,
+   "web": "https://www.jetaimebk.com/",
+   "instagram": "jetaimepatisserie",
+   "phone": "718-400-8730",
+   "why": "Two critics praise serious French baking in a neighbourhood shop that also accepts SNAP.",
+   "room": "Has a seating area that is calm enough for some work on a quiet weekday.",
+   "best_time": "Weekends for the special croissants",
+   "price": null,
+   "hours": "Wed and Thu 7:30am to 4pm; Fri to Sun 8am to 5pm",
+   "hours_src": "https://www.jetaimebk.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/je-taime-patisserie",
+     "year": 2025
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/03/brooklyn-bites-eight-great-new-school-bakeries-in-the-borough/",
+     "year": 2024,
+     "says": "Named among eight great newer bakeries in the borough."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-04-09",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Xin Fa Bakery",
+   "addr": "5617 8th Ave",
+   "boro": "Brooklyn",
+   "hood": "Sunset Park",
+   "zip": "11220",
+   "lat": 40.637594,
+   "lon": -74.00735,
+   "cats": [
+    "chinese",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "A busy Chinatown bakery known for one thing above all: Portuguese-style egg tarts with flaky crust and barely set custard, sold warm to a fast-moving line.",
+   "order": "Portuguese egg tarts, eaten warm on the sidewalk",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "718-871-2889",
+   "why": "The Infatuation says these are the best egg tarts in the city, and chef Calvin Eng sends people here for the same tart.",
+   "room": "A takeaway counter.",
+   "best_time": "Morning; tarts can sell out by 11am",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+     "year": 2026
+    },
+    {
+     "source": "Gothamist",
+     "author": "Farideh Sadeghin",
+     "url": "https://api-prod.gothamist.com/food/where-to-eat-in-sunset-parks-chinatown-according-to-bonnies-chef-calvin-eng",
+     "year": 2023,
+     "says": "Chef Calvin Eng picks the warm egg tart and warns that they sell out."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-11-30",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Fan-Fan Doughnuts",
+   "addr": "448 Lafayette Ave",
+   "boro": "Brooklyn",
+   "hood": "Bed-Stuy",
+   "zip": "11205",
+   "lat": 40.689191,
+   "lon": -73.957187,
+   "cats": [
+    "dessert",
+    "latin"
+   ],
+   "feat": [],
+   "known": "Pastry chef Fany Gerson's doughnut shop, known for long filled fan-fans and Mexican flavors such as guava with cheese and cafe con leche.",
+   "order": "Guava and cheese fan-fan",
+   "since": 2020,
+   "web": "https://www.fan-fandoughnuts.com/",
+   "instagram": "fanfandoughnuts",
+   "phone": "347-533-7544",
+   "why": "Ranked second among Brooklyn's doughnut shops by a critic who loves the guava flavors, as does The Infatuation.",
+   "room": "No seats inside, but a long bench outside.",
+   "best_time": null,
+   "price": "Doughnuts $4 to $5 (Brooklyn Magazine, September 2024)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/17/brooklyn-bites-the-boroughs-9-best-doughnut-shops/",
+     "year": 2024,
+     "says": "Second best doughnuts in Brooklyn; always wants the cafe con leche and anything with guava."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/fan-fan-doughnuts",
+     "year": 2022
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-08-15",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Villager",
+   "addr": "841 Classon Ave",
+   "boro": "Brooklyn",
+   "hood": "Crown Heights",
+   "zip": "11238",
+   "lat": 40.672002,
+   "lon": -73.961099,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "laptop",
+    "outdoor"
+   ],
+   "known": "A plant-lined coffee bar pouring beans from roasters such as DAK and La Cabra, where the barista brings every espresso and pour-over to your table.",
+   "order": "A pour-over from the current guest roaster",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "929-601-6662",
+   "why": "It is one of the most careful coffee bars in the area, praised by a coffee magazine and by a local guide.",
+   "room": "Plants in the front window, small flowers on the tables and a few places to perch.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-south-brooklyn-271310.html",
+     "year": 2025,
+     "says": "Admires the roaster list, the adjusted brewing water and drinks brought to each table."
+    },
+    {
+     "source": "Brooklyn Bridge Parents",
+     "author": null,
+     "url": "https://brooklynbridgeparents.com/best-brooklyn-coffee-shops-for-quiet-work/",
+     "year": null,
+     "says": "Says it has devoted coffee-loving regulars and a beautifully designed space."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-04-02",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Hamlet Coffee Company",
+   "addr": "465 Rogers Ave",
+   "boro": "Brooklyn",
+   "hood": "Prospect Lefferts Gardens",
+   "zip": "11225",
+   "lat": 40.660987,
+   "lon": -73.953565,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "A women-owned Korean American coffee shop with beans from a changing set of roasters, big sunny windows and a small garden behind.",
+   "order": "Drip coffee and banana bread in the back garden",
+   "since": 2020,
+   "web": null,
+   "instagram": null,
+   "phone": "718-612-2743",
+   "why": "Two guides four years apart praise the coffee, and the garden gives you a reason to stay.",
+   "room": "Simple and sunny, with big windows and a garden out back.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-south-brooklyn-271310.html",
+     "year": 2025,
+     "says": "Likes the wide roaster choice, the banana bread and the cozy garden."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Esther Cho",
+     "url": "https://www.theinfatuation.com/new-york/reviews/hamlet-coffee-company",
+     "year": 2021
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-08-18",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Southside Coffee",
+   "addr": "652 6th Ave",
+   "boro": "Brooklyn",
+   "hood": "South Slope",
+   "zip": "11215",
+   "lat": 40.661219,
+   "lon": -73.989972,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [],
+   "known": "A takeaway window with Counter Culture coffee, cinnamon buns and the New School, a bacon and egg sandwich with a spicy miso tahini sauce.",
+   "order": "New School egg sandwich and a cinnamon bun",
+   "since": null,
+   "web": "https://www.southsidecoffee.com/",
+   "instagram": null,
+   "phone": "347-599-2884",
+   "why": "People line up for one of the city's best breakfast sandwiches, as The Infatuation still says in 2026.",
+   "room": "Window service only, with a bench or two outside.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Arden Shore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/southside-coffee",
+     "year": 2021
+    },
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-south-brooklyn-271310.html",
+     "year": 2025,
+     "says": "Notes the long lines for buns, corn muffins and sandwiches."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-05-19",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Ciao, Gloria",
+   "addr": "550 Vanderbilt Ave",
+   "boro": "Brooklyn",
+   "hood": "Prospect Heights",
+   "zip": "11238",
+   "lat": 40.680302,
+   "lon": -73.967922,
+   "cats": [
+    "italian",
+    "dessert"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Renato Poliafito, who co-founded Baked, runs this Italian American cafe with a deep pastry case, good egg sandwiches and tables by tall windows.",
+   "order": "Prosciutto, egg and cheese on brioche",
+   "since": 2019,
+   "web": "https://www.ciaogloria.com/",
+   "instagram": "ciaogloria",
+   "phone": "716-666-2426",
+   "why": "It works equally well for cake, breakfast or lunch, and both guides describe a place you want to sit down in.",
+   "room": "Modern room with big windows on Vanderbilt and seats out front. Laptops limited on weekdays, not allowed on weekends.",
+   "best_time": null,
+   "price": "Overnight oats $9.50 (own menu, December 2026)",
+   "hours": "Mon to Fri 8am to 5pm; Sat and Sun 9am to 5pm",
+   "hours_src": "https://www.ciaogloria.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-south-brooklyn-271310.html",
+     "year": 2025,
+     "says": "Finds it very welcoming and likes the danishes, Italian cakes and oatmeal cream pies."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/ciao-gloria",
+     "year": 2019
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-09-15",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Sofreh Cafe",
+   "addr": "216 Flatbush Ave",
+   "boro": "Brooklyn",
+   "hood": "Park Slope",
+   "zip": "11217",
+   "lat": 40.68113,
+   "lon": -73.975346,
+   "cats": [
+    "mideast"
+   ],
+   "feat": [],
+   "known": "Nasim Alikhani's Persian bakery and daytime cafe, a small sister to her restaurant nearby, with cake yazdi, chai, herb frittata and date banana bread.",
+   "order": "Chai with cardamom syrup and a cake yazdi",
+   "since": 2024,
+   "web": "https://www.sofrehcafe.com/",
+   "instagram": "sofreh_cafe",
+   "phone": "646-662-0909",
+   "why": "Two critics recommend both the Persian sweets and the savory pastry, in a calm room a block from the restaurant.",
+   "room": "Simple, quiet room with tables for sharing a few plates.",
+   "best_time": "Weekends for the rose doughnuts",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/sofreh-cafe",
+     "year": 2024
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/03/brooklyn-bites-eight-great-new-school-bakeries-in-the-borough/",
+     "year": 2024,
+     "says": "Picks the Persian sweets, banana bread and weekend rose doughnuts."
+    }
+   ],
+   "open_proof": {
+    "url": "https://ny1.com/nyc/brooklyn/news/2026/04/03/iranian-born-chef-of-sofreh-speaks-out-against-u-s--israeli-war-on-iran",
+    "date": "2026-04-03",
+    "what": "NY1 describes the cafe as currently run by Alikhani"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Shaikh's Place (Donut Shoppe)",
+   "addr": "1503 Avenue U",
+   "boro": "Brooklyn",
+   "hood": "Sheepshead Bay",
+   "zip": "11229",
+   "lat": 40.598852,
+   "lon": -73.956262,
+   "cats": [
+    "oldschool",
+    "dessert"
+   ],
+   "feat": [
+    "late",
+    "cashonly"
+   ],
+   "known": "An all-night doughnut counter dating from 1961, where Shaikh Kalam still makes light raised and cake doughnuts for about a dollar each.",
+   "order": "Chocolate cake doughnut and a raised glazed",
+   "since": 1961,
+   "web": null,
+   "instagram": null,
+   "phone": "718-375-2572",
+   "why": "The Infatuation has not found lighter classic doughnuts, and Brooklyn Magazine ranks them third in the borough.",
+   "room": "Old-style counter that keeps much of its original decor and sign.",
+   "best_time": null,
+   "price": "Doughnuts $1 (Brooklyn Magazine, September 2024)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/17/brooklyn-bites-the-boroughs-9-best-doughnut-shops/",
+     "year": 2024,
+     "says": "Third in Brooklyn; delicious, surprisingly light classics from a 24-hour shop."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/shaikhs-place-donuts",
+     "year": null
+    },
+    {
+     "source": "Tasting Table",
+     "author": null,
+     "url": "https://www.tastingtable.com/2149736/nyc-donut-shop-shaikhs-place/",
+     "year": null,
+     "says": "Praises the tender doughnuts, the price and the preserved old room."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-12-07",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Yardsale Cafe",
+   "addr": "620 5th Ave",
+   "boro": "Brooklyn",
+   "hood": "South Slope",
+   "zip": "11215",
+   "lat": 40.663357,
+   "lon": -73.991338,
+   "cats": [
+    "dessert",
+    "hobby"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Shawn Peled's tiny bakery shares its shelves with flea market finds, and turns out babka, sticky cinnamon buns and a very chocolate-heavy cookie.",
+   "order": "Too Much Chocolate Cookie or a slab of babka",
+   "since": 2020,
+   "web": "https://www.yardsalecafe.com/",
+   "instagram": null,
+   "phone": "929-477-0167",
+   "why": "Two critics came for the oddity of a vintage shop and left praising the baking, which is all by the owner.",
+   "room": "Only a couple of seats inside, among the vintage things, and a small back patio.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/?p=69781",
+     "year": 2021,
+     "says": "Found everything at the counter exceptional, above all babka, cinnamon bun and cheesecake."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/yardsale-cafe",
+     "year": 2025
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-09-23",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Baked",
+   "addr": "359 Van Brunt St",
+   "boro": "Brooklyn",
+   "hood": "Red Hook",
+   "zip": "11231",
+   "lat": 40.676957,
+   "lon": -74.013342,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Red Hook's bakery since 2005, a snug cafe for deep dark brownies, blondies, layered caramel bars and fruit pies on the main shopping street.",
+   "order": "Sweet and salty brownie",
+   "since": 2005,
+   "web": null,
+   "instagram": null,
+   "phone": "718-222-0345",
+   "why": "After twenty years it is still on Time Out's 2026 best bakeries list for its brownies and apple pie.",
+   "room": "Snug bakery and cafe.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/best-bakeries-in-NYC",
+     "year": 2026,
+     "says": "Loves the brownies in two styles, the blondies and the apple pie."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/baked",
+     "year": 2021
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-07-15",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Lakou Cafe",
+   "addr": "195 Utica Ave",
+   "boro": "Brooklyn",
+   "hood": "Crown Heights",
+   "zip": "11213",
+   "lat": 40.672067,
+   "lon": -73.930806,
+   "cats": [
+    "latin",
+    "vegan"
+   ],
+   "feat": [
+    "late",
+    "laptop"
+   ],
+   "known": "Cassandre Davilmar left corporate law to open this Haitian cafe, serving spiced lattes, flaky patties and jackfruit griot from morning until late.",
+   "order": "Haitian-spiced latte and a patty",
+   "since": 2018,
+   "web": "https://www.lakoucafe.com/",
+   "instagram": "lakoucafe",
+   "phone": "347-295-0566",
+   "why": "It is a rare place where you can work over a Haitian latte and then stay for a full Haitian meal.",
+   "room": "Long cushioned bench, wood tables and woven lamps, with plenty of daylight.",
+   "best_time": null,
+   "price": null,
+   "hours": "Sun to Thu 9am to 9:30pm; Fri and Sat 9am to 11:30pm",
+   "hours_src": "https://www.lakoucafe.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/lakou-cafe",
+     "year": 2023
+    },
+    {
+     "source": "Black-Owned Brooklyn",
+     "author": "Cynthia Giwa",
+     "url": "https://www.blackownedbrooklyn.com/stories/lakou-cafe",
+     "year": null,
+     "says": "Describes a bright room that works as a gathering place for the block."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-06-19",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Head Hi",
+   "addr": "146 Flushing Ave",
+   "boro": "Brooklyn",
+   "hood": "Fort Greene",
+   "zip": "11205",
+   "lat": 40.697828,
+   "lon": -73.970839,
+   "cats": [
+    "books",
+    "art"
+   ],
+   "feat": [
+    "nolaptop"
+   ],
+   "known": "An architecture and design bookshop with an espresso bar by the Navy Yard, where laptops and phone calls are not allowed and vintage speakers play.",
+   "order": "Espresso and a browse through the design books",
+   "since": 2017,
+   "web": "https://www.headhi.net/",
+   "instagram": "headhi_ny",
+   "phone": "303-594-1724",
+   "why": "It combines a rare specialist bookshop with a room where people read, draw and talk instead of typing.",
+   "room": "Corner storefront with art on the walls and big vintage speakers. No laptops, tablets or calls.",
+   "best_time": null,
+   "price": null,
+   "hours": "Tue to Fri 8am to 4pm; Sat 10am to 5pm; closed Sun and Mon",
+   "hours_src": "https://www.headhi.net/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Bedford + Bowery",
+     "author": "Amanda Feinman",
+     "url": "https://bedfordandbowery.com/2019/07/coffee-books-and-art-find-a-nook-near-the-navy-yard/",
+     "year": 2019,
+     "says": "Likes the small press books, real gallery feel and mix of regulars."
+    },
+    {
+     "source": "The Architect's Newspaper",
+     "author": null,
+     "url": "https://www.archpaper.com/?p=332626",
+     "year": null,
+     "says": "Covers it as a rare city shop devoted to architecture and design books."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.headhi.net/",
+    "date": "2026-12-22",
+    "what": "Own site posts December and January holiday closings"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Radio Bakery",
+   "addr": "186 Underhill Ave",
+   "boro": "Brooklyn",
+   "hood": "Prospect Heights",
+   "zip": "11238",
+   "lat": 40.674949,
+   "lon": -73.96675,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "The second Radio Bakery, from pastry chef Kelly Mencin, sells custard and fruit croissants, focaccia sandwiches and a sesame scallion twist.",
+   "order": "Sesame scallion twist and a rhubarb custard croissant",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "It is famous and has a line, but critics who went say the baking is among the best in the city.",
+   "room": "Mostly takeaway; Prospect Park is close by.",
+   "best_time": "Weekdays, since weekend mornings have a line",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/radio-bakery-prospect-heights",
+     "year": 2025
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/03/brooklyn-bites-eight-great-new-school-bakeries-in-the-borough/",
+     "year": 2024,
+     "says": "Ranked the original Greenpoint shop the best bakery in Brooklyn."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-08-26",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Fontainhas",
+   "addr": "28 Jay St",
+   "boro": "Brooklyn",
+   "hood": "Dumbo",
+   "zip": "11201",
+   "lat": 40.704122,
+   "lon": -73.986597,
+   "cats": [
+    "southasia"
+   ],
+   "feat": [
+    "laptop",
+    "alcohol"
+   ],
+   "known": "A sunny Goan cafe on a quiet Dumbo block, pouring chai topped with sea salt cream and saffron, with a small South Asian grocery attached.",
+   "order": "Royal chai with sea salt cream",
+   "since": 2024,
+   "web": null,
+   "instagram": null,
+   "phone": "845-475-5579",
+   "why": "The Infatuation and a local guide both prefer it for its sunny room, neighbourhood crowd and unusual chai.",
+   "room": "Sunny, with cozy seating and wifi-friendly tables, plus a small provisions shop.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/fontainhas",
+     "year": 2025
+    },
+    {
+     "source": "Brooklyn Bridge Parents",
+     "author": null,
+     "url": "https://brooklynbridgeparents.com/best-brooklyn-coffee-shops-for-quiet-work/",
+     "year": null,
+     "says": "Calls it beloved for chai, natural light, friendly service and community events."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-11-19",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Otway Bakery",
+   "addr": "920 Fulton St",
+   "boro": "Brooklyn",
+   "hood": "Clinton Hill",
+   "zip": "11238",
+   "lat": 40.6829,
+   "lon": -73.964186,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "The bakery a few doors from Otway restaurant, a warm room given over entirely to sticky cardamom buns, dark flaky croissants and sourdough.",
+   "order": "Cardamom bun",
+   "since": null,
+   "web": "https://www.otwaynyc.com/",
+   "instagram": "otwaybakery",
+   "phone": "917-444-1393",
+   "why": "The Infatuation puts it on both its bakery and croissant lists for 2026, and locals warn that it sells out.",
+   "room": "Large and airy but with nowhere to sit.",
+   "best_time": "Early in the morning, before it sells out",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/otway-bakery",
+     "year": 2024
+    },
+    {
+     "source": "Brooklyn Bridge Parents",
+     "author": null,
+     "url": "https://brooklynbridgeparents.com/favorite-bakeries-in-our-neighborhoods-in-brooklyn/",
+     "year": null,
+     "says": "A popular local favorite; go early for the cardamom bun, crullers and chai doughnut."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-06-10",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Cafe Cotton Bean",
+   "addr": "1077 Bergen St",
+   "boro": "Brooklyn",
+   "hood": "Crown Heights",
+   "zip": "11216",
+   "lat": 40.676134,
+   "lon": -73.950641,
+   "cats": [
+    "japanese",
+    "specialty"
+   ],
+   "feat": [
+    "outdoor",
+    "nolaptop"
+   ],
+   "known": "A plain white Japanese coffee shop started by clothing designer Mayumi Maeda, making its own almond and oat milk and a pork katsu sandwich.",
+   "order": "Latte with house oat milk and a pork katsu sandwich",
+   "since": 2016,
+   "web": "https://www.cafecottonbean.com/",
+   "instagram": null,
+   "phone": "347-276-8749",
+   "why": "Two writers nine years apart both recommend it, for a calm room and a short menu done well.",
+   "room": "Minimal white room with seats inside and out. Laptops discouraged and no bathroom.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Allie Conti",
+     "url": "https://www.theinfatuation.com/new-york/reviews/cafe-cotton-bean",
+     "year": 2026
+    },
+    {
+     "source": "Untapped New York",
+     "author": "Michelle Young",
+     "url": "https://untappedcities.com/2017/02/15/15-must-visit-spots-in-crown-heights-brooklyn-an-untapped-cities-guide/2/",
+     "year": 2017,
+     "says": "Liked the soothing room and a simple menu of very good things, at slightly higher prices."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+    "date": "2026-11-12",
+    "what": "City health inspection on record at this address"
+   },
+   "confidence": "high"
+  }
+ ],
+ "considered": [
+  {
+   "name": "Aunts et Uncles",
+   "hood": "Flatbush",
+   "why_not": "Vegan cafe with repeated diner praise, but the critic-style sources were opening stories and the reader reviews could not be reopened to confirm."
+  },
+  {
+   "name": "Lisbonata",
+   "hood": "Crown Heights",
+   "why_not": "The Infatuation loves the egg tarts, but the address differs between sources and a second full endorsement was not confirmed."
+  },
+  {
+   "name": "Cheeni",
+   "hood": "Bed-Stuy",
+   "why_not": "One warm Infatuation review; the rest is opening coverage. Last city inspection found was December 2025."
+  },
+  {
+   "name": "Apartment Ra'el",
+   "hood": "Bed-Stuy",
+   "why_not": "Four stars from Time Out in September 2026, but no second independent endorsement yet. A strong one to watch."
+  },
+  {
+   "name": "Bottega",
+   "hood": "Crown Heights",
+   "why_not": "On The Infatuation's 2026 croissant list, but otherwise only opening news."
+  },
+  {
+   "name": "La Flor de Izucar",
+   "hood": "Sunset Park",
+   "why_not": "The Infatuation loves the conchas; no second solid endorsement, and more taqueria than cafe."
+  },
+  {
+   "name": "Cafe Nube",
+   "hood": "Sunset Park",
+   "why_not": "Strong Infatuation review from 2023, but nothing second found."
+  },
+  {
+   "name": "Cordelia",
+   "hood": "Crown Heights",
+   "why_not": "Books, coffee and wine, liked by The Infatuation, but no second source found."
+  },
+  {
+   "name": "Sweet Sundays",
+   "hood": "Flatbush",
+   "why_not": "Infatuation review plus a local news story; needs a second person recommending it."
+  },
+  {
+   "name": "Sugar Butter Chocolate",
+   "hood": "Flatbush",
+   "why_not": "Praised by Brooklyn Magazine in June 2026, but a second dated endorsement was not confirmed."
+  },
+  {
+   "name": "Good Morning Cafe at Strange Delight",
+   "hood": "Fort Greene",
+   "why_not": "Loved by Brooklyn Magazine, but it is a restaurant's morning service and the chef behind it has left."
+  },
+  {
+   "name": "Canyon Coffee",
+   "hood": "Prospect Heights",
+   "why_not": "Praised by Brooklyn Magazine, but it is the outpost of a Los Angeles brand."
+  },
+  {
+   "name": "Colina Cuervo",
+   "hood": "Crown Heights",
+   "why_not": "Good all-day Latin place, but only The Infatuation confirmed and closer to a restaurant."
+  },
+  {
+   "name": "Cafe Mado",
+   "hood": "Prospect Heights",
+   "why_not": "Well reviewed, but it is a restaurant more than a cafe."
+  },
+  {
+   "name": "Coffee Mob",
+   "hood": "Ditmas Park",
+   "why_not": "Roasts its own beans, but endorsements are old, the score is about 4.2 from 300 votes and it has moved."
+  },
+  {
+   "name": "Steeplechase Coffee",
+   "hood": "Kensington",
+   "why_not": "Older praise only, and the last dated sign found was January 2026."
+  },
+  {
+   "name": "Villabate Alba",
+   "hood": "Bensonhurst",
+   "why_not": "Loved Sicilian pastry shop, but the newest dated sign found was January 2026, just outside the window."
+  },
+  {
+   "name": "Burrow",
+   "hood": "Dumbo",
+   "why_not": "A small bakery with good older press, but no dated sign from 2026."
+  },
+  {
+   "name": "Orso Coffee",
+   "hood": "Sheepshead Bay",
+   "why_not": "Best-liked specialty coffee in the area by score, but no writer found recommending it."
+  },
+  {
+   "name": "Usagi",
+   "hood": "Dumbo",
+   "why_not": "Gallery, bookshop and matcha; one guide mention and reader praise only."
+  },
+  {
+   "name": "Golda",
+   "hood": "Bed-Stuy",
+   "why_not": "On The Infatuation's 2026 breakfast sandwich list, but it is mainly a brunch restaurant."
+  },
+  {
+   "name": "Cafe Regular",
+   "hood": "Park Slope",
+   "why_not": "Charming small room, but the praise found is old and listings disagree about its state."
+  },
+  {
+   "name": "Gulluoglu",
+   "hood": "Brighton Beach",
+   "why_not": "Good baklava, but it is a brand branch selling pastry shipped frozen from Istanbul."
+  },
+  {
+   "name": "Mister Cheeks",
+   "hood": "Brooklyn",
+   "why_not": "The Infatuation was not impressed."
+  },
+  {
+   "name": "Agi's Counter",
+   "hood": "Crown Heights",
+   "why_not": "Closed."
+  },
+  {
+   "name": "Clementine Bakery",
+   "hood": "Clinton Hill",
+   "why_not": "Closed."
+  }
+ ]
+}

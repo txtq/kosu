@@ -1,10 +1,14 @@
-# NYC cafe finder
+# kosu. (NYC cafe finder)
+
+The name is **kosu.**: all lowercase, always with the period (Edan, Dec 22, 2026). The repo and address are `kosu` since Dec 23, 2026; the localStorage keys keep `nycCafes`.
 
 A map and list for finding niche cafes in New York that fit your vibe. Owner: Edan. Live at
-https://txtq.github.io/nyc-cafe-finder/ (repo `txtq/nyc-cafe-finder`, public). GitHub Pages serves the `gh-pages` branch, which
-holds only the built `index.html`: pushing `main` does not update the site. `.github/workflows/pages.yml` is written to do that
+https://txtq.github.io/kosu/ (repo `txtq/kosu`, public). GitHub Pages serves the `gh-pages` branch, which
+holds only the built `index.html`: pushing `main` does not update the site. `tools/pages.workflow.yml` (belongs in `.github/workflows/pages.yml`) is written to do that
 automatically but is not pushed yet, because the GitHub login lacks the `workflow` permission. Mutt, whose style it follows, is Edan's own
 site (https://p01--mutt--cxklgp67kgsx.code.run).
+
+**Read `HANDOVER.md` first: a new design is being built in `design/site/`, and it lists what is next. The rest of this file describes the old, live design in `src/`.**
 
 ## Commands
 - `python3 build.py --serve` builds `dist/index.html` and serves it at http://localhost:8770 (standard library only)
@@ -17,7 +21,7 @@ site (https://p01--mutt--cxklgp67kgsx.code.run).
 - `src/styles.css` all styles; design tokens in `:root`
 - `src/app.js` matching, list, detail view, saving, photos, city data
 - `src/map.js` the map (`window.CafeMap`): Leaflet pins over MapLibre streets, plain OpenStreetMap tiles as fallback
-- `data/cafes.json` the 172 hand-picked cafes, one per line. Edit this, never `dist/`
+- `data/cafes.json` the 168 hand-picked cafes, one per line. Edit this, never `dist/`
 - `data/ratings.json` collected scores, joined to cafes by `id`
 - `data/photos.json` Commons photos per cafe, checked by eye on Dec 22, 2026. `own` shows the cafe, `near` is a street scene
   within 150 m; `f` is the Commons file path. A cafe missing from the file is looked up live instead
@@ -38,7 +42,7 @@ The browser fetches live: NYC Open Data `43nn-pn8j` (every other coffee/tea shop
 - Real photos and reviews on the page; ratings blended into one average
 - Saving and pinning, plus other helpful features
 - Mutt's style and animations, livelier and brighter, never at the cost of function
-- No logo or title branding
+- The name kosu. and its logo, shown small; no slogan or other branding
 - Work efficiently, and ask before anything expensive
 
 ## State on Dec 22, 2026
@@ -58,13 +62,8 @@ Known gaps:
    (`CHAINS` in `src/app.js`), so expect misses.
 5. **No opening hours**, on purpose, because collected hours go stale.
 
-## Likely next step: Google Places
-One source for real photos, live ratings, reviews and hours, closing gaps 1, 2 and 5. Edan has not decided on it yet: it
-needs his API key and a billing account.
-- Call it from a small server route. The key lives in `.env` and must never reach `src/` or `dist/`
-- Read Google's current docs on pricing, caching limits and attribution before designing storage. Do not assume place data
-  can be saved, or blended with the scores in `ratings.json`
-- Fetch details only when a cafe is opened, restrict the key, and set a quota and budget alert
+## Google Places: ruled out
+Its terms do not allow Google content beside a map that is not Google's.
 
 ## Rules
 - Never invent cafe facts, ratings or reviews. Leave a field empty instead

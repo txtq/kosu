@@ -355,8 +355,11 @@
   }
 
   // ---------- every licensed coffee and tea shop, live from NYC Open Data
+  // Starbucks, Dunkin' and other corporate chains are left out altogether (data/corporate.json); smaller chains stay
+  const plain = s => ' ' + ascii(s).replace(/['\u2019]/g, '').replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+  const corporate = name => { const n = plain(name); return window.CORPORATE.some(c => n.includes(' ' + c + ' ')); };
   function useCity(rows) {
-    city = rows.map(r => {
+    city = rows.filter(r => !corporate(r.n)).map(r => {
       const name = titleCase(r.n), addr = titleCase(r.a);
       return { id: 'nyc-' + r.c, city: true, name, addr, boro: r.b, zip: r.z || '', lat: r.y, lon: r.x, grade: r.g || '', gdate: r.gd || '', last: r.l || '', tier: CHAINS.test(r.n) ? 3 : 2,
         cats: [], feat: [], dist: 0, sortName: name.toLowerCase(), hay: ascii(name + ' ' + addr + ' ' + r.b + ' ' + (r.z || '')) };

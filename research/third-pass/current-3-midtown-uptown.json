@@ -1,0 +1,643 @@
+[
+{
+"id": "dominique-ansel-workshop",
+"name": "Dominique Ansel Workshop",
+"addr": "17 E 27th St",
+"boro": "Manhattan",
+"hood": "NoMad",
+"zip": "10016",
+"cats": [
+"french",
+"dessert"
+],
+"feat": [],
+"known": "The Cronut creator's croissant-focused bakery cafe attached to his pastry kitchen, known for laminated pastries, kouign amann and changing weekend specials.",
+"order": "Kouign amann or a seasonal croissant",
+"since": 2021,
+"web": "https://www.dominiqueanselny.com/",
+"src": [
+"https://flatironnomad.nyc/2021/07/26/new-neighbor-dominique-ansel-workshop/",
+"https://www.dominiqueanselny.com/"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.0/5 (264)"
+]
+},
+{
+"id": "the-hungarian-pastry-shop",
+"name": "The Hungarian Pastry Shop",
+"addr": "1030 Amsterdam Ave",
+"boro": "Manhattan",
+"hood": "Morningside Heights",
+"zip": "10025",
+"cats": [
+"easteuro",
+"oldschool",
+"dessert"
+],
+"feat": [
+"outdoor"
+],
+"known": "Writers' and students' haunt since 1961 across from St. John the Divine: Hungarian and Viennese pastries, refillable coffee and, proudly, no wifi.",
+"order": "Strudel or carrot cake with a bottomless coffee",
+"since": 1961,
+"web": "https://hungarianpastryshop.com/",
+"src": [
+"https://hungarianpastryshop.com/",
+"https://www.westsiderag.com/2025/11/13/perk-up-the-buzz-on-upper-west-side-coffee-spots",
+"https://news.columbia.edu/node/10561"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (2499)",
+"Yelp 4.0/5 (941)"
+]
+},
+{
+"id": "hex-co",
+"name": "Hex & Co.",
+"addr": "2911 Broadway",
+"boro": "Manhattan",
+"hood": "Morningside Heights",
+"zip": "10025",
+"cats": [
+"games"
+],
+"feat": [
+"late",
+"alcohol"
+],
+"known": "Board game cafe beside Columbia with a tabletop library, Magic and RPG nights, a kids' program, coffee and beer until late.",
+"order": "La Colombe coffee and a table for board games",
+"since": null,
+"web": "https://www.hexnyc.com/",
+"src": [
+"https://www.hexnyc.com/",
+"https://www.westsiderag.com/2025/11/13/perk-up-the-buzz-on-upper-west-side-coffee-spots"
+],
+"chk": 1,
+"scores": [
+"Google 4.7/5 (863)",
+"Yelp 4.0/5 (112)",
+"Tripadvisor 5.0/5 (3)"
+]
+},
+{
+"id": "plowshares-coffee-roasters",
+"name": "Plowshares Coffee Roasters",
+"addr": "1351 Amsterdam Ave",
+"boro": "Manhattan",
+"hood": "West Harlem",
+"zip": "10027",
+"cats": [
+"specialty",
+"music"
+],
+"feat": [
+"roasts"
+],
+"known": "Big roastery-cafe where beans are roasted on site on a vintage Probat, with live jazz most Sunday afternoons.",
+"order": "House-roasted single-origin coffee",
+"since": null,
+"web": "https://www.plowsharescoffee.com/",
+"src": [
+"https://www.plowsharescoffee.com/",
+"https://news.columbia.edu/node/10561",
+"https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating"
+],
+"chk": 1,
+"scores": [
+"Google 4.5/5 (204)"
+]
+},
+{
+"id": "buunni-coffee",
+"name": "Buunni Coffee",
+"addr": "4961 Broadway",
+"boro": "Manhattan",
+"hood": "Inwood",
+"zip": "10034",
+"cats": [
+"african",
+"specialty",
+"community"
+],
+"feat": [
+"roasts"
+],
+"known": "Uptown's Ethiopian coffee company: beans from small Ethiopian growers, injera wraps, and a plant-filled room that hosts open mics and local art.",
+"order": "Ethiopian coffee with an injera wrap",
+"since": null,
+"web": "https://www.buunnicoffee.com/",
+"src": [
+"https://www.buunnicoffee.com/pages/locations",
+"https://theinfatuation.com/new-york/guides/best-coffee-nyc",
+"https://www.thecuriousuptowner.com/post/all-the-notable-new-restaurants-that-have-recently-opened-in-harlem-and-beyond"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (390)"
+]
+},
+{
+"id": "superhet-coffee",
+"name": "Superhet Coffee",
+"addr": "390 Manhattan Ave",
+"boro": "Manhattan",
+"hood": "Harlem",
+"zip": "10026",
+"cats": [
+"specialty",
+"music"
+],
+"feat": [
+"roasts"
+],
+"known": "Self-described heavy metal coffee shop: a tiny counter of band posters and loud guitars with rotating guest roasters and owner-roasted beans.",
+"order": "A pour-over",
+"since": null,
+"web": "https://www.superhetcoffee.com/",
+"src": [
+"https://www.superhetcoffee.com/",
+"https://theinfatuation.com/new-york/guides/best-coffee-nyc",
+"https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating"
+],
+"chk": 1,
+"scores": [
+"Google 4.8/5 (92)",
+"Atly 8.9/10 (None)"
+]
+},
+{
+"id": "alices-tea-cup",
+"name": "Alice's Tea Cup",
+"addr": "102 W 73rd St",
+"boro": "Manhattan",
+"hood": "Upper West Side",
+"zip": "10023",
+"cats": [
+"tea"
+],
+"feat": [],
+"known": "Alice in Wonderland-themed tea house open since 2001, with a long loose-leaf list, scone service and fairy wings for small children.",
+"order": "Scones with cream and jam and a pot of Alice's blend",
+"since": 2001,
+"web": "https://www.alicesteacup.com/",
+"src": [
+"https://www.alicesteacup.com/",
+"https://www.westsiderag.com/2024/08/22/wonderland-lives-on-with-new-owner-of-popular-uws-tea-shop"
+],
+"chk": 1,
+"scores": [
+"Google 4.3/5 (1774)",
+"Yelp 4.0/5 (1377)",
+"Tripadvisor 4.1/5 (668)",
+"Yellow Pages 4.5/5 (3)"
+]
+},
+{
+"id": "bird-branch",
+"name": "Bird & Branch",
+"addr": "359 W 45th St",
+"boro": "Manhattan",
+"hood": "Hell's Kitchen",
+"zip": "10036",
+"cats": [
+"community",
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "Specialty roaster-cafe whose sales fund a job training program for people facing barriers to employment.",
+"order": "Latte with housemade almond-macadamia milk",
+"since": null,
+"web": "https://www.birdandbranch.com/",
+"src": [
+"https://www.birdandbranch.com/",
+"https://www.timeout.com/newyork/restaurants/bird-and-branch"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (877)",
+"Yelp 4.5/5 (530)",
+"Tripadvisor 4.8/5 (10)",
+"HappyCow 4.0/5 (9)"
+]
+},
+{
+"id": "cafe-sabarsky",
+"name": "Café Sabarsky",
+"addr": "1048 5th Ave",
+"boro": "Manhattan",
+"hood": "Upper East Side",
+"zip": "10028",
+"cats": [
+"easteuro",
+"art",
+"dessert"
+],
+"feat": [
+"late"
+],
+"known": "Viennese kaffeehaus inside the Neue Galerie: dark wood, marble tables, whipped-cream-topped Einspänner and a case of Sachertorte, Klimt torte and strudel.",
+"order": "Einspänner with Sachertorte or apple strudel",
+"since": null,
+"web": "https://www.neuegalerie.org/cafes",
+"src": [
+"https://www.theinfatuation.com/new-york/reviews/cafe-sabarsky",
+"https://blog.resy.com/letter-of-recommendation/cafe-sabarsky-nyc/",
+"https://www.neuegalerie.org/cafes"
+],
+"chk": 1,
+"scores": [
+"Google 4.3/5 (1277)",
+"Tripadvisor 4.1/5 (727)"
+]
+},
+{
+"id": "bjork-cafe-bistro",
+"name": "Björk Cafe & Bistro",
+"addr": "58 Park Ave",
+"boro": "Manhattan",
+"hood": "Murray Hill",
+"zip": "10016",
+"cats": [
+"nordic"
+],
+"feat": [],
+"known": "Swedish cafe-bistro inside Scandinavia House serving meatballs, open-faced rye sandwiches, Nordic desserts and a Christmas Eve julbord.",
+"order": "Swedish meatballs or an open-faced sandwich on rye",
+"since": null,
+"web": "https://www.bjorkcafe.com/",
+"src": [
+"https://www.bjorkcafe.com/",
+"https://www.scandinaviahouse.org/visit/bjork-cafe-bistro/"
+],
+"chk": 1,
+"scores": [
+"OpenTable 4.9/5 (430)",
+"Yelp 4.5/5 (38)"
+]
+},
+{
+"id": "remi43-flower-coffee",
+"name": "Remi43 Flower & Coffee",
+"addr": "810 2nd Ave",
+"boro": "Manhattan",
+"hood": "Midtown East",
+"zip": "10017",
+"cats": [
+"plants"
+],
+"feat": [],
+"known": "Half florist, half cafe: floral lattes arrive with a small matching flower arrangement.",
+"order": "A floral latte with its matching mini arrangement",
+"since": null,
+"web": "https://www.remi43.com/",
+"src": [
+"https://theinfatuation.com/new-york/reviews/remi-43",
+"https://commercialobserver.com/2026/01/remi-flower-coffee-takes-4k-sf-at-425-park-avenue-south/"
+],
+"chk": 1,
+"scores": [
+"Google 4.5/5 (685)",
+"Yelp 4.5/5 (206)"
+]
+},
+{
+"id": "the-monkey-cup",
+"name": "The Monkey Cup",
+"addr": "1965 Adam Clayton Powell Jr Blvd",
+"boro": "Manhattan",
+"hood": "Harlem",
+"zip": "10026",
+"cats": [
+"latin",
+"specialty"
+],
+"feat": [],
+"known": "Venezuelan-owned cafe under a tropical canopy with a tree-shaped bookshelf, known for animal latte art and pour-overs.",
+"order": "Latte with animal foam art, or a pour-over",
+"since": null,
+"web": "https://www.themonkeycup.com/",
+"src": [
+"https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+"https://wanderlog.com/place/details/1993357/the-monkey-cup",
+"https://www.bhsusa.com/blog/exploring-harlems-coffee-culture-a-journey-through-the-best-cafs/"
+],
+"chk": 1,
+"scores": [
+"Google 4.7/5 (778)"
+]
+},
+{
+"id": "ginjan-cafe",
+"name": "Ginjan Café",
+"addr": "85 E 125th St",
+"boro": "Manhattan",
+"hood": "East Harlem",
+"zip": "10035",
+"cats": [
+"african"
+],
+"feat": [],
+"known": "West African cafe started by two brothers from Guinea beside the 125th St Metro-North, built around their spicy ginger juice, bissap and kinkeliba tea.",
+"order": "Ginjan ginger juice: cold, steamed or as a latte",
+"since": null,
+"web": null,
+"src": [
+"https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+"https://theinfatuation.com/new-york/reviews/ginjan-cafe",
+"https://www.nyctourism.com/places/ginjan-cafe"
+],
+"chk": 1,
+"scores": [
+"Google 4.8/5 (671)",
+"Yelp 5.0/5 (145)"
+]
+},
+{
+"id": "kaafi",
+"name": "Kaafi",
+"addr": "171 Lenox Ave",
+"boro": "Manhattan",
+"hood": "Harlem",
+"zip": "10026",
+"cats": [
+"southasia",
+"tea"
+],
+"feat": [
+"laptop"
+],
+"known": "Pakistani chai cafe with South Asian indie music on the speakers, pouring traditional and modern chais such as iced Kashmiri chai.",
+"order": "Kashmiri chai with a house-made samosa",
+"since": null,
+"web": null,
+"src": [
+"https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+"https://www.theinfatuation.com/new-york/reviews/kaafi-lower-east-side"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "dellaria",
+"name": "Dell'Aria",
+"addr": "232 E 111th St",
+"boro": "Manhattan",
+"hood": "East Harlem",
+"zip": "10029",
+"cats": [
+"italian",
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "Italian roastery-cafe with a blue Probat behind the seats: darker Italian-style espresso, moka pot and Neapolitan flip-pot coffee, plus gelato.",
+"order": "Italian espresso, or the Sicilia moka with spiced almond milk",
+"since": 2021,
+"web": "https://dellariacaffe.com/",
+"src": [
+"https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+"https://dailycoffeenews.com/2021/11/04/classic-italian-espresso-meets-modern-methods-at-dellaria-in-new-york-city"
+],
+"chk": 1,
+"scores": [
+"Google 4.7/5 (276)",
+"Yelp 4.5/5 (73)"
+]
+},
+{
+"id": "indomable-coffee",
+"name": "Indomable Coffee",
+"addr": "228 E 116th St",
+"boro": "Manhattan",
+"hood": "East Harlem",
+"zip": "10029",
+"cats": [
+"latin"
+],
+"feat": [],
+"known": "Mexican all-day cafe in El Barrio, formerly Don Alejo, for piloncillo-and-cinnamon café de olla, dirty horchata and huevos ahogados.",
+"order": "Café de olla latte",
+"since": null,
+"web": null,
+"src": [
+"https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+"https://www.toasttab.com/local/order/indomablecoffee"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "the-studio-cafe",
+"name": "The Studio Cafe",
+"addr": "144 W 125th St",
+"boro": "Manhattan",
+"hood": "Harlem",
+"zip": "10027",
+"cats": [
+"art",
+"italian"
+],
+"feat": [],
+"known": "Cafe on the lower level of the Studio Museum in Harlem, run by neighborhood Italian bakery Settepani.",
+"order": "Espresso and a bombolone",
+"since": 2025,
+"web": "https://www.studiomuseum.org/visit",
+"src": [
+"https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+"https://www.studiomuseum.org/visit"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "silvana",
+"name": "Silvana",
+"addr": "300 W 116th St",
+"boro": "Manhattan",
+"hood": "Harlem",
+"zip": "10026",
+"cats": [
+"music",
+"mideast"
+],
+"feat": [
+"late",
+"alcohol"
+],
+"known": "Street-level cafe with an all-day Middle Eastern menu above a basement room that books three or four live acts most nights.",
+"order": "Coffee and a fresh pastry upstairs before the live set",
+"since": null,
+"web": "https://www.silvana-nyc.com/",
+"src": [
+"https://www.silvana-nyc.com/",
+"https://spottedbylocals.com/newyork/silvana"
+],
+"chk": 1,
+"scores": [
+"Yelp 3.5/5 (364)"
+]
+},
+{
+"id": "i-like-it-black",
+"name": "I Like It Black",
+"addr": "409 W 125th St",
+"boro": "Manhattan",
+"hood": "Harlem",
+"zip": "10027",
+"cats": [
+"community",
+"specialty"
+],
+"feat": [],
+"known": "Black-owned coffee bar from the family behind Make My Cake, rotating beans from Black- and Brown-owned roasters.",
+"order": "Cold brew with a French toast muffin",
+"since": 2021,
+"web": "https://i-like-it-black-coffee-shop.square.site/",
+"src": [
+"https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+"https://news.columbia.edu/node/10561"
+],
+"chk": 1,
+"scores": [
+"Google 4.7/5 (286)",
+"Yelp 4.5/5 (52)"
+]
+},
+{
+"id": "salento-colombian-coffee-kitchen",
+"name": "Salento Colombian Coffee & Kitchen",
+"addr": "2112 Amsterdam Ave",
+"boro": "Manhattan",
+"hood": "Washington Heights",
+"zip": "10032",
+"cats": [
+"latin"
+],
+"feat": [],
+"known": "Plant-filled Colombian cafe for pandebono, buñuelos, corn-crust empanadas and café con leche.",
+"order": "Beef empanada with café con leche",
+"since": null,
+"web": null,
+"src": [
+"https://theinfatuation.com/new-york/reviews/salento",
+"https://news.columbia.edu/node/10561",
+"https://www.thecuriousuptowner.com/post/all-the-notable-new-restaurants-that-have-recently-opened-in-harlem-and-beyond"
+],
+"chk": 1,
+"scores": [
+"Google 4.4/5 (517)",
+"Yelp 4.5/5 (159)"
+]
+},
+{
+"id": "semicolon-cafe",
+"name": "Semicolon Cafe",
+"addr": "9 Edward M Morgan Pl",
+"boro": "Manhattan",
+"hood": "Washington Heights",
+"zip": "10032",
+"cats": [
+"korean",
+"dessert"
+],
+"feat": [],
+"known": "Korean-influenced cafe near the Columbia medical campus known for thick brioche egg sandwiches, including bulgogi, and bingsoo shaved ice.",
+"order": "Brioche egg sandwich, then sesame or matcha bingsoo",
+"since": null,
+"web": null,
+"src": [
+"https://theinfatuation.com/new-york/reviews/semicolon",
+"https://news.columbia.edu/node/10561"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "little-collins",
+"name": "Little Collins",
+"addr": "708 3rd Ave",
+"boro": "Manhattan",
+"hood": "Midtown East",
+"zip": "10017",
+"cats": [
+"aussie"
+],
+"feat": [],
+"known": "Melbourne-style cafe that has brought Australian coffee and brunch habits to Midtown office blocks for more than a decade.",
+"order": "The Smash: avocado toast with feta and chili",
+"since": null,
+"web": "https://www.littlecollinsnyc.com/",
+"src": [
+"https://www.littlecollinsnyc.com/",
+"https://theinfatuation.com/new-york/reviews/little-collins"
+],
+"chk": 1,
+"scores": [
+"Google 4.5/5 (2771)",
+"Tripadvisor 4.6/5 (521)"
+]
+},
+{
+"id": "grace-street-coffee-desserts",
+"name": "Grace Street Coffee & Desserts",
+"addr": "17 W 32nd St",
+"boro": "Manhattan",
+"hood": "Koreatown",
+"zip": "10001",
+"cats": [
+"korean",
+"dessert"
+],
+"feat": [
+"late"
+],
+"known": "Big late-night Koreatown dessert cafe known for hodduk (Korean donuts), shaved snow, Basque burnt cheesecake and rose milk tea.",
+"order": "Hodduk and a bowl of shaved snow",
+"since": null,
+"web": "https://www.bygracestreet.com/",
+"src": [
+"https://www.bygracestreet.com/",
+"https://wanderlog.com/place/details/386568",
+"https://www.nyctourism.com/restaurants/grace-street-cafe"
+],
+"chk": 1,
+"scores": [
+"Google 4.5/5 (3585)",
+"Tripadvisor 4.5/5 (124)",
+"Yelp 4.0/5 (3712)"
+]
+},
+{
+"id": "frenchy-coffee-nyc",
+"name": "Frenchy Coffee NYC",
+"addr": "129 E 102nd St",
+"boro": "Manhattan",
+"hood": "East Harlem",
+"zip": "10029",
+"cats": [
+"french"
+],
+"feat": [],
+"known": "Family-run French cafe by a couple from Évian-les-Bains, baking croissants and madeleines in-house next to a shelf of French groceries.",
+"order": "Croissant au beurre with a café crème",
+"since": null,
+"web": "https://frenchycoffeenyc.com/",
+"src": [
+"https://frenchycoffeenyc.com/",
+"https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+"https://wanderlog.com/place/details/531658/frenchy-coffee-nyc"
+],
+"chk": 1,
+"scores": [
+"Google 4.4/5 (510)",
+"Yelp 4.5/5 (181)"
+]
+}
+]

@@ -1,0 +1,35 @@
+/* Walks every set of answers and says how fair and how true the quiz is. Run it with quiz/walk (see NOTES.md). */
+const B = Quiz.brain, show = scriptArgs.includes('reasons'), clocks = [['Tue 10 AM', { day: 2, min: 600 }], ['Sat 3 PM', { day: 6, min: 900 }], ['Thu 9:30 PM', { day: 4, min: 1290 }]];
+const wins = {}, falls = {}, name = Object.fromEntries(CAFES.map(c => [c.id, c.name])); let paths = 0, unmet = { want: 0, who: 0, room: 0, when: 0 }, gap = 0, big = 0, catches = 0, bad = [], long = 0; const samples = [], counts = [[], [], [], []], thin = {};
+const near = STATIONS.filter((s, i) => i % 40 === 7).map(([lon, lat]) => ({ lon, lat })); const nearWins = {}; let nearPaths = 0;
+const t0 = Date.now(); B.learn(clocks[0][1]); const first = Date.now() - t0;
+for (const want of Object.keys(B.CLUES.want)) for (const who of Object.keys(B.CLUES.who)) for (const room of Object.keys(B.CLUES.room)) for (const when of Object.keys(B.CLUES.when)) for (const [label, t] of when === 'now' ? clocks : clocks.slice(0, 1)) {
+  B.learn(t); const w = when === 'now' ? 1 / clocks.length : 1;
+  for (const where of B.WHERE.slice(0, 5)) {
+    const a = { want, who, room, when, where }, list = B.ranked(a), k = list[0]; paths += w; wins[k.c.id] = (wins[k.c.id] || 0) + w;
+    const s = B.sums(a), raw = x => s[x.i], top = Math.max(...list.map(raw)); gap += w * (top - raw(k)); if (top - raw(k) > 1) big += w;
+    const r = B.reason(k, a); for (const q of B.ORDER) if (!r.met.includes(q)) { unmet[q] += w; const key = q + ':' + a[q] + (q === 'want' ? '' : '') + ' in ' + where; thin[key] = (thin[key] || 0) + w; } if (r.catch) catches += w;
+    if ((r.asked + r.text).length > 260) long += w; bad.push(...check(k, a, r, t).map(x => `${k.c.id} [${Object.values(a)}] ${x}`));
+    samples.push(`[${want} ${who} ${room} ${when} ${where}] ${name[k.c.id].toUpperCase()}: ${r.asked} ${r.text} ${r.catch ? '(' + r.catch + ')' : ''}`);
+  }
+  if (when !== 'now' || t === clocks[1][1]) for (const me of near) { const k = B.ranked({ want, who, room, when, where: 'near' }, me)[0]; nearWins[k.c.id] = (nearWins[k.c.id] || 0) + 1; nearPaths++; }
+}
+/* An independent reading of the data for every sentence a reason can hold */
+function check(k, a, r, t) {
+  const c = k.c, m = MORE[c.id] || {}, p = m.place || {}, out = [], has = x => r.text.includes(x), need = (x, ok) => { if (has(x) && !ok) out.push('NOT IN DATA: ' + x); }, all = JSON.stringify([c.known, c.order, c.best_time, c.room, p]).toLowerCase();
+  need('tiny', p.size === 'tiny' || /\btiny\b/i.test(p.seats || p.setting || '')); need('This is a small', p.size === 'small'); need(' big ', p.size === 'large'); need(' quiet ', p.sound === 'quiet' || all.includes('quiet')); need(' calm ', p.sound === 'easy'); need(' loud ', p.sound === 'loud'); need(' lively ', p.sound === 'lively'); need(' bright ', p.light === 'bright' || all.includes('bright'));
+  need('Laptops are fine', c.feat.includes('laptop') || p.stay === 'work'); need('People stay a while', p.stay === 'linger'); need('quick stop', p.stay === 'quick'); need('no seats', /none|no seats|nowhere/i.test(JSON.stringify(p))); need('something stronger', c.feat.includes('alcohol')); need('roasts its own', c.feat.includes('roasts')); need('No laptops', c.feat.includes('nolaptop')); need('wifi', m.wifi && m.wifi !== 'no'); need('seats outside', c.feat.includes('outdoor')); need('garden', all.includes('garden')); need('patio', all.includes('patio')); need('is a backyard', all.includes('backyard')); need('light is low', p.light === 'dim'); need('light is soft', p.light === 'soft');
+  need('It gets busy', /busy|pack|crowd|lively|buzz|loud|full|fill|line|social/.test(all)); need('Music is', c.cats.includes('music') || m.kind === 'musicspot'); need('games to fight', c.cats.includes('games')); need('among books', c.cats.includes('books')); need('come here to read', /read/.test(all)); need('stays open late', c.feat.includes('late')); need('Open since ' + c.since, c.since); { const b = /Best time: (.+?)\.(?: |$)/.exec(r.text); if (b && !(c.best_time || '').toLowerCase().startsWith(b[1].toLowerCase())) out.push('best time: ' + b[1]); } need('coffee is taken', c.cats.includes('specialty'));
+  const kn = Site.KINDS[m.kind]; if (!kn) out.push('no kind'); for (const x of /(?:Seats for one|Seats|The room): (.+?)\.(?: |$)/g[Symbol.matchAll](r.text)) if (![p.seats, p.setting].includes(x[1])) out.push('text not as in data: ' + x[1]); const o = /The thing to order: (.+?)\.(?: |$)/.exec(r.text); if (o && !c.order.toLowerCase().includes(o[1].toLowerCase())) out.push('order: ' + o[1]);
+  if (/[Oo]pen (until|by|now)/.test(r.text) && !c.hours && !m.hours) out.push('hours from nowhere'); if (/undefined|null|NaN|  /.test(r.asked + r.text + r.catch)) out.push('broken text: ' + r.text); const st = STATIONS.some(s => r.text.includes(s[2])); if (/ min from /.test(r.text) && !st) out.push('station'); return out;
+}
+const top = Object.entries(wins).sort((x, y) => y[1] - x[1]), pct = n => (100 * n / paths).toFixed(1) + '%';
+print(`${Math.round(paths)} sets of answers, ${top.length} of ${CAFES.length} cafes can win; the most frequent: ${top.slice(0, 8).map(([id, n]) => name[id] + ' ' + pct(n)).join(', ')}`);
+print(`near you, from ${near.length} stations: ${nearPaths} sets, ${Object.keys(nearWins).length} cafes win, together with the rest ${new Set([...Object.keys(wins), ...Object.keys(nearWins)]).size}; the most frequent ${(100 * Math.max(...Object.values(nearWins)) / nearPaths).toFixed(1)}%`);
+print(`given up for variety: ${(gap / paths).toFixed(2)} points on average, over 1 point in ${pct(big)}; an answer the facts do not bear out: ${Object.entries(unmet).map(([q, n]) => q + ' ' + pct(n)).join(', ')}; a catch is named in ${pct(catches)}; reasons over 260 letters: ${pct(long)}`);
+for (const a of [{ want: 'tea' }, { want: 'coffee' }, { want: 'story' }, { want: 'tea', who: 'solo' }, { want: 'sweet', who: 'friends' }, { want: 'tea', who: 'solo', room: 'quiet' }, { want: 'sweet', who: 'friends', room: 'lively' }, { want: 'tea', who: 'solo', room: 'quiet', when: 'afternoon' }, { want: 'sweet', who: 'friends', room: 'lively', when: 'late' }]) print('  still in after', Object.values(a).join(' > '), B.still(a).length);
+print(`learning takes ${first} ms`, 'WRONG OR BROKEN REASONS:', new Set(bad).size); [...new Set(bad)].slice(0, 30).forEach(x => print('  ' + x));
+if (scriptArgs.includes('thin')) Object.entries(thin).sort((x, y) => y[1] - x[1]).slice(0, 25).forEach(x => print('  ', x[0], Math.round(x[1])));
+if (scriptArgs.includes('clues')) for (const q of B.ORDER) for (const a in B.CLUES[q]) for (const [n, has, how] of B.CLUES[q][a]) { const g = B.all.filter(has); print(`${q} ${a} ${n}: ${g.length} ${String(has).slice(0, 90)}`); if (how) g.slice(0, 60).forEach(k => print('       ' + k.c.id + ': ' + how(k))); }
+if (scriptArgs.includes('never')) print('never: ' + CAFES.filter(c => !wins[c.id]).map(c => c.id).join(', '));
+if (show) { const n = +scriptArgs.at(-1) || 40; for (let i = 0; i < n; i++) print(samples[(i * 787 + 311) % samples.length] + '\n'); }

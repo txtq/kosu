@@ -1,0 +1,123 @@
+/* The seven signs. Shape and place are shared by all of them; each material has its own block below.
+   signs.js sets --u (one unit, about 1 px on a 605 px sign), --H, --L (side margin), --SB and --SH (the strip) on every sign.
+   Light always falls from the upper left: one hard shadow, 3 right and 4 down. No soft bevels, no gradients on letters. */
+@font-face{font-family:Overpass;src:url(fonts/overpass.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:700 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Kosu Showcard";src:url(fonts/showcard.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:Borel;src:url(fonts/borel.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Caprasimo;src:url(fonts/caprasimo.woff2) format("woff2");font-weight:400;font-display:swap}
+
+.sg{--ink:#14181b;position:relative;color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision;-webkit-text-size-adjust:none;text-size-adjust:none}
+.sg *{box-sizing:border-box}
+.sg-body{position:relative;height:var(--H);isolation:isolate}
+.sg .m{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;display:block}
+.sg-name{margin:0;position:absolute;inset:0;font-weight:inherit;font-size:16px;pointer-events:none}
+.sg-name .l{position:absolute;white-space:pre;line-height:1;display:block;pointer-events:auto}
+/* the strip: what it is, where, how good. The same place, order and size on every sign */
+.sg-strip{margin:0;position:absolute;left:var(--L);right:var(--L);bottom:var(--SB);height:var(--SH);display:flex;align-items:center;justify-content:space-between;gap:calc(12px*var(--u));font:700 calc(18px*var(--v))/1.14 Overpass,sans-serif}
+.sg-kind{display:flex;align-items:center;gap:calc(9px*var(--v));min-width:0}
+.sg-line{white-space:nowrap;padding-top:.16em}
+.sg-line.two{white-space:normal;text-wrap:balance;font-size:13.5px;line-height:1.12}
+.sg-sym{flex:none;width:calc(27px*var(--v));height:calc(27px*var(--v))}.sg-sym svg{display:block;width:100%;height:100%}
+.sg-score{flex:none;display:flex;align-items:center;gap:.2em;font:700 calc(23px*var(--v))/1 Overpass,sans-serif;position:relative}
+.sg-score>span{padding-top:.17em}.sg-score .star{width:.78em;height:.78em;display:block}
+
+/* the corner: two street plates at the head of a pole. The pole goes down behind the sign, so nothing hangs in the air */
+.sg-post{position:relative;height:var(--P)}
+.pl{position:relative;display:inline-flex;flex-direction:column;align-items:flex-end;gap:3px;padding-right:9px;font:700 16px/1 Overpass,sans-serif;color:#fff;white-space:nowrap}
+.pl::after{content:"";position:absolute;right:0;top:-6px;bottom:0;width:6px;background:linear-gradient(90deg,#c9d0d3 0 2px,#8d979c 2px 5px,#6d777c 5px)}
+.pl b{position:relative;display:flex;align-items:flex-start;gap:.3em;height:1.56em;padding:.38em .5em 0;background:#00684a;box-shadow:inset 0 0 0 1px #00684a,inset 0 0 0 2.2px #ffffffe0,2px 2px 0 #14181b26;font-weight:700;letter-spacing:.015em}
+.pl b+b{margin-right:14px}
+.pl b::after{content:"";position:absolute;z-index:1;left:100%;top:50%;width:9px;height:7px;margin-top:-3.5px;background:#7b868b}.pl b+b::after{width:23px}
+.pl b small{font-size:max(12.5px,.74em);letter-spacing:.02em;margin-top:-.06em;line-height:1}
+.sg-post .pl{position:absolute;right:calc(16px*var(--u));bottom:0;font-size:min(17px,calc(20px*var(--u)));padding-bottom:7px}
+.sg-post .pl::after{bottom:-12px}
+
+/* 1. cast iron and glass: the sidewalk over a cellar */
+.sg-coffee .l{color:#efe9df;text-shadow:0 .026em 0 #0b0807,.012em .034em 0 #0b0807}
+.sg-coffee .sg-strip{color:#efe9df}
+.sg-coffee .dark{position:absolute;top:0;bottom:0;background:#17110ed9}
+
+/* 2. tile */
+.sg-tea .l{color:#16201a}.sg-tea .sg-strip{color:#16201a}
+.sg-tea .sg-kind{margin-left:calc(5px*var(--u))}.sg-tea .sg-score{margin-right:calc(5px*var(--u))}
+.sg-tea .bed{position:absolute;inset:0;background:#e3edc0;box-shadow:3px 4px 0 #14181b2b}
+.sg-tea .laid canvas{position:absolute;display:block}
+
+/* 3. show cards */
+.sg-sweet .l,.sg-sweet .sg-line{color:#14181b}
+.sg-sweet .card{position:absolute;overflow:visible}
+.sg-sweet .sg-kind{position:relative;padding:calc(2px*var(--u)) calc(14px*var(--u)) 0 calc(10px*var(--u));height:100%;margin-left:calc(-8px*var(--u))}
+.sg-sweet .sg-kind>span{position:relative}
+.sg-sweet .sg-score{width:calc(74px*var(--v));height:calc(74px*var(--v));margin:0 calc(-10px*var(--u)) calc(6px*var(--u)) 0;justify-content:center;align-self:flex-end;transform:rotate(-7deg)}
+.sg-sweet .sg-score .burst{position:absolute;inset:0;overflow:visible}.sg-sweet .sg-score>:not(.burst){position:relative}
+
+/* 4. neon */
+.sg-old .tube{color:#ff3a26;-webkit-text-stroke:var(--t) #ff3a26;text-shadow:0 0 .10em #ff2a16b0}
+.sg-old .core{color:#ffeae3}
+.sg-old .off{color:#8c4a42;opacity:.75}
+.sg-old .l>span{display:block}.sg-old .l>span+span{position:absolute;left:0;top:0}
+.sg-old .sg-strip{color:#dff4ff;text-shadow:0 0 .5em #58b7ff}
+.sg-old .sg-line{text-transform:uppercase;letter-spacing:.055em;font-size:.86em}
+
+/* 5. awning */
+.sg-world .face{position:absolute;left:0;top:0;width:100%;transform-origin:50% 0}
+.sg-world .val{position:absolute;left:0;width:100%;transform-origin:50% 0}
+.sg-world .l{color:#fff}.sg-world .l small{font-size:.54em;position:relative;top:-.42em;margin-right:-.1em}
+.sg-world .sg-strip{color:#14181b}
+
+/* 6. movable letters */
+.sg-todo .l{display:flex;color:#14181b}
+.sg-todo .l .w{display:flex}.sg-todo .red{color:#b8141b}
+.sg-todo .sg-name{clip-path:inset(0 calc(4px*var(--u)))}
+.sg-todo .c{display:block;position:relative;text-align:center;transform:rotate(var(--r,0deg)) translateY(var(--d,0em));transform-origin:50% 100%}
+.sg-todo .c::before{content:"";position:absolute;inset:var(--ct) -.012em var(--cb);background:#ffffff8c;box-shadow:0 0 0 1px #14181b17,1px 1px 0 1px #14181b12;z-index:-1}
+.sg-todo .sg-strip{color:#b8141b}.sg-todo .sg-line{font:800 calc(22px*var(--v))/1.05 Archivo;font-stretch:75%;letter-spacing:.045em;text-transform:uppercase;padding-top:.04em}
+.sg-todo .sg-line.two{font-size:15px;letter-spacing:.03em}
+.sg-todo .sg-score,.sg-todo .sg-sym{color:#14181b}
+
+/* 7. wheat paste */
+.sg-cause .poster{position:absolute;transform-origin:50% 50%;transform:rotate(-.7deg)}
+.sg-cause .l{color:#14181b}
+.sg-cause .sg-strip{pointer-events:none}
+.sg-cause .sg-score{width:calc(74px*var(--v));height:calc(74px*var(--v));justify-content:center;align-self:flex-end;transform:rotate(6deg);font-size:calc(21px*var(--v))}
+.sg-cause .sg-score .stk{position:absolute;inset:0;overflow:visible}.sg-cause .sg-score>:not(.stk){position:relative}
+
+/* ------------------------------------------------------------ the small signs: seven buttons, and the one in the title.
+   One flat ground, one cue from the material along the lower edge, one size of letter */
+.sb-row{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.sb{position:relative;display:block;min-width:0;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;height:84px;transition:transform 200ms cubic-bezier(.34,1.4,.64,1),opacity 200ms;-webkit-tap-highlight-color:transparent}
+.sb:hover{transform:translateY(-2px)}.sb:active{transform:scale(.95)}
+.sf{--c:9px;position:relative;display:flex;align-items:center;justify-content:center;background:var(--g);color:var(--on);isolation:isolate}
+.sb .sf{position:absolute;inset:0;flex-direction:column;gap:5px;padding:7px 1px calc(var(--c) + 5px);text-align:center}
+.sf .cue{position:absolute;left:0;right:0;bottom:0;height:var(--c);z-index:-1;display:block;overflow:hidden}
+.sf .cue svg{position:absolute;left:0;bottom:0;width:100%;height:100%;overflow:visible}
+.sf-sym{display:block;width:24px;height:24px;flex:none}.sf-sym svg{display:block;width:100%;height:100%}
+.sf-w{font:800 13.4px/1.08 Archivo;font-stretch:66%;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap}
+.sf-coffee{--g:#3b2a21;--on:#f3ede3}.sf-tea{--g:#a9cf6b;--on:#14181b}.sf-sweet{--g:#f77fb6;--on:#14181b}.sf-old{--g:#3a1312;--on:#ffd9cf}.sf-world{--g:#1d4fd7;--on:#fff}.sf-todo{--g:#fffdf4;--on:#14181b}.sf-cause{--g:#4ddad6;--on:#14181b}
+.sf-sweet .sf-w{font:900 14px/1.02 "Kosu Showcard";letter-spacing:0;text-transform:none}
+.sf-world .sf-w{font:400 12.6px/1.05 Caprasimo;letter-spacing:0;text-transform:none}
+.sf-old::before{content:"";position:absolute;inset:4px;border:2px solid #ff5a45;border-radius:3px;z-index:-1}.sf-old{--c:4px}.sb .sf-old{padding-top:9px}
+.sf-todo{box-shadow:inset 0 0 0 2px #2b3033}
+.sf-sweet{--c:3px}.sb .sf-sweet{clip-path:polygon(0 2%,52% 0,100% 3%,98.500% 50%,100% 98%,46% 100%,1% 97%,1.500% 48%)}
+/* a narrow row: one condensed letter for all seven, so no word touches its edge */
+.sb{container-type:inline-size}
+@container (max-width:67px){.sb .sf .sf-w{font:700 12.6px/1.1 Archivo;font-stretch:62%;letter-spacing:-.012em;text-transform:uppercase}.sb .off.off{font:700 13px/1.1 Archivo;font-stretch:62%}}
+/* once one is chosen the others step back, and the chosen one leaves its place marked */
+/* stepping back: the ground goes pale and the word stays ink, so the other six are quiet and still easy to read */
+.sb-row.has .sb:not([aria-pressed=true]):not(:hover) .sf{--on:#3a444a}.sb-row.has .sb:not([aria-pressed=true]):not(:hover) .cue{opacity:.42}
+.has .sb:not([aria-pressed=true]):not(:hover) .sf-coffee{--g:#ddd5cf}.has .sb:not([aria-pressed=true]):not(:hover) .sf-tea{--g:#e3efd2}.has .sb:not([aria-pressed=true]):not(:hover) .sf-sweet{--g:#fcdceb}.has .sb:not([aria-pressed=true]):not(:hover) .sf-old{--g:#eed8d5}.has .sb:not([aria-pressed=true]):not(:hover) .sf-world{--g:#d3ddf8}.has .sb:not([aria-pressed=true]):not(:hover) .sf-cause{--g:#d0f3f2}
+.has .sb:not([aria-pressed=true]):not(:hover) .sf-old::before{border-color:#d9948b}.has .sb:not([aria-pressed=true]):not(:hover) .sf-todo{box-shadow:inset 0 0 0 2px #9aa4a9}
+.sb .off{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font:700 13px/1.14 Overpass,sans-serif;letter-spacing:-.01em;color:var(--ink,#14181b);box-shadow:inset 0 0 0 2px var(--ink,#14181b);opacity:0;visibility:hidden}
+.sb[aria-pressed=true] .sf{visibility:hidden}.sb[aria-pressed=true] .off{opacity:1;visibility:visible}
+.sb:focus-visible{outline:3px solid #1d4fd7;outline-offset:3px}
+
+/* in the title: the same small sign on one line */
+.st{display:inline-block;position:relative;vertical-align:middle;overflow:hidden;height:46px}
+.st .sf{height:46px;padding:0 15px var(--c);gap:9px;--c:7px;white-space:nowrap}
+.st .sf-w{font-size:23px;line-height:1;font-stretch:78%}.st .sf-world .sf-w,.st .sf-sweet .sf-w{font-size:23px}
+.st .sf-old{--c:0px}.st .sf-old .sf-w{word-spacing:.12em}
+.st .sf-sweet{--c:0px}
+.st .out{position:absolute;left:0;top:0}
+
+@media(prefers-reduced-motion:reduce){.sg *,.sb,.sb *,.st *{transition:none!important;animation:none!important}}

@@ -1,0 +1,352 @@
+{
+ "review: looks": {
+  "verdict": "This is one system and still clearly City signs. The flat signs, solid discs, the line with stops and the black station plate all belong together, and it is lighter and clearer than signs/final-desktop-home (no stripe, key or paired icons). Pick a type or open a cafe and the order of importance is obvious in a second.\n\nThe first screen is not there yet. At 1360 wide I count 5 tools, 7 type discs, 2 underlined words, 5 row discs, 3 food drawings, 3 heavy rules, 3 map plates and 5 map buttons, about 33 things before the dots. The type buttons (56px) and the cafe discs (64px) look alike, and the food drawings pull harder than the cafe names.\n\nRemove from the first screen: the food drawings, the 2px black rules, the underline under 'All cafes', and 'Show 1,443 more cafes'.\n\nDoes it make you want a coffee? The cafe pages with real photos do. The list does not, because on a phone nearly every compact row cuts off what to order.\n\nSeveral of Edan's later decisions are not in this build yet: no food drawings, the 42/58 split, the name kosu., the corner signs, train letters and the quiz. I did not judge the place symbols, which are being redrawn.\n\nHow I looked: Chromium stills at all five widths, plus one still in Safari's engine. The shot tool has no 360 or 1100 size, so I used a small script in the scratch folder for most stills. My stills are in design/_shots/site/review/, all named v-*.png.",
+  "findings": [
+   {
+    "severity": "must",
+    "where": "Phone list, every row after the first three (390)",
+    "problem": "Compact rows cut off both things you decide on, the area and what to order: 'Community cafe in Mott Ha…', 'Spiced Moroccan coffee a…', 'Oat latte, or a Makku in th…'. The score and save columns take about 100px of the full row height, so the text has only 200px. The old signs list showed all of it.",
+    "evidence": "v-ph-listmid.png. Measured at 390 wide: of the first 60 compact rows, 56 cut the order and 37 cut the area. Compare signs/final-phone-home.png, which wraps to two lines and cuts nothing. On desktop, 'Chinese or Taiwanese cafe in Chi…' is cut too (v-settle1360.png).",
+    "fix": "Let only the name line share its width with score and save. Run the area and the order under them to the right edge, and let the order wrap to two lines, never an ellipsis. Shorten the longest kind label ('Taiwanese cafe' or 'Chinese cafe', per cafe). Check again at the narrower 42% desktop panel."
+   },
+   {
+    "severity": "must",
+    "where": "First three rows, cafe page 'Order' stop, phone map card, saved-empty and Instagram loading states",
+    "problem": "The cartoon food and cups are still everywhere, and Edan has ruled them out. They are the loudest thing in the list, they do not match the flat sign language, and some are wrong: a paper cup stands for 'Leche flan doughnut', for 'Firni doughnut and a coffee' and for a 'Guava and cheese fan-fan'. The three bookstores get almost the same cup and books.",
+    "evidence": "v-settle1360.png, v-t-world.png, v-t-do.png, v-search-place.png, v-c-own820.png (the cup is about 160px tall above 'Cappuccino, late'), v-saved0.png.",
+    "fix": "Delete drinks.js, the paper cup and every use of them. Give the space to the order in words, one step larger in the first three rows, and to the corner street sign when it is known. Without the drawings the first three rows can lose about 20px each, so a fourth cafe shows."
+   },
+   {
+    "severity": "must",
+    "where": "Desktop layout, list and cafe page (1100 and 1360)",
+    "problem": "The split is still exactly half and half in every state. Edan asked for a map a bit larger than the list, and a panel that fits what it shows. On a cafe page the fixed half also leaves a dead strip beside the Instagram pictures.",
+    "evidence": "Measured at 1360: the panel runs from 0 to 680. In v-h1100.png it is 550 of 1100. In v-c-street.png the picture frame stops at 460px and about 160px to its right is empty.",
+    "fix": "Use one width variable as SPEC sets out: list 42%, cafe with photos 48%, without photos 38%, Surprise me 34%. Let the photo frame fill the column. Then recheck that seven type buttons and the tools fit at 1100, where the search field is already only 145px wide."
+   },
+   {
+    "severity": "must",
+    "where": "Cafe page, first screen and the line below it (desktop and phone)",
+    "problem": "You see a name and pictures, but not what the place is like. Order, room and best time all start below the first screen. After that come twelve stops with the same ring, the same grey label and the same 16px text, so nothing leads. 'Why go' and 'Known for' say nearly the same thing.",
+    "evidence": "v-c-street.png and v-ig-phone-safari.png: only the 'Order' label reaches the bottom edge. Measured for Te Company in an 860px window: Order at 844, Why go 1101, Known for 1207, The room 1314, Best time 1421, twelve stops in all, the last at 2435. See also v-c-street2.png.",
+    "fix": "Put 'The place' right after the buttons as one large line ('Tiny, quiet, few tables'), beside the pictures on desktop and directly under the sign on phones. Cut the line to five stops: The place, Why go (with Known for merged in), Order, What people say, Get there. Put score sources, facts, street photos and nearby cafes below the line as plain quiet groups."
+   },
+   {
+    "severity": "should",
+    "where": "Phone title line with something chosen (360 and 390)",
+    "problem": "The title repeats the filled button just above it at full size, so it wraps to two or three lines of heavy colour and pushes the cafes down.",
+    "evidence": "v-ph-tea.png: 'Tea & matcha ×' and 'in New York 22' take two lines, and the first cafe starts at 302 of 844. v-ph-trait360.png: three stacked blue bars, first cafe at 407 of 640, so barely one cafe fits above the bottom bar.",
+    "fix": "On phones let the filled button carry the type. Set the title as one 20px line with underlines only ('in Brooklyn, open late  3') and small clear marks. Allow a second line only when it is really needed, and never a third."
+   },
+   {
+    "severity": "should",
+    "where": "Type row on phones (360 and 390)",
+    "problem": "Three of the seven types are hidden and almost nothing says so. The fourth disc ends at the screen edge at 360, and at 390 only a sliver of the letter 'A' shows. It reads as a complete set of four.",
+    "evidence": "v-h360.png and v-home390.png. Measured at 390: the buttons are 92px wide and the fifth starts at 378, so 12px of it shows.",
+    "fix": "Set the button width so a disc is always cut through the middle: about 104px gives 3.6 at 390 and 3.4 at 360, and stays above the 88px minimum."
+   },
+   {
+    "severity": "should",
+    "where": "Map at neighbourhood level (zoom 13 to 14) and with a search",
+    "problem": "Black dots and coloured discs sit side by side, though both are picks. The dot only means there was no room for a disc, so it looks like a difference that is not there. With a search it inverts: grey cup discs for city cafes are larger and heavier than the black dots of the picks.",
+    "evidence": "v-z-hood.png: about 30 coloured discs mixed with some 15 black dots around East Village and Two Bridges. v-search-place.png ('bedford'): about 18 grey cup discs outweigh the picks' dots.",
+    "fix": "Keep every pick an ink dot until all of those in view can become discs, or turn the crowded ones into small dots in their type's colour. City cafes stay small grey dots at this level and never exceed a pick in size."
+   },
+   {
+    "severity": "should",
+    "where": "Map labels and plates, close in",
+    "problem": "Words and plates lie on top of each other. Near me: 'Flatiron' over an East 20s street name, '14 St-Union Sq' over 'East 14th Street', 'East Village' over 'Saint Marks Place'. A blue pin covers the end of the 'Fan-Fan Doughnuts' plate. The W 4 St station plate covers Claude Bakery's disc but leaves its name.",
+    "evidence": "v-near.png, v-search-place.png, v-c-own.png.",
+    "fix": "Use one collision list with a fixed order: chosen cafe and station plate, top three plates, other discs, stations, neighbourhood names, street names. What loses disappears whole, both disc and name. Hide neighbourhood names once street names show."
+   },
+   {
+    "severity": "should",
+    "where": "Map water when a type is chosen",
+    "problem": "The tint covers a large area at full strength, and in some colours it stops reading as water. Tea turns the rivers park green, the reverse of the resting map where green means parks. Yellow reads as sand and coffee as dry land. Blue works best because it is still water.",
+    "evidence": "v-t-tea.png, v-t-do.png and v-t-coffee.png against v-t-world.png and v-settle1360.png. Measured: tea water is #bfe4c3 over 21% of the map, yellow #ffe599 over 16%, coffee #ead4bc over 19%. At rest it is #dbe7ef.",
+    "fix": "Halve the strength of every wash so the water stays about as light as at rest, and mix a little of the resting blue-grey into it. Keep parks a neutral pale grey-green or drop their tint while a colour is on, so only the water carries the type. Check again once tea moves to light matcha."
+   },
+   {
+    "severity": "should",
+    "where": "First screen, title line and map buttons (1360)",
+    "problem": "There are three routes to the same choice. The 'All cafes' menu lists exactly the seven types shown as buttons 60px above it, and Filter lists the kinds once more. 'Show 1,443 more cafes' sits on the map in every state, even on a single cafe's page, though the list already carries on with those cafes.",
+    "evidence": "v-choice-what.png shows the menu beneath the same seven buttons. v-filter.png shows 'One exact kind'. v-c-street.png and v-c-own.png show the button beside an open cafe. v-more.png shows the city's cafes already in the list.",
+    "fix": "Make 'All cafes' plain text and underline only 'New York'. Take the 1,443 button off the map and offer it where the picks end in the list, or only when zoomed in. Keep Uptown, zoom and pin as the only map buttons, grouped at one edge."
+   },
+   {
+    "severity": "should",
+    "where": "Score position in the list (all widths)",
+    "problem": "The score has three homes: after the area in the first three rows, alone on a third line when the area is long, and at the right edge in compact rows. The eye cannot run down one column to compare, which signs did well.",
+    "evidence": "v-settle1360.png (inline above, right-aligned below), v-t-world.png (Kam Hing's 4.7 drops to its own line), v-h360.png (Té Company's 5.0 on its own line). Compare signs/final-desktop-home.png.",
+    "fix": "Put the score on the name line, right-aligned beside save, in every row at every width."
+   },
+   {
+    "severity": "should",
+    "where": "Search results for a street or neighbourhood word",
+    "problem": "Typing 'bedford' puts four cafes first with no visible reason. They match only because Bed-Stuy is short for Bedford-Stuyvesant. The one cafe actually on Bedford Ave comes fifth.",
+    "evidence": "v-search-place.png: Brooklyn Tea, Dolly's, Fan-Fan and Je T'aime come first with nothing underlined, then Welcome Home with '1047 Bedford Ave' marked. In the data the first four are on Lewis Ave, Rockaway Ave, Lafayette Ave and Marcus Garvey Blvd.",
+    "fix": "Rank name first, then street, then order, then neighbourhood. Always show and underline the words that matched, for example 'Bedford-Stuyvesant'."
+   },
+   {
+    "severity": "should",
+    "where": "Walk from the train on the map",
+    "problem": "The dotted walk is not dependable. The same cafe gets a route that follows the streets in one view and a straight line through buildings in another, while the plate states an exact number of minutes.",
+    "evidence": "Caffe Reggio: an L along the streets in v-c-own.png (1360), a diagonal across the blocks in v-c-own1100.png. Salty Lunch Lady's six minutes is one straight diagonal across several blocks in v-c-long.png.",
+    "fix": "Draw the steps only along streets, and wait for the street data before drawing. If no route is found, show the station plate and minutes without a path."
+   },
+   {
+    "severity": "nice",
+    "where": "Leftovers and small spacing",
+    "problem": "The no-results page still offers 'Show 2 chain shops too', which Edan dropped, and the name kosu. is nowhere on the page. The phone photo credit breaks after 'Photo:' and leaves a gap before the link. At 820 the back arrow and coffee pot sit only about 9px from the sign's white line.",
+    "evidence": "v-trait.png (chain button under the city list), v-settle1360.png (top left starts with search), v-phc-own.png (credit over three lines), v-c-own820.png (arrow at x 18, line at x 9).",
+    "fix": "Remove the chain button and the separate count. Add the wordmark top left as one swappable element that takes no line of its own on phones. Set the credit as one run of 13px text. Use at least 24px side padding inside the sign from 600px up."
+   }
+  ],
+  "keep": [
+   "One colour at a time: the pressed button, title, rows, map and sign all change together, while the other six buttons go pale (all seven v-t-*.png). This is the strongest idea here.",
+   "The resting map: pale blue water, ink dots, exactly three coloured plates that match the first three rows, Manhattan standing upright with a small Uptown arrow.",
+   "The coloured cafe sign with its thin white inner line, and the slim bar it becomes when you scroll. A very long name still fits well at 360 (v-phc-long360.png).",
+   "Real photos high and large: Caffe Reggio's own photo at full width, and Instagram's frame for Te Company and Salty Lunch Lady. These are what make you want to go.",
+   "The black station plate with the minutes, and the same plate and steps repeated in 'Get there'.",
+   "The title as a plain sentence with the count beside it, and the 'near your pin' and 'matcha' versions. On desktop it is quick to read.",
+   "No results: the pigeon and 'Let go of one thing', with a count on each way out. The empty Saved page has the same calm tone, minus the cup.",
+   "Big easy type buttons at 820 and wider, Directions as the one black button, and Directions, Save and Website under the thumb on phones.",
+   "Compact rows on desktop: calm and quick to scan, with no lines between them. Overpass in two weights, and only a few text sizes.",
+   "Honest labels: 'The street nearby, not the cafe', '79 list their hours', and where each score was read."
+  ]
+ },
+ "review: visitor": {
+  "verdict": "Not ready to show yet, but close. In Chromium and WebKit, on phone and laptop, I could finish almost every goal. The exceptions were asking for \"quiet\" and doing the filter step by keyboard. The page threw no errors of its own (only Instagram's frame logged some), and nothing scrolled sideways at 360, 390, 1024 or 1360 px.\n\nThree things block it:\n1. Opening hours are wrong or missing, although checked hours are already in the data.\n2. The filter cannot be reached by keyboard.\n3. \"Quiet\" cannot be asked for, although the data knows it.\n\nNext in line are lost keyboard focus, and labels left false by the data swap at 23:23, which landed during my first test run. All results below are from the new data, 164 picks.\n\nSeveral of the owner's later orders are not in this build either (finding 5). I did not judge the place symbols, because SPEC says they are being replaced.\n\nNot tested: a real phone, the real Safari app, Firefox, a real screen reader, or smoothness.",
+  "findings": [
+   {
+    "severity": "must",
+    "where": "Cafe page hours, the \"Open now\" and \"Open late\" filters (words.js openNow and openLate, app.js hoursHtml)",
+    "problem": "The page shows old OpenStreetMap hours, or none, although data.js holds hours checked on the cafe's own site on Dec 22. Of 69 cafes with checked hours, 30 have no structured hours in more.js, so the page shows none. The other 39 show the more.js hours, and several of those contradict the checked ones. This sends people to a closed door.",
+    "evidence": "review/wk-phone-71-libros.png, taken Wed Dec 23: Cafe con Libros says \"opens 7 AM\", Wednesday 7 AM to 6 PM. data.js says \"Mon, Tue, Thu, Fri 10am to 2pm; Sat and Sun 10am to 5pm\", so it is closed on Wednesday. Setsugekka shows Tuesday closed and Saturday from 1 PM; data.js says open Tuesday and from 10:30am at weekends. Té Company shows no hours; data.js has \"Tue-Fri 12-6pm, Sat-Sun 11am-6pm, closed Mon\". Ciao Gloria and Fortunato Brothers also differ.",
+    "fix": "Turn the checked `hours` text into the structured form when the data is built, and let it win over OpenStreetMap everywhere. Label it \"From its website, checked Dec 22\" and link `hours_src`. If a line cannot be parsed, show the text as written and never fall back to a source that contradicts it. Then recount \"79 list their hours\"."
+   },
+   {
+    "severity": "must",
+    "where": "Filter panel with a keyboard, desktop",
+    "problem": "Opening Filter leaves focus on the button, and the next Tab goes to the type buttons hidden underneath the panel, then the title, then every row in the list. The panel comes after the list, and the list loads more as focus moves down, so a keyboard user in practice never reaches the filter and moves unseen through covered controls.",
+    "evidence": "Chromium at 1360 px: after Enter on Filter, the first Tab landed on \"Serious coffee\", and the element on top at that point was a filter option (review/ch-kbd-41-filter-focus-hidden.png). After 421 Tabs focus was on \"Save Alice's Tea Cup\", still not in the panel.",
+    "fix": "When the filter opens, make the types, the list and the page behind it inert, and move focus to the panel's heading or first option. Keep Escape and \"Show N cafes\" returning focus to the Filter button."
+   },
+   {
+    "severity": "must",
+    "where": "Search and Filter: asking for a quiet place",
+    "problem": "My first goal, a quiet tea place, cannot be asked for. There is no \"Quiet\" choice, and search does not read the new `place` or `room` facts. 148 of 164 picks have a `place` entry, but the page never shows it, so the binding SPEC section \"You can picture the place\" is missing from both the list and the cafe page.",
+    "evidence": "review/wk-phone-70-quiet.png: \"quiet tea east village\" gives 0 and the pigeon. Setsugekka is tea, East Village and `sound: quiet` in the data. \"quiet\" alone gives 6, only where the word is in the older text. review/ch-phone-05-filter.png has no sound or size option.",
+    "fix": "Add place.line, sound, size, setting and room to what search reads. Add \"Quiet\" to the filter with its count. Show place.line on the first three rows before the order, and \"The place\" right after the big buttons on the page."
+   },
+   {
+    "severity": "should",
+    "where": "Focus after choosing in the title, removing a word, Undo, and going back",
+    "problem": "Focus falls to the start of the page after common actions, because the pressed element is redrawn or removed. Keyboard and screen reader users lose their place each time.",
+    "evidence": "activeElement was BODY after: choosing Tea & matcha in the title menu with Enter; pressing \"Remove Tea & matcha\"; pressing Undo; Back from a nearby cafe to the first one (Chromium phone and desktop, WebKit phone); and Back from a cafe or a surprise to the phone map. Back to a list row is correct: focus returned to that row.",
+    "fix": "After a redraw, focus the new word with the same data-menu, or the next word or the title if it was removed. After Undo, focus the cafe's save button. In hidePage(back), focus the returned page or the nearby link that was used. On the phone map, focus the card or the pressed tool."
+   },
+   {
+    "severity": "should",
+    "where": "Whole site: later owner orders in SPEC.md",
+    "problem": "This build does not carry out several orders the SPEC calls binding. Drawn drinks and food are still on list rows and cafe pages. Surprise me has a question mark, not a pigeon. There is no \"kosu.\" name or tab title. There are no corner signs, although the picks now carry `cross`. The desktop split is 50/50, not 42/58. There is no quiz (planned as its own round).",
+    "evidence": "review/ch-phone-01-first.png and review/we-desk-01-first.png: teapot, pour-over and sundae drawings, question-mark icon, panel 680 of 1360 px. The tab title is \"Cafes in New York\". Té Company's data has cross W 10 ST and WAVERLY PL, but its page shows only \"163 W 10th St\".",
+    "fix": "Remove drinks.js and its uses, set the order in large words, and give the freed space to the place line and the corner sign. Swap the Surprise me icon, add the wordmark and title, and make the panel width the one variable SPEC describes."
+   },
+   {
+    "severity": "should",
+    "where": "\"More cafes in the city\" and city cafe pages",
+    "problem": "The heading promises \"Facts only, no write-up or score\", which is no longer true: 87 of these cafes carry a write-up, 86 an order and 59 a score. The list hides all of it, so good places look empty. Their page shows the score but no Score section, so the number has no source or link.",
+    "evidence": "Counted in the page. review/wk-phone-75-city-page.png: 12 Matcha shows 4.5 stars on a grey sign, and its page text has Order and Known for but no source. data.js holds the Yelp source, 156 ratings.",
+    "fix": "Show the order and score on those rows, and the same Score section with links on their pages. Put cafes with a write-up first, then A to Z. Reword the line, for example \"The rest of the city's list. Some have only an address.\""
+   },
+   {
+    "severity": "should",
+    "where": "End of the list and search results: chain button",
+    "problem": "\"Show 292 chain shops too\" is still there. The owner decided that corporate chains leave the data and the smaller chains that remain are ordinary cafes, with no button and no separate count. As it is, Joe Coffee, Think Coffee and La Colombe are hidden.",
+    "evidence": "At the end of the full list the button read \"Show 292 chain shops too\"; searching \"matcha\" ended with \"Show 11 chain shops too\". Searching \"starbucks\" correctly finds nothing.",
+    "fix": "Remove the button, S.chains and hiddenChains. List these cafes after the independent ones, show their dots, and count them in \"Show N more cafes\"."
+   },
+   {
+    "severity": "should",
+    "where": "Phone map with something chosen",
+    "problem": "On the map nothing says which area or trait is chosen, or how many cafes match, and none of it can be removed there. The title line exists only on the list. It is easy to forget Brooklyn or \"open late\" is on and think the map is empty.",
+    "evidence": "review/wk-phone-80-map-chosen.png: Something to do, Brooklyn and open late are chosen. The map shows three named pins and \"Filter 1\", but no \"Brooklyn\", no \"open late\" and no count of 3.",
+    "fix": "Keep one compact title line above the map whenever something is chosen, with the same removable words and the count."
+   },
+   {
+    "severity": "should",
+    "where": "Screen reader: results after choosing or searching",
+    "problem": "Nothing is announced when a type, place, filter or search changes the results, including when there are none. The only live region is the notice, and it stays silent.",
+    "evidence": "I watched #notice while pressing Sweet tooth and then typing \"bagel\", which ended at 0 cafes: no messages. The only live or status element on the page is #notice.",
+    "fix": "Add one hidden polite status that says, after a short pause, for example \"3 cafes. Tea & matcha in the East Village\" or \"No cafes with bagel\"."
+   },
+   {
+    "severity": "should",
+    "where": "Near me when location is refused or outside New York",
+    "problem": "The only way on is to press the map. A keyboard cannot place the pin, and the message does not mention choosing a neighborhood. On a phone the notice also covers the map credit, which must stay visible.",
+    "evidence": "With focus on the map, Enter did nothing and the notice stayed. review/ch-phone-11-away.png, ch-phone-12-pin.png and ch-phone-13-refused.png: the black notice cuts through \"OpenFreeMap © OpenMapTiles\".",
+    "fix": "Add a second button, \"Pick a neighborhood\", that opens the place menu. Let Enter drop the pin at the middle of the map. Raise the credit above the notice."
+   },
+   {
+    "severity": "should",
+    "where": "Phone search results",
+    "problem": "When the match is in the description, the whole description is printed in a narrow column beside the drawing. One result fills about a third of the screen, so the list cannot be scanned.",
+    "evidence": "review/ch-phone-31-s-bleecker.png and ch-phone-31-s-quiet.png: 8 lines of text on the first row, and fewer than two results visible.",
+    "fix": "Show one or two lines cut around the matching word, at full width."
+   },
+   {
+    "severity": "nice",
+    "where": "Nonsense search",
+    "problem": "The no-results screen says \"Let go of one thing\" and offers only \"Without xqzzv\" and \"Start over\", which do the same when nothing else is chosen. The helpful suggestions in the code (Cannoli, Chai, Matcha, Garden) never appear, because removing the search always counts as a way out.",
+    "evidence": "review/ch-phone-31-s-xqzzv.png. In app.js nothing(), `tries` needs `ways` to be empty, but the search word is always added to it.",
+    "fix": "If only a search is active, show \"Check the spelling, or try one of these\" with the four suggestions and one \"See all cafes\" button."
+   },
+   {
+    "severity": "nice",
+    "where": "Choices with nothing behind them",
+    "problem": "\"Cats and dogs\" is still a full-strength button in the Something to do row, although no pick is of that kind now; Plants is also at 0. In the filter, choices with 0 are pale but still pressable, and too faint to read.",
+    "evidence": "review/ch-phone-07-todo.png shows the button at full strength; review/ch-kbd-41-filter-focus-hidden.png shows Cats and dogs 0 and Plants 0. Measured contrast in the filter: 2.93:1 for the names, 2.00:1 for the counts and \"79 list their hours\".",
+    "fix": "Leave kinds with no picks out of the small row. In the filter, disable or hide choices with 0, and keep any text that stays at 4.5:1."
+   },
+   {
+    "severity": "nice",
+    "where": "Facts and small link targets on cafe pages",
+    "problem": "Abraço's \"Why go\" says \"Its 4.2 public score\" while its sign shows 4.1. St Kilda Coffee is both a pick and a separate city entry about 0.1 mile away, possibly the same cafe. Some page links are thin to tap. Otherwise the names, addresses, orders, years, phones and scores I compared for Té Company, Setsugekka, Caffe Reggio and Abraço match data.js. For the fifth, Liz's Book Bar, I checked only the list row, which matches.",
+    "evidence": "Page text against data.js. St Kilda: 374 W 46th St (pick) and 328 West 44 Street (nyc-50055124). Measured heights: \"Open in Google Maps\" 152x20, review links 17 px, credit links 17 px.",
+    "fix": "Take score numbers out of the written text. Check whether the two St Kilda addresses are separate shops, and merge them if not. Give \"Open in Google Maps\" and the review links a 44 px tall press area."
+   }
+  ],
+  "keep": [
+   "The title sentence as the control: \"Tea & matcha in the East Village 3\" was clear at once, each word can be removed, and four presses cleared everything I had stacked up.",
+   "The seven big type buttons, and one colour taking over the button, title, pins, map and sign together.",
+   "Back on a list: after opening a row far down, scroll position (1500) and focus on that row both returned, on phone and desktop. Going back twice from a nearby cafe also restored the first page's scroll.",
+   "What is chosen lives in the address and survived a reload. Three saved cafes were still there after reload, and an unsaved one stays in the list with Undo.",
+   "Near me with a real location: nearest first, minutes on foot in bold, \"You are here\" on the map. The messages for refused and outside New York are plain.",
+   "Surprise me: about 3 seconds to a page, \"Another\" about 2 seconds, no repeats, and one Back leaves it.",
+   "Search finds Smør from \"smor\" and underlines the matching word.",
+   "The walk from the station on the map, with minutes, and its own back step on a phone.",
+   "Directions, Save and Website always in reach at the bottom on a phone. Directions opened Google Maps with the right name and address.",
+   "Reduced motion: the final state was there within 60 to 200 ms, and no animations ran.",
+   "The basics of access: every control I checked has a name, buttons and rows show a thick focus ring, main controls are at least 44 px, and text contrast passes everywhere I measured except the pale filter choices.",
+   "Honest labels: \"The street nearby, not the cafe\", photo credits, \"read on MapQuest\", and \"No score yet. We only show ones we can link to.\"",
+   "Real photos where they exist: Caffe Reggio's own picture and the Instagram frame do more to sell a place than anything drawn."
+  ]
+ },
+ "review: motion": {
+  "verdict": "Close to very good, not finished. Picking a type, closing, saving, throwing the pigeon and every interruption I tried hold together, and nothing moves at rest.\n\n**Surprise me: a delight the first time, a delay after that.** The page opens 3.3 to 3.5 s after the press, against 1.5 s in SPEC.md. The middle stops are too short to enjoy, because each cafe lights up after the bird has left.\n\n**Opening a cafe** has the most flaws:\n- Name plates pick a side and then change their mind.\n- The steps start while the camera is still moving.\n- Old rows show beside the new page.\n\n**Smoothness, measured with the computer quiet (load 3 to 6):**\n- Chromium ran at 59-60 pictures a second in all eight runs (type, open, close, Surprise me, on desktop and phone). The only gap was 50 ms, on a desktop type press. The builder's desktop worry came from a busy machine.\n- Safari's engine is fine for picking a type and closing. It still stutters when opening a cafe and at the end of Surprise me on desktop.\n\n**How I looked:** real clicks and taps. Most strips come from a helper I kept outside the project. It holds the page's clock and steps it 1/60 s at a time, so those times are the design's own, not the computer's. Speed, first view, throwing, zooming and dragging were filmed live.\n\n**Not covered:**\n- A real phone, the real Safari app and Firefox.\n- Dragging the Near me pin, and replaying the walk on desktop.\n- \"Another\" on a phone.\n- Reduced motion beyond opening a cafe.\n- The first view on a phone's map. Only the phone list was filmed loading.\n\nThe cafe data was swapped at 23:23 during the review, so the first two strips (type.png, type--phone.png) show the old picks. All images are in design/_shots/site/review/.",
+  "findings": [
+   {
+    "severity": "must",
+    "where": "Moment 5, Surprise me: the hops",
+    "problem": "Cause and effect are the wrong way round. The bird touches a cafe for only 2 to 4 frames, and the cafe's disc grows and colours after it has flown off. You watch a bird in one place and a light in another. The heavy landing and head bob that SPEC.md asks for at each stop cannot be seen, except at the last two stops.",
+    "evidence": "mo-surprise-lights.png: the bird lands at 1183 ms. At 1250 it is well up and away while the disc is a thin sliver, and the disc is full only at 1416 with the bird out of the picture. mo-surprise-hop.png shows the same at 1183-1350 and 1383-1550.",
+    "fix": "Light the disc on the contact frame, at full colour within about 80 ms. Hold the bird there 140 to 180 ms for a squash and one head bob, then leave. Pay for the time with fewer stops (see the next finding)."
+   },
+   {
+    "severity": "must",
+    "where": "Moment 5, Surprise me: total length",
+    "problem": "It is too long to press repeatedly. The first landing takes about 0.8 s, the last comes at about 2.9 s, the page opens at 3.3 to 3.5 s, and the walk then runs on. 'Another' keeps the old cafe on screen for about 2.3 s. SPEC.md gives this moment 1500 ms. A press does skip it, but nothing says so.",
+    "evidence": "Page open at 3300 ms (desktop) and 3417 ms (phone) in stepped runs: mo-surprise-desktop2.png, mo-surprise-phone.png. 'Another' opens the next page at about 2350 ms: mo-another-desktop.png. Skipping works: pressed at 1200, landed by 1383, page open by 1716 (mo-interrupt-surprise.png).",
+    "fix": "First press: 3 or 4 stops, and the page opening by about 2.2 s. Later presses in the same visit and 'Another': 2 stops, about 1.3 s. Let the bird make its first touch while the camera is still gliding instead of waiting the full 800 ms. While it flies, change the button's word to 'Skip'."
+   },
+   {
+    "severity": "must",
+    "where": "Moment 3, the walk: station plate and neighbours' names, desktop and phone",
+    "problem": "Name plates open on one side, shut, and open on the other while you are trying to read them. The station's name does this just as the walk begins, so the one fact the scene exists to tell flickers. Neighbouring cafe names jump sides too, one of them after the camera has stopped.",
+    "evidence": "mo-plate-flip-desktop.png: 'Bedford-Nostrand Avs' opens to the left at 2150-2216, is gone at 2250 and reopens to the right by 2350. mo-plate-flip-phone.png: 'Smith-9 Sts' sits above at 616-649, collapses at 683-716 and reopens below by 783. open-desktop-labels.png: 'Brooklyn Granary & Mill' fades out at 833-883 and returns on the other side at 983-1066.",
+    "fix": "Work out each plate's side once, from where the camera will end, before the plate opens. Keep that side until the next camera move. Show no neighbour names until the camera has settled, then fade them in once."
+   },
+   {
+    "severity": "should",
+    "where": "Moment 3, the walk: timing against the camera",
+    "problem": "The station lands and the steps start before the camera has settled, so the path is drawn on ground that is still sliding. Cafes that will not be in the final view also appear with names in mid-flight and then slide off the edge.",
+    "evidence": "The camera stops at about 800 ms (measured in the phone walk: moving until 817 ms). Steps are visible from 733 ms and the station from 500 ms: open-desktop.png, open-desktop-labels.png. Liz's Book Bar and Yardsale Cafe appear at 66-150 ms and are gone by about 533. mo-walk-phone.png shows steps at 716-783.",
+    "fix": "Station arrives at about 700 ms, first step at 850 ms, once the camera has stopped. Mark as nearby only the cafes that will be inside the final view."
+   },
+   {
+    "severity": "should",
+    "where": "Moments 3 and 4, opening and closing, desktop and phone",
+    "problem": "The white page rises before the colour has covered the panel. For about five frames the new page's buttons share the panel with leftovers of the old list, cut on a curve. White on white, it looks like a tear. Closing shows the same in reverse.",
+    "evidence": "open-desktop-corner.png, 133-216 ms: 'Website' is sliced beside 'rancheros egg sandwich', with '4.7' and bookmarks beside the new page. mo-open-phone.png, 166-183: Directions over the old bottom bar. mo-close-desktop.png at 166 and mo-close-phone.png at 166. Also seen in Safari's engine: mo-open-safari.png at 150-183.",
+    "fix": "Hold the white page and the phone's bottom buttons back until the colour circle has passed the far corner (about 190-200 ms), or speed the circle up so it is full by 140 ms. When closing, drop the white fully before the circle starts to shrink."
+   },
+   {
+    "severity": "should",
+    "where": "Moments 1 and 10 on a phone: title growing to two lines",
+    "problem": "When a choice makes the title wrap, the second line lands on top of the first row and hides that cafe's name while the old rows fade underneath. The list does not make room first. It happens with types and with search.",
+    "evidence": "mo-none-phone.png at 166 ms: 'in New York 0' covers 'Té Company', leaving only its second line showing. type--phone.png at 253-269 ms shows the same after picking Tea & matcha, with the older data.",
+    "fix": "Slide the old rows down by the title's extra height in the same frame the title changes, or keep the title to one line on phones, for example by dropping 'in New York' once a type is chosen."
+   },
+   {
+    "severity": "should",
+    "where": "Opening a cafe in Safari's engine",
+    "problem": "Opening stutters twice: once near the end of the camera move, and again through the walk when Instagram loads. The second is caused by the Instagram frame being requested as the page finishes opening, which is when the walk starts.",
+    "evidence": "Live runs of the same cafe. With Instagram: 47 and 51 pictures a second, gaps of 95-103 ms at about 0.55 s and 110-114 ms at 1.2-1.4 s, with rough frames until 1.9 s. With Instagram blocked: 56 and 56, and the second group is gone. With the map alone moving, the 0.55 s gap remains (74 and 110 ms), so that one belongs to the map. Desktop Surprise me had a 180 ms gap at 3.8 s.",
+    "fix": "Ask for the Instagram frame only after the walk's last hop, or when the box scrolls into view if that is later. For the first gap, try holding buildings and street names (they start at zoom 14.2-14.5) until the camera stops. That cause is my guess and needs a test."
+   },
+   {
+    "severity": "should",
+    "where": "Landing squash on map pins (moments 1, 3, 6 and 7)",
+    "problem": "The squash is too deep and too slow. The disc turns into a flat oval about one and a half times as wide as it is tall and stays that way for about 170 ms, with its symbol crushed too. Its name slides out from behind the oval. It looks like an eye or an egg, not weight.",
+    "evidence": "type-squash.png: the oval lasts from 600 to about 766 ms and is round again only at about 830. open-hop.png, 1566-1700: the heart is squashed flat. mo-save-map.png, 33-183: the same on saving.",
+    "fix": "Limit the squash to about 1.15 wide by 0.87 tall, back to round within 120 ms. Do not distort the symbol inside. Start the name only once the disc is round."
+   },
+   {
+    "severity": "should",
+    "where": "Surprise me button while the bird is out, desktop and phone",
+    "problem": "The question mark shrinks to a tiny grey speck and stays there for about three seconds, which looks like a broken icon. Edan has also asked for a flat pigeon on this button, and that is what would make the take-off make sense: for now a pigeon comes out of a question mark.",
+    "evidence": "mo-luck-live.png: a pale dot above 'Surprise me'. The same on phone at 216-3416 ms in mo-surprise-phone.png and in Safari's engine in mo-surprise-safari-phone.png.",
+    "fix": "Use the pigeon silhouette as the icon. On press it becomes the flying bird, the space is truly empty while it is away, and the icon returns on the spring when the page opens."
+   },
+   {
+    "severity": "should",
+    "where": "Panel and map widths on desktop (added to SPEC.md at Edan's request)",
+    "problem": "The moving panel is not built. The split stays at half and half for the list, a cafe page and Surprise me, so there is no change of width to judge. It will affect the opening, the closing and Surprise me at once.",
+    "evidence": "In every 1360 px strip the map starts at 680 px: type-desktop.png, open-desktop.png, mo-surprise-desktop2.png.",
+    "fix": "Build it before polishing the timings above, as SPEC.md describes: one width variable, the map at full window width under the panel, and the map's middle gliding on the same clock as the page. Then film opening, closing and Surprise me again."
+   },
+   {
+    "severity": "should",
+    "where": "Phone map after Near me: bottom buttons",
+    "problem": "A result pin comes to rest behind 'Uptown' and 'Show 1,443 more cafes', so only a pink sliver shows between them. The builder listed this as known. It is plainly visible in the final view, not a passing frame.",
+    "evidence": "mo-near-phone.png, from 1149 ms to the end at 2400: a chopped pink strip under SoHo.",
+    "fix": "Count that button row as covered space when framing results, so no result ends up under it. Hiding 'Show more cafes' while Near me is on would also free the space."
+   },
+   {
+    "severity": "nice",
+    "where": "Moment 1: the third answer when it lies off the map",
+    "problem": "The third answer arrives as an edge arrow long after the other two, about half a second later on desktop. The trio does not read as one, two, three, and the late arrival looks unrelated to the press.",
+    "evidence": "mo-type-arrow.png: two answers settled by about 850 ms, the arrow slides in at 1149-1350. mo-type-phone-map.png: it comes in at 866-1016.",
+    "fix": "Bring the arrow in as the third beat, 60 to 90 ms after the second landing, even if the camera is still finishing."
+   },
+   {
+    "severity": "nice",
+    "where": "Moment 1: rows changing place on desktop",
+    "problem": "A row that stays glides up from below and passes over the row fading in beneath it, so the third cafe's name is covered for a moment and two teapots overlap.",
+    "evidence": "type-desktop-left.png, 100-199 ms: Brooklyn Tea covers the name 'T Shop'.",
+    "fix": "Fade in new rows only after a gliding row has cleared them, or let new rows travel up with it at the same distance."
+   },
+   {
+    "severity": "nice",
+    "where": "Moment 3 on a phone: the sign's symbol and name",
+    "problem": "The travelling symbol crosses the cafe's name while the name is fading in, so for three or four frames they sit on top of each other.",
+    "evidence": "mo-open-phone.png at 166-199 ms: the heart over 'Principles GI'. mo-peek-phone.png at 866-933: the pot over 'Caffè Panna'. mo-surprise-phone.png at 3649.",
+    "fix": "Start the name's fade when the symbol has passed above its top line, about 60 ms later than now. It would still be readable within 300 ms of the press."
+   }
+  ],
+  "keep": [
+   "Total stillness at rest. On desktop and phone, in four states (list, type chosen, cafe open, after Surprise me), six pictures over two seconds were identical and the page asked for no new frames.",
+   "Colour pouring out of the pressed type button and through the title word, together with the map's wash. The water passes through a pale tone and never through mud (mo-type-phone-map.png, mo-type-thrice.png).",
+   "The disc you press becoming the sign, and closing back into its row faster than it opened: about 330 ms for the panel, with the camera home by about 600 ms.",
+   "Interruption. Three types pressed quickly, open-back-open-back in mid-move, skipping Surprise me and dragging the map in mid-flight all carried on from where things were, with no jump or stuck state (mo-type-thrice.png, mo-interrupt-open.png, mo-interrupt-surprise.png, mo-drag-mid.png).",
+   "Pins, names and streets moving as one while zooming, dragging and flying. I saw no pin leave its spot.",
+   "The thrown pigeon: it follows the hand, tumbles, slows, picks a cafe and drops. It ran at 60 pictures a second with no gaps (mo-throw.png).",
+   "Surprise me's finish: the bird lands, the ring and the wash spread, the name slides out, and the page opens from that same pin. The pause where the bird makes up its mind before the last hop is good too.",
+   "Pointing at rows and dots: the other side answers within a frame or two, and names slide in and out cleanly even when sweeping down the list (mo-point-map.png, mo-point-sweep.png).",
+   "Saving: the flag appears on the map pin at the same moment as in the row, another flies to Saved, and the count ticks as it lands.",
+   "The first view on desktop: dots spread from the middle and the three answers land about 0.7 s after the first dot, with the list readable before that (mo-first-desktop.png).",
+   "The no-results pigeon that looks around once and then stands still.",
+   "Reduced motion when opening a cafe: the page, station, path and '4 min walk' are simply there in their finished state (mo-reduced.png)."
+  ]
+ }
+}

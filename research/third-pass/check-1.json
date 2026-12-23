@@ -1,0 +1,1114 @@
+[
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Fasan Coffee",
+  "verdict": "ok",
+  "reason": "All three praise links opened and are about this shop. The city lists it as FA SAN, not yet inspected; open proof is the current guide.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "PARK at KIMS",
+  "verdict": "ok",
+  "reason": "Both praise links opened and support it. City inspection Dec 3, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Elbow Bread",
+  "verdict": "ok",
+  "reason": "All three praise links opened and support it. City inspection Aug 26, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Bánh by Lauren",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it, including the James Beard bakery semifinalist mention. City inspection Nov 18, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Phê",
+  "verdict": "fix",
+  "reason": "Johnny Prime is a real visit. DTiNews only quotes customers, so it is replaced by The Infatuation's full review (8.6).",
+  "fix": {
+   "praise": [
+    {
+     "source": "Johnny Prime",
+     "author": "Johnny Prime",
+     "url": "https://www.johnnyprimesteaks.com/phe/",
+     "year": 2026,
+     "says": "Loved the fish sauce coffee and puts the banh mi in his top three"
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Sonal Shah",
+     "url": "https://www.theinfatuation.com/new-york/reviews/phe-nyc",
+     "year": 2026
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/reviews/phe-nyc",
+    "date": "2026-10-08",
+    "what": "Infatuation review dated Oct 8, 2026"
+   }
+  }
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "C&B Café",
+  "verdict": "fix",
+  "reason": "Pick holds. The Substack praise is one line, so a third critic is added, and the city inspection is a newer open sign.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Miscellaneous Good",
+     "author": "Uma Chalik",
+     "url": "https://miscellaneousgood.substack.com/p/east-village-new-york",
+     "year": 2025,
+     "says": "A sandwich shop with personality whose weekend line is worth it"
+    },
+    {
+     "source": "EV Grieve",
+     "author": "Stacie Joy",
+     "url": "https://evgrieve.com/2018/12/a-visit-to-c-cafe-on-7th-street.html",
+     "year": 2018,
+     "says": "Spends an evening with the owner and his slow-made bread, sausage and menemen"
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Bryan Kim",
+     "url": "https://www.theinfatuation.com/new-york/reviews/c-b-cafe",
+     "year": 2017
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-11-30",
+    "what": "City health inspection recorded at this address on this date"
+   }
+  }
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Hani's Bakery + Café",
+  "verdict": "ok",
+  "reason": "All praise links opened and support it. City inspection Oct 3, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Red Gate Bakery",
+  "verdict": "fix",
+  "reason": "Two real first-hand reviews now read in full. Plain cinnamon buns are Wednesday and Thursday only, with other flavors Friday and Saturday, so the order needs the days. Last city inspection on file is July 18, 2025; the open sign is the November 2026 guide.",
+  "fix": {
+   "order": "Brown butter chocolate chip cookie; cinnamon bun on Wed or Thu",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/red-gate-bakery",
+     "year": 2025
+    },
+    {
+     "source": "Treat Gremlin",
+     "author": "Emily Levan",
+     "url": "https://treatgremlin.substack.com/p/review-red-gate-bakery",
+     "year": 2024,
+     "says": "Waited about a year to try the iced, rotating cinnamon buns, then gave them a full review"
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Supermoon Bakehouse",
+  "verdict": "ok",
+  "reason": "Both praise links opened; Time Out has it fifth among bakeries. City inspection Aug 19, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Lady Wong",
+  "verdict": "ok",
+  "reason": "Praise verified. Its own site also lists Midtown and Greenwich, Connecticut pickup, so it is a small group. City inspection Oct 6, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "The Hideout Chai Bar",
+  "verdict": "ok",
+  "reason": "All three praise links opened and support it. City inspection Apr 2, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Dreamers Coffee House",
+  "verdict": "ok",
+  "reason": "Both praise links opened; The Infatuation also reviewed it warmly on Oct 14, 2026. City inspection July 29, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Not As Bitter",
+  "verdict": "ok",
+  "reason": "Time Out has it fourth for coffee; Eat This NY is a real, balanced visit. The public score near 4.2 is noted by the picker. Medium confidence is right.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Petee's Pie Company",
+  "verdict": "fix",
+  "reason": "Time Out has it eleventh among bakeries. The Punch article was opened, is a real feature, and says the shop opened in 2014. Last city inspection on file is Aug 22, 2025; its own site has this week's hours.",
+  "fix": {
+   "since": 2014,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/best-bakeries-in-nyc",
+     "year": 2026,
+     "says": "Eleventh in the city, for old and new pies in a room you want to stay in"
+    },
+    {
+     "source": "Punch",
+     "author": null,
+     "url": "https://punchdrink.com/articles/drunk-food-nyc-slice-petees-pie-company/",
+     "year": null,
+     "says": "Features its slices as a late-night stop"
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "The Pastry Box",
+  "verdict": "fix",
+  "reason": "The Tasting Table list is assembled from Yelp and Reddit comments, so it does not count as praise. The Infatuation review does. Last city inspection on file is May 29, 2025, so confirm it is open.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Soho Grand",
+     "author": null,
+     "url": "https://www.sohogrand.com/stories/the-east-village-bakeries-worth-lining-up-for/",
+     "year": 2025,
+     "says": "Its pick for the best chocolate chip cookie below 14th Street"
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Will Hartman",
+     "url": "https://www.theinfatuation.com/new-york/reviews/the-pastry-box",
+     "year": 2025
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Kam Hing Bakery",
+  "verdict": "fix",
+  "reason": "Pick holds, but every source calls it Kam Hing Coffee Shop. Mott Street Girls gives 1984 as the opening year (the Murrays say 1970s). The Time Out piece is dated June 27, 2013.",
+  "fix": {
+   "name": "Kam Hing Coffee Shop",
+   "since": 1984,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/new-kam-hing-coffee-shop",
+     "year": 2013,
+     "says": "Finds the light, mildly sweet sponge cake close to addictive"
+    },
+    {
+     "source": "James and Karla Murray",
+     "author": null,
+     "url": "https://jamesandkarlamurray.blogspot.com/2021/12/kam-hing-coffee-shop-chinatown-nyc.html",
+     "year": 2021,
+     "says": "A family-run hidden gem, and still partial to the original cake"
+    },
+    {
+     "source": "Mott Street Girls",
+     "author": "Mott Street Girls",
+     "url": "https://mottstreetgirls.squarespace.com/chinatown/kam-hing-coffee-shop",
+     "year": 2022,
+     "says": "Tells the family story and says to eat the cakes fresh from the oven"
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "Michaeli Bakery",
+  "verdict": "fix",
+  "reason": "Both praise links opened and support it; only the Infatuation author and year were missing.",
+  "fix": {
+   "praise": [
+    {
+     "source": "New York Jewish Week",
+     "author": "Rachel Ringler",
+     "url": "https://www.jta.org/2023/04/14/ny/adir-michaeli-maestro-of-the-babka-bakes-his-way-into-the-heart-of-manhattan",
+     "year": 2023,
+     "says": "Treats him as a master of babka with a loyal following"
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Carina Finn",
+     "url": "https://www.theinfatuation.com/new-york/reviews/michaeli-bakery",
+     "year": 2022
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "t-shop",
+  "verdict": "ok",
+  "reason": "Both praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "davelle",
+  "verdict": "fix",
+  "reason": "Still open and now run as a daytime Japanese cafe. The 2018 Time Out item is a short blurb; the Infatuation review (7.9) is stronger. Napolitan and Kyoto cold brew are both on the current menu.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Pen Online",
+     "author": "Manon Baeza",
+     "url": "https://pen-online.com/travel/davelle-the-restaurant-that-is-both-intimate-and-relaxed",
+     "year": 2019,
+     "says": "Likes the intimate twenty-seat room and calls the mix of flavors original"
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Nikko Duren",
+     "url": "https://www.theinfatuation.com/new-york/reviews/davelle",
+     "year": 2022
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "kopitiam",
+  "verdict": "ok",
+  "reason": "Praise verified, including a five-star Time Out review from September 2025. City inspection Oct 6, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "cafe-integral",
+  "verdict": "ok",
+  "reason": "Praise verified. 2012 is when the business was founded; this Elizabeth Street shop opened in August 2016.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "venieros-pasticceria-caffe",
+  "verdict": "ok",
+  "reason": "Praise verified; also in the current Infatuation and Time Out bakery lists.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "hi-collar",
+  "verdict": "ok",
+  "reason": "Praise verified; The Infatuation also reviewed it warmly. City inspection Oct 19, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "cha-an-teahouse",
+  "verdict": "ok",
+  "reason": "One solid visit write-up; the second is a founder-led parenting-site feature dated May 17, 2026. Medium confidence is right.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "setsugekka-east-village",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "le-phin",
+  "verdict": "ok",
+  "reason": "Both praise links are real but from its opening year, 2022. A June 2026 feature shows it open.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "librae-bakery",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it; in current Infatuation bakery and croissant guides.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "lysee",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. It is in Flatiron, not the east side.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "la-cabra",
+  "verdict": "reject",
+  "reason": "The praise is real, but it breaks the group rule. It is a Danish chain: World Coffee Portal has reported 12 shops across four countries, and a December 2026 release says a fourth New York shop has opened with a fifth planned.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "smr-bakery",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. The Infatuation says there is a second shop in Williamsburg.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "book-club-bar",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "abraco",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. The Infatuation still gives an old number, 86 E 7th St; the pick's 81 was kept.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "ninth-street-espresso",
+  "verdict": "ok",
+  "reason": "Praise verified. Four shops, inside the group limit. Time Out dropped it from its coffee list in the October 2026 update, a mild warning.",
+  "fix": {}
+ },
+ {
+  "file": "picks-1-east-downtown.json",
+  "id_or_name": "mud",
+  "verdict": "ok",
+  "reason": "Time Out has it thirteenth for coffee and Sideways is a real profile. City inspection Oct 29, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "Épices Bakery",
+  "verdict": "fix",
+  "reason": "Both praise links opened and strongly support it. Both say it opened in 2021.",
+  "fix": {
+   "since": 2021
+  }
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "Lee Lee's Baked Goods",
+  "verdict": "fix",
+  "reason": "Praise verified, and it is in the November 2026 Infatuation guide. But the city record at this address is now MR. LEE'S BAKERY, phone 929-888-4384, inspected Aug 17, 2026, so the name or ownership may have changed. No news of a change found. Call before publishing.",
+  "fix": {
+   "since": 2001,
+   "confidence": "medium"
+  }
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "Culture Espresso",
+  "verdict": "ok",
+  "reason": "Praise verified. The Sprudge visit was to its 36th Street shop, not this one.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "Rex",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. City inspection May 29, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "Janie's Life-Changing Baked Goods",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. Three shops, inside the limit.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "Chaotic Good Cafe",
+  "verdict": "ok",
+  "reason": "I Love the Upper West Side is real praise. The Time Out piece is mostly description and owner quotes, so high confidence is generous; medium fits better.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "La Bomboniera",
+  "verdict": "reject",
+  "reason": "One very warm column, but the second source is two reader comments on the same outlet, and the only other article I found is opening news. One independent voice only. Restore if a second appears.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "St Kilda Coffee",
+  "verdict": "fix",
+  "reason": "Two coffee writers visited and liked it, but thinly: Sprudge covers this shop, and Brian's Coffee Spot had an enjoyable flat white at its Midtown shop in 2023, before this one opened in 2024, with the article itself about Chelsea. Medium at most.",
+  "fix": {
+   "since": 2024,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-upper-manhattan-312336.html",
+     "year": 2025,
+     "says": "Likes the vivid, fruity coffees and the fun decor of this tiny shop"
+    },
+    {
+     "source": "Brian's Coffee Spot",
+     "author": "Brian Williams",
+     "url": "https://www.brian-coffee-spot.com/2023/02/28/st-kilda-coffee-chelsea",
+     "year": 2023,
+     "says": "Enjoyed a flat white at its Midtown shop in 2023; the article is about the Chelsea shop"
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "Church of Sweden Cafe",
+  "verdict": "fix",
+  "reason": "Three separate writers went and loved the room and the buns. Secret NYC shows no sign of a visit, so it is replaced. Warn readers: in 2025 it had no espresso drinks, only $3 self-serve drip that was lukewarm. Hours are posted only through Dec 20, 2026.",
+  "fix": {
+   "order": "Cinnamon bun with self-serve drip coffee",
+   "praise": [
+    {
+     "source": "Untapped New York",
+     "author": "Michelle Young",
+     "url": "https://www.untappedcities.com/the-hidden-coffee-shop-in-the-swedish-seamens-church-in-midtown/",
+     "year": 2019,
+     "says": "Calls it a cozy secret with friendly staff and the feel of a home kitchen"
+    },
+    {
+     "source": "CAFÉ ANNE",
+     "author": "Anne Kadet",
+     "url": "https://annekadet.substack.com/p/viking",
+     "year": 2025,
+     "says": "Finds the room among the prettiest in Midtown, though the drip coffee was lukewarm"
+    },
+    {
+     "source": "Eat This NY",
+     "author": "Brian Hoffman",
+     "url": "https://eatthisny.com/?p=14930",
+     "year": 2015,
+     "says": "Says the plain homemade cinnamon buns may be the best he has had"
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "Floating Mountain",
+  "verdict": "ok",
+  "reason": "Both praise links are real visits but from 2018 and 2019, before it closed in 2020 and reopened in August 2021. City inspection Sept 14, 2026. Medium confidence is right.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "the-hungarian-pastry-shop",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "cafe-sabarsky",
+  "verdict": "fix",
+  "reason": "The Hungry Onion page gave no readable text, so that quote is unconfirmed. Replaced with a first-person Resy essay. It reopened Oct 1, 2026; no review since then was found.",
+  "fix": {
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Will Hartman",
+     "url": "https://www.theinfatuation.com/new-york/reviews/cafe-sabarsky",
+     "year": 2026
+    },
+    {
+     "source": "Resy",
+     "author": "Diana Hubbell",
+     "url": "https://blog.resy.com/letter-of-recommendation/cafe-sabarsky-nyc/",
+     "year": 2025,
+     "says": "Names it the ultimate coffee break in Manhattan"
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "superhet-coffee",
+  "verdict": "ok",
+  "reason": "Praise verified; The Infatuation calls one pour-over among the best coffees its writer has had.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "buunni-coffee",
+  "verdict": "ok",
+  "reason": "Praise verified. Four uptown shops, inside the limit.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "plowshares-coffee-roasters",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "little-collins",
+  "verdict": "ok",
+  "reason": "Sprudge verified for 708 3rd Ave. The Infatuation text describes its earlier Lexington Avenue shop. Last city inspection on file is Nov 25, 2025 and the site is undated, so medium at most.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "salento-colombian-coffee-kitchen",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "bird-branch",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "ginjan-cafe",
+  "verdict": "reject",
+  "reason": "Open and well liked, but only one independent voice covers this cafe: the Curious Uptowner, who also wrote the Infatuation page. The Brooklyn Magazine review is of the Bed-Stuy branch. Restore if one more critic visit is found.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "kaafi",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. City inspection Oct 18, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-3-midtown-uptown.json",
+  "id_or_name": "grace-street-coffee-desserts",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. City inspection May 26, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Welcome Home",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it; also in the current Infatuation bakery guide.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Brooklyn Granary & Mill",
+  "verdict": "fix",
+  "reason": "Praise verified. The Eat This NY piece is from March 2026; the year was missing.",
+  "fix": {
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/brooklyn-granary-mill",
+     "year": 2025
+    },
+    {
+     "source": "Eat This NY",
+     "author": "Brian Hoffman",
+     "url": "https://eatthisny.com/?p=27315",
+     "year": 2026,
+     "says": "Made the ham biscone his dish of the week and found the trip well worth it."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Saint Street Cakes",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it; also in the current Infatuation bakery guide.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Dolly's",
+  "verdict": "ok",
+  "reason": "Praise verified; Time Out has it first among bakeries.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Vato",
+  "verdict": "fix",
+  "reason": "Praise verified. The Infatuation review is by Willa Moore, rated 8.0.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/vato",
+     "year": 2026,
+     "says": "Four of five stars; soft daily tortillas, a standout cinnamon roll and crackly conchas."
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2026/06/08/best-bakeries-brooklyn/",
+     "year": 2026,
+     "says": "The best pairing of breakfast burrito and concha he has eaten."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/vato",
+     "year": 2026
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Diljan Bakery",
+  "verdict": "fix",
+  "reason": "Praise verified. The Eat This NY piece is from June 1, 2026 and the Infatuation review is by Willa Moore.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Chowhound",
+     "author": "Amber Sutherland-Namako",
+     "url": "https://www.chowhound.com/2179494/new-york-city-bakery-worth-the-wait/",
+     "year": 2026,
+     "says": "Says it is worth the wait for the saffron pastry and the halwa sticky bun."
+    },
+    {
+     "source": "Eat This NY",
+     "author": "Brian Hoffman",
+     "url": "https://eatthisny.com/?p=27493",
+     "year": 2026,
+     "says": "Singles out the sheer pira, an Afghan milk fudge topped with custard."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/diljan",
+     "year": 2025
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Miolin Bakery",
+  "verdict": "ok",
+  "reason": "Time Out verified and The Infatuation reviewed it warmly. The Patch item only reports a New York Times list. No seats inside.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Four & Twenty Blackbirds",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. Last city inspection on file is May 19, 2025; its own site is taking holiday orders.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Thea",
+  "verdict": "ok",
+  "reason": "Praise verified; Brooklyn Magazine has it second.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Je T'aime Patisserie",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Xin Fa Bakery",
+  "verdict": "ok",
+  "reason": "Praise verified; The Infatuation calls the egg tarts the best in the city.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Fan-Fan Doughnuts",
+  "verdict": "ok",
+  "reason": "Both reviews read and support it. No indoor seats, only a bench outside.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Villager",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Hamlet Coffee Company",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Southside Coffee",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. Sprudge gives 654 6th Ave instead of 652; not settled.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Ciao, Gloria",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Sofreh Cafe",
+  "verdict": "ok",
+  "reason": "Both praise links opened and support it. City inspection Mar 21, 2026. The Infatuation lists a different phone, 646-798-1690, so check the number.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Shaikh's Place (Donut Shoppe)",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. City inspection matches.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Yardsale Cafe",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Baked",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it; also in the Time Out bakery list.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Lakou Cafe",
+  "verdict": "ok",
+  "reason": "Praise verified; The Infatuation rates it 7.7.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Head Hi",
+  "verdict": "reject",
+  "reason": "Admired as a design bookshop, not as a cafe. The 2019 article predates its move and mentions a coffee bar and pastries, but its praise is for the books and art, the Architect's Newspaper page was blocked, and an Okayplayer guide praises the books, sound system and no-device rule but never the coffee.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Radio Bakery",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. One of a small group.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Fontainhas",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. City inspection matches.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Otway Bakery",
+  "verdict": "ok",
+  "reason": "Praise verified; in current Infatuation bakery and croissant guides. Some listings give 920a Fulton St.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "Cafe Cotton Bean",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "yafa-cafe",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. Two shops.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "lips-cafe",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it; in the current Time Out coffee list.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "antilles-cafe",
+  "verdict": "ok",
+  "reason": "Time Out gave it four of five on Oct 6, 2026. The second source is a community feature, not clear praise, so the case is thin. Medium confidence is right.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "brooklyn-farmacy-soda-fountain",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it; Time Out gave five of five in July 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "lappartement-4f",
+  "verdict": "fix",
+  "reason": "Both praise links are about the West Village window, and The Infatuation prefers that one. A first-hand account of the Montague Street shop is added. The West Village shop is a separate add in picks-2, so the business would appear twice.",
+  "fix": {
+   "praise": [
+    {
+     "source": "212 Interiors",
+     "author": "Gina Fuchs",
+     "url": "https://212interiors.substack.com/p/inside-the-bakery-making-new-yorks",
+     "year": 2023,
+     "says": "A regular who loves the croissants and the two-floor room with marble tables and old furniture"
+    },
+    {
+     "source": "Washington Square News",
+     "author": "Christobelle Rudes",
+     "url": "https://nyunews.com/culture/dining/2025/03/05/lappartement/",
+     "year": 2025,
+     "says": "Loved the raspberry almond croissant and tahini cookie, at the West Village shop"
+    }
+   ],
+   "confidence": "medium"
+  }
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "ferrane-bakery",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it. The Infatuation page is only a listing with no visit and does not count.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "brooklyn-tea",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "cafe-con-libros",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it, mostly for the books and welcome more than the coffee. Medium confidence is right.",
+  "fix": {}
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "lizs-book-bar",
+  "verdict": "fix",
+  "reason": "Praise verified. The words cited from Rec League were written by Joanna Goddard.",
+  "fix": {
+   "praise": [
+    {
+     "source": "DiningOut New York",
+     "author": "Julia Rittenberg",
+     "url": "https://diningout.com/new-york/nyc-best-bookstore-bars/",
+     "year": 2026,
+     "says": "Picks it among the best bookstore bars and calls it a loved neighbourhood fixture."
+    },
+    {
+     "source": "Rec League",
+     "author": "Joanna Goddard",
+     "url": "https://recleague.com/lexiesanon/r/121322-lizs-book-bar-in",
+     "year": null,
+     "says": "Recommends it for quiet wine, card games and mornings of writing."
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Hannah Berman",
+     "url": "https://www.bkmag.com/2024/06/30/lizs-book-bar/",
+     "year": 2024,
+     "says": "Visited at opening and profiled the owner and the room."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-5-rest-of-brooklyn.json",
+  "id_or_name": "principles-gi-coffee-house",
+  "verdict": "ok",
+  "reason": "Praise links opened and support it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "Moss Café",
+  "verdict": "fix",
+  "reason": "Both links opened and support it, including the salad comparison. Only the JTA author was missing. City inspection Nov 24, 2026.",
+  "fix": {
+   "praise": [
+    {
+     "source": "New York Jewish Week (JTA)",
+     "author": "Ike Allen",
+     "url": "https://www.jta.org/?p=1833573",
+     "year": 2023,
+     "says": "Rates the kale and beet salad with any in the city and likes the seasonal pastries and mixed crowd."
+    },
+    {
+     "source": "The Fordham Ram",
+     "author": "Elizabeth Nealon",
+     "url": "https://thefordhamram.com/culture/moss-cafe-sources-farm-fresh-ingredients",
+     "year": 2018,
+     "says": "Recommends it as a daytime study spot with adventurous pastries and farm ingredients."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "Gino's Pastry Shop & Cafe",
+  "verdict": "ok",
+  "reason": "All three praise links opened and support it. City inspection Dec 9, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "Lloyd's Carrot Cake",
+  "verdict": "fix",
+  "reason": "Praise verified. Time Out lists its East Harlem shop, so there are two. I could not find the November 2025 renovation on its visit page, so that line is removed.",
+  "fix": {
+   "room": "Counter only, no seating. There is a second shop in East Harlem."
+  }
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "Redemption Coffee",
+  "verdict": "reject",
+  "reason": "Neither praise link could be read (both blocked): one is a news feature, the other a comedian's claim. Search found only listings, about 4.7 from some 226 votes. Last city inspection on file is Dec 22, 2025. Liked, but not proven.",
+  "fix": {}
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "la-casa-del-caffe",
+  "verdict": "reject",
+  "reason": "Fails only on proof that it is open. The praise is strong (New York Times 2014, CBS 2021), but the last sign is a January 2026 guide that reads machine-written, and I found no city record. A phone call to 718-931-7816 could restore it.",
+  "fix": {}
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "clipper-coffee",
+  "verdict": "reject",
+  "reason": "Open, but no independent praise. The Bronx Times page is a reader vote with promotional text, and the News 12 and older Bronx Times pieces are owner features.",
+  "fix": {}
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "mottley-kitchen",
+  "verdict": "fix",
+  "reason": "The Infatuation and amNewYork both recommend it for stated reasons; the Baruch piece is a student feature. Open proof is weak: last city inspection on file is Nov 28, 2025, its site is undated and shows two sets of hours. Call before publishing.",
+  "fix": {
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Carina Finn",
+     "url": "https://www.theinfatuation.com/new-york/reviews/mottley-kitchen",
+     "year": 2023
+    },
+    {
+     "source": "amNewYork",
+     "author": null,
+     "url": "https://www.amny.com/lifestyle/eat-and-drink/mott-haven-bronx-restaurants-1-31719912/",
+     "year": 2019,
+     "says": "A room to linger in all day, with horchata lattes and hard-to-resist pastries"
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "prince-coffee-house",
+  "verdict": "fix",
+  "reason": "Pick holds; also in the current Infatuation coffee guide. The cited Fordham Ram article is by Margaret Cryan, March 3, 2021.",
+  "fix": {
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Neha Talreja",
+     "url": "https://www.theinfatuation.com/new-york/reviews/prince-coffee-house",
+     "year": 2023
+    },
+    {
+     "source": "The Fordham Ram",
+     "author": "Margaret Cryan",
+     "url": "https://thefordhamram.com/culture/prince-coffee-house-offers-a-glimpse-of-italian-culture-right-in-our-own-backyard/",
+     "year": 2021,
+     "says": "Student writer liked the Turkish coffee, the tiramisu and the European feel."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "delillo-pastry-shop",
+  "verdict": "ok",
+  "reason": "Both praise links opened and support it; The Infatuation picks it for sitting. City inspection June 22, 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "the-boogie-down-grind-cafe",
+  "verdict": "ok",
+  "reason": "Time Out 2021 is warm and first-hand; the Best Coffee guide review was confirmed only through search text. Its site gives this address and current hours, while the city lists it at 1200 Seneca Ave, last inspected Jan 13, 2026. Medium at most.",
+  "fix": {}
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "sheza-coffee-house",
+  "verdict": "reject",
+  "reason": "One student writer is the only real praise. The Time Out item is opening news, and user reviews of the drinks are mixed, at about 4.4.",
+  "fix": {}
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "every-thing-goes-book-cafe-neighborhood-stage",
+  "verdict": "reject",
+  "reason": "Open and charming, but not proven as a cafe. The Time Out blurb is dated June 16, 2010, not 2016, and neither it nor amNewYork (2019) reviews the coffee or food, though amNewYork is warm about the place. A good bookshop and stage rather than a cafe pick.",
+  "fix": {}
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "the-vintage-tea-parlour",
+  "verdict": "reject",
+  "reason": "No critic or local writer found. The Staten Island Advance page was blocked and OpenTable was not opened under the rules. It is reservation-only weekend tea, last inspected June 24, 2024.",
+  "fix": {}
+ },
+ {
+  "file": "picks-7-bronx-staten-island.json",
+  "id_or_name": "bloom-cafe",
+  "verdict": "reject",
+  "reason": "No independent write-up could be read. The Staten Island Advance page was blocked and HappyCow was not opened. It is open (city inspection Nov 10, 2026), but the praise is unproven.",
+  "fix": {}
+ }
+]

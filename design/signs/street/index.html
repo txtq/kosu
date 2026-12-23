@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The street: seven signs</title>
+<link rel="stylesheet" href="sign.css"><script src="sign.js"></script>
+<style>
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.45 Overpass,sans-serif}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,560px),1fr));gap:56px 60px;padding:32px;max-width:1360px;margin:auto;box-sizing:border-box}
+h1{font-size:34px;margin:0;line-height:1.1}header{grid-column:1/-1;margin-bottom:-24px}header p{margin:8px 0 0;max-width:34em}
+figure{margin:0}figcaption{margin-top:34px;display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:start}figcaption b{font-size:20px;line-height:1.2}figcaption span{grid-column:1;color:#4a555c;max-width:33em}
+button{grid-row:1/3;grid-column:2;font:700 16px/1 Overpass;padding:15px 16px 12px;border:0;background:#edf1f4;color:var(--ink);border-radius:3px;cursor:pointer;transition:transform var(--quick)}button:hover{background:#dfe6ea}button:active{transform:scale(.95)}
+.small{display:grid;gap:28px;align-content:center;min-height:248px}.small>div{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;justify-items:center}.small .hook{width:100%;height:66px;display:block}.small .tg{height:100%}.small .chip{max-width:100%}
+@media(max-width:600px){.small>div{grid-template-columns:repeat(4,1fr);gap:14px 10px}figcaption{margin-top:58px}main{padding:18px 16px;gap:44px}}
+</style></head><body><main id="m"></main>
+<script>
+const WHY = {
+  coffee: ['Serious coffee', 'Gold leaf on glass', 'Laid by hand, one letter at a time, by someone who minds the details. So is the coffee.'],
+  tea: ['Tea & matcha', 'Painted on the brick', 'One brush, one coat, no hurry. The tea company walls of old Manhattan are still up there.'],
+  sweet: ['Sweet tooth', 'Hand-cut price cards', 'Fat brush, loud card, a bit of tape: how a bakery case talks.'],
+  old: ['Old New York', 'Neon in the window', 'One bent tube nobody ever replaced. It takes a second to catch.'],
+  world: ['Around the world', 'The deli awning', 'The first sign most families put up when they open a place here.'],
+  todo: ['Something to do', 'Letters on tracks', 'A marquee says what is on tonight.'],
+  cause: ['Good cause', 'Pasted on the green fence', 'Neighborhood causes have always advertised with paper and a bucket.']
+};
+const Q = new URLSearchParams(location.search), one = Q.get('only'), names = Q.get('names'), width = +Q.get('w');
+const SET = {
+  coffee: [['SEY Coffee', 'Coffee bar in East Williamsburg', ['Grattan St', 'Morgan Av'], 4.6], ['Abraço', 'Coffee bar in the East Village', ['E 7 St', '1 Av'], 4.1]],
+  tea: [['Té Company', 'Tearoom in the West Village', ['W 10 St', 'Waverly Pl'], 5.0], ['The Hungarian Pastry Shop', 'Testing a long name', ['W 10 St', 'Waverly Pl'], 5.0]],
+  sweet: [['Dominique Ansel Bakery', 'French bakery in SoHo', ['Spring St', 'Sullivan St'], 4.2], ['L\'Appartement 4F', 'French bakery in Brooklyn Heights', ['Montague St', 'Henry St'], 4.4]],
+  old: [['Caffe Reggio', 'Italian caffe in Greenwich Village', ['MacDougal St', 'W 3 St'], null], ['Veniero\'s Pasticceria & Caffe', 'Italian pastry shop in the East Village', ['E 11 St', '1 Av'], 4.5]],
+  world: [['The Hungarian Pastry Shop', 'Pastry shop in Morningside Heights', ['Amsterdam Av', 'W 111 St'], 4.3], ['Phê', 'Vietnamese cafe in Chinatown', ['Forsyth St', 'Hester St'], null], ['Kam Hing Coffee Shop', 'Coffee counter in Chinatown', ['Baxter St', 'Canal St'], 4.7], ['Yafa Cafe', 'Yemeni cafe in Sunset Park', ['4 Av', '44 St'], 4.5]],
+  todo: [['The Uncommons', 'Board game cafe in Greenwich Village', ['Thompson St', 'W 3 St'], 4.3], ['The Lot Radio Kiosk', 'Radio station kiosk in Greenpoint', ['Nassau Av', 'Banker St'], null]],
+  cause: [['Principles GI Coffee House', 'Community cafe in Gowanus', ['9 St', '2 Av'], 4.8], ['Church of Sweden Cafe', 'Church cafe in Midtown East', ['E 48 St', '5 Av'], null]]
+};
+if (Q.get('alt') === 'long') { const LONG = ['Partners Coffee Roasting Company', 'Brooklyn Farmacy & Soda Fountain', 'Janie\'s Life-Changing Baked Goods', 'Salty Lunch Lady\'s Little Luncheonette', 'Salento Colombian Coffee & Kitchen', 'Peter Pan Donut & Pastry Shop', 'The Hungarian Pastry Shop']; Object.keys(SET).forEach((t, i) => { SET[t] = [[LONG[i], SET[t][0][1], SET[t][0][2], 4.7]]; }); }
+const m = document.getElementById('m'), S = [];
+if (!one && !Q.has('alt')) m.innerHTML = '<header><h1>The street</h1><p>Seven kinds of cafe, seven signs people in New York make themselves. The city’s own signs, the corner plates, stay straight and the same on all of them.</p></header>';
+for (const t of Object.keys(SET)) { if (one && !one.split(',').includes(t)) continue;
+  SET[t].forEach((s, i) => { if (Q.has('alt') ? (+Q.get('alt') || 0) !== i : (!names && i)) return;
+    const f = document.createElement('figure'); if (width) f.style.width = width + 'px'; f.innerHTML = `<div></div><figcaption><b>${WHY[t][0]}: ${WHY[t][1].toLowerCase()}</b><span>${WHY[t][2]}</span><button type="button">Again</button></figcaption>`; m.append(f);
+    const g = sign(f.firstChild, { type: t, name: s[0], line: s[1], corner: s[2], score: s[3], still: Q.has('still') }); S.push(g); f.querySelector('button').onclick = g.replay; }); }
+if (!one && !Q.has('alt') && !width) { const f = document.createElement('figure'), two = [['coffee', ['Serious', 'coffee']], ['tea', ['Tea &', 'matcha']], ['sweet', ['Sweet', 'tooth']], ['old', ['Old', 'New York']], ['world', ['Around', 'the world']], ['todo', ['Something', 'to do']], ['cause', ['Good', 'cause']]];
+  f.innerHTML = `<div class="small"><div>${two.map(([t, n]) => `<span class="hook">${Street.tag(t, n)}</span>`).join('')}</div><div>${two.map(([t]) => Street.chip(t, 56)).join('')}</div></div><figcaption><b>The same hands, small</b><span>With words, a type button and the title. Without, the mark for a row and a map pin.</span></figcaption>`; m.append(f); }
+window.again = () => S.forEach(s => s.replay());
+</script></body></html>

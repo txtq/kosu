@@ -1,0 +1,865 @@
+{
+ "keep": [
+  {
+   "id": "la-casa-del-caffe",
+   "name": "La Casa del Caffè",
+   "addr": "1036 Morris Park Ave",
+   "boro": "Bronx",
+   "hood": "Morris Park",
+   "zip": "10461",
+   "lat": 40.848503,
+   "lon": -73.854867,
+   "cats": [
+    "italian",
+    "oldschool"
+   ],
+   "feat": [
+    "cashonly"
+   ],
+   "known": "Small, plain Italian espresso bar in Morris Park where regulars stand at the counter for shots pulled by Anna Agovino, with Italian TV on and no drip coffee.",
+   "order": "Espresso, or a cappuccino dusted with cinnamon",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "718-931-7816",
+   "why": "People drive in from outside the city for the espresso, which regulars rate among the best in New York.",
+   "room": "Small and bare, mostly counter, with Italian television, Neapolitan soccer items and shelves of imported pasta and cookies.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The New York Times, excerpted by Welcome2TheBronx",
+     "author": null,
+     "url": "https://welcome2thebronx.com/2014/03/10/espressos-disciples-worship-here-new-york-times-features-a-morris-park-cafe",
+     "year": 2014,
+     "says": "Customers travel from as far as Rockland County and line up in the afternoon for the espresso."
+    },
+    {
+     "source": "CBS New York, The Dig",
+     "author": "Elle McLogan",
+     "url": "https://www.cbsnews.com/newyork/news/casa-del-caffe-the-dig",
+     "year": 2021,
+     "says": "Regulars call the espresso the best in the city; there is no drip coffee."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.storyhunt.io/en/articles/best-coffee-in-the-bronx",
+    "date": "2026-01-27",
+    "what": "Listed as open in a Bronx coffee guide. Older than nine months and not a strong source, so call first"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "clipper-coffee",
+   "name": "Clipper Coffee",
+   "addr": "274 City Island Ave",
+   "boro": "Bronx",
+   "hood": "City Island",
+   "zip": "10464",
+   "lat": 40.846272,
+   "lon": -73.786113,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "roasts"
+   ],
+   "known": "City Island coffee house whose owner, Peter Gennari, roasts the beans himself, sourcing them from a friend's organic farm in Colombia.",
+   "order": "Coffee from the house-roasted Colombian beans",
+   "since": 2018,
+   "web": "https://bronxroastingcompany.com",
+   "instagram": "bronxroastingcompany",
+   "phone": "516-314-6806",
+   "why": "The owner roasts his own beans, and Bronx Times readers voted it the best coffee house in the borough four years running.",
+   "room": "About 1,200 square feet, with a back room that had a children's play area and used books when it opened in 2018.",
+   "best_time": null,
+   "price": "Dark roast beans, 12 oz, $18.00 (seen 2026-12-22)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Bronx Times, Best of the Bronx",
+     "author": "Reader vote",
+     "url": "https://bestof.bxtimes.com/?p=217955",
+     "year": 2025,
+     "says": "Readers voted it Best Coffee House every year from 2022 to 2025."
+    },
+    {
+     "source": "News 12",
+     "author": null,
+     "url": "https://longisland.news12.com/2026/07/27/made-in-the-bronx-bronx-roasting-company-brings-locally-roasted-coffee-to-city-island/1W7kWxDEAfBZcOuIIqBsHk",
+     "year": 2026,
+     "says": "Feature on the owner, who left Wall Street and now roasts beans from a farm in Arbelaez, Colombia."
+    }
+   ],
+   "open_proof": {
+    "url": "https://longisland.news12.com/2026/07/27/made-in-the-bronx-bronx-roasting-company-brings-locally-roasted-coffee-to-city-island/1W7kWxDEAfBZcOuIIqBsHk",
+    "date": "2026-07-27",
+    "what": "News 12 visited the shop"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "mottley-kitchen",
+   "name": "Mottley Kitchen",
+   "addr": "402 E 140th St",
+   "boro": "Bronx",
+   "hood": "Mott Haven",
+   "zip": "10454",
+   "lat": 40.810151,
+   "lon": -73.921382,
+   "cats": [
+    "community"
+   ],
+   "feat": [
+    "laptop",
+    "outdoor"
+   ],
+   "known": "Big, sunny Mott Haven cafe with very good coffee, proper egg sandwiches and long shared tables, plus a rooftop deck for eating outside.",
+   "order": "Spiced Moroccan coffee and the rancheros egg sandwich",
+   "since": null,
+   "web": "https://www.mottleykitchen.com",
+   "instagram": "mottleykitchen",
+   "phone": "929-308-2099",
+   "why": "It is a bright room with plenty of space to work, and both the coffee and the sandwiches are worth the trip.",
+   "room": "Large and sunny, with whitewashed brick, long wooden tables, outlets and wifi. Rooftop deck in use during opening hours.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Carina Finn",
+     "url": "https://www.theinfatuation.com/new-york/reviews/mottley-kitchen",
+     "year": 2023
+    },
+    {
+     "source": "Dollars & Sense, Baruch College",
+     "author": null,
+     "url": "https://blogs.baruch.cuny.edu/dollarsandsense/?p=11381",
+     "year": 2019,
+     "says": "A neighborhood gathering place with long shared tables, vanilla bean lattes and Saturday story readings."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.mottleykitchen.com",
+    "date": "2026-12-22",
+    "what": "Own site lists current walk-in hours; the page is undated. Last city inspection on file is 2025-11-28"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "prince-coffee-house",
+   "name": "Prince Coffee House",
+   "addr": "2306 Arthur Ave",
+   "boro": "Bronx",
+   "hood": "Belmont",
+   "zip": "10458",
+   "lat": 40.853645,
+   "lon": -73.889198,
+   "cats": [
+    "mediterranean"
+   ],
+   "feat": [
+    "late",
+    "laptop",
+    "outdoor"
+   ],
+   "known": "Table-service coffee house on Arthur Avenue with tall windows, tin Turkish coffee cups hung from the ceiling, European cakes and a quiet basement for work.",
+   "order": "Viennese cappuccino with the coconut Raffaello cake",
+   "since": 2016,
+   "web": null,
+   "instagram": null,
+   "phone": "718-733-2569",
+   "why": "You can sit for hours over small cappuccinos and cake and watch Arthur Avenue go by.",
+   "room": "Big and bright with tall windows, about a hundred tin cups on the ceiling, and a basement quiet area with a long work table.",
+   "best_time": "Weekday mornings for laptop work; weekends for lingering and people-watching",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Neha Talreja",
+     "url": "https://www.theinfatuation.com/new-york/reviews/prince-coffee-house",
+     "year": 2023
+    },
+    {
+     "source": "The Fordham Ram",
+     "author": "Emma Nanamaker",
+     "url": "https://thefordhamram.com/culture/prince-coffee-house-offers-a-glimpse-of-italian-culture-right-in-our-own-backyard/",
+     "year": 2016,
+     "says": "Student writer liked the Turkish coffee, the tiramisu and the European feel."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-11-25",
+    "what": "City health inspection recorded on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "delillo-pastry-shop",
+   "name": "DeLillo Pastry Shop",
+   "addr": "610 E 187th St",
+   "boro": "Bronx",
+   "hood": "Belmont",
+   "zip": "10458",
+   "lat": 40.85535,
+   "lon": -73.887197,
+   "cats": [
+    "italian",
+    "oldschool",
+    "dessert"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Italian pastry shop from 1925 just off Arthur Avenue, with tables where you can stay over a cappuccino and a cannoli with a warmly spiced filling.",
+   "order": "Cappuccino and a cannoli; gelato outside in summer",
+   "since": 1925,
+   "web": "https://www.delillopastryshop.com",
+   "instagram": null,
+   "phone": "718-367-8198",
+   "why": "Among the old pastry shops here, this is the one to sit down in and watch the neighborhood.",
+   "room": "Narrow, with a long case of cakes and cookies, indoor tables and summer seating outside.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Molly Fitzpatrick",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-cannoli-arthur-avenue-little-italy-bronx",
+     "year": 2026
+    },
+    {
+     "source": "amNewYork",
+     "author": null,
+     "url": "https://amny.com/entertainment/things-to-do/what-to-do-and-eat-in-belmont-bronx-new-york-botanical-garden-arthur-avenue-more-1-13367677",
+     "year": 2017,
+     "says": "Recommends the sturdy, lightly sweet cannoli, cappuccino with cream, and gelato on the patio."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-06-22",
+    "what": "City health inspection recorded on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "the-boogie-down-grind-cafe",
+   "name": "The Boogie Down Grind Café",
+   "addr": "868 Hunts Point Ave",
+   "boro": "Bronx",
+   "hood": "Hunts Point",
+   "zip": "10474",
+   "lat": 40.818606,
+   "lon": -73.889062,
+   "cats": [
+    "community",
+    "music"
+   ],
+   "feat": [
+    "alcohol",
+    "outdoor"
+   ],
+   "known": "Brick-lined Hunts Point cafe and bar with a hip-hop theme, serving lattes, paninis, local beer and passion fruit mimosas in an area with few other cafes.",
+   "order": "Oat milk latte, or a passion fruit mimosa",
+   "since": null,
+   "web": "https://www.boogiedowngrind.com",
+   "instagram": "boogiedowngrind",
+   "phone": "917-533-5540",
+   "why": "It is the good espresso stop in Hunts Point, with local beer and a late Wednesday as well.",
+   "room": "Small brick-lined room with a window spot, and outdoor dining when Time Out listed it in 2021.",
+   "best_time": "Wednesday, when it stays open until 10pm",
+   "price": "De Latte Soul (latte) $4.65; Big Punini turkey panini $5.75 (own menu, seen 2026-12-22)",
+   "hours": "Mon-Fri 7am-4pm, Wed until 10pm, Sat 11am-4pm",
+   "hours_src": "https://www.boogiedowngrind.com",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Best Coffee guide",
+     "author": "Josh Madell",
+     "url": "https://bestcoffee.guide/pages/cafe-boogie-down-grind-caf-powered-by-startup-box-us-4137",
+     "year": null,
+     "says": "Rates the oat milk double latte and cold brew on tap, in an area that is mostly bodega coffee."
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://timeout.com/newyork/bars/the-boogie-down-grind",
+     "year": 2021,
+     "says": "Likes the smart brick-lined room, the window spot and the outdoor tables."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.boogiedowngrind.com",
+    "date": "2026-12-22",
+    "what": "Own site lists current hours; the page is undated. Last city inspection on file is 2026-01-13"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "sheza-coffee-house",
+   "name": "Sheza Coffee House",
+   "addr": "6050 Riverdale Ave",
+   "boro": "Bronx",
+   "hood": "Riverdale",
+   "zip": "10471",
+   "lat": 40.909823,
+   "lon": -73.903283,
+   "cats": [
+    "southasia",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Pakistani-American cafe in North Riverdale known for whipped coffee made in the Pakistani style, chocolate cake and a ceiling covered in faux flowers.",
+   "order": "Whipped coffee and a slice of chocolate cake",
+   "since": 2022,
+   "web": "https://www.shezacoffeehouse.com",
+   "instagram": "shezacoffeehouse",
+   "phone": "718-233-8212",
+   "why": "Go for the Pakistani-style whipped coffee and the chocolate cake.",
+   "room": "Velvet seats under a ceiling of about 10,000 faux flowers.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon-Sat 7am-7pm, Sun 8am-7pm",
+   "hours_src": "https://www.shezacoffeehouse.com",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Science Survey",
+     "author": "Rida Nuamah",
+     "url": "https://thesciencesurvey.com/spotlight/2025/07/03/love-at-first-sip-a-profile-of-sheza-coffee-house/",
+     "year": 2025,
+     "says": "Student writer says the chocolate cake and brownie are the best she has had, and the welcome is warm."
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://timeout.com/newyork/news/get-pakistani-style-whipped-coffee-at-this-new-spot-in-the-bronx-051822",
+     "year": 2022,
+     "says": "Says the whipped coffee and the flower ceiling are worth the trip."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.shezacoffeehouse.com",
+    "date": "2026-12-22",
+    "what": "Own site carries a 2026 notice and current hours. Last city inspection on file is 2025-12-22"
+   },
+   "confidence": "low"
+  },
+  {
+   "id": "every-thing-goes-book-cafe-neighborhood-stage",
+   "name": "Every Thing Goes Book Cafe & Neighborhood Stage",
+   "addr": "208 Bay St",
+   "boro": "Staten Island",
+   "hood": "Tompkinsville",
+   "zip": "10301",
+   "lat": 40.637037,
+   "lon": -74.076554,
+   "cats": [
+    "books",
+    "music",
+    "community"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Three rooms of used books and vinyl around a fair-trade coffee counter, with a small stage for open mics and concerts and a garden out back.",
+   "order": "Equal Exchange coffee or one of 30-plus loose teas",
+   "since": 2005,
+   "web": "https://www.etgstores.com/bookcafe/",
+   "instagram": "ETG.bookcafe",
+   "phone": "718-447-8256",
+   "why": "You can browse used books and records, drink tea in the garden and stay for an open mic.",
+   "room": "Three rooms packed with books and records, cafe seats in the large front room, a backyard garden and sidewalk tables.",
+   "best_time": "An event night, when it stays open later",
+   "price": "$5 suggested door donation for performances (own site, seen 2026-12-22)",
+   "hours": "Wed-Sat 12pm-6pm, later on event nights",
+   "hours_src": "https://www.etgstores.com/bookcafe/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "amNewYork",
+     "author": null,
+     "url": "https://www.amny.com/entertainment/things-to-do/every-thing-goes-book-cafe-1-34945733/",
+     "year": 2019,
+     "says": "Compares it to an eccentric relative's trove of finds, with a stage hung in red velvet."
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/shopping/every-thing-goes-book-cafe-and-neighborhood-stage",
+     "year": 2016,
+     "says": "Treats it as a refuge for readers, with used books, coffee and live events."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.etgstores.com/bookcafe/",
+    "date": "2026-12-22",
+    "what": "Own site has a notice for Christmas Day, Friday, Dec. 25, which is this year"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "the-vintage-tea-parlour",
+   "name": "The Vintage Tea Parlour",
+   "addr": "23 Nelson Ave",
+   "boro": "Staten Island",
+   "hood": "Great Kills",
+   "zip": "10308",
+   "lat": 40.549372,
+   "lon": -74.150682,
+   "cats": [
+    "tea"
+   ],
+   "feat": [],
+   "known": "Reservation-only afternoon tea in a parlour of vintage furniture: loose-leaf tea in old china, finger sandwiches, warm scones and petit fours.",
+   "order": "Afternoon tea: a pot of tea, sandwiches, scone, petit fours",
+   "since": null,
+   "web": "https://www.thevintageteaparlour.com",
+   "instagram": "thevintageteaparlour",
+   "phone": "718-568-4177",
+   "why": "It is a full afternoon tea, served in a room that feels like a living room, with a menu that changes by season.",
+   "room": "Cozy parlour of vintage and antique pieces. Seatings last 90 minutes and need a reservation.",
+   "best_time": "Book ahead; parties of five or more are asked to call",
+   "price": "Afternoon tea $60 a person before tax and tip; book club cream tea $25 (own site, seen 2026-12-22)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Staten Island Advance (silive.com)",
+     "author": null,
+     "url": "https://www.silive.com/dining/2025/08/why-hundreds-of-food-tourists-rode-trolleys-through-staten-island-this-weekend.html",
+     "year": 2025,
+     "says": "Food tour stop noted for its living-room feel and tiny sandwiches (read in a search summary)."
+    },
+    {
+     "source": "Taste of the Towns, reported by silive.com",
+     "author": "Public vote",
+     "url": "https://www.silive.com/dining/2026/08/trolleys-tacos-tea-and-trivia-food-tour-serves-up-a-taste-of-staten-island.html",
+     "year": 2026,
+     "says": "Food tour riders voted it People's Choice over more than 20 South Shore spots (read in a search summary)."
+    },
+    {
+     "source": "OpenTable diners",
+     "author": null,
+     "url": "https://www.opentable.com/r/the-vintage-tea-staten-island",
+     "year": 2026,
+     "says": "5.0 out of 5 across 49 diner ratings, with reviews from 2026."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.thevintageteaparlour.com",
+    "date": "2026-12-22",
+    "what": "Own site listed an event for December 19, 2026 and dates through 2027"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "bloom-cafe",
+   "name": "Bloom Cafe",
+   "addr": "1203 Bay St",
+   "boro": "Staten Island",
+   "hood": "Rosebank",
+   "zip": "10305",
+   "lat": 40.613938,
+   "lon": -74.066014,
+   "cats": [
+    "vegan",
+    "specialty"
+   ],
+   "feat": [],
+   "known": "Owner-run Rosebank cafe with a strong vegan and gluten-free side: vegan breakfast sandwiches and pastries, Think Coffee beans and mushroom lattes.",
+   "order": "Vegan breakfast sandwich with a Spanish latte",
+   "since": 2019,
+   "web": "https://www.bloomcafesi.com",
+   "instagram": "bloomcafesi",
+   "phone": "347-277-7352",
+   "why": "It is one of the few places on the island where the vegan breakfast is as much the point as the coffee.",
+   "room": null,
+   "best_time": null,
+   "price": "12 oz latte $4.75; matcha latte $5 (own menu, seen 2026-12-22)",
+   "hours": "Tue 8am-2pm, Wed-Fri 8am-3pm, Sat-Sun 9am-3pm, closed Mon",
+   "hours_src": "https://www.bloomcafesi.com",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Staten Island Advance (silive.com)",
+     "author": "Reader vote",
+     "url": "https://www.silive.com/readerschoice/2023/10/these-are-the-best-coffee-shops-on-staten-island-best-of-2023-ultimate-guide.html",
+     "year": 2023,
+     "says": "Readers voted it one of the top three coffee shops on the island (read in a search summary)."
+    },
+    {
+     "source": "Staten Island Advance (silive.com)",
+     "author": null,
+     "url": "https://www.silive.com/dining/2021/11/how-to-be-vegan-on-staten-island-here-are-top-8-places-to-score-a-meal.html",
+     "year": 2021,
+     "says": "Named one of eight top places for a vegan meal on the island (read in a search summary)."
+    },
+    {
+     "source": "HappyCow visitors",
+     "author": null,
+     "url": "https://www.happycow.net/reviews/bloom-cafe-staten-island-193890",
+     "year": null,
+     "says": "Visitors praise the vegan breakfast sandwich and the vegan croissant."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-11-10",
+    "what": "City health inspection recorded on this date"
+   },
+   "confidence": "medium"
+  }
+ ],
+ "drop": [
+  {
+   "id": "egidio-pastry-shop",
+   "name": "Egidio Pastry Shop",
+   "reason": "Its main fame is age. The Infatuation ranks its cannoli below its neighbors', and its Google score is 4.2 from 343 votes. Gino's and DeLillo, on the same street, are better picks."
+  },
+  {
+   "id": "bledix-gaming-cafe",
+   "name": "Bledix Gaming Cafe",
+   "reason": "The only coverage found is one feature built on owner quotes, and the owner says coffee is not the first priority. The draw is gaming."
+  },
+  {
+   "id": "nefer-bookcafe",
+   "name": "Nefer Bookcafé",
+   "reason": "A close call. Local writers like it as a bookstore and gathering place, but no independent praise for the coffee or food was found. Worth another look in a year."
+  },
+  {
+   "id": "mae-mae-cafe-plant-shop",
+   "name": "Mae Mae Café & Plant Shop",
+   "reason": "Run by a large catering company, closed on weekends, and visitor opinion of the food is mixed. The theme is stronger than the praise."
+  },
+  {
+   "id": "on-your-mark-cafe-chocolatiers",
+   "name": "On Your Mark Cafe & Chocolatiers",
+   "reason": "A good cause, but coverage is about the mission. No recent praise for the food or coffee was found, and no 2026 sign that it is open."
+  },
+  {
+   "id": "flower-lab-coffee",
+   "name": "Flower Lab Coffee",
+   "reason": "One owner profile and no independent praise for the coffee. A few counter seats, and city records now list it as Coffee & Flowers."
+  }
+ ],
+ "add": [
+  {
+   "name": "Moss Café",
+   "addr": "3260 Johnson Ave",
+   "boro": "Bronx",
+   "hood": "Riverdale",
+   "zip": "10463",
+   "lat": 40.885291,
+   "lon": -73.910096,
+   "cats": [
+    "community"
+   ],
+   "feat": [
+    "late",
+    "laptop"
+   ],
+   "known": "Farm-to-table kosher cafe in Riverdale with seasonal house pastries, serious salads and Wonderstate coffee, run by owner Emily Weisberg since 2015.",
+   "order": "A seasonal house pastry and the kale and beet salad",
+   "since": 2015,
+   "web": "https://www.mosscafeny.com",
+   "instagram": "mosscafeny",
+   "phone": "347-275-5000",
+   "why": "The food uses local farm produce, the pastries change with the season, and you can work there by day.",
+   "room": "Neighborhood room with a window seat where people work on laptops. Dairy and fish only, no meat.",
+   "best_time": "Any day but Saturday; it closes for Shabbat and early on Fridays",
+   "price": null,
+   "hours": "Sun 8am-8pm, Mon-Thu 7am-8pm, Fri 7am-3pm (2pm in winter), closed Sat; closed Dec 25",
+   "hours_src": "https://www.mosscafeny.com/hoursandlocation",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "New York Jewish Week (JTA)",
+     "author": null,
+     "url": "https://www.jta.org/?p=1833573",
+     "year": 2023,
+     "says": "Rates the kale and beet salad with any in the city and likes the seasonal pastries and mixed crowd."
+    },
+    {
+     "source": "The Fordham Ram",
+     "author": "Elizabeth Nealon",
+     "url": "https://thefordhamram.com/culture/moss-cafe-sources-farm-fresh-ingredients",
+     "year": 2018,
+     "says": "Recommends it as a daytime study spot with adventurous pastries and farm ingredients."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-11-24",
+    "what": "City health inspection recorded on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Gino's Pastry Shop & Cafe",
+   "addr": "580 E 187th St",
+   "boro": "Bronx",
+   "hood": "Belmont",
+   "zip": "10458",
+   "lat": 40.855807,
+   "lon": -73.888067,
+   "cats": [
+    "italian",
+    "oldschool",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Small family pastry shop near Arthur Avenue, open since 1960, where cannoli shells are fried in house and filled when you order.",
+   "order": "A cannoli filled to order, or a sfogliatella",
+   "since": 1960,
+   "web": null,
+   "instagram": "ginospastryshop",
+   "phone": "718-584-3558",
+   "why": "The Infatuation tasted its way around the neighborhood and ranked this cannoli first.",
+   "room": "A small old storefront that has hardly changed, with signed celebrity photos covering the walls.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Molly Fitzpatrick",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-cannoli-arthur-avenue-little-italy-bronx",
+     "year": 2026
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/best-bakeries-in-NYC",
+     "year": 2026,
+     "says": "On its list of the city's best bakeries, for the cannoli and big sfogliatelle."
+    },
+    {
+     "source": "Matador Network",
+     "author": "Brian Cicioni",
+     "url": "https://matadornetwork.com/read/old-school-italian-bronx-bakeries",
+     "year": 2021,
+     "says": "Likes the storefront that feels unchanged since 1960 and the cream regulars have shipped to them."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-12-09",
+    "what": "City health inspection recorded on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Lloyd's Carrot Cake",
+   "addr": "6087 Broadway",
+   "boro": "Bronx",
+   "hood": "Riverdale",
+   "zip": "10471",
+   "lat": 40.894029,
+   "lon": -73.89671,
+   "cats": [
+    "dessert",
+    "oldschool"
+   ],
+   "feat": [],
+   "known": "Takeout cake counter by Van Cortlandt Park, open since 1986 and still in the family, known citywide for dense, moist carrot cake. No seats.",
+   "order": "Carrot cake, with or without raisins",
+   "since": 1986,
+   "web": "https://www.lloydscarrotcake.com",
+   "instagram": "lloydscarrotcake",
+   "phone": "718-548-9020",
+   "why": "The carrot cake is good enough to cross the city for, even with nowhere to sit.",
+   "room": "Counter only, no seating. The shop reopened in November 2025 after a renovation.",
+   "best_time": "Avoid the days before Thanksgiving, when the line runs down Broadway",
+   "price": null,
+   "hours": "Mon-Fri 9am-7pm, Sat 10am-6pm, closed Sun; closes 3pm Dec 24, closed Dec 25 and 26",
+   "hours_src": "https://www.lloydscarrotcake.com/visit",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Carina Finn",
+     "url": "https://www.theinfatuation.com/new-york/reviews/lloyds-carrot-cake-shop",
+     "year": 2023
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/best-bakeries-in-NYC",
+     "year": 2026,
+     "says": "On its list of the city's best bakeries, for carrot cake worth crossing boroughs for."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.lloydscarrotcake.com/visit",
+    "date": "2026-12-22",
+    "what": "Own site posts closing times for this Christmas week"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Redemption Coffee",
+   "addr": "572 Forest Ave",
+   "boro": "Staten Island",
+   "hood": "West Brighton",
+   "zip": "10310",
+   "lat": 40.630133,
+   "lon": -74.108696,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [],
+   "known": "Small independent West Brighton shop that makes all its syrups from scratch, brews each drip coffee to order and uses only Staten Island roasters.",
+   "order": "Black sesame latte, or a latte with house pistachio syrup",
+   "since": 2023,
+   "web": "https://redemptioncoffee.co",
+   "instagram": "redemptioncoffeesi",
+   "phone": "718-682-1060",
+   "why": "The syrups are made in house, the coffee is brewed cup by cup, and the beans are roasted on the island.",
+   "room": "Small, with limited indoor seating.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon-Thu 8am-6pm, Fri 8am-4pm, Sat-Sun 9am-3pm",
+   "hours_src": "https://redemptioncoffee.co",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Staten Island Advance (silive.com)",
+     "author": null,
+     "url": "https://www.silive.com/dining/2026/02/cafe-carves-out-place-on-staten-island-coffee-scene-with-fresh-brews-handmade-syrups.html",
+     "year": 2026,
+     "says": "Feature on the scratch-made syrups and coffee brewed to order (read in a search summary)."
+    },
+    {
+     "source": "Eric D'Alessandro, comedian, reported by silive.com",
+     "author": null,
+     "url": "https://www.silive.com/entertainment/2026/10/comedian-eric-dalessandro-claims-staten-islands-best-coffee-is-at-this-coffee-spot.html",
+     "year": 2026,
+     "says": "Calls it the best coffee on Staten Island and ordered the black sesame latte (read in a search summary)."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.silive.com/entertainment/2026/10/comedian-eric-dalessandro-claims-staten-islands-best-coffee-is-at-this-coffee-spot.html",
+    "date": "2026-10",
+    "what": "Local news story about a visit; exact day not confirmed"
+   },
+   "confidence": "medium"
+  }
+ ],
+ "considered": [
+  {
+   "name": "Royal Crown Bakery",
+   "hood": "Dongan Hills",
+   "why_not": "Well loved, and rated 8.1 by The Infatuation, but mainly for heroes, pasta and bread. More bakery restaurant than cafe."
+  },
+  {
+   "name": "Madonia Brothers Bakery",
+   "hood": "Belmont",
+   "why_not": "The Infatuation's favorite bakery in the area, but a bread shop with no seats, and only one independent critic was confirmed."
+  },
+  {
+   "name": "The Grind Coffee Bar",
+   "hood": "Tottenville",
+   "why_not": "Voted into silive readers' top three in 2023 and 2024 and open in November 2026, but all the praise comes through one outlet."
+  },
+  {
+   "name": "Selfcaresips",
+   "hood": "Throggs Neck",
+   "why_not": "Bronx Times readers' Best Coffee Shop for 2026. Only one endorsement so far; the best candidate to recheck."
+  },
+  {
+   "name": "Brew Bar",
+   "hood": "Great Kills",
+   "why_not": "Late board game evenings and table service, but coverage is from one outlet and the desserts are bought in."
+  },
+  {
+   "name": "Beans & Leaves",
+   "hood": "West Brighton",
+   "why_not": "Solid local shop with two locations, but praise is thin and mostly old."
+  },
+  {
+   "name": "Rispoli 2",
+   "hood": "St. George",
+   "why_not": "Bread baked daily near the ferry, but the coverage is a news feature, not a review."
+  },
+  {
+   "name": "Harvest Cafe",
+   "hood": "New Dorp",
+   "why_not": "A training cafe with a good purpose, but closer to a brunch restaurant."
+  },
+  {
+   "name": "Cafe Juliet",
+   "hood": "Castleton Corners",
+   "why_not": "In silive readers' top three in 2024; nothing specific found beyond that."
+  },
+  {
+   "name": "Grounds Café",
+   "hood": "Belmont",
+   "why_not": "A Fordham student writer loved the lattes and oat bar in October 2025, but no 2026 sign that it is open was found."
+  },
+  {
+   "name": "Drawbridge Coffee",
+   "hood": "Spuyten Duyvil",
+   "why_not": "Promising cart from a former Eleven Madison Park coffee director, but one source and no seats yet."
+  },
+  {
+   "name": "Conti's Pastry Shoppe",
+   "hood": "Morris Park",
+   "why_not": "Known for Boston cream pie, but the cafe seating was removed and no 2026 sign was found."
+  },
+  {
+   "name": "Morrone Pastry Shop & Cafe",
+   "hood": "Belmont",
+   "why_not": "Third in The Infatuation's cannoli ranking; Gino's and DeLillo cover the same street better."
+  },
+  {
+   "name": "Artuso Pastry Shop",
+   "hood": "Belmont",
+   "why_not": "No independent praise found that puts it ahead of its neighbors."
+  },
+  {
+   "name": "Mon Amour Coffee & Wine",
+   "hood": "Kingsbridge",
+   "why_not": "Praise dates from 2016 and 2017."
+  },
+  {
+   "name": "Savor",
+   "hood": "Riverdale",
+   "why_not": "The one local feature could not be read, so nothing could be confirmed."
+  },
+  {
+   "name": "Clubhouse Cafe",
+   "hood": "Concourse",
+   "why_not": "Youth jobs program serving Devoción coffee; no independent review found."
+  },
+  {
+   "name": "An Beal Bocht",
+   "hood": "Riverdale",
+   "why_not": "Much loved, but an Irish pub."
+  },
+  {
+   "name": "787 Coffee",
+   "hood": "Bronx",
+   "why_not": "Chain with more than 25 shops."
+  }
+ ]
+}

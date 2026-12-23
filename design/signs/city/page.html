@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The City: the page in use</title>
+<link rel="stylesheet" href="signs.css">
+<link rel="stylesheet" href="page.css">
+</head>
+<body data-view="list">
+<main class="panel" id="list">
+  <div class="top">
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500 21 21" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></svg><input type="search" placeholder="Name or craving" aria-label="Search"></label>
+    <button class="btn">Filter</button><button class="btn">Near me</button><button class="btn">Surprise me</button>
+  </div>
+  <div class="types" id="types" role="group" aria-label="Types of cafe"></div>
+  <h1 class="title" id="title"></h1>
+  <ol class="rows" id="rows"></ol>
+</main>
+<article class="panel cafe" id="cafe" hidden></article>
+<div class="map" id="map" role="img" aria-label="Map"></div>
+<nav class="phone" aria-label="Tools"><button>Map</button><button>Near me</button><button>Surprise me</button><button>Saved</button></nav>
+<script src="signs.js"></script><script src="cafes.js"></script><script src="ground.js"></script><script src="page.js"></script>
+</body>
+</html>

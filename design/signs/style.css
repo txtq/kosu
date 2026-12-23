@@ -1,0 +1,220 @@
+/*
+  CITY SIGNS, the system
+  1. Colour means kind of place and nothing else. Seven lines, seven solid colours. Everything that is not a cafe is ink, white or grey.
+  2. Two shapes. A disc is a cafe, and its drawing says exactly what kind. Anything you read, press or ride is a bar or a square, never rounded.
+  3. Ink means chosen: the picked vibe, the open pin, the pressed button, the next thing to do. Pale grey means not lit.
+  4. One typeface, Overpass, cut from the lettering on American road signs. Two weights. Every line of text hangs from one edge, every number from another.
+  5. Things light up, they do not fly about. A disc grows into its sign, dots walk from the station to the door, the stripe re-divides to show what is left.
+*/
+:root {
+  --ink: #14181b; --text2: #59636b; --line: #dfe4e7; --unlit: #c5ccd1; --pale: #f0f3f4; --white: #fff;
+  --t1: 34px; --t2: 21px; --t3: 19px; --t4: 16px; --t5: 14px;
+  --gut: 16px; --disc: 44px; --edge: calc(var(--gut) + var(--disc) + 14px);
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+.k-craft { --k: #7d4e2d; --on: #fff } .k-asia { --k: #d81e2c; --on: #fff } .k-mideast { --k: #007e86; --on: #fff }
+.k-europe { --k: #0b55c4; --on: #fff } .k-world { --k: #178040; --on: #fff } .k-concept { --k: #ffc20a; --on: #14181b }
+.k-character { --k: #d12b7f; --on: #fff } .k-none { --k: #59636b; --on: #fff } .k-trait { --k: #dfe4e7; --on: #14181b }
+
+*, ::before, ::after { box-sizing: border-box } * { margin: 0 }
+html, body { height: 100% }
+body { font: 400 var(--t4)/1.4 Overpass, Arial, sans-serif; color: var(--ink); background: var(--white); height: 100dvh; overflow: hidden;
+  display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr) auto; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent }
+button, input { font: inherit; color: inherit; border: 0; border-radius: 0; background: none; padding: 0 }
+button { cursor: pointer; text-align: left } a { color: inherit }
+ol, ul { list-style: none; padding: 0 }
+[hidden] { display: none !important }
+svg { display: block }
+b, h1, h2, h3 { font-weight: 700 }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px }
+.ib { width: 44px; height: 44px; display: grid; place-items: center; flex: none }
+.ib svg, .bar svg, .tools svg { width: 22px; height: 22px }
+
+/* disc: a cafe */
+.disc { width: var(--d, 44px); height: var(--d, 44px); border-radius: 50%; background: var(--k); color: var(--on); display: grid; place-items: center; flex: none; transition: background-color .25s, color .25s }
+.disc svg { width: 62%; height: 62% }
+
+/* bar: something to press */
+.bar { min-height: 48px; padding: 3px 16px 0; background: var(--pale); display: inline-flex; align-items: center; justify-content: center; gap: 9px; font-weight: 700; text-decoration: none; white-space: nowrap; transition: background-color .15s, color .15s }
+.bar i, .bar svg { margin-top: -2px }
+.bar.go, .bar[aria-pressed=true], .bar[aria-expanded=true] { background: var(--ink); color: var(--white) }
+
+/* top */
+.top { grid-row: 1; display: flex; gap: 8px; padding: 10px var(--gut) }
+.search { flex: 1; min-width: 0; display: flex; align-items: center; background: var(--pale); height: 48px }
+.search:focus-within { box-shadow: inset 0 -3px var(--ink) }
+.search label { width: 44px; display: grid; place-items: center; flex: none } .search label svg { width: 22px; height: 22px }
+.search input { flex: 1; min-width: 0; height: 48px; padding-top: 3px; outline: 0; appearance: none; text-overflow: ellipsis }
+.search input::placeholder { color: var(--text2); opacity: 1 } .search input::-webkit-search-cancel-button { display: none }
+#filter-n { min-width: 22px; text-align: center }
+
+/* the stripe: which lines are in what you are looking at */
+.stripe { grid-row: 2; display: flex; height: 8px; background: var(--unlit) }
+.stripe i { flex: 0 1 0; background: var(--k); transition: flex-grow .5s var(--ease) }
+
+main { grid-row: 3; position: relative; min-height: 0 }
+.board, .mapside { position: absolute; inset: 0; isolation: isolate }
+.board { z-index: 1; background: var(--white) }
+[data-view=map]:not([data-page]) .board { visibility: hidden }
+[data-view=map]:not([data-page]) .board > .filter { visibility: visible }
+.mapside { display: flex; flex-direction: column; background: var(--white) }
+.mapbox { position: relative; flex: 1; min-height: 0 }
+.board-scroll { height: 100%; overflow-y: auto; overscroll-behavior: contain }
+
+/* vibes: a sign for each, with the discs it lights */
+.vibes { position: relative; display: flex; overflow-x: auto; scrollbar-width: none; padding: 0 calc(var(--gut) - 12px); background: var(--white); scroll-padding: 16px }
+.vibes::-webkit-scrollbar { display: none }
+.vibe { flex: none; padding: 14px 12px 10px; display: grid; gap: 9px; font-weight: 700; white-space: nowrap; transition: background-color .15s, color .15s; line-height: 1.2 }
+.vibe:focus-visible { outline-offset: -3px }
+.vibe span { display: flex; gap: 4px; --d: 30px }
+.vibes.on .vibe:not([aria-pressed=true]):not(:hover) .disc { --k: var(--unlit); color: var(--white) }
+.vibe[aria-pressed=true] { background: var(--ink); color: var(--white) }
+
+/* board */
+.t { display: flex; align-items: flex-start; gap: 8px } .t h1 { flex: 1 } .t .ib { margin: -5px -11px -5px 0 } .t .ib svg { width: 26px; height: 26px }
+.board-head { padding: 18px var(--gut) 0; position: relative }
+h1 { font-size: var(--t1); line-height: 1.05; letter-spacing: -.02em; display: flex; flex-wrap: wrap; column-gap: 12px; align-items: baseline; overflow-wrap: anywhere }
+h1 small { font-size: inherit; font-weight: 400; color: var(--text2) }
+.active { display: flex; flex-wrap: wrap; gap: 6px } .active:not(:empty) { padding-top: 10px }
+.tag { min-height: 44px; padding: 3px 8px 0 14px; background: var(--ink); color: var(--white); font-weight: 700; display: inline-flex; align-items: center; gap: 6px } .tag svg { width: 20px; height: 20px; margin-top: -3px }
+.active .plain { min-height: 44px; padding: 3px 8px 0; text-decoration: underline; text-underline-offset: 4px }
+.cols { display: flex; justify-content: space-between; gap: 12px; color: var(--text2); font-size: var(--t5); padding: 10px 32px 8px 0; border-bottom: 2px solid var(--ink) }
+.cols #of5 { white-space: nowrap }
+.row { position: relative; display: flex; align-items: flex-start; padding-right: calc(var(--gut) - 12px); --d: var(--disc) }
+.row::after { content: ''; position: absolute; left: var(--edge); right: var(--gut); bottom: 0; height: 1px; background: var(--line) }
+.row a { flex: 1; min-width: 0; display: grid; grid-template-columns: var(--disc) minmax(0, 1fr); column-gap: 14px; padding: 15px 0 14px var(--gut); position: relative; text-decoration: none }
+.row a:focus-visible { outline-offset: -3px }
+.row h2, .row h3 { font-size: var(--t3); line-height: 1.2; letter-spacing: -.005em; text-wrap: balance }
+.row p { line-height: 1.35 } .row .where { color: var(--text2) } .row .where b { color: var(--ink) }
+.row .hook { margin-top: 3px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
+.row a:has(.num) :is(h2, h3) { padding-right: 44px } .row .num { position: absolute; right: 0; top: 15px; font-size: var(--t3); line-height: 1.2; font-weight: 700; font-variant-numeric: tabular-nums; min-width: 28px; text-align: right } .row .num.no { color: var(--unlit) }
+.row .save { margin-top: 3px }
+.save svg { width: 22px; height: 22px; transition: transform .2s var(--ease) } .save path { fill: none; stroke: currentColor }
+.save { color: var(--text2) } .save[aria-pressed=true] { color: var(--ink) } .save[aria-pressed=true] path { fill: currentColor } .save:active svg { transform: scale(.8) } .row .save:focus-visible { outline-offset: -5px }
+.row.hot, .row.last { background: var(--pale) }
+.row.last { box-shadow: inset 5px 0 var(--ink) }
+.gone .disc { --k: var(--unlit); --on: var(--white) } .gone :is(h2, .num, .hook) { color: var(--text2) }
+.lit .row:nth-child(-n+12) .disc { animation: light .3s calc(var(--i) * 40ms) both }
+@keyframes light { from { --k: var(--unlit); background: var(--unlit); color: var(--white) } }
+.city { --d: 14px } .city .disc { justify-self: center; margin-top: 5px }
+.sect { margin: 10px var(--gut) 0; padding: 14px 0 8px; border-bottom: 2px solid var(--ink) } .sect h2 { font-size: var(--t2); line-height: 1.2 } .sect p { color: var(--text2) }
+
+/* the end of a list, and lists with nothing in them */
+.end { padding: 0 var(--gut) 48px var(--edge); position: relative; min-height: 96px }
+.end::before, .end::after { content: ''; position: absolute; background: var(--unlit) }
+.end::before { left: calc(var(--gut) + 17px); width: 10px; top: 0; height: 40px } .end::after { left: calc(var(--gut) + 6px); width: 32px; height: 10px; top: 40px }
+.end.short { min-height: 0; padding-bottom: 14px } .end > * { position: relative } .end p:first-child { padding-top: 32px }
+.end h2 { font-size: var(--t2); line-height: 1.25; padding-top: 30px } .end h2 + p { margin-top: 4px }
+.end .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px }
+
+/* filter: the full directory */
+.filter { position: absolute; inset: 0; z-index: 3; background: var(--white); display: flex; flex-direction: column; animation: in .2s var(--ease) }
+@keyframes in { from { opacity: 0; transform: translateY(12px) } }
+.f-scroll { flex: 1; overflow-y: auto; padding: 6px var(--gut) 24px; overscroll-behavior: contain }
+.f-top { display: flex; justify-content: space-between; align-items: center } .f-top h2 { font-size: var(--t1); line-height: 1; letter-spacing: -.02em; padding-top: 6px } .f-top .ib { margin-right: -11px }
+.filter h3 { font-size: var(--t2); padding: 22px 0 8px }
+.opts { display: flex; flex-wrap: wrap; gap: 6px } .opts .bar { padding: 3px 14px 0; min-height: 44px }
+.lineh { width: 100%; min-height: 52px; background: var(--k); color: var(--on); display: flex; align-items: center; gap: 12px; padding: 9px 12px 7px; margin-top: 6px; line-height: 1.25 } .lineh > span { font-weight: 700; font-variant-numeric: tabular-nums } .lineh small { display: block; font-size: var(--t5); font-weight: 400; line-height: 1.3 }
+.lineh > span:first-of-type, .pick span:first-of-type { flex: 1 } .lineh i { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; margin: -2px 0 0 -2px } .lineh svg { width: 24px; height: 24px }
+.lineh[aria-pressed=true] { background: var(--ink); color: var(--white) } .lineh[aria-pressed=true] i { background: var(--k); color: var(--on) } .lineh[aria-pressed=true] svg { width: 18px; height: 18px }
+.kinds { border-left: 12px solid var(--k); animation: in .2s var(--ease) }
+.pick { width: 100%; min-height: 46px; display: flex; align-items: center; gap: 12px; padding: 0 12px 0 10px; --d: 28px; border-bottom: 1px solid var(--line) } .pick > span { padding-top: 3px; line-height: 1.2 }
+.pick > span:last-child { color: var(--text2); font-variant-numeric: tabular-nums } .pick[aria-pressed=true] { background: var(--ink); color: var(--white); font-weight: 700 } .pick[aria-pressed=true] > span:last-child { color: inherit }
+.f-foot { display: flex; gap: 8px; padding: 10px var(--gut); border-top: 1px solid var(--line) } .f-foot .go { flex: 1 }
+
+.pick.zero { color: var(--text2) } .pick.zero .disc { background: var(--pale); color: var(--text2) }
+.f-foot { background: var(--white) }
+
+/* a stop: one cafe */
+.stop-page { position: absolute; inset: 0; z-index: 2; background: var(--white); overflow-y: auto; overscroll-behavior: contain; outline: 0; --edge: calc(var(--gut) + 42px) }
+.s-bar { position: sticky; top: 0; z-index: 2; background: var(--k); color: var(--on); display: flex; align-items: center; padding: 0 4px }
+.s-bar button { min-height: 52px } .s-bar .back { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; padding: 0 10px 0 12px; font-weight: 700 }
+.s-bar .back span { padding-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap } .s-bar svg { width: 24px; height: 24px; flex: none }
+.s-bar .save, .s-bar .save[aria-pressed=true] { color: inherit } .s-bar :focus-visible { outline-color: currentColor; outline-offset: -4px }
+.s-sign { background: var(--k); color: var(--on); padding: 8px var(--gut) 20px } .s-sign > div { display: flex; justify-content: space-between; align-items: center }
+.s-sign svg { width: 76px; height: 76px; margin-left: -4px } .s-sign b { font-size: 34px; line-height: 1; padding-top: 6px; font-variant-numeric: tabular-nums }
+.stop-page h1 { font-size: 38px; text-wrap: balance } .s-sign h1 { padding-top: 16px } .s-kind { font-size: 18px; margin-top: 4px; line-height: 1.3 }
+.own { margin: -24px calc(-1 * var(--gut)) 6px 0 } .own img { display: block; width: 100%; height: 210px; object-fit: cover; background: var(--pale) } .own figcaption { color: var(--text2); font-size: 13px; line-height: 1.35; padding-right: var(--gut) } .own figcaption a { display: inline-block; padding: 6px 0 14px } .own a, .street a { text-underline-offset: 3px }
+.s-body { position: relative; padding: 24px var(--gut) 0 var(--edge) }
+.s-line { position: absolute; left: calc(var(--gut) + 2px); width: 12px; top: 0; bottom: 0; background: var(--k); transform-origin: top; animation: draw .6s var(--ease) }
+@keyframes draw { from { transform: scaleY(0) } }
+.s-body .known { font-size: 18px; line-height: 1.45; max-width: 34em }
+.stop-page.k-none .known { margin-top: 14px } .showmap { margin-top: 12px }
+.s-acts { display: none }
+.again { margin-top: 14px }
+.st { position: relative; padding-top: 32px } .st::before { content: ''; position: absolute; left: calc(var(--gut) + 8px - var(--edge)); top: 31px; width: 26px; height: 26px; border-radius: 50%; margin-left: -13px; background: var(--white); border: 4px solid var(--ink) }
+.st h2 { font-size: var(--t4); line-height: 1.5; font-weight: 400; color: var(--text2) }
+.st .big { font-size: 24px; line-height: 1.25; font-weight: 700; letter-spacing: -.01em; text-wrap: balance }
+.st li { padding: 3px 0 } .st .no { margin-top: 14px }
+.facts { display: grid; gap: 2px } .facts li { display: flex; align-items: center; gap: 12px; --d: 32px; padding: 4px 0 } .facts li span:last-child { padding-top: 3px } .facts .note { color: var(--text2) }
+.src { display: flex; justify-content: space-between; gap: 12px; align-items: center; min-height: 44px; border-bottom: 1px solid var(--line); text-decoration: none; padding-top: 3px } .src > span:first-child { flex: 1 } .src svg { width: 18px; height: 18px; margin-top: -3px } .src small { font-size: var(--t5); color: var(--text2); display: block; line-height: 1.2 }
+.way { display: flex; gap: 14px; align-items: flex-start; margin: 4px 0 12px } .way .sq { width: 44px; height: 44px; background: var(--ink); color: var(--white); display: grid; place-items: center; flex: none } .way .sq svg { width: 28px; height: 28px } .way b { font-size: var(--t2); line-height: 1.2; display: block }
+.way p { color: var(--text2) }
+.street { display: flex; gap: 8px; margin-top: 16px } .street figure { flex: 1; min-width: 0; max-width: 240px } .street img { width: 100%; height: 108px; object-fit: cover; display: block; background: var(--pale) } .street figcaption { font-size: 13px; line-height: 1.35; color: var(--text2); padding-top: 5px; overflow-wrap: anywhere }
+.st > .note { color: var(--text2); font-size: var(--t5); margin-top: 6px }
+.next { margin-left: calc(var(--gut) - var(--edge)) }
+.next a { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 12px; padding: 10px 0 10px 42px; min-height: 60px; text-decoration: none }
+.next .disc { position: absolute; left: -9px; --d: 34px; box-shadow: 0 0 0 4px var(--white) } .next b { display: block; line-height: 1.2; font-size: 18px } .next small { font-size: var(--t4); color: var(--text2) } .next .far { font-variant-numeric: tabular-nums; padding-top: 3px }
+.next .here { position: relative; padding: 14px 0 14px 42px; min-height: 56px } .st.along::before { display: none } .next .here .disc { box-shadow: 0 0 0 3px var(--white), 0 0 0 6px var(--ink); top: 12px } .next .here span { display: inline-block; background: var(--ink); color: var(--white); font-weight: 700; font-size: 18px; line-height: 1.15; padding: 7px 10px 3px }
+.buffer { position: absolute; left: calc(var(--gut) - 8px); width: 32px; height: 12px; bottom: 0; background: var(--k) }
+.near-by { padding: 44px var(--gut) 40px } .near-by h2 { font-size: var(--t2); padding-bottom: 6px; border-bottom: 2px solid var(--ink) }
+.near-by a { display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: 8px; min-height: 60px; text-decoration: none; border-bottom: 1px solid var(--line); --d: 32px } .near-by b { display: block; line-height: 1.2; font-size: 18px } .near-by small { font-size: var(--t4); color: var(--text2) }
+
+/* bottom tools on a phone. On a stop they become what you do next */
+.tools, .s-foot { grid-row: 4; z-index: 4; background: var(--white); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom) }
+.tools { display: grid; grid-template-columns: repeat(4, 1fr) } .tools path[stroke] { fill: none } #t-saved path { fill: currentColor }
+.tools button { height: 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: var(--t5); line-height: 1.2; font-weight: 700; transition: background-color .15s, color .15s }
+.tools button:focus-visible { outline-offset: -3px } .tools [aria-pressed=true] { background: var(--ink); color: var(--white) }
+[data-filter] .tools, [data-page] .tools, [data-page] .top, [data-page] .stripe { display: none }
+.s-foot { position: sticky; bottom: 0; display: flex; gap: 8px; padding: 9px var(--gut) calc(9px + env(safe-area-inset-bottom)) } .s-foot .go { flex: 1 } @media (max-width: 385px) { .s-foot { gap: 6px } .s-foot .bar { padding-left: 10px; padding-right: 10px } } 
+
+/* map */
+#map { position: absolute; inset: 0; background: #fff; font: inherit }
+.mapbtns { position: absolute; right: 12px; top: 12px; display: grid; gap: 1px; background: var(--line); outline: 1px solid var(--unlit) } .mapbtns .ib { background: var(--white) } .mapbtns .ib[aria-pressed=true] { background: var(--ink); color: var(--white) }
+.key { display: none }
+.notice { position: absolute; left: 12px; right: 68px; top: 12px; background: var(--ink); color: var(--white); padding: 12px 14px 9px; font-weight: 700 } .notice button { text-decoration: underline; text-underline-offset: 4px; min-height: 44px; margin-right: 18px } .notice span { display: block }
+.peek { position: absolute; left: 0; right: 0; bottom: 0; background: var(--white); border-top: 8px solid var(--k); animation: in .22s var(--ease) } .peek .row::after { display: none }
+[data-peek] .maplibregl-ctrl-bottom-right { bottom: var(--peek, 120px) }
+.maplibregl-ctrl-attrib.maplibregl-ctrl { font: 12px/1.4 Overpass, Arial, sans-serif; background: var(--white); padding: 3px 6px 0; color: var(--text2) }
+.sign { --d: 40px; pointer-events: none; display: flex; align-items: center; width: 0; height: 0; z-index: 3 }
+.sign .disc { position: absolute; left: -20px; top: -20px; box-shadow: 0 0 0 4px var(--white), 0 0 0 8px var(--ink) } .sign.hover { --d: 34px } .sign.hover .disc { left: -17px; top: -17px; box-shadow: 0 0 0 3px var(--white), 0 0 0 6px var(--ink) }
+.sign span { position: absolute; left: 34px; background: var(--ink); color: var(--white); font: 700 16px/1.15 Overpass, Arial, sans-serif; padding: 8px 11px 5px; width: max-content; max-width: 210px } .sign.flip span { left: auto; right: 34px }
+.you { width: 0; height: 0; z-index: 2 } .you i { position: absolute; left: -12px; top: -12px; width: 24px; height: 24px; background: var(--ink); border: 4px solid var(--white); outline: 3px solid var(--ink); transform: rotate(45deg) } .you span { position: absolute; top: 24px; left: 0; transform: translateX(-50%); background: var(--ink); color: var(--white); font: 700 14px/1 Overpass, Arial, sans-serif; padding: 7px 9px 4px; white-space: nowrap }
+.dropping canvas { cursor: crosshair !important }
+
+@media (hover: hover) {
+  .bar:hover, .tools button:hover { background: var(--line) } .bar.go:hover, .bar[aria-pressed=true]:hover, .bar[aria-expanded=true]:hover, .tools [aria-pressed=true]:hover { background: #333b41 }
+  .row:hover, .pick:not([aria-pressed=true]):hover, .vibe:not([aria-pressed=true]):hover, .near-by a:hover, .mapbtns .ib:hover, .key button:hover { background: var(--pale) } .mapbtns .ib[aria-pressed=true]:hover { background: var(--ink) }
+  .save:hover { color: var(--ink) } .next a:hover b, .src:hover > span:first-child, .s-bar .back:hover span { text-decoration: underline; text-underline-offset: 4px }
+}
+
+/* the station a walk starts from: a square, because it is not a cafe */
+.from { width: 0; height: 0; z-index: 2; pointer-events: none } .from i { position: absolute; left: -15px; top: -15px; width: 30px; height: 30px; background: var(--ink); color: var(--white); display: grid; place-items: center; outline: 3px solid var(--white) } .from svg { width: 20px; height: 20px }
+.from span { position: absolute; left: 24px; top: -17px; width: max-content; max-width: 170px; font: 700 15px/1.15 Overpass, Arial, sans-serif; color: var(--ink); text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff, 0 0 5px #fff, 0 0 5px #fff } .from small { display: block; font-size: 14px; font-weight: 400 } .from.flip span { left: auto; right: 24px; text-align: right }
+
+/* side by side */
+@media (min-width: 760px) {
+  :root { --gut: 24px; --board: clamp(370px, 40vw, 580px) }
+  body { grid-template-columns: var(--board) minmax(0, 1fr); grid-template-rows: auto auto auto minmax(0, 1fr) }
+  .top { grid-area: 1 / 1; padding: 14px var(--gut) 6px }
+  [data-page] .top, [data-page] .stripe { display: flex } [data-page] .key { display: none }
+  .tools, [data-page] .tools, [data-filter] .tools { grid-area: 1 / 2; display: flex; justify-content: flex-end; gap: 8px; border: 0; padding: 14px var(--gut) 6px 0 } .tools button { flex-direction: row; height: 48px; padding: 3px 14px 0; gap: 9px; font-size: var(--t4) } .tools svg { margin-top: -3px } #t-view { display: none }
+  .vibes { grid-area: 2 / 1 / 3 / 3 } .vibe { padding: 12px 12px 10px } .stripe { grid-area: 3 / 1 / 4 / 3 }
+  main { grid-area: 4 / 1 / 5 / 3; display: grid; grid-template-columns: var(--board) minmax(0, 1fr) }
+  .board, .mapside { position: relative; inset: auto; min-height: 0 } [data-view=map]:not([data-page]) .board { visibility: visible }
+  .board-head { padding-top: 24px }
+  :root { --t1: 38px }
+  .s-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px } .s-foot { display: none } .showmap { display: none } .s-sign { padding-bottom: 24px } .own img { height: 280px }
+  .near-by { padding-bottom: 64px }
+}
+@media (max-width: 759px) { [data-q] .vibes { display: none } }
+@media (min-width: 1240px) { .vibes { justify-content: space-between } }
+@media (min-width: 1000px) {
+  .notice { left: 300px; right: auto; max-width: 420px } .stop-page h1 { font-size: 46px } .s-sign b { font-size: 40px } .s-sign svg { width: 88px; height: 88px }
+  body:not([data-page]) .key { display: block } .key { position: absolute; left: 12px; top: 12px; background: var(--white); outline: 1px solid var(--unlit); padding: 6px 0 }
+  .key button { display: flex; align-items: center; gap: 10px; min-height: 32px; width: 100%; padding: 0 16px 0 12px; --d: 16px; font-size: 15px; transition: color .2s } .key span { padding-top: 3px } .key .off { color: var(--text2) } .key .off .disc { background: var(--unlit) } .key [aria-pressed=true] { background: var(--ink); color: var(--white) }
+  .key.slim:not(:hover):not(:focus-within) span { position: absolute; clip-path: inset(50%) } .key.slim:not(:hover):not(:focus-within) button { padding-right: 12px }
+  .key .rest { margin-top: 6px; border-top: 1px solid var(--line); padding-top: 4px } .key .rest .disc { width: 8px; height: 8px; margin: 0 4px; background: #b4bfc6 } .key .rest[aria-pressed=false] .disc { background: none; box-shadow: inset 0 0 0 1.5px #b4bfc6 } .key .rest[aria-pressed=true] { background: none; color: inherit }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important } }

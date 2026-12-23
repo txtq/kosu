@@ -1,0 +1,567 @@
+[
+{
+"id": "yafa-cafe",
+"name": "Yafa Cafe",
+"addr": "4415 4th Ave",
+"boro": "Brooklyn",
+"hood": "Sunset Park",
+"zip": "11220",
+"cats": [
+"mideast",
+"specialty"
+],
+"feat": [],
+"known": "A Sunset Park coffee shop that brews only Yemeni coffees, with cardamom and qishr drinks, Arabic cultural decor and an all-day kitchen.",
+"order": "Yafai (cardamom espresso) or the pistachio latte",
+"since": null,
+"web": "https://toast.app/r/yafacafe/order",
+"src": [
+"https://toast.app/r/yafacafe/order",
+"https://sprudge.com/the-sprudge-guide-to-coffee-in-south-brooklyn-271310.html"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (167)"
+]
+},
+{
+"id": "bilqis-coffee",
+"name": "Bilqis Coffee",
+"addr": "8018 5th Ave",
+"boro": "Brooklyn",
+"hood": "Bay Ridge",
+"zip": "11209",
+"cats": [
+"mideast",
+"specialty"
+],
+"feat": [
+"late",
+"laptop"
+],
+"known": "A Bay Ridge Yemeni coffee house sourcing beans largely from women growers in Yemen, decorated with hand-drawn murals and open late for the neighborhood.",
+"order": "Pour-over Yemeni coffee with sabaya, the honey-topped flaky pastry",
+"since": null,
+"web": null,
+"src": [
+"https://www.brooklynpaper.com/bilquis-coffee-yemen-history-bay-ridge",
+"https://www.atly.com/location/BilqisCoffee"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (12)"
+]
+},
+{
+"id": "yellow-pear-coffee",
+"name": "Yellow Pear Coffee",
+"addr": "384 7th Ave",
+"boro": "Brooklyn",
+"hood": "Park Slope",
+"zip": "11215",
+"cats": [
+"chinese"
+],
+"feat": [],
+"known": "A former pop-up turned Park Slope coffee shop with a Cantonese accent: Ovaltine shakes, pear and jujube tea, pineapple buns and egg tarts.",
+"order": "Shaken Ovaltine with espresso and a pineapple bun",
+"since": null,
+"web": "https://www.yellowpearcoffee.com/",
+"src": [
+"https://www.theinfatuation.com/new-york/reviews/yellow-pear-coffee",
+"https://www.yellowpearcoffee.com/"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "sip-play",
+"name": "Sip & Play",
+"addr": "471 5th Ave",
+"boro": "Brooklyn",
+"hood": "Park Slope",
+"zip": "11215",
+"cats": [
+"games"
+],
+"feat": [
+"late",
+"alcohol"
+],
+"known": "Park Slope's board game cafe keeps more than 500 games on its shelves and serves bubble tea, coffee and beer to the tables.",
+"order": "Bubble tea and a sandwich while you play",
+"since": null,
+"web": "https://www.sipnplaynyc.com/",
+"src": [
+"https://www.sipnplaynyc.com/",
+"https://www.timeout.com/newyork/things-to-do/board-game-cafes-to-play-catan-and-dnd-in-nyc"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (559)",
+"Yelp 4.5/5 (98)"
+]
+},
+{
+"id": "the-brooklyn-strategist",
+"name": "The Brooklyn Strategist",
+"addr": "148 Pierrepont St",
+"boro": "Brooklyn",
+"hood": "Brooklyn Heights",
+"zip": "11201",
+"cats": [
+"games"
+],
+"feat": [
+"late"
+],
+"known": "A community game cafe with walk-in play tables, leagues, tournaments and trading-card nights, plus a kitchen turning out hot food and coffee.",
+"order": "Coffee and a hot snack from the cafe menu",
+"since": null,
+"web": "https://www.thebrooklynstrategist.com/",
+"src": [
+"https://www.thebrooklynstrategist.com/",
+"https://www.timeout.com/newyork/things-to-do/board-game-cafes-to-play-catan-and-dnd-in-nyc"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "next-move-cafe",
+"name": "Next Move Cafe",
+"addr": "2059 86th St",
+"boro": "Brooklyn",
+"hood": "Bensonhurst",
+"zip": "11214",
+"cats": [
+"games"
+],
+"feat": [
+"late"
+],
+"known": "South Brooklyn's board game cafe: 500-plus titles, weekly Magic, Pokemon and Warhammer nights and monthly strategy tournaments above 86th Street.",
+"order": "Drinks and snacks; admission covers four hours of play",
+"since": null,
+"web": "https://www.nextmovecafe.com/",
+"src": [
+"https://www.nextmovecafe.com/",
+"https://www.timeout.com/newyork/things-to-do/board-game-cafes-to-play-catan-and-dnd-in-nyc"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (33)"
+]
+},
+{
+"id": "brooklyn-cat-cafe",
+"name": "Brooklyn Cat Cafe",
+"addr": "76 Montague St",
+"boro": "Brooklyn",
+"hood": "Brooklyn Heights",
+"zip": "11201",
+"cats": [
+"animals"
+],
+"feat": [],
+"known": "Billed at its 2016 opening as Brooklyn's first permanent cat cafe: an adoption-focused lounge on Montague Street where you book time with rescue cats.",
+"order": "Reserve a timed visit with the adoptable cats",
+"since": 2016,
+"web": "https://catcafebk.com/",
+"src": [
+"https://catcafebk.com/",
+"https://www.dnainfo.com/new-york/20160506/brooklyn-heights/brooklyns-first-permanent-cat-cafe-opens-brooklyn-heights"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.0/5 (188)"
+]
+},
+{
+"id": "cafe-con-libros",
+"name": "Cafe con Libros",
+"addr": "724 Prospect Pl",
+"boro": "Brooklyn",
+"hood": "Crown Heights",
+"zip": "11216",
+"cats": [
+"books",
+"community"
+],
+"feat": [],
+"known": "An Afro-Latine, woman- and veteran-owned intersectional feminist bookstore and coffee shop on a Crown Heights side street.",
+"order": "Coffee or matcha with a book from the feminist shelves",
+"since": null,
+"web": "https://www.cafeconlibrosbk.com/",
+"src": [
+"https://www.cafeconlibrosbk.com/",
+"https://www.nyctourism.com/venues/cafe-con-libros"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (44)"
+]
+},
+{
+"id": "lizs-book-bar",
+"name": "Liz's Book Bar",
+"addr": "315 Smith St",
+"boro": "Brooklyn",
+"hood": "Carroll Gardens",
+"zip": "11231",
+"cats": [
+"books"
+],
+"feat": [
+"late",
+"alcohol"
+],
+"known": "Novelist Maura Cheeks's Black-owned bookstore with a bar down one side: espresso and pastries by day, wine, beer and author events at night.",
+"order": "Coffee by day, a glass of wine by night",
+"since": 2024,
+"web": "https://www.lizsbookbar.com/",
+"src": [
+"https://www.bkmag.com/2024/06/30/lizs-book-bar/",
+"https://www.lizsbookbar.com/",
+"https://brooklyn.news12.com/road-trip-lizs-book-bar-where-books-wine-and-community-meet"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (18)"
+]
+},
+{
+"id": "brooklyn-tea",
+"name": "Brooklyn Tea",
+"addr": "411 Lewis Ave",
+"boro": "Brooklyn",
+"hood": "Bed-Stuy",
+"zip": "11233",
+"cats": [
+"tea"
+],
+"feat": [],
+"known": "A Black-owned, Bed-Stuy-born tea room built around a long loose-leaf list, from milk oolong and Kyoto cherry rose sencha to masala chai.",
+"order": "Cream Earl Grey, the shop's most-ordered tea",
+"since": null,
+"web": "https://brooklyntea.com/",
+"src": [
+"https://brooklyntea.com/",
+"https://abc7ny.com/post/brooklyn-tea-puts-focus-community-beyonce-shonda-rhimes-endorse-bed-stuy-shop/16350034/"
+],
+"chk": 1,
+"scores": [
+"Google 4.8/5 (530)",
+"Yelp 4.5/5 (51)"
+]
+},
+{
+"id": "aoko-matcha",
+"name": "Aoko Matcha",
+"addr": "155 5th Ave",
+"boro": "Brooklyn",
+"hood": "Park Slope",
+"zip": "11217",
+"cats": [
+"tea",
+"japanese",
+"dessert"
+],
+"feat": [
+"late"
+],
+"known": "A matcha specialist whose gelato comes in five intensities, alongside ceremonial-grade lattes, hojicha mochi parfaits and matcha tiramisu.",
+"order": "Matcha gelato flight across all five intensities",
+"since": 2026,
+"web": "https://www.aokomatcha.com/",
+"src": [
+"https://www.theinfatuation.com/new-york/reviews/aoko-matcha-park-slope",
+"https://www.aokomatcha.com/",
+"https://www.gensa.family/new-york-city/news/new-restaurants-bars-bakeries-cafes-and-supermarkets-that-opened-closed-in-our-neighborhoods-in-september-26"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "omonia-cafe",
+"name": "Omonia Cafe",
+"addr": "7612 3rd Ave",
+"boro": "Brooklyn",
+"hood": "Bay Ridge",
+"zip": "11209",
+"cats": [
+"mediterranean",
+"dessert"
+],
+"feat": [
+"late"
+],
+"known": "The Bay Ridge branch of Astoria's Greek cafe: a huge late-night room with a long pastry case of baklava cheesecake, profiteroles and European-style coffee.",
+"order": "Baklava cheesecake or pistachio baklava with coffee",
+"since": null,
+"web": "https://www.omoniacafe.com/",
+"src": [
+"https://www.omoniacafe.com/",
+"https://brooklynreporter.com/2013/04/opa-for-omonia"
+],
+"chk": 1,
+"scores": [
+"Yelp 3.0/5 (453)"
+]
+},
+{
+"id": "masal-cafe",
+"name": "Masal Cafe",
+"addr": "1901 Emmons Ave",
+"boro": "Brooklyn",
+"hood": "Sheepshead Bay",
+"zip": "11235",
+"cats": [
+"mediterranean"
+],
+"feat": [
+"late"
+],
+"known": "A Turkish cafe in the historic Lundy's building on Sheepshead Bay's Emmons Avenue, for Turkish tea, coffee and syrup-soaked desserts late into the evening.",
+"order": "Turkish coffee or tea with baklava or kunefe",
+"since": null,
+"web": "https://www.masalcafe.com/",
+"src": [
+"https://www.masalcafe.com/",
+"https://order.online/store/-213845/"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "lips-cafe",
+"name": "Lips Cafe",
+"addr": "1412 Nostrand Ave",
+"boro": "Brooklyn",
+"hood": "Flatbush",
+"zip": "11226",
+"cats": [
+"latin",
+"community"
+],
+"feat": [
+"laptop"
+],
+"known": "A mother-and-son Little Caribbean coffee shop and art space that doubles as a neighborhood workspace, with open mics and Caribbean plates beside the lattes.",
+"order": "A sorrel drink with bake and saltfish",
+"since": null,
+"web": null,
+"src": [
+"https://www.theinfatuation.com/new-york/guides/little-caribbean-flatbush-guide-shelley-worrell",
+"https://www.timeout.com/newyork/news/heres-how-to-spend-a-day-in-black-owned-flatbush-brooklyn-022825"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (578)"
+]
+},
+{
+"id": "antilles-cafe",
+"name": "Antilles Cafe",
+"addr": "1170 Nostrand Ave",
+"boro": "Brooklyn",
+"hood": "Prospect Lefferts Gardens",
+"zip": "11225",
+"cats": [
+"latin"
+],
+"feat": [],
+"known": "A Haitian-Dominican cafe and bistro run under the motto One Island, One Love, known for coffee drinks built on caramelized plantain.",
+"order": "Plantain brulee latte",
+"since": null,
+"web": "https://antillesofbrooklyn.carrd.co/",
+"src": [
+"https://www.timeout.com/newyork/bars/antilles-cafe",
+"https://antillesofbrooklyn.carrd.co/",
+"https://www.ojala.mx/en/ojala-en/brooklyns-antilles-cafe-builds-community-across-divides"
+],
+"chk": 1,
+"scores": [
+"Yelp 5.0/5 (21)"
+]
+},
+{
+"id": "brooklyn-farmacy-soda-fountain",
+"name": "Brooklyn Farmacy & Soda Fountain",
+"addr": "513 Henry St",
+"boro": "Brooklyn",
+"hood": "Carroll Gardens",
+"zip": "11231",
+"cats": [
+"dessert"
+],
+"feat": [],
+"known": "A soda fountain inside a restored 1920s apothecary, serving house-made sodas, floats, egg creams and outsized ice cream sundaes.",
+"order": "An egg cream or an ice cream sundae",
+"since": null,
+"web": "https://www.brooklynfarmacyandsodafountain.com/",
+"src": [
+"https://www.brooklynfarmacyandsodafountain.com/",
+"https://www.timeout.com/newyork/restaurants/brooklyn-farmacy-soda-fountain"
+],
+"chk": 1,
+"scores": [
+"Google 4.5/5 (1472)",
+"Tripadvisor 4.5/5 (124)"
+]
+},
+{
+"id": "black-gold-records",
+"name": "Black Gold Records",
+"addr": "461 Court St",
+"boro": "Brooklyn",
+"hood": "Carroll Gardens",
+"zip": "11231",
+"cats": [
+"music",
+"hobby"
+],
+"feat": [],
+"known": "A record store that is also a coffee bar: used vinyl, cassettes and collectibles, with its own locally roasted Black Gold blend at the counter.",
+"order": "A cup of the house Black Gold blend",
+"since": null,
+"web": "https://www.blackgoldbrooklyn.com/",
+"src": [
+"https://www.blackgoldbrooklyn.com/",
+"https://www.bkmag.com/2026/08/18/why-stores-started-selling-coffee/"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (112)"
+]
+},
+{
+"id": "lappartement-4f",
+"name": "L'Appartement 4F",
+"addr": "115 Montague St",
+"boro": "Brooklyn",
+"hood": "Brooklyn Heights",
+"zip": "11201",
+"cats": [
+"french"
+],
+"feat": [
+"alcohol"
+],
+"known": "A French bakery from the couple behind the mini croissant cereal craze, known for hand-rolled croissants and slow-fermented sourdough, with a natural wine bar some evenings.",
+"order": "A hand-rolled croissant",
+"since": 2022,
+"web": "https://www.lappartement4f.com/",
+"src": [
+"https://www.lappartement4f.com/",
+"https://brooklyneagle.com/articles/2022/05/17/french-bakery-lappartement-4f-opens-in-brooklyn-heights/"
+],
+"chk": 1,
+"scores": [
+"Google 4.5/5 (1046)",
+"Yelp 4.0/5 (382)",
+"Tripadvisor 4.7/5 (11)"
+]
+},
+{
+"id": "ferrane-bakery",
+"name": "Ferrane Bakery",
+"addr": "57 Clark St",
+"boro": "Brooklyn",
+"hood": "Brooklyn Heights",
+"zip": "11201",
+"cats": [
+"nordic",
+"dessert"
+],
+"feat": [],
+"known": "A Scandinavian bakery from the team behind a viral Swedish candy shop, weaving East and North African flavors into cardamom buns and princess cake.",
+"order": "Kanelbulle or a slice of princess cake",
+"since": 2025,
+"web": null,
+"src": [
+"https://www.timeout.com/newyork/news/the-team-behind-nycs-viral-swedish-candy-store-just-opened-a-bakery-in-brooklyn-heights-071025",
+"https://nyunews.com/culture/food/2025/10/07/ferrane-bakery-profile/"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.0/5 (18)"
+]
+},
+{
+"id": "botani-cafe",
+"name": "Botani Cafe",
+"addr": "173 Lewis Ave",
+"boro": "Brooklyn",
+"hood": "Bed-Stuy",
+"zip": "11221",
+"cats": [
+"plants"
+],
+"feat": [
+"laptop"
+],
+"known": "A corner cafe and plant store where houseplants, books and goods from local makers share the room with seasonal lattes and artist pop-ups.",
+"order": "A seasonal signature latte or matcha",
+"since": 2022,
+"web": "https://andbotani.com/",
+"src": [
+"https://www.brownstoner.com/brooklyn-life/bed-stuy-cafe-plant-store-botani-173-lewis-avenue",
+"https://cremaapp.com/shop/89bc9440-3bfc-4289-9457-acedb9bd6560"
+],
+"chk": 1,
+"scores": [
+"Google 4.4/5 (188)"
+]
+},
+{
+"id": "principles-gi-coffee-house",
+"name": "Principles GI Coffee House",
+"addr": "139 9th St",
+"boro": "Brooklyn",
+"hood": "Gowanus",
+"zip": "11215",
+"cats": [
+"community",
+"hobby"
+],
+"feat": [],
+"known": "A queer-owned, bike-centric activist coffeehouse in a converted garage, with pay-what-you-can coffee, a rotating shelf of roasters and tools for fixing your bike.",
+"order": "Pay-what-you-can drip coffee, served black",
+"since": null,
+"web": null,
+"src": [
+"https://sprudge.com/the-sprudge-guide-to-coffee-in-south-brooklyn-271310.html",
+"https://beeancoffee.com/principles-gi-coffee-shop/"
+],
+"chk": 1,
+"scores": [
+"Google 4.8/5 (667)"
+]
+},
+{
+"id": "still-life",
+"name": "Still Life",
+"addr": "573 Sackett St",
+"boro": "Brooklyn",
+"hood": "Gowanus",
+"zip": "11217",
+"cats": [
+"art"
+],
+"feat": [
+"laptop"
+],
+"known": "A coffee house and art space where you can book a self-guided Art Bar session with rotating mediums or sign up for a six-week pottery course.",
+"order": "Coffee and a pastry with an Art Bar session",
+"since": null,
+"web": "https://www.stilllifecafe.com/",
+"src": [
+"https://www.stilllifecafe.com/",
+"https://cremaapp.com/shop/a0ca0616-7182-455a-a079-49a5b028cc8e"
+],
+"chk": 1,
+"scores": [
+"Google 4.9/5 (117)"
+]
+}
+]

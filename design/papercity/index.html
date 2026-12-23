@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>New York cafes</title>
+<meta name="theme-color" content="#74CDF2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Londrina+Solid:wght@400;900&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <button id="ask" class="paper" type="button" aria-haspopup="dialog"></button>
+  <div id="tokens" aria-label="Active filters"></div>
+  <p id="note" class="paper" role="status" hidden></p>
+</header>
+<main id="deck" aria-label="Cafes, one at a time"></main>
+<nav id="dock" class="paper" aria-label="Deck"></nav>
+<section id="list" class="panel paper" aria-label="List of cafes" hidden></section>
+<section id="detail" class="panel paper" aria-label="Cafe" hidden></section>
+<section id="board" class="panel paper" role="dialog" aria-label="Find a cafe" hidden></section>
+<div id="tools" role="group" aria-label="Map controls"></div>
+<div id="map" aria-label="Map of New York cafes"></div>
+<div id="live" class="sr" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.js"></script>
+<script src="../kit/data.js"></script>
+<script src="../kit/core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

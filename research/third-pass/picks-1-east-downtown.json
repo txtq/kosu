@@ -1,0 +1,1965 @@
+{
+ "keep": [
+  {
+   "id": "t-shop",
+   "name": "T Shop",
+   "addr": "247 Elizabeth St",
+   "boro": "Manhattan",
+   "hood": "Nolita",
+   "zip": "10012",
+   "lat": 40.723502,
+   "lon": -73.99408,
+   "cats": [
+    "tea",
+    "chinese"
+   ],
+   "feat": [],
+   "known": "Hidden tea room at the end of a long corridor on Elizabeth Street, with small tables, a tea bar and fine Chinese, Taiwanese and Korean leaves.",
+   "order": "A pot of high mountain oolong, brewed at the table",
+   "since": 2014,
+   "web": "https://www.tshopny.com/",
+   "instagram": "tshopny",
+   "phone": null,
+   "why": "Tea writers single it out for leaves the owner sources on farm visits and for a room where you can sit and brew slowly.",
+   "room": "Quiet and plain: a few small tea tables and a long tea bar, reached down a corridor.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon, Thu-Sun 1pm-7pm; closed Tue, Wed",
+   "hours_src": "https://www.tshopny.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Scott Norton",
+     "url": "https://sprudge.com/6-remarkable-destinations-for-tea-in-new-york-city-139650.html",
+     "year": null,
+     "says": "Counts its Chinese, Taiwanese and Korean teas among the best in the city, in a calm hidden room"
+    },
+    {
+     "source": "Fresh Cup",
+     "author": "Kathy YL Chan",
+     "url": "https://freshcup.com/tearooms-take-manhattan/",
+     "year": 2018,
+     "says": "Describes a snug hidden tea cafe with a wide, carefully sourced range"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.tshopny.com/",
+    "date": "2026-08-25",
+    "what": "Own site sells spring 2026 teas with tasting notes from fall 2026; shop page updated Aug 25, 2026"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "davelle",
+   "name": "Davelle",
+   "addr": "102 Suffolk St",
+   "boro": "Manhattan",
+   "hood": "Lower East Side",
+   "zip": "10002",
+   "lat": 40.718537,
+   "lon": -73.986063,
+   "cats": [
+    "japanese"
+   ],
+   "feat": [],
+   "known": "Tiny Japanese cafe modeled on an old-style kissaten, with Kyoto slow-drip coffee, toasts and Japanese spaghetti for about twenty people at a time.",
+   "order": "Kyoto cold brew and the Napolitan spaghetti",
+   "since": 2018,
+   "web": "https://www.davellenewyork.com/",
+   "instagram": "davelle.nyc",
+   "phone": null,
+   "why": "A small owner-run room with its own slow-drip coffee and Japanese comfort food that few other cafes here cook.",
+   "room": "About twenty seats, cozy and close together.",
+   "best_time": null,
+   "price": "Kyoto cold brew $12 (own menu dated Sep 2026, seen Dec 22, 2026)",
+   "hours": "Coffee counter Mon-Fri 8am-5pm, Sat-Sun 9am-6pm; kitchen Mon-Fri 11am-5pm, Sat-Sun 10am-6pm",
+   "hours_src": "https://www.davellenewyork.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Pen Online",
+     "author": "Manon Baeza",
+     "url": "https://pen-online.com/travel/davelle-the-restaurant-that-is-both-intimate-and-relaxed",
+     "year": 2019,
+     "says": "Likes the intimate twenty-seat room and calls the mix of flavors original"
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/davelle",
+     "year": 2018,
+     "says": "Picks out the Napolitan spaghetti, fried chicken and fruit sandwich"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.davellenewyork.com/",
+    "date": "2026-10-22",
+    "what": "Own menu carries dated updates through Oct 22, 2026; city inspection Apr 20, 2026"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "kopitiam",
+   "name": "Kopitiam",
+   "addr": "151 East Broadway",
+   "boro": "Manhattan",
+   "hood": "Two Bridges",
+   "zip": "10002",
+   "lat": 40.713791,
+   "lon": -73.990896,
+   "cats": [
+    "seasia"
+   ],
+   "feat": [],
+   "known": "Walk-in Malaysian coffee shop where chef Kyo Pang cooks her family's Nyonya recipes, from nasi lemak and kaya toast to Malaysian coffee.",
+   "order": "Nasi lemak with a Malaysian white coffee",
+   "since": 2015,
+   "web": "https://www.kopitiamnyc.com/",
+   "instagram": "kopitiamnyc",
+   "phone": "(646) 609-3785",
+   "why": "Time Out gives it five stars, and it is a rare place in the city to have this family cooking with proper Malaysian coffee.",
+   "room": "Lively and casual: order at the register, then find a table.",
+   "best_time": null,
+   "price": "Set menu with a main, two snacks, a sweet and a drink $39 (Time Out, Sep 2025)",
+   "hours": "Mon-Tue 11am-7pm, Wed closed, Thu-Sun 11am-7pm",
+   "hours_src": "https://www.kopitiamnyc.com/new-menu",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/chinatown-restaurant-guide",
+     "year": 2025,
+     "says": "Five stars for a crowded, friendly cafe with nasi lemak and easy set menus"
+    },
+    {
+     "source": "The Ringer",
+     "author": "Charlotte Goddu",
+     "url": "https://www.theringer.com/2019/08/08/food/kopitiam-nyc-chinatown-teens",
+     "year": 2019,
+     "says": "Reports on an acclaimed Malaysian cafe that is also a neighborhood hub"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-10-06",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "cafe-integral",
+   "name": "Café Integral",
+   "addr": "149 Elizabeth St",
+   "boro": "Manhattan",
+   "hood": "Nolita",
+   "zip": "10012",
+   "lat": 40.720431,
+   "lon": -73.99529,
+   "cats": [
+    "latin",
+    "specialty"
+   ],
+   "feat": [
+    "roasts"
+   ],
+   "known": "Small Elizabeth Street coffee bar that built its name on Nicaraguan beans it sources and roasts itself, with house-made nut milks and horchata.",
+   "order": "Nicaraguan pour-over or the horchata latte",
+   "since": 2012,
+   "web": "https://www.cafeintegral.com/",
+   "instagram": "cafeintegral",
+   "phone": null,
+   "why": "Coffee writers have praised it for a decade for one clear idea done well: careful Nicaraguan coffee.",
+   "room": "Around twenty seats with a corner bench and a few tables; no restroom.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-lower-manhattan-262138.html",
+     "year": 2025,
+     "says": "Includes it in a short guide to the best coffee in Lower Manhattan"
+    },
+    {
+     "source": "Roadbook",
+     "author": "Kat Odell",
+     "url": "https://roadbook.com/new-york/city-guide/best-coffee-shops-cafes/",
+     "year": 2026,
+     "says": "Notes it was early with alternative milks and still makes its own nut milks"
+    },
+    {
+     "source": "Brian's Coffee Spot",
+     "author": null,
+     "url": "https://www.brian-coffee-spot.com/2018/05/30/cafe-integral-elizabeth-street/",
+     "year": 2018,
+     "says": "Visited and wrote up its Nicaraguan coffee and small corner shop"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-08-18",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "venieros-pasticceria-caffe",
+   "name": "Veniero's Pasticceria & Caffe",
+   "addr": "342 E 11th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.729406,
+   "lon": -73.984537,
+   "cats": [
+    "italian",
+    "oldschool",
+    "dessert"
+   ],
+   "feat": [
+    "late"
+   ],
+   "known": "Italian pastry shop open since 1894, with a sit-down room under an ornate glass ceiling and long cases of cannoli, cookies and cheesecake.",
+   "order": "Cheesecake with an espresso",
+   "since": 1894,
+   "web": "https://www.venieros.com/",
+   "instagram": "venierospastry",
+   "phone": "(212) 674-7070",
+   "why": "Current city bakery guides still name its cheesecake, so it earns its place on the food and not only on its age.",
+   "room": "Table service in an old room with an ornate glass ceiling and painted walls.",
+   "best_time": null,
+   "price": null,
+   "hours": "Sun-Thu 8am-10pm, Fri-Sat 8am-11pm",
+   "hours_src": "https://www.venieros.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/best-bakeries-in-nyc",
+     "year": 2026,
+     "says": "Says the tangy, creamy cheesecake is the thing to get, and to look up at the ceiling"
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Moore, Hartman, Fitzpatrick, Shah",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+     "year": 2026
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.venieros.com/",
+    "date": "2026-12-22",
+    "what": "Own site shows Christmas hours and regular opening hours"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "hi-collar",
+   "name": "Hi-Collar",
+   "addr": "231 E 9th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.729634,
+   "lon": -73.9878,
+   "cats": [
+    "japanese",
+    "specialty"
+   ],
+   "feat": [
+    "late",
+    "alcohol"
+   ],
+   "known": "Narrow Japanese coffee shop with a counter where baristas brew by siphon and hand drip, plus katsu sandos, omurice and sake in the evening.",
+   "order": "Siphon coffee at the counter with a katsu sando",
+   "since": 2013,
+   "web": "https://www.hi-collar.com/",
+   "instagram": "hi_collar",
+   "phone": null,
+   "why": "Three current guides recommend it for siphon coffee made in front of you and Japanese cafe food to match.",
+   "room": "Wood counter in front, quiet space with a small rock garden at the back.",
+   "best_time": "Mon-Wed, when it is walk-in only",
+   "price": null,
+   "hours": "Daily 11:30am-10pm (Mon-Wed walk-in only)",
+   "hours_src": "https://www.hi-collar.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+     "year": 2026,
+     "says": "Among its 14 best coffee shops for siphon brews and the garden-like back room"
+    },
+    {
+     "source": "Roadbook",
+     "author": "Kat Odell",
+     "url": "https://roadbook.com/new-york/city-guide/best-coffee-shops-cafes/",
+     "year": 2026,
+     "says": "Sends you to the counter stools to watch siphon coffee being made"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+    "date": "2026-10-08",
+    "what": "Listed as open in Time Out's updated coffee guide"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "cha-an-teahouse",
+   "name": "Cha-An Teahouse",
+   "addr": "230 E 9th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.729398,
+   "lon": -73.98818,
+   "cats": [
+    "japanese",
+    "tea",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Calm Japanese teahouse up a narrow staircase, open since 2004, with a long tea list, homemade mochi, black sesame creme brulee and shaved ice.",
+   "order": "Black sesame creme brulee with a pot of green tea",
+   "since": 2004,
+   "web": "https://www.chaanteahouse.com/",
+   "instagram": "chaanteahouse",
+   "phone": null,
+   "why": "Loved for a quiet upstairs room and Japanese desserts made in house. Its public score, near 4.2, sits below its written praise.",
+   "room": "Softly lit second-floor room with bamboo details, up a narrow staircase.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "JM Travel Studio",
+     "author": "Julia Morrison",
+     "url": "https://jmtravelstudio.substack.com/p/jmts-005-a-tea-lovers-guide-to-new",
+     "year": 2023,
+     "says": "Compares climbing the stairs to stepping into Japan, for tea, mochi and creme brulee"
+    },
+    {
+     "source": "Macaroni Kid Lower Manhattan",
+     "author": null,
+     "url": "https://lowermanhattan.macaronikid.com/articles/69aa4c7cdb8bce1d5044c40e/why-cha-an-is-one-of-the-citys-most-serene-dining-experiences",
+     "year": 2026,
+     "says": "Calls it one of the calmest places to eat in the city (seen in search results)"
+    }
+   ],
+   "open_proof": {
+    "url": "https://lowermanhattan.macaronikid.com/articles/69aa4c7cdb8bce1d5044c40e/why-cha-an-is-one-of-the-citys-most-serene-dining-experiences",
+    "date": "2026-05-17",
+    "what": "Local feature on the teahouse, dated in search results; city inspection Feb 26, 2026"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "setsugekka-east-village",
+   "name": "Setsugekka East Village",
+   "addr": "74 E 7th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.727178,
+   "lon": -73.9867,
+   "cats": [
+    "tea",
+    "japanese",
+    "art"
+   ],
+   "feat": [],
+   "known": "Very small matcha house run by a tea ceremony teacher, where you sit on a cushion at a low bar and choose from matcha whisked for you one bowl at a time.",
+   "order": "A bowl of matcha chosen by flavor and umami level",
+   "since": 2017,
+   "web": "https://www.setsugekkany.com/",
+   "instagram": null,
+   "phone": null,
+   "why": "One writer put it first among the city's matcha spots, and others praise matcha made by a real tea master in a tiny room.",
+   "room": "Only a handful of cushion seats at a low cherry wood bar beside a tatami platform.",
+   "best_time": "Weekdays right at the 1pm opening",
+   "price": null,
+   "hours": "Tue-Fri 1pm-5:30pm, Sat-Sun 10:30am-5:30pm, Mon closed; walk-in only",
+   "hours_src": "https://www.setsugekkany.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Crumbs of NYC",
+     "author": "Madeline Marcella",
+     "url": "https://www.crumbsofnyc.com/p/matcha-spots-worth-your-950",
+     "year": 2025,
+     "says": "Ranks it first for matcha: a peaceful, barely marked tearoom with a guided choice"
+    },
+    {
+     "source": "Sprudge",
+     "author": null,
+     "url": "https://sprudge.com/setsugekka-126827.html",
+     "year": 2017,
+     "says": "Admires a tiny, complete world of matcha built by its two owners"
+    },
+    {
+     "source": "JM Travel Studio",
+     "author": "Julia Morrison",
+     "url": "https://jmtravelstudio.substack.com/p/jmts-005-a-tea-lovers-guide-to-new",
+     "year": 2023,
+     "says": "Goes for high-quality matcha prepared by a tea ceremony master"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.setsugekkany.com/",
+    "date": "2026-12-22",
+    "what": "Own site lists closures for Friday Dec 25 and Friday Jan 1, which match this winter"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "le-phin",
+   "name": "Lê Phin",
+   "addr": "259 E 10th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10009",
+   "lat": 40.728579,
+   "lon": -73.983436,
+   "cats": [
+    "seasia",
+    "specialty"
+   ],
+   "feat": [],
+   "known": "Small, sunny Vietnamese cafe run by a certified coffee grader, where coffee drips slowly through a phin and pandan and coconut drinks round out the menu.",
+   "order": "Phin coffee, or a pandan latte",
+   "since": 2022,
+   "web": "https://www.instagram.com/lephin.nyc/",
+   "instagram": "lephin.nyc",
+   "phone": null,
+   "why": "The owner is a trained coffee grader who cares about phin brewing, and both local and Vietnamese press describe the results.",
+   "room": "Small, bright and neatly furnished.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "EV Grieve",
+     "author": "Stacie Joy",
+     "url": "https://evgrieve.com/2022/03/a-visit-to-le-phin-new-vietnamese-cafe.html",
+     "year": 2022,
+     "says": "Visits a sunny, delicate room and watches the slow, careful phin brewing"
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/nyc-asian-owned-coffee-tea-shops-cafes",
+     "year": 2022
+    }
+   ],
+   "open_proof": {
+    "url": "https://news.tuoitre.vn/vietnamese-ca-phe-phin-brews-steady-success-in-new-york-bridges-coffee-cultures-103260607145611796.htm",
+    "date": "2026-06-07",
+    "what": "Newspaper feature on the working cafe"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "librae-bakery",
+   "name": "Librae Bakery",
+   "addr": "35 Cooper Sq",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.728089,
+   "lon": -73.990646,
+   "cats": [
+    "mideast",
+    "nordic"
+   ],
+   "feat": [],
+   "known": "Bahraini-owned bakery on Cooper Square that folds Middle Eastern flavors into Danish-style pastry, with coffee, sourdough and sandwiches.",
+   "order": "Rose pistachio croissant",
+   "since": 2022,
+   "web": "https://www.libraebakery.com/",
+   "instagram": "libraebakery",
+   "phone": null,
+   "why": "A 2026 James Beard semifinalist for best bakery, with flavors like za'atar, labneh and rose that are its own.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "DiningOut",
+     "author": "Cindy Augustine",
+     "url": "https://diningout.com/new-york/best-nyc-bakeries/",
+     "year": 2026,
+     "says": "Goes for the cookies, the rose pistachio croissant and the za'atar labneh bun"
+    },
+    {
+     "source": "Soho Grand",
+     "author": null,
+     "url": "https://www.sohogrand.com/stories/the-east-village-bakeries-worth-lining-up-for/",
+     "year": 2025,
+     "says": "Says the pistachio croissant and labneh bun explain the constant line"
+    },
+    {
+     "source": "James Beard Awards, via Time Out",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/news/here-are-the-2026-james-beard-awards-restaurant-and-chef-semifinalists-for-nyc-012126",
+     "year": 2026,
+     "says": "Semifinalist for Outstanding Bakery"
+    }
+   ],
+   "open_proof": {
+    "url": "https://diningout.com/new-york/best-nyc-bakeries/",
+    "date": "2026-08-07",
+    "what": "Included in a current bakery guide"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "lysee",
+   "name": "Lysée",
+   "addr": "44 E 21st St",
+   "boro": "Manhattan",
+   "hood": "Flatiron",
+   "zip": "10010",
+   "lat": 40.739099,
+   "lon": -73.988249,
+   "cats": [
+    "korean",
+    "french",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Pastry shop shown like a small gallery, where Korean-born chef Eunji Lee makes French cakes with Korean flavors, including one shaped like an ear of corn.",
+   "order": "The Corn, a corn mousse cake",
+   "since": 2022,
+   "web": "https://www.lyseenyc.com/",
+   "instagram": "lysee.nyc",
+   "phone": null,
+   "why": "Eunji Lee was named North America's best pastry chef for 2026, and you can taste why over one slice upstairs.",
+   "room": "Two levels: cakes on display and a cafe upstairs, a small dining room below.",
+   "best_time": null,
+   "price": "Corn cake $18 (DiningOut, 2026)",
+   "hours": "Mon-Thu 11am-6pm, Fri-Sat 11am-8pm, Sun 11am-7pm",
+   "hours_src": "https://www.lyseenyc.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "North America's 50 Best Restaurants",
+     "author": "Olivia Simpson",
+     "url": "https://www.theworlds50best.com/stories/News/eunji-lee-north-americas-best-pastry-chef-award-2026.html",
+     "year": 2026,
+     "says": "Best Pastry Chef Award for cakes that look like art and hold up as food"
+    },
+    {
+     "source": "Resy",
+     "author": "Michael Harlan Turkell",
+     "url": "https://blog.resy.com/2026/03/lysee-behind-the-scenes/",
+     "year": 2026,
+     "says": "Spends a day there and finds subtle, deep desserts, down to a good croissant"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theworlds50best.com/stories/News/eunji-lee-north-americas-best-pastry-chef-award-2026.html",
+    "date": "2026-08-14",
+    "what": "Award profile of the working shop; city inspection Oct 8, 2026"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "la-cabra",
+   "name": "La Cabra",
+   "addr": "152 2nd Ave",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.729353,
+   "lon": -73.986664,
+   "cats": [
+    "nordic",
+    "specialty"
+   ],
+   "feat": [
+    "roasts",
+    "outdoor"
+   ],
+   "known": "East Village shop of a Danish roaster, with light, clear filter coffee and a pastry counter known for cardamom buns.",
+   "order": "Cardamom bun and a filter coffee",
+   "since": 2021,
+   "web": "https://us.lacabra.com/",
+   "instagram": "lacabracoffee",
+   "phone": null,
+   "why": "Ranked second in Time Out's current coffee list. It is part of a Danish group, but has only a few New York shops.",
+   "room": "Airy, pale wood room with sidewalk seats in warm weather.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+     "year": 2026,
+     "says": "Second in the city for careful brewing and a fragrant cardamom bun"
+    },
+    {
+     "source": "Roadbook",
+     "author": "Kat Odell",
+     "url": "https://roadbook.com/new-york/city-guide/best-coffee-shops-cafes/",
+     "year": 2026,
+     "says": "Recommends its Nordic-style light roasts and pastries"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+    "date": "2026-10-08",
+    "what": "Listed as open in Time Out's updated coffee guide"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "smr-bakery",
+   "name": "Smør Bakery",
+   "addr": "437 E 12th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10009",
+   "lat": 40.729489,
+   "lon": -73.981711,
+   "cats": [
+    "nordic"
+   ],
+   "feat": [],
+   "known": "Scandinavian bakery next to its sister restaurant on East 12th Street, with cardamom buns, doughnuts, open sandwiches and good coffee.",
+   "order": "Cardamom bun with an iced cardamom latte",
+   "since": 2022,
+   "web": "https://www.smorbakery.com/",
+   "instagram": null,
+   "phone": null,
+   "why": "Neighborhood writers return to it by choice on weekends, for the buns and for prices that stay fair.",
+   "room": "Order at the counter; seats outside.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Miscellaneous Good",
+     "author": "Uma Chalik",
+     "url": "https://miscellaneousgood.substack.com/p/east-village-new-york",
+     "year": 2025,
+     "says": "A starred favorite and go-to weekend breakfast she thinks too few people know"
+    },
+    {
+     "source": "Coffee Date",
+     "author": "Liv Sheridan",
+     "url": "https://livsheridan.substack.com/p/coffee-date-at-smr-bakery",
+     "year": 2024,
+     "says": "Cannot choose between the cardamom latte and the pastries"
+    },
+    {
+     "source": "Soho Grand",
+     "author": null,
+     "url": "https://www.sohogrand.com/stories/the-east-village-bakeries-worth-lining-up-for/",
+     "year": 2025,
+     "says": "Praises the well-spiced cardamom buns and the sandwiches"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+    "date": "2026-11-10",
+    "what": "Included in a current bakery guide"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "book-club-bar",
+   "name": "Book Club Bar",
+   "addr": "197 E 3rd St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10009",
+   "lat": 40.722996,
+   "lon": -73.983228,
+   "cats": [
+    "books"
+   ],
+   "feat": [
+    "late",
+    "alcohol"
+   ],
+   "known": "Independent East Village bookshop with a coffee and cocktail bar in front, leather armchairs among the shelves, and readings most weeks.",
+   "order": "Coffee and a croissant by day, an espresso martini at night",
+   "since": 2019,
+   "web": "https://www.bookclubbar.com/",
+   "instagram": "bookclubbar",
+   "phone": null,
+   "why": "Run by a neighborhood couple as a real bookshop where you can read with a drink, and covered with affection by local press.",
+   "room": "Wooden bar in front; rugs, armchairs and shelves along a brick wall behind.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out",
+     "author": "Lauren Dana",
+     "url": "https://www.timeout.com/usa/news/10-literary-bars-and-restaurants-every-book-lover-should-know-090826",
+     "year": 2026,
+     "says": "Good for coffee and a croissant by day and book-themed cocktails later"
+    },
+    {
+     "source": "Tasting Table",
+     "author": "Nikki Vargas",
+     "url": "https://www.tastingtable.com/1824050/best-nyc-restaurants-bars-book-lovers/",
+     "year": 2025,
+     "says": "Among the 12 best NYC spots for readers, for its drinks and cozy back room"
+    }
+   ],
+   "open_proof": {
+    "url": "https://evgrieve.com/2026/09/a-novel-approach-to-cocktails-at-book.html",
+    "date": "2026-09-24",
+    "what": "Local report from the shop after its June 2026 reopening"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "abraco",
+   "name": "Abraço",
+   "addr": "81 E 7th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.727357,
+   "lon": -73.986157,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "alcohol",
+    "roasts",
+    "nolaptop"
+   ],
+   "known": "Sociable East Village coffee bar, run by the same couple since 2007, with intense house-roasted coffee and a much-loved olive oil cake.",
+   "order": "Cortado and a slice of olive oil cake",
+   "since": 2007,
+   "web": "https://www.abraconyc.com/",
+   "instagram": null,
+   "phone": null,
+   "why": "One writer calls it her favorite coffee shop in all of New York. Its 4.2 public score may reflect firm rules, such as no laptops and only dairy milk.",
+   "room": "Buzzy and social, with few seats outside and no laptops.",
+   "best_time": "Saturday morning, to hang out",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Miscellaneous Good",
+     "author": "Uma Chalik",
+     "url": "https://miscellaneousgood.substack.com/p/east-village-new-york",
+     "year": 2025,
+     "says": "Her favorite coffee shop in the whole city, good for a Saturday morning"
+    },
+    {
+     "source": "Time Out New York",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+     "year": 2026,
+     "says": "Tenth in the city for intense coffee, a buzzy room and olive oil cake"
+    },
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-lower-manhattan-262138.html",
+     "year": 2025,
+     "says": "Tells how a tiny booth of a cafe became an East Village success"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+    "date": "2026-10-08",
+    "what": "Listed as open in Time Out's updated coffee guide"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "ninth-street-espresso",
+   "name": "Ninth Street Espresso",
+   "addr": "700 E 9th St",
+   "boro": "Manhattan",
+   "hood": "Alphabet City",
+   "zip": "10009",
+   "lat": 40.725071,
+   "lon": -73.977823,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "roasts"
+   ],
+   "known": "The original 2001 shop of a small New York roaster, a plain Alphabet City espresso bar with a short menu and steady regulars.",
+   "order": "Espresso with milk, in the size you like",
+   "since": 2001,
+   "web": "https://ninthstreetespresso.com/",
+   "instagram": "ninthstreetespresso",
+   "phone": "(212) 358-9225",
+   "why": "One of the shops that taught the city to care about espresso, and writers still prefer this first location. It has four shops.",
+   "room": "Clean and unfussy, with white walls.",
+   "best_time": null,
+   "price": null,
+   "hours": "Daily 7am-7pm",
+   "hours_src": "https://ninthstreetespresso.com/pages/locations",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Roxy Hotel New York",
+     "author": null,
+     "url": "https://www.roxyhotelnyc.com/stories/cozy-cafes-cult-drinks-downtowns-best-coffee-spots-for-summer/",
+     "year": 2026,
+     "says": "Seriously good coffee and kind baristas, with something special about the first shop"
+    },
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-lower-manhattan-262138.html",
+     "year": 2025,
+     "says": "Included in its guide to the best coffee in Lower Manhattan"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-06-25",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "mud",
+   "name": "MUD",
+   "addr": "307 E 9th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.729111,
+   "lon": -73.986633,
+   "cats": [
+    "oldschool"
+   ],
+   "feat": [
+    "late",
+    "outdoor",
+    "alcohol"
+   ],
+   "known": "Long, red-walled East Village hangout that grew out of an orange coffee truck, with strong house coffee, all-day brunch and a covered back patio.",
+   "order": "A mug of Mud coffee with the all-day brunch",
+   "since": null,
+   "web": "https://www.mudnyc.com/",
+   "instagram": null,
+   "phone": null,
+   "why": "Time Out says it would cry if Mud closed, and the hidden back patio is reason enough to stay for a second cup.",
+   "room": "Narrow at the front, opening to a back patio under a stained glass roof.",
+   "best_time": null,
+   "price": "All-day brunch with a drink $23 (Time Out, Oct 2026)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+     "year": 2026,
+     "says": "Loves it as a downtown hangout and says the back patio alone merits a visit"
+    },
+    {
+     "source": "Sideways NYC",
+     "author": null,
+     "url": "https://sideways.nyc/discover/3m92bB3KOifjmHMQL2PVk4/mud",
+     "year": null,
+     "says": "Urges you past the tight entrance to the courtyard and smooth, frothy coffee"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-10-29",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "medium"
+  }
+ ],
+ "drop": [
+  {
+   "id": "ferrara-bakery-cafe",
+   "name": "Ferrara Bakery & Cafe",
+   "reason": "Famous and old, but no independent writer found with a stated reason to go now; it runs on fame and location."
+  },
+  {
+   "id": "caffe-roma",
+   "name": "Caffe Roma",
+   "reason": "No independent praise found, and public scores are weak (4.1 on Google, 3.5 on Tripadvisor)."
+  },
+  {
+   "id": "round-k",
+   "name": "Round K",
+   "reason": "Open after a 2026 renovation, but it cut its food menu and became a different place. Praise found is for the older versions, so the new one is unproven. Worth another look next year."
+  },
+  {
+   "id": "sweet-moment",
+   "name": "Sweet Moment",
+   "reason": "Known for photogenic latte art; Time Out gave it only 3 of 5 and no strong praise for taste turned up."
+  },
+  {
+   "id": "the-chai-spot",
+   "name": "The Chai Spot",
+   "reason": "Kind mission and a nice room, but public scores sit near 3.9 with over 1,200 votes, and the only recent review found is from 2022."
+  },
+  {
+   "id": "cafe-leon-dore",
+   "name": "Café Leon Dore",
+   "reason": "A clothing brand's cafe. Popular for the scene, with no independent praise found for the coffee itself."
+  },
+  {
+   "id": "housing-works-bookstore-cafe",
+   "name": "Housing Works Bookstore Cafe",
+   "reason": "A wonderful bookshop, but its own site describes a limited cafe menu and no one praises the cafe."
+  },
+  {
+   "id": "p-t-knitwear",
+   "name": "P&T Knitwear",
+   "reason": "A good bookshop and podcast space; no independent praise found for it as a cafe."
+  },
+  {
+   "id": "meow-parlour",
+   "name": "Meow Parlour",
+   "reason": "A cat visit more than a cafe; no strong independent praise found for being especially good at it."
+  },
+  {
+   "id": "12-matcha",
+   "name": "12 Matcha",
+   "reason": "Open and beautiful, but coverage is mostly about design and long lines. One guide praises the matcha itself, one short of the bar. Setsugekka is the stronger matcha pick nearby."
+  },
+  {
+   "id": "boris-horton",
+   "name": "Boris & Horton",
+   "reason": "Dog cafe with entry and service fees; no independent praise found beyond the theme."
+  },
+  {
+   "id": "coffee-project-new-york",
+   "name": "Coffee Project New York",
+   "reason": "Praised, but it has grown to about nine shops, over the limit of about six."
+  },
+  {
+   "id": "spot-dessert-bar",
+   "name": "Spot Dessert Bar",
+   "reason": "Dessert group with several locations; no independent praise found beyond public scores."
+  },
+  {
+   "id": "kosmic-community-anti-bar-coffee-shop",
+   "name": "Kosmic Community Anti Bar & Coffee Shop",
+   "reason": "Only opening coverage found and a low early score (3.5 on Yelp from few votes)."
+  }
+ ],
+ "add": [
+  {
+   "name": "Fasan Coffee",
+   "addr": "34 Allen St",
+   "boro": "Manhattan",
+   "hood": "Lower East Side",
+   "zip": "10002",
+   "lat": 40.715797,
+   "lon": -73.991673,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Sliver of a coffee shop on Allen Street, run by a couple, with rotating roasters, vintage furniture and chairs set out on the sidewalk.",
+   "order": "Yuzu bright brew, or cold brew with espresso cream",
+   "since": 2025,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "The owner is there each day arranging finds and pouring coffee, and three guides picked it soon after it opened.",
+   "room": "No indoor seating; vintage chairs on the sidewalk.",
+   "best_time": "A dry day, since seating is outside",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Roadbook",
+     "author": "Kat Odell",
+     "url": "https://roadbook.com/new-york/city-guide/best-coffee-shops-cafes/",
+     "year": 2026,
+     "says": "Likes the thrift shop feel, the owner's daily presence and the rotating roasters"
+    },
+    {
+     "source": "Roxy Hotel New York",
+     "author": null,
+     "url": "https://www.roxyhotelnyc.com/stories/cozy-cafes-cult-drinks-downtowns-best-coffee-spots-for-summer/",
+     "year": 2026,
+     "says": "One of its downtown coffee picks for summer"
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Talreja, Moore, Hartman, Shah",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-coffee-nyc",
+     "year": 2025
+    }
+   ],
+   "open_proof": {
+    "url": "https://roadbook.com/new-york/city-guide/best-coffee-shops-cafes/",
+    "date": "2026-11-03",
+    "what": "Listed as open in a coffee guide updated this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "PARK at KIMS",
+   "addr": "119 Elizabeth St",
+   "boro": "Manhattan",
+   "hood": "Nolita",
+   "zip": "10013",
+   "lat": 40.719344,
+   "lon": -73.995718,
+   "cats": [
+    "korean",
+    "specialty"
+   ],
+   "feat": [],
+   "known": "Korean coffee shop opened by four friends, with pour-overs from Seoul roasters, records playing and drinks served in handmade mugs.",
+   "order": "A pour-over from a Seoul roaster, or the Nepali chiya",
+   "since": 2025,
+   "web": null,
+   "instagram": "parkatkims",
+   "phone": null,
+   "why": "A rare place in New York to taste top Korean roasters side by side, in a room made for sitting a while.",
+   "room": "Calm and pale, with light wood and floor-to-ceiling windows.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Roxy Hotel New York",
+     "author": null,
+     "url": "https://www.roxyhotelnyc.com/stories/cozy-cafes-cult-drinks-downtowns-best-coffee-spots-for-summer/",
+     "year": 2026,
+     "says": "Feels like a cafe in Seoul, with a strong list of Korean roasters and a family chai"
+    },
+    {
+     "source": "Roadbook",
+     "author": "Kat Odell",
+     "url": "https://roadbook.com/new-york/city-guide/best-coffee-shops-cafes/",
+     "year": 2026,
+     "says": "Recommends the soothing room, Seoul beans and pastries with house-made jam"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-12-03",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Elbow Bread",
+   "addr": "1 Ludlow St",
+   "boro": "Manhattan",
+   "hood": "Lower East Side",
+   "zip": "10002",
+   "lat": 40.714588,
+   "lon": -73.991317,
+   "cats": [
+    "easteuro",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Lower East Side bakery where baker Zoe Kanan reworks Jewish classics: challah honey buns, bialys, pretzels, knishes and good sandwiches.",
+   "order": "Challah honey bun",
+   "since": 2024,
+   "web": "https://www.elbowbread.shop/",
+   "instagram": null,
+   "phone": null,
+   "why": "Baker and author David Lebovitz calls it a new favorite, and other writers plan return trips for the honey bun and bialys.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "David Lebovitz Newsletter",
+     "author": "David Lebovitz",
+     "url": "https://davidlebovitz.substack.com/p/elbow-bakery-in-new-york-city",
+     "year": 2025,
+     "says": "One of two bakeries that stood out on his New York trip, now a favorite"
+    },
+    {
+     "source": "Best Bite",
+     "author": "Nina Friend",
+     "url": "https://ninafriend.substack.com/p/best-bite-june-2025-challah-honey-bun-elbow-bread",
+     "year": 2025,
+     "says": "Her best bite of the month: a gooey, tangy challah honey bun"
+    },
+    {
+     "source": "DiningOut",
+     "author": "Cindy Augustine",
+     "url": "https://diningout.com/new-york/best-nyc-bakeries/",
+     "year": 2026,
+     "says": "Picks the pretzels, bialys and sandwiches"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-08-26",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Bánh by Lauren",
+   "addr": "42 Market St",
+   "boro": "Manhattan",
+   "hood": "Two Bridges",
+   "zip": "10002",
+   "lat": 40.712213,
+   "lon": -73.994158,
+   "cats": [
+    "seasia",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Vietnamese American bakery and cafe by a former Gramercy Tavern pastry cook, known for bouncy pandan honeycomb cake and other Vietnamese sweets.",
+   "order": "Pandan honeycomb cake",
+   "since": null,
+   "web": "https://banhbylauren.com/",
+   "instagram": "banhbylauren",
+   "phone": null,
+   "why": "A 2026 James Beard semifinalist for best bakery, and a cookbook author praised its pandan cake in detail.",
+   "room": "Warm and cozy.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon 9am-6pm, Tue closed, Wed-Sun 9am-6pm",
+   "hours_src": "https://banhbylauren.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Tasting Table",
+     "author": "Kat Lieu",
+     "url": "https://www.tastingtable.com/2047448/pandan-cake-nyc-chinatown-bakery/",
+     "year": 2025,
+     "says": "Raves about a springy pandan cake that takes three days to make"
+    },
+    {
+     "source": "James Beard Awards, via Time Out",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/news/here-are-the-2026-james-beard-awards-restaurant-and-chef-semifinalists-for-nyc-012126",
+     "year": 2026,
+     "says": "Semifinalist for Outstanding Bakery"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-11-18",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Phê",
+   "addr": "72 Forsyth St",
+   "boro": "Manhattan",
+   "hood": "Chinatown",
+   "zip": "10002",
+   "lat": 40.717092,
+   "lon": -73.99323,
+   "cats": [
+    "seasia"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Small Vietnamese cafe with house-baked baguettes, salted and coconut coffees, and sizzling banh mi chao served on weekends in the backyard.",
+   "order": "Fish sauce caramel iced coffee and a pork belly banh mi",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "A food blogger ranks its banh mi in his top three, and the salty caramel coffee is a real reason to go on its own.",
+   "room": "Small shop with plastic stools in the backyard for the weekend dish.",
+   "best_time": "A weekday; weekend lines can last hours",
+   "price": "Banh mi chao $28 (VnExpress, Jul 2026)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Johnny Prime",
+     "author": "Johnny Prime",
+     "url": "https://www.johnnyprimesteaks.com/phe/",
+     "year": 2026,
+     "says": "Loved the fish sauce coffee and puts the banh mi in his top three"
+    },
+    {
+     "source": "DTiNews",
+     "author": null,
+     "url": "https://dtinews.dantri.com.vn/lifestyle/vietnamese-baguette-cafe-draws-crowds-in-new-york-20260730064741025.htm",
+     "year": 2026,
+     "says": "A Vietnamese diner says it tasted like a sidewalk cafe back home"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.johnnyprimesteaks.com/phe/",
+    "date": "2026-07-31",
+    "what": "First-hand visit write-up"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "C&B Café",
+   "addr": "178 E 7th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10009",
+   "lat": 40.725095,
+   "lon": -73.981674,
+   "cats": [
+    "mediterranean"
+   ],
+   "feat": [],
+   "known": "Tiny Turkish-owned breakfast cafe near Tompkins Square Park, with house-made sausage and bread, menemen, and records playing on a turntable.",
+   "order": "House chorizo or merguez, egg and cheese on a fresh roll",
+   "since": 2015,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "The owner still cooks at the grill, bakes the bread and makes the sausage, and neighbors gladly wait in line for it.",
+   "room": "A few seats and a turntable; many people eat in the park across the street.",
+   "best_time": "A weekday morning; weekend lines are long",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Miscellaneous Good",
+     "author": "Uma Chalik",
+     "url": "https://miscellaneousgood.substack.com/p/east-village-new-york",
+     "year": 2025,
+     "says": "A sandwich shop with personality whose weekend line is worth it"
+    },
+    {
+     "source": "EV Grieve",
+     "author": "Stacie Joy",
+     "url": "https://evgrieve.com/2018/12/a-visit-to-c-cafe-on-7th-street.html",
+     "year": 2018,
+     "says": "Spends an evening with the owner and his slow-made bread, sausage and menemen"
+    }
+   ],
+   "open_proof": {
+    "url": "https://evgrieve.com/2026/07/wednesdays-parting-shot_01332555703.html",
+    "date": "2026-07-15",
+    "what": "Local report of the owner cooking at the cafe that week"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Hani's Bakery + Café",
+   "addr": "67 Cooper Sq",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.729075,
+   "lon": -73.989898,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Cooper Square bakery by a former Gramercy Tavern pastry chef and his food editor wife, with light cinnamon buns, layer cakes and halva rice treats.",
+   "order": "Malted cinnamon bun",
+   "since": 2024,
+   "web": null,
+   "instagram": "hanisbakerynyc",
+   "phone": "(646) 918-6324",
+   "why": "David Lebovitz liked all six pastries he tried, and Tasting Table argues it sells the best slice of cake in the state.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "David Lebovitz Newsletter",
+     "author": "David Lebovitz",
+     "url": "https://davidlebovitz.substack.com/p/elbow-bakery-in-new-york-city",
+     "year": 2025,
+     "says": "Could not pick one favorite of six; the very light cinnamon bun stood out"
+    },
+    {
+     "source": "Tasting Table",
+     "author": "Neala Broderick",
+     "url": "https://www.tastingtable.com/2089164/hanis-bakery-east-village-nyc",
+     "year": 2026,
+     "says": "Thinks it has the greatest slice of cake in New York State"
+    },
+    {
+     "source": "DiningOut",
+     "author": "Cindy Augustine",
+     "url": "https://diningout.com/new-york/best-nyc-bakeries/",
+     "year": 2026,
+     "says": "Recommends the carrot cake and the pistachio halva rice treat"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-10-03",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Red Gate Bakery",
+   "addr": "68 E 1st St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.723696,
+   "lon": -73.988814,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Small East 1st Street bakery where owner Greg Rales makes big-flavored American sweets, from homemade Oreos to cinnamon and sticky buns.",
+   "order": "Cinnamon bun, or a homemade Oreo",
+   "since": 2019,
+   "web": "https://redgatebakery.com/",
+   "instagram": "redgatebakery",
+   "phone": "(646) 870-5553",
+   "why": "A one-owner shop whose playful cookies and buns still make a citywide bakery guide seven years on.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": "Wed-Sat 11am-6pm",
+   "hours_src": "https://redgatebakery.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Moore, Hartman, Fitzpatrick, Shah",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+     "year": 2026
+    },
+    {
+     "source": "Treat Gremlin",
+     "author": null,
+     "url": "https://treatgremlin.substack.com/p/review-red-gate-bakery",
+     "year": null,
+     "says": "Says the cinnamon bun comes close to perfect (seen in search results)"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+    "date": "2026-11-10",
+    "what": "Included in a current bakery guide"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Supermoon Bakehouse",
+   "addr": "120 Rivington St",
+   "boro": "Manhattan",
+   "hood": "Lower East Side",
+   "zip": "10002",
+   "lat": 40.719918,
+   "lon": -73.987192,
+   "cats": [
+    "dessert",
+    "french"
+   ],
+   "feat": [],
+   "known": "Lower East Side pastry shop that fills croissants and cruffins with changing flavors, all made in house over several days.",
+   "order": "The twice-baked croissant of the moment",
+   "since": null,
+   "web": "https://www.supermoonbakehouse.com/",
+   "instagram": "supermoonbakehouse",
+   "phone": null,
+   "why": "Flashy to look at, but two current guides put it among the city's best because the pastry under the fillings is so good.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/best-bakeries-in-nyc",
+     "year": 2026,
+     "says": "Fifth in the city, for inventive filled croissants and cruffins"
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Moore, Hartman, Fitzpatrick, Shah",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+     "year": 2026
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-08-19",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Lady Wong",
+   "addr": "332 E 9th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.728521,
+   "lon": -73.986134,
+   "cats": [
+    "seasia",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Pastry shop a few steps below 9th Street where two fine-dining chefs make Southeast Asian kuih, pandan mille crepe cake and other sweets.",
+   "order": "Pandan mille crepe cake, or a box of mixed kuih",
+   "since": 2022,
+   "web": "https://ladywong.com/",
+   "instagram": "ladywongpastry",
+   "phone": "(646) 422-7189",
+   "why": "One of the few places in the city with a wide choice of fresh kuih, made by a couple with serious kitchens behind them.",
+   "room": "Compact, a few steps down from the street, with some seats.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon 11am-8pm, Tue-Wed 11am-7pm, Thu 11am-8pm, Fri-Sat 11am-9pm, Sun 11am-8pm",
+   "hours_src": "https://ladywong.com/pages/store-location",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "InsideHook",
+     "author": "Brian Cicioni",
+     "url": "https://www.insidehook.com/culture/bakery-kuih-east-village",
+     "year": 2022,
+     "says": "Impressed by the range of kuih and the care in the pandan crepe cake"
+    },
+    {
+     "source": "DiningOut",
+     "author": "Cindy Augustine",
+     "url": "https://diningout.com/new-york/best-nyc-bakeries/",
+     "year": 2026,
+     "says": "A favorite, often overlooked bakery for ube, matcha and pandan sweets"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-10-06",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "The Hideout Chai Bar",
+   "addr": "42 Rivington St",
+   "boro": "Manhattan",
+   "hood": "Lower East Side",
+   "zip": "10002",
+   "lat": 40.721084,
+   "lon": -73.990979,
+   "cats": [
+    "southasia",
+    "tea",
+    "art"
+   ],
+   "feat": [],
+   "known": "Minimal chai bar and gallery with hip-hop on the speakers, where the owner brews masala chai with oat milk and serves it in handmade ceramics.",
+   "order": "Oat masala chai",
+   "since": 2016,
+   "web": null,
+   "instagram": "thehideoutchai",
+   "phone": null,
+   "why": "A native New Yorker's ten-year-old passion project that does one drink with care, praised by tea writers and students alike.",
+   "room": "Small, calm and minimal, with art on the walls.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "JM Travel Studio",
+     "author": "Julia Morrison",
+     "url": "https://jmtravelstudio.substack.com/p/jmts-005-a-tea-lovers-guide-to-new",
+     "year": 2023,
+     "says": "Fond of oat chai in fine ceramics in a hip-hop-minded cafe and gallery"
+    },
+    {
+     "source": "Washington Square News",
+     "author": "Pritheva Zakaria",
+     "url": "https://nyunews.com/culture/dining/2024/11/12/teariffic-spots-for-chai",
+     "year": 2024,
+     "says": "Calls it a calm Lower East Side gem for chai and studying"
+    },
+    {
+     "source": "International Center of Photography",
+     "author": "Yuvan Kumar",
+     "url": "https://www.icp.org/perspective/icp-neighborhood-spotlights-hideout-chai-bar-0",
+     "year": 2026,
+     "says": "A relaxed neighborhood secret, with oat masala chai a bestseller"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-04-02",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Dreamers Coffee House",
+   "addr": "54W Henry St",
+   "boro": "Manhattan",
+   "hood": "Two Bridges",
+   "zip": "10002",
+   "lat": 40.712762,
+   "lon": -73.99526,
+   "cats": [
+    "chinese",
+    "specialty",
+    "community"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Plant-filled coffee shop on quiet Henry Street, opened by two Chinatown locals, with drinks like honey oat latte, hot ginger milk and espresso with cola.",
+   "order": "Lavender honey matcha, or the Coke and a Dream",
+   "since": 2020,
+   "web": null,
+   "instagram": "dreamers.nyc",
+   "phone": null,
+   "why": "Started by two people from the neighborhood for the neighborhood, and local guides love both the drinks and the welcome.",
+   "room": "Snug and sunny inside, with outdoor seats good for watching the street.",
+   "best_time": "A warm afternoon, for the outdoor seats",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Roxy Hotel New York",
+     "author": null,
+     "url": "https://www.roxyhotelnyc.com/stories/cozy-cafes-cult-drinks-downtowns-best-coffee-spots-for-summer/",
+     "year": 2026,
+     "says": "A neighborhood favorite with a living room feel and great outdoor seats"
+    },
+    {
+     "source": "Mott Street Girls",
+     "author": "Caroline Crisostomo",
+     "url": "https://mottstreetgirls.squarespace.com/chinatown/dreamers-coffee-house",
+     "year": 2022,
+     "says": "Enjoyed the lavender honey matcha and the warm local crowd"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-07-29",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Not As Bitter",
+   "addr": "241 E 10th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10003",
+   "lat": 40.729024,
+   "lon": -73.984675,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [],
+   "known": "Dark little corner coffee shop where espresso and matcha meet fresh fruit, from durian and coconut lattes to strawberry and mango drinks.",
+   "order": "Fresh durian latte",
+   "since": 2024,
+   "web": "https://www.notasbitter.com/",
+   "instagram": "notasbitter",
+   "phone": "(646) 939-3129",
+   "why": "Time Out ranks it fourth in the city, and the fruit coffees are balanced as well as odd. Its public score, near 4.2, shows they divide people.",
+   "room": "Small, dark and moody; seats fill up fast.",
+   "best_time": null,
+   "price": "Durian latte $8.50 (Eat This NY, Jun 2024)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+     "year": 2026,
+     "says": "Fourth in the city, for colorful fruit-led coffee in a moody black room"
+    },
+    {
+     "source": "Eat This NY",
+     "author": "Brian Hoffman",
+     "url": "https://eatthisny.com/2024/06/24/dish-of-the-week/dish-of-the-week-in-new-york-durian-coffee-at-not-as-bitter/",
+     "year": 2024,
+     "says": "Dish of the week: found the durian latte balanced and original"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+    "date": "2026-10-08",
+    "what": "Listed as open in Time Out's updated coffee guide"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Petee's Pie Company",
+   "addr": "61 Delancey St",
+   "boro": "Manhattan",
+   "hood": "Lower East Side",
+   "zip": "10002",
+   "lat": 40.719107,
+   "lon": -73.990874,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [
+    "late"
+   ],
+   "known": "Cozy pie shop on Delancey Street, with butter crusts made from scratch, seasonal fruit fillings, and coffee until 11 at night.",
+   "order": "A slice of wild blueberry, or salty chocolate chess",
+   "since": null,
+   "web": "https://peteespie.com/",
+   "instagram": "peteespie",
+   "phone": "(212) 966-2526",
+   "why": "Family-run pie made from scratch, served in a cozy room that stays open late every night.",
+   "room": "Tiny storefront that makes you want to stay.",
+   "best_time": "Late evening",
+   "price": null,
+   "hours": "Daily 11am-11pm (holiday hours differ)",
+   "hours_src": "https://peteespie.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/best-bakeries-in-nyc",
+     "year": 2026,
+     "says": "Eleventh in the city, for old and new pies in a room you want to stay in"
+    },
+    {
+     "source": "Punch",
+     "author": null,
+     "url": "https://punchdrink.com/articles/drunk-food-nyc-slice-petees-pie-company/",
+     "year": null,
+     "says": "Features its slices as a late-night stop (seen in search results)"
+    }
+   ],
+   "open_proof": {
+    "url": "https://peteespie.com/",
+    "date": "2026-12-22",
+    "what": "Own site shows this week's holiday hours"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "The Pastry Box",
+   "addr": "515 E 12th St",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "zip": "10009",
+   "lat": 40.728894,
+   "lon": -73.980445,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Shoebox bakery by chef Tiara Bennett, who left fine dining to perfect thin, salted chocolate chip cookies, loaf cakes and black and white cookies.",
+   "order": "Thin salted chocolate chip cookie",
+   "since": 2023,
+   "web": "https://thepastrybox.co/",
+   "instagram": "thepastryboxbakery",
+   "phone": "(646) 429-8717",
+   "why": "An owner-baker's tiny shop whose chocolate chip cookie keeps coming up as one of the best downtown.",
+   "room": "Very small; mostly to take away.",
+   "best_time": null,
+   "price": null,
+   "hours": "Wed-Thu 11am-7pm, Fri-Sat 10:30am-7pm, Sun 10:30am-5pm",
+   "hours_src": "https://thepastrybox.co/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Soho Grand",
+     "author": null,
+     "url": "https://www.sohogrand.com/stories/the-east-village-bakeries-worth-lining-up-for/",
+     "year": 2025,
+     "says": "Its pick for the best chocolate chip cookie below 14th Street"
+    },
+    {
+     "source": "Tasting Table",
+     "author": "Sierra Winters",
+     "url": "https://www.tastingtable.com/2270886/best-bakeries-black-white-cookies-nyc/",
+     "year": 2026,
+     "says": "Among the seven best for black and white cookies, light and not too sweet"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.tastingtable.com/2270886/best-bakeries-black-white-cookies-nyc/",
+    "date": "2026-10-05",
+    "what": "Included in a current cookie guide"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Kam Hing Bakery",
+   "addr": "118 Baxter St",
+   "boro": "Manhattan",
+   "hood": "Chinatown",
+   "zip": "10013",
+   "lat": 40.71806,
+   "lon": -73.999265,
+   "cats": [
+    "chinese",
+    "oldschool",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Family-run Chinatown coffee counter, open since the 1980s, known for one thing: light paper-wrapped sponge cakes, now in some thirty flavors.",
+   "order": "A warm original sponge cake with coffee",
+   "since": null,
+   "web": null,
+   "instagram": "newkamhing",
+   "phone": null,
+   "why": "Locals, photographers and food writers all praise the same plain sponge cake, still made to the first owner's recipe.",
+   "room": "A counter in an old-school shop, better for a quick stop than a long sit.",
+   "best_time": "When a warm batch comes out",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/new-kam-hing-coffee-shop",
+     "year": 2014,
+     "says": "Finds the light, mildly sweet sponge cake close to addictive"
+    },
+    {
+     "source": "James and Karla Murray",
+     "author": null,
+     "url": "https://jamesandkarlamurray.blogspot.com/2021/12/kam-hing-coffee-shop-chinatown-nyc.html",
+     "year": 2021,
+     "says": "A family-run hidden gem, and still partial to the original cake"
+    },
+    {
+     "source": "Mott Street Girls",
+     "author": "Mott Street Girls",
+     "url": "https://mottstreetgirls.squarespace.com/chinatown/kam-hing-coffee-shop",
+     "year": 2022,
+     "says": "Tells the family story and says to eat the cakes fresh from the oven"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-12-07",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Michaeli Bakery",
+   "addr": "115A Division St",
+   "boro": "Manhattan",
+   "hood": "Lower East Side",
+   "zip": "10002",
+   "lat": 40.714275,
+   "lon": -73.992067,
+   "cats": [
+    "mideast",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Tiny Israeli bakery by Adir Michaeli, formerly of Breads Bakery, with chocolate babka, sesame bourekas, rugelach and a handful of seats.",
+   "order": "Chocolate babka, or a cheese boureka",
+   "since": 2019,
+   "web": "https://www.michaelibakery.com/",
+   "instagram": null,
+   "phone": "(646) 360-2284",
+   "why": "The pastry chef who helped open Breads Bakery now bakes in his own small shop, and has a devoted following for it.",
+   "room": "About six seats; most people take pastries away.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon-Thu 7am-6pm, Fri 7am-4pm, Sat closed, Sun 7am-4pm",
+   "hours_src": "https://www.michaelibakery.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "New York Jewish Week",
+     "author": "Rachel Ringler",
+     "url": "https://www.jta.org/2023/04/14/ny/adir-michaeli-maestro-of-the-babka-bakes-his-way-into-the-heart-of-manhattan",
+     "year": 2023,
+     "says": "Treats him as a master of babka with a loyal following"
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/michaeli-bakery",
+     "year": null
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "date": "2026-06-02",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  }
+ ],
+ "considered": [
+  {
+   "name": "S. Wan Cafe",
+   "hood": "Lower East Side",
+   "why_not": "Strongest reserve. Loved for cheap breakfast sets and milk tea (Carina Finn 2024, Mott Street Girls 2022), but the last dated sign of life is a Feb 10, 2026 inspection, just outside the window."
+  },
+  {
+   "name": "Mary O's Irish Soda Bread Shop",
+   "hood": "East Village",
+   "why_not": "Another strong reserve: widely loved scones and open (inspected Sep 4, 2026), but a few-mornings-a-week takeaway counter more than a cafe."
+  },
+  {
+   "name": "Everyman Espresso",
+   "hood": "East Village",
+   "why_not": "Open (inspected Jun 30, 2026) and in Sprudge's 2025 guide, but no second recent praise found."
+  },
+  {
+   "name": "Spongies Cafe",
+   "hood": "Chinatown",
+   "why_not": "One blind tasting preferred its sponge cakes; Kam Hing next door has the broader support."
+  },
+  {
+   "name": "Win Son Bakery",
+   "hood": "East Village",
+   "why_not": "Very good, but the second shop of a Brooklyn original; better judged with the Brooklyn picks."
+  },
+  {
+   "name": "Kabisera",
+   "hood": "Lower East Side",
+   "why_not": "Good Filipino cafe with older praise, but no dated sign from 2026 was found."
+  },
+  {
+   "name": "Sunday Morning",
+   "hood": "East Village",
+   "why_not": "Cinnamon roll shop with long lines; mostly opening news and one student review."
+  },
+  {
+   "name": "Mandrake Café",
+   "hood": "Lower East Side",
+   "why_not": "Only one independent pick found (Roadbook)."
+  },
+  {
+   "name": "Black Cat Coffee",
+   "hood": "Lower East Side",
+   "why_not": "Only one independent pick found (The Infatuation, 2025)."
+  },
+  {
+   "name": "Caffe Paradiso",
+   "hood": "Nolita",
+   "why_not": "Two guides mention it, but it is a pricey stand-up bar and what makes it special was not clear."
+  },
+  {
+   "name": "Taikii Cafe",
+   "hood": "Lower East Side",
+   "why_not": "Opened in 2026; only one mention so far."
+  },
+  {
+   "name": "After Eden",
+   "hood": "Lower East Side",
+   "why_not": "Opened in 2026; only opening press so far."
+  },
+  {
+   "name": "Café Gitane",
+   "hood": "Lower East Side",
+   "why_not": "Reopened on East Broadway in fall 2026; too new there to judge, and now closer to a restaurant."
+  },
+  {
+   "name": "Sugar Sweet Sunshine",
+   "hood": "Lower East Side",
+   "why_not": "One current guide (Time Out 2026); no second recent endorsement confirmed."
+  },
+  {
+   "name": "Caffè Panna",
+   "hood": "Gramercy",
+   "why_not": "Excellent ice cream, but mostly takeaway and not a cafe."
+  },
+  {
+   "name": "Cha-An Bonbon",
+   "hood": "East Village",
+   "why_not": "Takeaway only, and its current status was unclear."
+  },
+  {
+   "name": "Raf's",
+   "hood": "NoHo",
+   "why_not": "Praised pastries, but a full restaurant with only 3 of 5 from Time Out."
+  },
+  {
+   "name": "La La Bakeshop",
+   "hood": "East Village",
+   "why_not": "Only one independent pick found (Soho Grand, 2025)."
+  },
+  {
+   "name": "Mabu Cafe",
+   "hood": "Chinatown",
+   "why_not": "Fun Hong Kong cafe liked by one writer, but part of a Canadian group and praise is thin."
+  },
+  {
+   "name": "Matcha House",
+   "hood": "East Village",
+   "why_not": "Appears in matcha lists, without a detailed reason to go."
+  },
+  {
+   "name": "Kolkata Chai Co. (East 3rd St)",
+   "hood": "East Village",
+   "why_not": "Closed in December 2026 and planning to move nearby."
+  },
+  {
+   "name": "Kettl (Bowery)",
+   "hood": "NoHo",
+   "why_not": "The Bowery shop has closed; only Greenpoint remains."
+  },
+  {
+   "name": "29B Teahouse / Tea Dealers",
+   "hood": "East Village",
+   "why_not": "Moved to 90 Hudson Street in Tribeca, outside this area."
+  }
+ ]
+}

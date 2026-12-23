@@ -1,0 +1,819 @@
+[
+{
+"id": "ferrara-bakery-cafe",
+"name": "Ferrara Bakery & Cafe",
+"addr": "195 Grand St",
+"boro": "Manhattan",
+"hood": "Little Italy",
+"zip": "10013",
+"cats": [
+"italian",
+"oldschool",
+"dessert"
+],
+"feat": [
+"late"
+],
+"known": "Little Italy pasticceria and espresso cafe open since 1892, with long cases of cannoli, sfogliatelle, lobster tails, Italian cakes and gelato.",
+"order": "Hand-filled cannoli or a lobster tail with espresso",
+"since": 1892,
+"web": "https://www.ferraranyc.com/",
+"src": [
+"https://www.ferraranyc.com/",
+"https://frankiapp.com/business/ferrara-bakery-29954.md",
+"https://takingthekids.com/?p=90415"
+],
+"chk": 1,
+"scores": [
+"Google 4.4/5 (7817)",
+"Tripadvisor 4.5/5 (1877)"
+]
+},
+{
+"id": "caffe-roma",
+"name": "Caffe Roma",
+"addr": "385 Broome St",
+"boro": "Manhattan",
+"hood": "Little Italy",
+"zip": "10013",
+"cats": [
+"italian",
+"oldschool"
+],
+"feat": [],
+"known": "Corner pastry shop at Broome and Mulberry dating to 1891, still serving cannoli, tricolor cookies, housemade gelato and flavored cappuccinos at cafe tables.",
+"order": "Cannoli with an amaretto cappuccino",
+"since": 1891,
+"web": null,
+"src": [
+"https://wanderlog.com/place/details/378444/caffe-roma",
+"https://www.mapquest.com/us/new-york/caffe-roma-272691733",
+"https://www.timeout.com/newyork/restaurants/caffe-roma"
+],
+"chk": 1,
+"scores": [
+"Google 4.1/5 (803)",
+"Tripadvisor 3.5/5 (291)"
+]
+},
+{
+"id": "t-shop",
+"name": "T Shop",
+"addr": "247 Elizabeth St",
+"boro": "Manhattan",
+"hood": "Nolita",
+"zip": "10012",
+"cats": [
+"tea",
+"chinese"
+],
+"feat": [],
+"known": "Nolita tasting room for serious loose-leaf tea from Taiwan, China and Korea, where you brew gong fu style at the table.",
+"order": "Gong fu table service with a Taiwanese oolong",
+"since": null,
+"web": "https://www.tshopny.com/",
+"src": [
+"https://www.tshopny.com/",
+"https://wanderlog.com/place/details/2268420",
+"https://mapquest.com/us/new-york/t-shop-365284107"
+],
+"chk": 1,
+"scores": [
+"Google 4.7/5 (125)"
+]
+},
+{
+"id": "davelle",
+"name": "Davelle",
+"addr": "102 Suffolk St",
+"boro": "Manhattan",
+"hood": "Lower East Side",
+"zip": "10002",
+"cats": [
+"japanese"
+],
+"feat": [],
+"known": "Pocket-size Japanese kissaten on Suffolk Street serving milk-bread sandos, Napolitan spaghetti, curry and thick matcha French toast alongside slow Kyoto-style cold brew.",
+"order": "Kyoto-style cold brew with the tamago sando",
+"since": 2018,
+"web": "https://www.davellenewyork.com/",
+"src": [
+"https://www.davellenewyork.com/",
+"https://www.thelodownny.com/leslog/2018/03/japanese-style-cafe-davelle-opens-at-102-suffolk-st.html",
+"https://www.timeout.com/newyork/restaurants/davelle"
+],
+"chk": 1,
+"scores": [
+"Google 4.3/5 (717)"
+]
+},
+{
+"id": "round-k",
+"name": "Round K",
+"addr": "78 Canal St",
+"boro": "Manhattan",
+"hood": "Lower East Side",
+"zip": "10002",
+"cats": [
+"specialty",
+"korean"
+],
+"feat": [
+"roasts"
+],
+"known": "Korean-owned roaster-cafe behind the jet-black Matte Black Latte, renovated in 2026 around pour-overs, a brick-backed bar and a speaker-lined lounge.",
+"order": "Matte Black Latte (espresso, cacao, coconut ash)",
+"since": 2015,
+"web": "https://www.roundk.com/",
+"src": [
+"https://dailycoffeenews.com/2026/08/18/round-k-comes-full-circle-at-renovated-new-york-cafe/",
+"https://www.roundk.com/",
+"https://welcometochinatown.com/news/business-spotlight-round-k-by-sol"
+],
+"chk": 1,
+"scores": [
+"OpenTable 4.2/5 (5)"
+]
+},
+{
+"id": "sweet-moment",
+"name": "Sweet Moment",
+"addr": "106 Mott St",
+"boro": "Manhattan",
+"hood": "Chinatown",
+"zip": "10013",
+"cats": [
+"korean",
+"dessert"
+],
+"feat": [],
+"known": "Korean dessert cafe on Mott Street known for foot-tall bingsoo shaved ice built for sharing, plus waffles, macarons and cute cream-topped lattes.",
+"order": "Matcha strawberry bingsoo to share",
+"since": null,
+"web": null,
+"src": [
+"https://www.timeout.com/newyork/restaurants/chinatown-restaurant-guide",
+"https://frankiapp.com/business/sweet-moment-41458.md",
+"https://theinfatuation.com/new-york/reviews/sweet-moment"
+],
+"chk": 1,
+"scores": [
+"Foursquare 7.4/10 (144)"
+]
+},
+{
+"id": "kopitiam",
+"name": "Kopitiam",
+"addr": "151 East Broadway",
+"boro": "Manhattan",
+"hood": "Two Bridges",
+"zip": "10002",
+"cats": [
+"seasia"
+],
+"feat": [
+"late"
+],
+"known": "Walk-in-only Malaysian coffeehouse from chef Kyo Pang serving Nyonya snacks and an all-day breakfast menu in the kopitiam tradition.",
+"order": "Nasi lemak from the all-day breakfast menu",
+"since": null,
+"web": "https://www.kopitiamnyc.com/",
+"src": [
+"https://www.kopitiamnyc.com/",
+"https://www.timeout.com/newyork/restaurants/chinatown-restaurant-guide"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "the-chai-spot",
+"name": "The Chai Spot",
+"addr": "156 Mott St",
+"boro": "Manhattan",
+"hood": "Little Italy",
+"zip": "10013",
+"cats": [
+"southasia",
+"community"
+],
+"feat": [
+"late",
+"laptop"
+],
+"known": "Pakistani chai house and social enterprise with a shoes-off cushioned lounge; half of profits fund women and children's programs in Pakistan.",
+"order": "Kashmiri butter chai with a vegetable samosa",
+"since": null,
+"web": "https://www.thechaispot.com/",
+"src": [
+"https://www.thechaispot.com/",
+"https://cremaapp.com/shop/249813f5-a549-4141-a343-c4403f89c6cb",
+"https://www.eatorbeat.com/nyc/the-chai-spot-50084127/"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "cafe-leon-dore",
+"name": "Café Leon Dore",
+"addr": "214 Mulberry St",
+"boro": "Manhattan",
+"hood": "Nolita",
+"zip": "10012",
+"cats": [
+"mediterranean",
+"hobby"
+],
+"feat": [
+"outdoor"
+],
+"known": "Greek-style cafe attached to the Aimé Leon Dore menswear flagship, serving frothy freddos, Greek coffee, mountain tea and imported Greek snacks.",
+"order": "Freddo cappuccino",
+"since": null,
+"web": "https://www.aimeleondore.com/pages/cafe-leon-dore",
+"src": [
+"https://www.aimeleondore.com/pages/cafe-leon-dore",
+"https://www.yelp.com/biz/caf%C3%A9-leon-dore-new-york",
+"https://www.mapquest.com/us/new-york/cafe-leon-dore-363951228"
+],
+"chk": 2,
+"scores": [
+"Foursquare 8.3/10 (50)"
+]
+},
+{
+"id": "cafe-integral",
+"name": "Café Integral",
+"addr": "149 Elizabeth St",
+"boro": "Manhattan",
+"hood": "Nolita",
+"zip": "10012",
+"cats": [
+"latin",
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "Roaster devoted entirely to Nicaraguan coffee, vertically integrated from farm to cup, with a small bar on Elizabeth Street.",
+"order": "Single-origin Nicaraguan espresso or pour-over",
+"since": 2012,
+"web": "https://www.cafeintegral.com/",
+"src": [
+"https://www.cafeintegral.com/",
+"https://www.tryperdiem.com/guide/best-coffee-shops-in-soho"
+],
+"chk": 1,
+"scores": [
+"Google 4.5/5 (528)"
+]
+},
+{
+"id": "housing-works-bookstore-cafe",
+"name": "Housing Works Bookstore Cafe",
+"addr": "126 Crosby St",
+"boro": "Manhattan",
+"hood": "SoHo",
+"zip": "10012",
+"cats": [
+"books",
+"community"
+],
+"feat": [
+"alcohol"
+],
+"known": "Nonprofit secondhand bookstore with a cafe pouring coffee, beer and wine; all profits fund Housing Works' healthcare and homelessness services born of the AIDS crisis.",
+"order": "Coffee or a beer among the secondhand stacks",
+"since": null,
+"web": "https://housingworks.org/locations/bookstore-cafe",
+"src": [
+"https://housingworks.org/locations/bookstore-cafe",
+"https://www.storyhunt.io/en/articles/best-coffee-in-soho-nyc"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (1819)"
+]
+},
+{
+"id": "p-t-knitwear",
+"name": "P&T Knitwear",
+"addr": "180 Orchard St",
+"boro": "Manhattan",
+"hood": "Lower East Side",
+"zip": "10002",
+"cats": [
+"books"
+],
+"feat": [],
+"known": "Family-owned Lower East Side bookstore named for a 1952 knitwear shop, combining a cafe, a podcast studio and author events through the week.",
+"order": "A coffee from the in-store cafe",
+"since": null,
+"web": "https://www.ptknitwear.com/",
+"src": [
+"https://www.ptknitwear.com/",
+"https://www.pw.org/literary_places/pt_knitwear",
+"https://www.eventbrite.com/e/1999226784129/"
+],
+"chk": 1,
+"scores": [
+"Atly 8.9/10 (None)"
+]
+},
+{
+"id": "meow-parlour",
+"name": "Meow Parlour",
+"addr": "43 Essex St",
+"boro": "Manhattan",
+"hood": "Lower East Side",
+"zip": "10002",
+"cats": [
+"animals"
+],
+"feat": [],
+"known": "New York's first cat cafe, where a timed reservation lets you lounge with adoptable rescue cats among custom climbing shelves, with cat-themed sweets.",
+"order": "Cat-shaped baked goods from sister shop Macaron Parlour",
+"since": 2014,
+"web": "https://www.meowparlour.com/",
+"src": [
+"https://www.meowparlour.com/faq",
+"https://design-milk.com/whiskers-whimsy-a-visit-to-the-new-meow-parlour-nycs-first-cat-cafe/"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "venieros-pasticceria-caffe",
+"name": "Veniero's Pasticceria & Caffe",
+"addr": "342 E 11th St",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10003",
+"cats": [
+"italian",
+"oldschool",
+"dessert"
+],
+"feat": [
+"late"
+],
+"known": "East Village pasticceria dating to 1894, where a sit-down caffe sits behind long cases of Italian pastries, cookies, cakes and gelato.",
+"order": "A plate of Italian pastries with an espresso",
+"since": 1894,
+"web": "https://www.venieros.com/",
+"src": [
+"https://www.venieros.com/"
+],
+"chk": 1,
+"scores": [
+"Google 4.5/5 (5563)",
+"Tripadvisor 4.5/5 (583)"
+]
+},
+{
+"id": "hi-collar",
+"name": "Hi-Collar",
+"addr": "231 E 9th St",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10003",
+"cats": [
+"japanese",
+"specialty"
+],
+"feat": [
+"late",
+"alcohol"
+],
+"known": "Japanese kissaten where siphon and hand-brewed coffee, omurice, katsu sandos and hot cakes fill the day before it turns into a sake bar at night.",
+"order": "Siphon coffee with omurice or hot cakes",
+"since": 2013,
+"web": "https://www.hi-collar.com/",
+"src": [
+"https://www.hi-collar.com/",
+"https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york"
+],
+"chk": 1,
+"scores": [
+"Google 4.4/5 (1277)",
+"Yelp 4.0/5 (953)"
+]
+},
+{
+"id": "cha-an-teahouse",
+"name": "Cha-An Teahouse",
+"addr": "230 E 9th St",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10003",
+"cats": [
+"japanese",
+"tea",
+"dessert"
+],
+"feat": [],
+"known": "Second-floor Japanese teahouse opened in 2004 by restaurateur Bon Yagi, pairing a serious tea list with Japanese desserts, afternoon tea sets and mochi classes.",
+"order": "Black sesame creme brulee with a pot of tea",
+"since": 2004,
+"web": "https://www.chaanteahouse.com/",
+"src": [
+"https://www.chaanteahouse.com/",
+"https://lowermanhattan.macaronikid.com/articles/69aa4c7cdb8bce1d5044c40e/why-cha-an-is-one-of-the-citys-most-serene-dining-experiences"
+],
+"chk": 1,
+"scores": [
+"Google 4.2/5 (1329)"
+]
+},
+{
+"id": "setsugekka-east-village",
+"name": "Setsugekka East Village",
+"addr": "74 E 7th St",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10003",
+"cats": [
+"tea",
+"japanese",
+"art"
+],
+"feat": [],
+"known": "Small matcha tea house devoted to Japanese tea ceremony: bowls whisked to order, lessons, tastings and rotating ceramics exhibits.",
+"order": "A bowl of freshly whisked matcha",
+"since": null,
+"web": "https://www.setsugekkany.com/",
+"src": [
+"https://www.setsugekkany.com/"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (138)"
+]
+},
+{
+"id": "12-matcha",
+"name": "12 Matcha",
+"addr": "54 Bond St",
+"boro": "Manhattan",
+"hood": "NoHo",
+"zip": "10012",
+"cats": [
+"tea",
+"japanese"
+],
+"feat": [],
+"known": "Design-driven matcha flagship in an 1870s cast-iron NoHo building, where water is filtered through Binchotan charcoal in glass vessels behind the bar; expect a line.",
+"order": "Matcha latte and the matcha Basque cheesecake",
+"since": 2025,
+"web": "https://www.12matcha.com/",
+"src": [
+"https://www.12matcha.com/",
+"https://www.dezeen.com/2025/07/24/12-matcha-bond-street-manhattan-cigue/"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (156)"
+]
+},
+{
+"id": "le-phin",
+"name": "Lê Phin",
+"addr": "259 E 10th St",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10009",
+"cats": [
+"seasia",
+"specialty"
+],
+"feat": [],
+"known": "Small Vietnamese cafe built around the phin filter, serving slow-dripped coffee alongside drinks sweetened with house-made pandan syrup.",
+"order": "Phin-brewed coffee or the pandan latte",
+"since": 2022,
+"web": "https://www.instagram.com/lephin.nyc/",
+"src": [
+"https://evgrieve.com/2022/03/a-visit-to-le-phin-new-vietnamese-cafe.html",
+"https://www.theinfatuation.com/new-york/reviews/le-phin"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (504)"
+]
+},
+{
+"id": "librae-bakery",
+"name": "Librae Bakery",
+"addr": "35 Cooper Sq",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10003",
+"cats": [
+"mideast",
+"nordic"
+],
+"feat": [],
+"known": "Self-described third-culture bakery with Bahraini roots and Danish technique, turning out seasonal laminated pastries, sourdough and coffee on Cooper Square.",
+"order": "The pistachio croissant with coffee",
+"since": 2022,
+"web": "https://www.libraebakery.com/",
+"src": [
+"https://www.libraebakery.com/",
+"https://evgrieve.com/search/label/Librae%20Bakery"
+],
+"chk": 1,
+"scores": [
+"Google 4.5/5 (1370)",
+"Yelp 4.5/5 (428)"
+]
+},
+{
+"id": "lysee",
+"name": "Lysée",
+"addr": "44 E 21st St",
+"boro": "Manhattan",
+"hood": "Flatiron",
+"zip": "10010",
+"cats": [
+"korean",
+"french",
+"dessert"
+],
+"feat": [],
+"known": "Korean-French pastry gallery from chef Eunji Lee, where sculptural cakes such as the corn mousse are displayed like artworks and tasting sets can be booked.",
+"order": "The Corn and the signature Lysee mousse cake",
+"since": 2022,
+"web": "https://lyseenyc.com/",
+"src": [
+"https://lyseenyc.com/",
+"https://timeout.com/newyork/news/a-french-korean-dessert-gallery-just-opened-in-flatiron-063022"
+],
+"chk": 1,
+"scores": [
+"Google 4.4/5 (852)"
+]
+},
+{
+"id": "la-cabra",
+"name": "La Cabra",
+"addr": "152 2nd Ave",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10003",
+"cats": [
+"nordic",
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "East Village bakery of the Danish roaster La Cabra, pairing bright light-roast coffee with a pastry counter that draws lines for cardamom buns and croissants.",
+"order": "Cardamom bun and a filter coffee",
+"since": null,
+"web": "https://us.lacabra.com/",
+"src": [
+"https://us.lacabra.com/pages/locations",
+"https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (475)"
+]
+},
+{
+"id": "smr-bakery",
+"name": "Smør Bakery",
+"addr": "437 E 12th St",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10009",
+"cats": [
+"nordic"
+],
+"feat": [],
+"known": "Nordic bakery from the team behind the Scandinavian restaurant Smor two doors away, baking sourdough loaves and cardamom buns with well-made espresso drinks.",
+"order": "Cardamom bun and a flat white",
+"since": 2022,
+"web": "https://www.smorbakery.com/",
+"src": [
+"https://evgrieve.com/2022/08/openings-smr-bakery-on-12th-street.html",
+"https://www.theinfatuation.com/new-york/reviews/smor-bakery-east-village"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (69)"
+]
+},
+{
+"id": "book-club-bar",
+"name": "Book Club Bar",
+"addr": "197 E 3rd St",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10009",
+"cats": [
+"books"
+],
+"feat": [
+"late",
+"alcohol"
+],
+"known": "Independent bookstore with an espresso and cocktail bar inside, running from morning coffee to late-night drinks with frequent readings and events.",
+"order": "Espresso by day, a house cocktail at night",
+"since": 2019,
+"web": "https://www.bookclubbar.com/",
+"src": [
+"https://www.bookclubbar.com/",
+"https://evgrieve.com/2026/06/book-club-bar-reopens-after-spring.html"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (1145)"
+]
+},
+{
+"id": "boris-horton",
+"name": "Boris & Horton",
+"addr": "195 Avenue A",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10009",
+"cats": [
+"animals"
+],
+"feat": [
+"alcohol"
+],
+"known": "New York's first dog cafe: a regular coffee counter on one side and a dog dining room on the other where pups can roam off leash.",
+"order": "Coffee and a pastry, plus a dog treat",
+"since": 2018,
+"web": "https://www.borisandhorton.com/",
+"src": [
+"https://evgrieve.com/2025/04/first-look-at-revamped-dog-cafe-boris.html",
+"https://www.timeout.com/newyork/news/dog-cafe-boris-horton-is-now-under-new-ownership-and-will-have-a-grand-reopening-to-celebrate-011725",
+"https://www.borisandhorton.com/"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (910)"
+]
+},
+{
+"id": "abraco",
+"name": "Abraço",
+"addr": "81 E 7th St",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10003",
+"cats": [
+"specialty"
+],
+"feat": [
+"alcohol"
+],
+"known": "East Village espresso bar with a devoted following since 2007, known for strong coffee, house-baked olive oil cake and a lively, sociable room.",
+"order": "Cortado and a slice of olive oil cake",
+"since": 2007,
+"web": "https://www.abraconyc.com/",
+"src": [
+"https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+"https://evgrieve.com/2022/03/indoor-service-is-back-at-abraco.html"
+],
+"chk": 2,
+"scores": [
+"Google 4.2/5 (1126)",
+"Tripadvisor 3.5/5 (5)",
+"Yelp 4.0/5 (980)"
+]
+},
+{
+"id": "ninth-street-espresso",
+"name": "Ninth Street Espresso",
+"addr": "700 E 9th St",
+"boro": "Manhattan",
+"hood": "Alphabet City",
+"zip": "10009",
+"cats": [
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "Pioneering Alphabet City espresso bar and roaster with a famously pared-back menu, no-nonsense service and a loyal neighborhood crowd.",
+"order": "Espresso with milk, sized to taste",
+"since": null,
+"web": "https://www.ninthstreetespresso.com/",
+"src": [
+"https://www.ninthstreetespresso.com/",
+"https://evgrieve.com/search/label/Ninth%20Street%20Espresso"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (412)",
+"Tripadvisor 4.5/5 (97)"
+]
+},
+{
+"id": "coffee-project-new-york",
+"name": "Coffee Project New York",
+"addr": "239 E 5th St",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10003",
+"cats": [
+"specialty"
+],
+"feat": [],
+"known": "Tiny original shop of a Malaysian-owned specialty coffee group, with an ambitious pour-over list and nitro cold brew in a sliver of a storefront.",
+"order": "Nitro cold brew or a single-origin pour-over",
+"since": null,
+"web": "https://coffeeprojectny.com/",
+"src": [
+"https://www.theinfatuation.com/new-york/guides/nyc-asian-owned-coffee-tea-shops-cafes"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (831)"
+]
+},
+{
+"id": "mud",
+"name": "MUD",
+"addr": "307 E 9th St",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10003",
+"cats": [
+"oldschool"
+],
+"feat": [
+"late",
+"outdoor",
+"alcohol"
+],
+"known": "Orange-glowing East Village coffee institution that doubles as an all-day brunch spot, with a back room, beer and wine and its own strong house coffee.",
+"order": "MUD coffee with the all-day brunch",
+"since": null,
+"web": "https://www.onmud.com/",
+"src": [
+"https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york"
+],
+"chk": 2,
+"scores": [
+"Google 4.5/5 (1251)",
+"Tripadvisor 4.5/5 (139)"
+]
+},
+{
+"id": "spot-dessert-bar",
+"name": "Spot Dessert Bar",
+"addr": "13 St Marks Pl",
+"boro": "Manhattan",
+"hood": "East Village",
+"zip": "10003",
+"cats": [
+"dessert"
+],
+"feat": [
+"late"
+],
+"known": "St. Marks dessert bar serving plated dessert tapas with Asian flavors, like matcha lava cake and a cheesecake potted like a plant, until midnight or later.",
+"order": "Matcha Lava cake or the Golden Toast",
+"since": null,
+"web": "https://www.spotdessertbar.com/",
+"src": [
+"https://www.spotdessertbar.com/"
+],
+"chk": 2,
+"scores": [
+"Google 4.5/5 (3216)",
+"Tripadvisor 4.5/5 (302)",
+"Yelp 4.5/5 (3593)"
+]
+},
+{
+"id": "kosmic-community-anti-bar-coffee-shop",
+"name": "Kosmic Community Anti Bar & Coffee Shop",
+"addr": "115 Avenue C",
+"boro": "Manhattan",
+"hood": "Alphabet City",
+"zip": "10009",
+"cats": [
+"community"
+],
+"feat": [
+"late",
+"laptop"
+],
+"known": "Alcohol-free anti bar and coffee shop with living-room seating, bookshelves, teas, yerba mate and Italian sodas, open past midnight as a sober third space.",
+"order": "Hibiscus vanilla tea or an Italian soda",
+"since": 2024,
+"web": "https://kosmiccommunityantibar.com/",
+"src": [
+"https://evgrieve.com/2024/05/the-east-village-full-of-bars-gets-anti.html",
+"https://ma.to/venue/kosmiccommunityantibar"
+],
+"chk": 2,
+"scores": [
+"Yelp 3.5/5 (13)"
+]
+}
+]

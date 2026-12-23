@@ -1,0 +1,34 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:O;src:url(../../../signs/fonts/overpass.woff2);font-weight:100 900}body{margin:0;background:#fff;color:#14181b;font:600 15px O}
+#g{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 36px;padding:34px}svg{width:100%;display:block}p{margin:8px 0 0}</style><div id=g></div><script>
+const I='#14181b',W='#fff';let n=0;
+const st=(d,w,x='')=>`<path d="${d}" fill="none" stroke="${I}" stroke-width="${w}" ${x}/>`, dot=(x,y,r,f=I)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+// letters as strokes. S stem, X x-height, each returns [svg, advance]
+const k=(S,X,A,w=430)=>[st(`M${S/2} ${-A}V0`,S)+`<path fill="${I}" d="M${S*.9} ${-X*.42}L${w-S*1.22-10} ${-X}H${w-6}L${S*1.55+X*.13} ${-X*.44}L${w+6} 0H${w-S*1.24}L${S*.95} ${-X*.33}z"/>`,w];
+const o=(S,X,w=500)=>[`<path fill="${I}" fill-rule="evenodd" d="M${w/2} ${-X-10}A${w/2} ${X/2+10} 0 1 1 ${w/2} 10A${w/2} ${X/2+10} 0 1 1 ${w/2} ${-X-10}zM${w/2} ${-X-10+S*.9}A${w/2-S} ${X/2+10-S*.9} 0 1 0 ${w/2} ${10-S*.9}A${w/2-S} ${X/2+10-S*.9} 0 1 0 ${w/2} ${-X-10+S*.9}z"/>`,w];
+const s=(S,X,w=420)=>{const h=S*.86,t=-X-10+h/2,b=10-h/2,m=-X/2;return[st(`M${w-S*.55} ${t+X*.17}C${w*.72} ${t+8} ${w*.6} ${t} ${w*.48} ${t}C${w*.25} ${t} ${h/2+10} ${t+X*.06} ${h/2+10} ${t+X*.2}C${h/2+10} ${m-6} ${w*.3} ${m-12} ${w*.5} ${m}C${w*.7} ${m+14} ${w-h/2} ${m+12} ${w-h/2} ${b-X*.2}C${w-h/2} ${b-X*.06} ${w*.74} ${b} ${w*.5} ${b}C${w*.32} ${b} ${w*.17} ${b-X*.05} ${S*.35} ${b-X*.16}`,h),w]};
+const u=(S,X,w=460)=>[st(`M${S/2} ${-X}V${-X*.36}C${S/2} ${-X*.1} ${w*.3} ${10-S*.45} ${w*.47} ${10-S*.45}C${w*.7} ${10-S*.45} ${w-S/2} ${-X*.16} ${w-S/2} ${-X*.4}`,S)+st(`M${w-S/2} ${-X}V0`,S),w];
+const uR=(S,X,w=470)=>[st(`M${S/2} ${-X}V${-w/2+S/2+10}A${w/2-S/2} ${w/2-S/2} 0 0 0 ${w-S/2} ${-w/2+S/2+10}V${-X}`,S),w];
+const word=(ls,gap)=>{let x=0,r='',xs=[];ls.forEach(([a,w],i)=>{xs.push(x);r+=`<g transform="translate(${x})">${a}</g>`;x+=w+(Array.isArray(gap)?gap[i]??0:gap)});return{r,x,xs}};
+const cell=(name,body,x0=-20,w=2350)=>{g.insertAdjacentHTML('beforeend',`<div><svg viewBox="${x0} -790 ${w} 900">${body}</svg><p>${++n}. ${name}</p></div>`)};
+const base=(S,X,A,U=u,gap=60)=>word([k(S,X,A),o(S,X),s(S,X),U(S,X)],gap);
+const cut=(b,x,y,R,ring)=>{const id='m'+n;return`<mask id="${id}" maskUnits="userSpaceOnUse" x="-99" y="-999" width="4000" height="1500"><rect x="-99" y="-999" width="4000" height="1500" fill="#fff"/><circle cx="${x}" cy="${y}" r="${R+ring}" fill="#000"/></mask><g mask="url(#${id})">${b}</g>`+dot(x,y,R)};
+let b=base(150,520,740);
+cell('plain, dot as wide as the o',b.r+dot(b.x+100,-120,130));
+cell('dot keeps its white map edge, u gives way',cut(b.r,b.x+20,-110,120,48));
+{const q=word([k(150,520,740),o(150,520,520),s(150,520),u(150,520)],60);cell('the hole in the o is the dot',q.r+dot(q.x+75,-110,110))}
+cell('half the letter high, deep bite',cut(b.r,b.x+30,-165,175,50));
+{const R=112,sx=b.xs[3];cell('u stands on the dot',word([k(150,520,740),o(150,520),s(150,520)],60).r+`<g transform="translate(${sx})">`+st('M75 -520V-190C75 -60 140 -58 215 -58C300 -58 385 -130 385 -250V-520',150)+'</g>'+dot(sx+470,-R+6,R))}
+{const S=150,sq=(d)=>st(d,S,'stroke-linejoin="miter"');let r=k(S,520,740)[0]+`<g transform="translate(490)">${sq('M75 -445H365V-75H75z')}</g><g transform="translate(990)">${st('M390 -455H65V-262H325V-65H0',130)}</g><g transform="translate(1440)">${sq('M75 -520V-75H365M365 -520V0')}</g>`;cell('square city blocks, one round thing',cut(r,1980,-120,130,48))}
+{const q=word([k(170,540,740),o(180,540,540),s(170,540,440),u(170,540,480)],-26);let r='';const ids=[k(170,540,740),o(180,540,540),s(170,540,440),u(170,540,480)];q.xs.forEach((x,i)=>{r+=`<g transform="translate(${x})">${i?ids[i][0].replaceAll(I,W).replace(/<(path)/g,`<$1 style="stroke:#fff;stroke-width:${i==1?70:i==2?216:240}"`):''}${ids[i][0]}</g>`});cell('tight, each letter edged in white like pins',cut(r,q.x+60,-125,135,40))}
+{const q=word([k(150,520,740),o(150,520),s(150,520),uR(150,520)],60);cell('round u, dot tucked under its curve',cut(q.r,q.x-10,-95,105,46))}
+{const q=word([k(150,520,740),o(150,520),s(150,520),u(150,520)],60);cell('leg of the k runs on to the dot',q.r+st(`M330 0L420 100H${q.x+10}`,46)+dot(q.x+60,60,95),-20)}
+{let r=b.r;for(const x of b.xs.slice(1))r+='';cell('letters cut at the 29 degree street grid',cut(`<g transform="skewX(0)">${r}</g>`+[[b.xs[0]-5,-770,160,1],[b.xs[3]-5,-548,160,1],[b.xs[3]+300,-548,170,1]].map(([x,y,w])=>`<path fill="#fff" d="M${x} ${y}h${w}v${w*.55}z" transform="translate(0 ${-w*.05})"/>`).join(''),b.x+26,-112,122,46))}
+{const q=word([k(150,520,740),dot(260,-255,268)&&[dot(265,-255,268)+dot(265+68,-255+68,112,W),530],s(150,520),u(150,520)],60);cell('o is a disc with the dot knocked out off centre',q.r+dot(q.x+70,-112,112))}
+{const q=word([k(110,520,760,360),o(110,520,370),s(110,520,340),u(110,520,360)],70);cell('narrow highway letters, very big dot',cut(q.r,q.x+110,-190,200,46),-20)}
+{const q=word([k(150,520,740),o(150,520),s(150,520),u(150,520)],60);cell('dot with a ring round it',q.r+dot(q.x+150,-150,80)+`<circle cx="${q.x+150}" cy="-150" r="140" fill="none" stroke="${I}" stroke-width="40"/>`)}
+{const S=150;let r=st('M75 -740V0',S)+`<path fill="${I}" d="M140 -210L300 -520H470L300 -210z"/>`;const q=word([[r,480],o(S,520),s(S,520),u(S,520)],60);cell('k loses its leg to a dot too',q.r+dot(340,-95,95)+dot(q.x+60,-95,95))}
+{const S=205;const q=word([k(S,540,740,500),o(S,540,580),s(S*.95,540,470),u(S,540,540)],26);cell('extra heavy, tight, dot bites',cut(q.r,q.x+38,-138,148,44),-20,2600)}
+// marks
+const mk=(i)=>`<g transform="translate(${i*560})"><rect x="0" y="-700" width="500" height="500" fill="${I}"/>`;
+{const inv=t=>t.replaceAll(I,'#fff');let r='';r+=mk(0)+`<g transform="translate(80 -290) scale(.5)">${inv(cut(k(150,520,740)[0].replaceAll(I,W),470,-105,125,50))}</g></g>`;n+=50;r+=mk(1)+`<g transform="translate(85 -290) scale(.5)">${inv(st('M75 -740V0',150)+`<path fill="${I}" d="M140 -210L320 -520H500L330 -210z"/>`)}${dot(400,-110,125,W)}</g></g>`;r+=mk(2)+`<circle cx="190" cy="-490" r="95" fill="none" stroke="#fff" stroke-width="62"/>${dot(375,-325,62,W)}</g>`;r+=mk(3)+`${dot(340,-360,110,W)}</g>`;n-=50;cell('mark tests',r,-20)}
+</script>

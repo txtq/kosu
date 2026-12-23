@@ -1,0 +1,166 @@
+/* THE STREET. Signs people made themselves. Every sign is live text in one box; see sign.js for how each is made. */
+@font-face{font-family:"St Gothic";src:url(../fonts/anton.woff2) format("woff2");font-display:block}
+@font-face{font-family:"St Roman";src:url(../fonts/abril-fatface.woff2) format("woff2");font-display:block}
+@font-face{font-family:"St Script";src:url(../fonts/yellowtail.woff2) format("woff2");font-display:block}
+@font-face{font-family:"St Awning";src:url(../fonts/caprasimo.woff2) format("woff2");font-display:block}
+@font-face{font-family:"St Card";src:url(../fonts/knewave.woff2) format("woff2");font-display:block}
+@font-face{font-family:"Overpass";src:url(../fonts/overpass.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --ink:#14181b;--street:#00684a;
+  --coffee:#6b3412;--coffee-on:#fff;--tea:#a9cd5f;--tea-on:#14181b;--sweet:#ff6fae;--sweet-on:#14181b;--old:#d01c17;--old-on:#fff;
+  --world:#1d4fd7;--world-on:#fff;--todo:#ffc20a;--todo-on:#14181b;--cause:#4ddad6;--cause-on:#14181b;
+  --quick:120ms;--change:200ms;--move:320ms;--arrive:480ms;--scene:800ms;
+  --settle:cubic-bezier(.16,1,.3,1);--glide:cubic-bezier(.4,0,.2,1);--spring:cubic-bezier(.34,1.4,.64,1);--leave:cubic-bezier(.55,0,1,.45)
+}
+.t-coffee{--k:var(--coffee);--on:#fff}.t-tea{--k:var(--tea);--on:#14181b}.t-sweet{--k:var(--sweet);--on:#14181b}.t-old{--k:var(--old);--on:#fff}
+.t-world{--k:var(--world);--on:#fff}.t-todo{--k:var(--todo);--on:#14181b}.t-cause{--k:var(--cause);--on:#14181b}
+
+/* ------------------------------------------------------------ the box every sign shares */
+.sg{position:relative;display:block;width:100%;height:var(--h);font-family:Overpass,sans-serif;color:var(--ink);isolation:isolate;-webkit-font-smoothing:antialiased}
+.sg *{box-sizing:border-box}
+.sg p,.sg h1,.sg h2{margin:0;font-weight:400}
+.sg svg.m{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.sg-body{position:absolute;inset:0}
+.sg-name{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--nh);display:flex;flex-direction:column;align-items:center;justify-content:center;white-space:pre}
+.sg-l{display:block;position:relative;line-height:var(--lh,1)}
+.sg-l small{font-size:.5em;position:relative;top:var(--catch,-.52em);margin-right:.16em}
+.sg-line{position:absolute}
+.sg-score{position:absolute;display:flex;align-items:center;gap:.22em;font-variant-numeric:lining-nums;white-space:nowrap}
+.sg-line{white-space:nowrap}
+.star{width:.74em;height:.74em;fill:currentColor;flex:none;transform:translateY(-.03em)}
+.c{display:inline-block;position:relative}
+
+/* the city's own signs. Always straight, always the same: people's signs are the crooked ones */
+.pl{display:inline-flex;flex-direction:column;align-items:flex-end;position:relative;padding-right:7px;font:700 15px/1 Overpass,sans-serif;color:#fff}
+.pl::after{content:"";position:absolute;right:0;top:-7px;bottom:-8px;width:5px;border-radius:2px 2px 0 0;background:linear-gradient(90deg,#8d979c,#e3e8ea 40%,#717b80)}
+.pl b{display:block;position:relative;z-index:1;background:var(--street);padding:7px 9px 4px;border-radius:2px;letter-spacing:.02em;white-space:nowrap;box-shadow:inset 0 0 0 1px var(--street),inset 0 0 0 2px #ffffffd9,0 1px 2px #0005}
+.pl b+b{margin-top:3px;margin-right:9px}
+.pl b small{font-size:.8em;margin-left:.22em;letter-spacing:.03em}
+.pl b::after{content:"";position:absolute;right:-9px;top:calc(50% - 3px);width:9px;height:6px;background:#8d979c;border-radius:1px}
+.pl b+b::after{right:-13px;width:13px}
+.sg-corner{position:absolute;right:var(--px,18px);bottom:var(--drop,-16px);z-index:5;font-size:0}
+.sg[data-size=s] .pl{font-size:13px}
+
+/* ------------------------------------------------------------ 1 gold leaf on glass */
+.sg-coffee .sg-name{font-family:"St Gothic";text-transform:uppercase;letter-spacing:.075em;--lh:1.14;color:#e2b04a}
+.sg-coffee .bk{position:absolute;left:0;top:0;white-space:pre}
+.sg-coffee .ft{position:relative}
+.sg-coffee .bk .c{color:#c4913a;-webkit-text-stroke:.115em #c4913a;text-shadow:.02em .025em #160803,.035em .045em #160803,.05em .065em #160803}
+.sg-coffee .ft .c{color:#dca63d;-webkit-text-stroke:.055em #1d0c04;paint-order:stroke fill;text-shadow:.018em .022em #160803,.03em .038em #160803}
+.sg-coffee .ft .c::after{content:attr(data-c);position:absolute;inset:0;-webkit-text-stroke:0;text-shadow:none;color:transparent;background:linear-gradient(158deg,#fff0b9 8%,#f8d67c 38%,#eebf55 58%,#fbe19a 72%,#dca23a 92%);-webkit-background-clip:text;background-clip:text}
+.sg-coffee .sg-line{font:700 max(13px,calc(15px*var(--u)))/1.2 Overpass;letter-spacing:.015em;color:#f3cf7e}
+.sg[data-size=l].sg-coffee .sg-line{letter-spacing:.05em;text-transform:uppercase}
+.sg-coffee .sg-score{font:400 max(16px,calc(23px*var(--u)))/1 "St Gothic";color:#f3cf7e;letter-spacing:.03em}
+.sg-coffee .glint{position:absolute;inset:0;overflow:hidden;border-radius:3px;z-index:3;pointer-events:none}
+.sg-coffee .glint i{position:absolute;top:-20%;bottom:-20%;left:0;width:26%;background:linear-gradient(90deg,#fff0,#fff5cf66 45%,#ffffff8c 52%,#fff0);transform:translateX(-160%) skewX(-18deg);opacity:0}
+.go.sg-coffee .ft .c::after{animation:leaf 420ms var(--glide) both;animation-delay:calc(60ms + var(--i)*40ms)}
+.go.sg-coffee .glint i{animation:glint 1000ms var(--glide) 260ms both}
+@keyframes leaf{from{opacity:0}}
+@keyframes glint{0%{transform:translateX(-160%) skewX(-18deg);opacity:1}100%{transform:translateX(480%) skewX(-18deg);opacity:1}}
+
+/* ------------------------------------------------------------ 2 painted on the brick */
+.sg-tea .sg-name{font-family:"St Roman";--lh:1.02;--catch:-.5em;color:var(--ink)}
+.sg-tea .ghost{opacity:.42}
+.sg-tea .wipe{position:absolute;inset:-.25em -.3em;overflow:hidden}
+.sg-tea .wipe>span{position:absolute;inset:0;padding:.25em .3em;text-shadow:-.012em .014em #fbf7de,-.024em .028em #fbf7de,-.036em .042em #fbf7de,-.048em .056em #fbf7de,-.06em .07em #fbf7de}
+.sg-tea svg.over{z-index:3}
+.sg-tea .sg-line{font:700 max(13px,calc(16px*var(--u)))/1.15 Overpass;color:#fbf7de;letter-spacing:.01em}
+.sg-tea .sg-score{color:#fbf7de;font:400 max(16px,calc(27px*var(--u)))/1 "St Roman"}
+.go.sg-tea .wipe{animation:wipe-a 560ms var(--glide) both;animation-delay:calc(20ms + var(--i)*140ms)}
+.go.sg-tea .wipe>span{animation:wipe-b 560ms var(--glide) both;animation-delay:calc(20ms + var(--i)*140ms)}
+.go.sg-tea .band{animation:fade 240ms 420ms both}
+@keyframes wipe-a{from{transform:translateX(-100%)}}
+@keyframes wipe-b{from{transform:translateX(100%)}}
+@keyframes fade{from{opacity:0}}
+
+/* ------------------------------------------------------------ 3 hand-cut price cards */
+.sg-sweet .sg-name{font-family:"St Card";--lh:1;--catch:0;gap:0}
+.sg-sweet .sg-l{display:flex;gap:.1em;align-items:center}
+.sg-sweet .sg-l+.sg-l{margin-top:-.03em}
+.sg-sweet .w{display:block;position:relative;padding:.1em .26em .13em .22em;transform:rotate(var(--r)) translateY(var(--dy))}
+.sg-sweet .w>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:-1;filter:drop-shadow(0 1.5px 1px #0003) drop-shadow(0 5px 6px #0002)}
+.sg-sweet .w>em{font-style:normal;display:block;line-height:1.02}
+.sg-sweet .w.cw{font-size:.56em}
+.sg-sweet .tape{position:absolute;left:50%;top:-.16em;width:.72em;height:.24em;margin-left:-.36em;background:#fff7d6b8;box-shadow:0 0 1px #0004;transform:rotate(var(--t));font-size:min(1em,46px)}
+.sg-sweet .sg-line{font:400 max(13px,calc(18px*var(--u)))/1.15 "St Card";background:#fff;padding:.42em .7em .36em;transform:rotate(-1.2deg);box-shadow:0 1px 1px #0003,0 4px 8px #0002}
+.sg-sweet .sg-score{display:grid;place-items:center;font:400 max(16px,calc(25px*var(--u)))/1 "St Card";width:calc(92px*var(--u));height:calc(92px*var(--u));transform:rotate(9deg);z-index:4}
+.sg-sweet .sg-score>svg.burst{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 2px 2px #0003);overflow:visible}
+.sg-sweet .sg-score span{position:relative;display:flex;align-items:center;gap:.16em}
+.go.sg-sweet .w{animation:slap 360ms var(--spring) both;animation-delay:calc(var(--i)*48ms)}
+.go.sg-sweet .sg-line{animation:slap 380ms var(--spring) 260ms both;--r:-1.2deg;--dy:0px}
+.go.sg-sweet .sg-score{animation:slap 420ms var(--spring) 380ms both;--r:9deg;--dy:0px}
+@keyframes slap{0%{opacity:0;transform:translateY(-34px) rotate(calc(var(--r) - 11deg)) scale(1.18)}18%{opacity:1}100%{opacity:1;transform:rotate(var(--r)) translateY(var(--dy))}}
+
+/* ------------------------------------------------------------ 4 neon in the window */
+.sg-old .sg-name{font-family:"St Script";--lh:1;color:#ffd6cb}
+.sg-old .unlit{color:#b58f8a}
+.sg-old .lit{position:absolute;inset:0;color:#ffece6;text-shadow:0 0 .025em #ff6a50,0 0 .06em #ff3a22,0 0 .13em #ff2a14,0 0 .3em #f41a08,0 0 .6em #d8140599}
+.sg-old .sg-l small{top:-.3em}
+.sg-old .sg-line{font:700 max(13px,calc(16px*var(--u)))/1.15 Overpass;color:#fff;letter-spacing:.01em}
+.sg-old .sg-score{font:700 max(16px,calc(21px*var(--u)))/1 Overpass;color:#fff}
+.sg-old .halo{opacity:1}
+.go.sg-old .lit{animation:catch 780ms linear both;animation-delay:calc(60ms + var(--i)*190ms)}
+.go.sg-old .halo,.go.sg-old .trim{animation:catch 640ms linear 180ms both}
+@keyframes catch{0%,8%{opacity:0}9%,13%{opacity:.9}14%,28%{opacity:.12}29%,34%{opacity:1}35%,46%{opacity:.3}47%,56%{opacity:.95}57%,63%{opacity:.5}64%,100%{opacity:1}}
+
+/* ------------------------------------------------------------ 5 the awning */
+.sg-world .sg-name{font-family:"St Awning";--lh:1.02;--catch:-.42em;color:#fff;text-shadow:.012em .014em #0b2a86,.024em .028em #0b2a86,.036em .042em #0b2a86,.048em .056em #0b2a86}
+.sg-world .face,.sg-world .val{position:absolute;left:0;right:0}
+.sg-world .face{top:0;transform-origin:50% 0}
+.sg-world .val{transform-origin:50% 0}
+.sg-world .sg-line{font:700 max(13px,calc(17px*var(--u)))/1.1 Overpass;color:var(--ink);white-space:nowrap}
+.sg-world .sg-score{font:400 max(16px,calc(22px*var(--u)))/1 Overpass;font-weight:700;color:var(--ink)}
+.go.sg-world .face{animation:unroll 520ms var(--settle) both}
+.go.sg-world .val{animation:drop 520ms var(--settle) both}
+.go.sg-world .val>div{animation:swing 900ms var(--glide) 180ms both;transform-origin:50% 0}
+@keyframes unroll{from{transform:scaleY(.14)}}
+@keyframes drop{from{transform:translateY(var(--up))}}
+@keyframes swing{0%{transform:scaleY(.72)}30%{transform:scaleY(1.09)}55%{transform:scaleY(.95)}78%{transform:scaleY(1.02)}100%{transform:none}}
+
+/* ------------------------------------------------------------ 6 letters on tracks */
+.sg-todo .sg-name{font-family:"St Gothic";text-transform:uppercase;--lh:1;letter-spacing:.045em;color:#101214}
+.sg-todo .sg-l .c{transform:translate(var(--jx),var(--jy)) rotate(var(--r))}
+.sg-todo .red{color:#c4141c}
+.sg-todo .sg-l .c::before{content:"";position:absolute;left:-.03em;right:-.012em;top:calc(50% - .56em);height:1.1em;border:1px solid #6a5a2a1f;border-width:0 1px}
+.sg-todo .sg-line{font:400 max(13px,calc(20px*var(--u)))/1.1 "St Gothic";letter-spacing:.045em;text-transform:uppercase;color:#c4141c;white-space:nowrap}
+.sg-todo .sg-score{font:400 max(16px,calc(22px*var(--u)))/1 "St Gothic";letter-spacing:.05em;color:#101214}
+.go.sg-todo .sg-l .c{animation:slot 460ms var(--settle) both;animation-delay:calc(var(--i)*12ms)}
+.go.sg-todo .bulb{animation:bulb 700ms steps(1) both;animation-delay:calc(var(--i)*7ms)}
+@keyframes slot{from{transform:translateX(calc(6px + var(--i)*1.6px)) rotate(4deg)}}
+@keyframes bulb{0%{opacity:0}30%{opacity:1}55%{opacity:.15}80%{opacity:1}}
+
+/* ------------------------------------------------------------ 7 pasted on the plywood */
+.sg-cause .sheet{position:absolute;transform:rotate(var(--r))}
+.sg-cause .sheet>svg{position:absolute;inset:0;overflow:visible}
+.sg-cause .sg-name{--lh:1;color:var(--ink);text-transform:uppercase;justify-content:center}
+.sg-cause .sg-l.g{font-family:"St Gothic";letter-spacing:.01em}
+.sg-cause .sg-l.r{font-family:"St Roman"}
+.sg-cause .sg-line{font:700 max(13px,calc(15.5px*var(--u)))/1.15 Overpass;text-align:center;color:var(--ink)}
+.sg-cause .sg-score{font:400 max(16px,calc(23px*var(--u)))/1 "St Gothic";background:#fff;border-radius:50%;width:calc(74px*var(--u));height:calc(74px*var(--u));justify-content:center;transform:rotate(-9deg);box-shadow:0 1px 2px #0006;letter-spacing:.02em}
+.go.sg-cause .main{animation:paste 400ms var(--settle) both}
+.go.sg-cause .copy{animation:paste 340ms var(--settle) both;animation-delay:calc(120ms + var(--i)*110ms)}
+.go.sg-cause .crease{animation:fade 500ms 200ms both}
+.go.sg-cause .sg-score{animation:stick 360ms var(--spring) 420ms both}
+@keyframes paste{0%{opacity:0;transform:translateY(-22px) rotate(calc(var(--r) - 5deg)) scale(1.1)}30%{opacity:1}}
+@keyframes stick{from{opacity:0;transform:rotate(14deg) scale(1.5)}}
+
+.go .sg-corner{animation:fade 200ms 300ms both}
+@media (prefers-reduced-motion:reduce){.sg,.sg *,.sg *::before,.sg *::after{animation:none!important;transition:none!important}}
+
+/* ------------------------------------------------------------ the small signs: type buttons and the title. Same hands, no fuss */
+.tg{--f:16px;position:relative;display:grid;place-items:center;text-align:center;font-size:var(--f);line-height:1.02;white-space:nowrap;box-sizing:border-box;-webkit-font-smoothing:antialiased}
+.tg>span{position:relative;display:block}
+.hook .tg{--f:15.500px}.hook .tg-tea{--f:14.500px}.hook .tg-sweet{--f:16.500px}.hook .tg-old{--f:13px}.hook .tg-world{--f:13.500px}.hook .tg-todo{--f:13px;letter-spacing:0}.hook .tg-cause{--f:18px}
+.tg-coffee{font-family:"St Gothic";text-transform:uppercase;letter-spacing:.04em;color:#f8d67c;line-height:1.14;background:linear-gradient(170deg,#77390f,#4a220c);box-shadow:inset 0 0 0 3px #5c2b0f,inset 0 0 0 4.500px #dba941}
+.tg-tea{font-family:"St Roman";color:var(--ink);font-size:calc(var(--f)*1.060);background:#a9cd5f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='14'%3E%3Cpath d='M0 6.500h22M0 13.500h22M5.500 0v6.500M16.500 7v6.500' stroke='%2380a63b' fill='none'/%3E%3C/svg%3E");border:solid #b9593f;border-width:0 5px;border-image:repeating-linear-gradient(#b9593f 0 6px,#fff 6px 7px,#a24a33 7px 13px,#fff 13px 14px) 5}
+.tg-sweet{font-family:"St Card";color:var(--ink);filter:drop-shadow(0 1.500px 1.500px #0004);transform:rotate(-2deg)}
+.tg-sweet::before{content:"";position:absolute;inset:0;background:var(--sweet);clip-path:polygon(1% 4%,38% 0,99% 3%,97% 52%,100% 97%,55% 100%,2% 96%,0 48%)}
+.tg-old{font-family:"St Script";color:#ffe9e2;font-size:calc(var(--f)*1.240);line-height:.92;background:#1d1114;box-shadow:inset 0 0 0 4px #d01c17,inset 0 0 14px 4px #6b1510;border-radius:2px;text-shadow:0 0 1px #ff5a40,0 0 3px #ff3a22,0 0 8px #f41a08}
+.tg-world{font-family:"St Awning";color:#fff;line-height:1.040;font-size:calc(var(--f)*.94);padding-bottom:10px}
+.tg-world::before{content:"";position:absolute;inset:0 0 9px;background:repeating-linear-gradient(90deg,#1b48c8 0 9px,#2357e4 9px 18px);clip-path:polygon(4px 0,calc(100% - 4px) 0,100% 100%,0 100%)}
+.tg-world::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:radial-gradient(circle at 50% 3px,#ffd83d 5.500px,#0000 6px) 50% 0/12px 10px round;}
+.tg-todo{font-family:"St Gothic";text-transform:uppercase;letter-spacing:.035em;line-height:1.14;color:#101214;background:radial-gradient(circle,#fffbe0 1.800px,#ffc20a 2.200px) 0 0/7px 7px round}
+.tg-todo::before{content:"";position:absolute;inset:7px;background:#fffbe8;box-shadow:0 0 0 1px #b87900}
+.tg-cause{font-family:"St Gothic";text-transform:uppercase;line-height:1.1;color:var(--ink);background:#2f6b4f}
+.tg-cause::before{content:"";position:absolute;inset:4px 5px;background:var(--cause);transform:rotate(-1.600deg);box-shadow:0 1px 1px #0005}
+.tg-cause>span{transform:rotate(-1.600deg)}

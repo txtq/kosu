@@ -1,0 +1,28 @@
+/* The map's own dress. Colours, durations and easings come from types.js; the pins and names are drawn in map.js. --cover-* are set by Atlas.padding(). */
+.atlas { background: #fff; font: inherit }
+.atlas-over { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1 }
+.atlas .maplibregl-canvas { opacity: 0; transition: opacity var(--move) } .atlas.grounded .maplibregl-canvas { opacity: 1 }
+.atlas-stage { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 1 }
+.atlas-actor { position: absolute; left: 0; top: 0; width: 24px; height: 24px; transform-origin: 0 0; will-change: transform }
+
+/* which way is uptown. Pressing it turns the map to true north and back; the arrow always points uptown */
+.atlas-up { position: absolute; z-index: 2; left: 0; bottom: calc(12px + var(--cover-bottom, 0px)); display: flex; align-items: center; gap: 6px; height: 44px; padding: 0 14px 0 10px;
+  border: 0; background: #fff; color: var(--ink); font: 700 15px/1 Overpass, Arial, sans-serif; cursor: pointer;
+  transform: translateX(calc(12px + var(--cover-left, 0px))); transition: transform var(--arrive) var(--settle), scale var(--quick) var(--settle) } /* it rides along with the edge of the panel */
+.atlas-up span { padding-top: .15em }
+.atlas-up svg { width: 22px; height: 22px; transform: rotate(var(--turn, 0deg)) }
+.atlas-up:active { scale: .95 }
+.atlas-up:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px }
+
+/* the pigeon: above the whole page in the air, inside the map on its feet */
+.atlas-bird { position: absolute; left: 0; top: 0; padding: 0; border: 0; background: none; pointer-events: auto; cursor: pointer; will-change: transform; transform-origin: 50% 50% }
+.atlas-bird.flying { position: fixed; z-index: 90; pointer-events: none }
+
+/* the credit line is always in view */
+.atlas .maplibregl-ctrl-bottom-right { bottom: var(--cover-bottom, 0px); right: var(--cover-right, 0px); z-index: 2 }
+.atlas .maplibregl-ctrl-attrib.maplibregl-ctrl { font: 12px/1.4 Overpass, Arial, sans-serif; background: #fff; padding: 3px 6px 1px; color: #59636b }
+.atlas .maplibregl-ctrl-attrib a { color: inherit }
+.atlas canvas:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px }
+.atlas.aiming canvas { cursor: crosshair }
+@media (max-width: 600px) { .atlas-up { bottom: calc(30px + var(--cover-bottom, 0px)) } } /* clear of the credit line */
+@media (prefers-reduced-motion: reduce) { .atlas-up, .atlas .maplibregl-canvas { transition: none } }

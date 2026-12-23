@@ -1,0 +1,5 @@
+/* A plain sheet for looking at the shared drawings. Not part of the site. */
+body { margin: 24px; font: 400 16px/1.4 Overpass, sans-serif; color: var(--ink); background: #fff } h2 { margin: 28px 0 10px; font-size: 21px }
+section { display: flex; flex-wrap: wrap; gap: 14px 18px } figure { margin: 0; font-size: 13px; text-align: center } figcaption { margin-top: 3px }
+.disc:not([class*=t-]) { --k: var(--quiet); --on: #fff } .disc { display: inline-grid; place-items: center; border-radius: 50%; width: var(--d); height: var(--d); background: var(--k); color: var(--on); vertical-align: middle; margin: 0 2px; cursor: pointer }
+.disc svg { width: 64%; height: 64% } .ui svg { width: 24px; height: 24px; margin: auto } .ui .big svg { width: 64px; height: 64px } .ui .small svg { width: 20px; height: 20px }

@@ -1,0 +1,996 @@
+[
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "Arcane Estate Coffee",
+  "verdict": "fix",
+  "reason": "Passes, but high is too strong. Time Out reports a world ranking rather than a visit, and Dripos sells coffee-shop tills, though its writer drank there and recommends it. ABC7 visited in April 2026. Address right.",
+  "fix": {
+   "confidence": "medium"
+  }
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "Suited",
+  "verdict": "fix",
+  "reason": "Praise holds: Eater twice, and the Coffeevine writer visited. \"Best-sourced in the Financial District\" is more than the sources say, and the room can now be filled from the Coffeevine piece.",
+  "fix": {
+   "why": "Carefully sourced coffee from several good roasters, with food that is more than an afterthought.",
+   "room": "A large bar, window seats and a curved area with a handful of tables, in navy and white.",
+   "praise": [
+    {
+     "source": "Eater NY",
+     "author": null,
+     "url": "https://ny.eater.com/maps/best-cafe-coffee-shop-new-york-city-brooklyn-queens",
+     "year": 2025
+    },
+    {
+     "source": "Eater NY",
+     "author": null,
+     "url": "https://ny.eater.com/maps/best-financial-district-fidi-battery-park-city-restaurants-bars-nyc",
+     "year": 2026
+    },
+    {
+     "source": "The Coffeevine",
+     "author": "Alex Kitain",
+     "url": "https://thecoffeevine.com/reviews/cafes/usa/new-york/suited-coffee-in-new-york/",
+     "year": 2023,
+     "says": "Crossed town in the rain for it and found excellent coffee and food."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "Koré Coffee",
+  "verdict": "ok",
+  "reason": "All three praise links hold. Opened February 2022, limited seating, inspected 2026-04-06.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "Claude Bakery",
+  "verdict": "fix",
+  "reason": "Passes. The Carboholic was lukewarm on the croissant but sends people for the cake, and a third writer calls the same cake her usual choice. Eater says same location since 1982, reopened 2024.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Eater NY",
+     "author": "Food Baby NY",
+     "url": "https://ny.eater.com/maps/the-best-slices-of-cake-nyc",
+     "year": 2025
+    },
+    {
+     "source": "The Carboholic",
+     "author": "Rachel Brotman",
+     "url": "https://thecarboholic.substack.com/p/croissant-crossover-crawl",
+     "year": 2025,
+     "says": "Found the croissant a little dry but says to come for the chocolate cake."
+    },
+    {
+     "source": "Chelsea Baken",
+     "author": "Chelsea Baken",
+     "url": "https://chelseabaken.substack.com/p/little-treat-favorite-cakes-in-manhattan",
+     "year": 2025,
+     "says": "Her usual chocolate cake in Manhattan: the blackout, which tastes homemade and is not too dense."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "Tall Poppy",
+  "verdict": "ok",
+  "reason": "All three praise links hold and address is right. Small detail: The Infatuation says two former lawyers founded it; known names one.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "L'Appartement 4F",
+  "verdict": "fix",
+  "reason": "Passes: The Infatuation prefers this window to the original. The Dripos page shows no date, so its year cannot be supported.",
+  "fix": {
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-croissants-nyc",
+     "year": 2026
+    },
+    {
+     "source": "Dripos Counter Talk",
+     "author": "Jack Pawlik",
+     "url": "https://www.dripos.com/counter-talk/5-must-visit-west-village-coffee-shops",
+     "year": null,
+     "says": "Enjoyed the coffee and pastries at the window on a neighborhood coffee walk."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "Yanni's Coffee",
+  "verdict": "fix",
+  "reason": "Passes once the praise is swapped. The Lonely Planet entry gives no reason, and the cookie ranks about 25th of 35 in The Infatuation guide, so \"good enough to rank citywide\" oversells. Eat This NY (February 2026) is a real second endorsement.",
+  "fix": {
+   "why": "A one-off owner-run shop with Sey beans and a browned-butter walnut cookie people come back for.",
+   "confidence": "medium",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Bryan Kim",
+     "url": "https://www.theinfatuation.com/new-york/reviews/yanni-s-coffee",
+     "year": 2025
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-chocolate-chip-cookies-nyc",
+     "year": 2026
+    },
+    {
+     "source": "Eat This NY",
+     "author": "Brian Hoffman",
+     "url": "https://eatthisny.com/?p=27285",
+     "year": 2026,
+     "says": "Counts the chocolate chip walnut cookie among the best in the city, and likes that there is only one shop."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "Papa d'Amour",
+  "verdict": "ok",
+  "reason": "Praise links hold; own site and a 2026-10-16 inspection show it open.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "Spongies Cafe",
+  "verdict": "ok",
+  "reason": "All links hold. Opened November 2020, inspected 2026-07-31.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "Takahachi Bakery",
+  "verdict": "fix",
+  "reason": "Weakest pick that survives. Three real endorsements, but the newest is 2021. The Village Voice, writing in July 2010, says it opened the month before. Keep at medium at most.",
+  "fix": {
+   "since": 2010,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Izzy Chen",
+     "url": "https://www.theinfatuation.com/new-york/reviews/takahachi-bakery",
+     "year": 2021
+    },
+    {
+     "source": "The Village Voice",
+     "author": "Sarah DiGregorio",
+     "url": "https://www.villagevoice.com/takahachi-bakerys-croquette-sandwiches-and-almond-miso-cookies/",
+     "year": 2010,
+     "says": "Loved the croquette sandwich and the chewy, salty-sweet almond miso cookie."
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/takahachi-bakery",
+     "year": 2018,
+     "says": "Points to the matcha and red bean roll and the matcha crepe."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "Terremoto Coffee",
+  "verdict": "reject",
+  "reason": "Fails on evidence, not on being shut (inspected 2026-04-16). The only visits praising it are blogs from 2017 and 2020, and the 2020 writer went on the 2017 writer's tip, so they are barely independent. Nothing newer found except machine lists, a neighborhood business group interview and a profile. The same file left out Third Rail and Voyager on this standard. Near miss.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "mee-sum-cafe",
+  "verdict": "ok",
+  "reason": "The Infatuation (7.6) and Eater both hold; on the Eater map updated 2026-12-11.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "kam-hing-coffee-shop",
+  "verdict": "ok",
+  "reason": "Praise holds, 1984 confirmed, inspected 2026-12-07.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "mabu-cafe",
+  "verdict": "ok",
+  "reason": "Holds at medium: Time Out four of five, The Infatuation enjoyed it. It is a Toronto import, not a local original.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "sorate",
+  "verdict": "fix",
+  "reason": "Passes with better praise. The Infatuation page is about the other branch at 30 E 18th St, which it had not yet visited, so it is not a review of this shop. DiningOut does send people here. Untapped has sold tastings here, so it is not fully independent. The open proof read like a promoted event; a city inspection is stronger.",
+  "fix": {
+   "room": "Long counter with about four seats, old tin ceiling, wood and stone, soft jazz.",
+   "confidence": "medium",
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-09-30",
+    "what": "City health inspection recorded at this address"
+   },
+   "praise": [
+    {
+     "source": "Washington Square News",
+     "author": "Kyra Mehta",
+     "url": "https://nyunews.com/culture/dining/2025/03/20/japanese-teahouse-nyu",
+     "year": 2025,
+     "says": "Describes a hushed four-seat room that lets you notice the smell and taste of the tea."
+    },
+    {
+     "source": "Untapped New York",
+     "author": null,
+     "url": "https://www.untappedcities.com/japanese-tea-house-soho/",
+     "year": 2024,
+     "says": "Likes how Japanese and Italian ideas meet in a tranquil room."
+    },
+    {
+     "source": "DiningOut",
+     "author": "Christina Heiser",
+     "url": "https://diningout.com/new-york/best-matcha-nyc/",
+     "year": 2026,
+     "says": "Sends people here for the most refined matcha: smooth, rich and carefully prepared."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "dominique-ansel-bakery",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-12-02.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "black-fox-coffee",
+  "verdict": "fix",
+  "reason": "Passes. The Trade line overstated the source, which says as good as any shop, not better than all. Trade also sells coffee online. About five shops, one in Austin, so just under the size limit. Hours confirmed.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Roadbook",
+     "author": "Kat Odell",
+     "url": "https://roadbook.com/new-york/city-guide/best-coffee-shops-cafes/",
+     "year": 2026,
+     "says": "Picks it for beans from top roasters and a highly trained team; notes Pine Street has the seats."
+    },
+    {
+     "source": "Trade Coffee guide",
+     "author": null,
+     "url": "https://drinktrade.com/blog/guides/manhattan-best-coffee-shops",
+     "year": 2026,
+     "says": "Rates it as good as any shop in the city for trying US and Scandinavian roasters."
+    },
+    {
+     "source": "Brian's Coffee Spot",
+     "author": "Brian Williams",
+     "url": "https://www.brian-coffee-spot.com/2023/07/22/black-fox-coffee-w-33rd-street/",
+     "year": 2023,
+     "says": "At the West 33rd Street sister shop, enjoyed a rich, smooth flat white of the house blend."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "yu-me-books",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-11-05. The World Literature Today piece is by Olivia McCourry, 2022.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "interlude",
+  "verdict": "ok",
+  "reason": "Praise holds. Second shop at 111 Murray St. Its own page gives conflicting hours, so treat hours with care.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "caffe-reggio",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-07-15.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "pasticceria-rocco",
+  "verdict": "ok",
+  "reason": "Praise holds; Infatuation review dated September 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "bar-pisellino",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-09-23.",
+  "fix": {}
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "te-company",
+  "verdict": "fix",
+  "reason": "Passes. Sprudge read through a page reader: it is a 2019 interview by Jordan Michelman with clear praise. Hours confirmed. There is a roomier second tearoom at 314 E 9th St.",
+  "fix": {
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Esther Cho",
+     "url": "https://www.theinfatuation.com/new-york/reviews/te-company",
+     "year": 2021
+    },
+    {
+     "source": "Sprudge",
+     "author": "Jordan Michelman",
+     "url": "https://sprudge.com/elena-liao-of-manhattans-te-company-the-sprudge-tea-interview-140675.html",
+     "year": 2019,
+     "says": "Ranks it with the best tea bars in the city and a place to lose an afternoon."
+    },
+    {
+     "source": "Remodelista",
+     "author": null,
+     "url": "https://www.remodelista.com/posts/best-tea-room-nyc-te-company-taiwanese-tea-room",
+     "year": 2021,
+     "says": "A favorite hidden spot for oolong and braised pork over rice."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "tea-sympathy",
+  "verdict": "fix",
+  "reason": "Passes at medium. The amNewYork link is a story about the owner asking for help, not praise. Time Out's afternoon tea list is a proper second endorsement.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Eater NY",
+     "author": "Robert Sietsema and others",
+     "url": "https://ny.eater.com/maps/best-west-village-restaurants",
+     "year": 2026
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/best-afternoon-tea-nyc",
+     "year": null,
+     "says": "On its best afternoon tea list: cramped but cozy, a solid spread, and served all day."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "do-not-feed-alligators",
+  "verdict": "fix",
+  "reason": "Thin: one endorsement short of the bar as written. The Infatuation (2023) is strong, but Lonely Planet only lists the name in a top tier with no reason, and two searches found no second real review. Kept because nothing is against it; drop it if the two-endorsement rule is applied strictly.",
+  "fix": {
+   "confidence": "medium"
+  }
+ },
+ {
+  "file": "picks-2-west-downtown.json",
+  "id_or_name": "the-uncommons",
+  "verdict": "fix",
+  "reason": "Borderline pass on the room and games; no source praises the coffee. Time Out calls it a sister of Hex & Co. and The Brooklyn Strategist, about five shops together, which the entry should say.",
+  "fix": {
+   "why": "A friendly way to spend a whole evening out without a bar: pick a game and stay for hours. Come for the games, not the coffee."
+  }
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "Radio Bakery",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-12-09.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "Land to Sea",
+  "verdict": "fix",
+  "reason": "Thin. The Infatuation page is a December 2026 notice about the second shop at 1156 Fulton St in Bed-Stuy, which it had not visited; it only mentions the following. Brooklyn Magazine and Cool Hunting are features on the owners, though Brooklyn Magazine does send readers. Two searches found no detailed review. Open: inspected 2026-11-25.",
+  "fix": {
+   "confidence": "medium",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/land-to-sea",
+     "year": 2026
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Nick Youssef",
+     "url": "https://www.bkmag.com/2023/01/24/land-to-sea/",
+     "year": 2023,
+     "says": "Feature on the cafe and the creative community around it."
+    },
+    {
+     "source": "Cool Hunting",
+     "author": "Kelly Pau",
+     "url": "https://coolhunting.com/culture/land-to-sea-diversifies-nycs-cafe-culture-creative-community/",
+     "year": 2021,
+     "says": "More than a cafe: it shows work by artists of color and builds community."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "Café Miguel",
+  "verdict": "fix",
+  "reason": "All praise holds. Fills the missing phone, as printed by The Infatuation, and the missing year.",
+  "fix": {
+   "phone": "(646) 802-9332",
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/?p=75707",
+     "year": 2023,
+     "says": "Exceptional house tortillas from the owner and his mother."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Will Hartman",
+     "url": "https://www.theinfatuation.com/new-york/reviews/cafe-miguel",
+     "year": 2026
+    },
+    {
+     "source": "Eat This NY",
+     "author": "Brian Hoffman",
+     "url": "https://eatthisny.com/?p=24559",
+     "year": 2023,
+     "says": "Enjoyed the mushroom and cactus quesadilla and the Mexican coffee."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "Salty Lunch Lady's Little Luncheonette",
+  "verdict": "ok",
+  "reason": "All praise links hold. The Infatuation gave Thu-Mon 11:30am-4pm in 2024; not re-confirmed.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "Loveless Coffees",
+  "verdict": "ok",
+  "reason": "Sprudge read and it holds. Coffeevine loves the beans but did not get to the cafe, so it is no second visit. Roasting began in 2017 as Spectrum; the cafe's own opening year was not found, so leave since empty.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "Alita Cafe",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-08-11.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "Paloma the Bakery",
+  "verdict": "fix",
+  "reason": "Stays at medium. Brooklyn Magazine holds. The Atlas Obscura page refused to load for me too; a search excerpt was favorable and said many pastries are weekend only. So one endorsement is read and one is not.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/03/brooklyn-bites-eight-great-new-school-bakeries-in-the-borough/",
+     "year": 2024,
+     "says": "One of eight great new-school bakeries; the mocha croissant and spanakopita swirl."
+    },
+    {
+     "source": "Atlas Obscura",
+     "author": null,
+     "url": "https://atlasobscura.com/places/paloma-the-bakery-brooklyn",
+     "year": null,
+     "says": "Has its own favorable entry there. Seen only as a search excerpt; the page did not load."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "Nick + Sons Bakery",
+  "verdict": "ok",
+  "reason": "Praise holds; on The Infatuation croissant guide of 2026-11-12. The city list did not show it at this address. Also has a New Jersey shop.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "Ceremonia Bakeshop",
+  "verdict": "ok",
+  "reason": "Holds at medium. The Infatuation is strong. The Food52 page refused to load, and only a favorable search excerpt was seen. Greenpointers confirms July 2019.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "The Twisted Spine",
+  "verdict": "ok",
+  "reason": "Both praise links are real visits; opened September 2025. Could be raised to high.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "Edy's Grocer",
+  "verdict": "fix",
+  "reason": "Praise holds. Greenpointers said in July 2020 it would open that August, and covered it as open that October.",
+  "fix": {
+   "since": 2020
+  }
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "Moe's Doughs",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-09-30.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "The Lot Radio Kiosk",
+  "verdict": "fix",
+  "reason": "Borderline pass on the setting. It was shut from October 2024 to 11 July 2025 after a city health closure and a rebuild, so both endorsements (2017, 2023) are about the old kiosk, and Okayplayer is a list entry. Open now: own site, and inspected 2025-11-12.",
+  "fix": {
+   "known": "Coffee and beer kiosk, rebuilt in 2025, on a triangular lot beside an independent radio station, where you sit outside while DJs play live."
+  }
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "sey-coffee",
+  "verdict": "ok",
+  "reason": "Praise holds; own site says the cafe is open now.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "win-son-bakery",
+  "verdict": "ok",
+  "reason": "Praise holds (The Infatuation 8.7); inspected 2026-10-19.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "fortunato-brothers",
+  "verdict": "fix",
+  "reason": "Praise holds, but the why line is wrong most nights: by its own hours it closes at 10pm Sunday to Thursday.",
+  "fix": {
+   "why": "A real old Williamsburg Italian cafe where you can sit with an espresso and a pastry late, until midnight on Fridays and Saturdays."
+  }
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "peter-pan-donut-pastry-shop",
+  "verdict": "ok",
+  "reason": "Praise holds; covered as open in June 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "rudys-bakery-cafe",
+  "verdict": "ok",
+  "reason": "Praise holds; on The Infatuation bakery guide of 2026-11-10.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "molasses-books",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-07-28.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "topos-bookstore-cafe",
+  "verdict": "ok",
+  "reason": "Praise holds, and it is also on Time Out's best coffee shops list; inspected 2026-11-06.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "honey-moon-coffee-shop",
+  "verdict": "ok",
+  "reason": "Holds at medium. Sprudge read and it praises the shop; the books are chosen by Molasses. Inspected 2026-07-09.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "kettl",
+  "verdict": "fix",
+  "reason": "Passes. Its own site also lists a communal table, so it is not only to go. Adds a 2026 endorsement, as the others are from 2021 and 2022. Three shops, one in Los Angeles.",
+  "fix": {
+   "room": "Matcha bar, a communal table, and a six-seat tasting counter by reservation.",
+   "praise": [
+    {
+     "source": "Imbibe",
+     "author": "Max Falkowitz",
+     "url": "https://imbibemagazine.com/imbibe-75-place-to-watch-kettl/",
+     "year": 2021,
+     "says": "Picks it as a place to watch, for matcha milled in house and hojicha roasted on site."
+    },
+    {
+     "source": "Greenpointers",
+     "author": "Emma Davey",
+     "url": "https://greenpointers.com/2022/01/07/kettls-greenpoint-flagship-store-is-a-tea-drinkers-paradise/",
+     "year": 2022,
+     "says": "Calls the flagship a paradise for tea drinkers."
+    },
+    {
+     "source": "DiningOut",
+     "author": "Christina Heiser",
+     "url": "https://diningout.com/new-york/best-matcha-nyc/",
+     "year": 2026,
+     "says": "On its best matcha list, for a choice of premium matchas that taste different from each other."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "acre",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-07-17.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "dun-well-doughnuts",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-07-10.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "caffe-panna",
+  "verdict": "ok",
+  "reason": "Praise holds; Wed-Sun 1:30-9:30pm confirmed. The city lists 34 Norman Ave, but its own site says 16, so keep 16.",
+  "fix": {}
+ },
+ {
+  "file": "picks-4-north-brooklyn-ridgewood.json",
+  "id_or_name": "head-hi",
+  "verdict": "ok",
+  "reason": "Praise holds; own site lists current December closures.",
+  "fix": {}
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "Masa Madre",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-10-21.",
+  "fix": {}
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "Kinship Coffee Roasters",
+  "verdict": "ok",
+  "reason": "Praise holds, Sprudge included, and Eater added it to its citywide coffee list. Several Astoria shops, still small.",
+  "fix": {}
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "Dovetail Bakery",
+  "verdict": "fix",
+  "reason": "Thin but passes. The Infatuation (November 2026) is strong on the baking and calls the room nondescript apart from the piano. ABC7 covered the earlier Sunnyside set-up. No third source found.",
+  "fix": {
+   "confidence": "medium",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Molly Fitzpatrick",
+     "url": "https://www.theinfatuation.com/new-york/reviews/dovetail-bakery",
+     "year": 2026
+    },
+    {
+     "source": "ABC7 New York",
+     "author": null,
+     "url": "https://abc7ny.com/post/neighborhood-eats-dovetail-bakery-brings-fresh-baked-creativity-sunnyside-queens/18624459/",
+     "year": 2026,
+     "says": "Covered it while it shared a Sunnyside gelato shop, with a menu that changes about monthly."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "Bukas Cafe",
+  "verdict": "ok",
+  "reason": "Weak; stays at medium at most. The Infatuation visited and liked it; QNS is an opening story. Opened 16 January 2026. No sign it is open later than 10 March 2026 was found, so confirm it is still open before publishing.",
+  "fix": {}
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "Verse Cafe",
+  "verdict": "ok",
+  "reason": "Both praise links hold; listed as current in June 2026.",
+  "fix": {}
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "Yeh's Bakery",
+  "verdict": "ok",
+  "reason": "All praise links hold; inspected 2026-09-14.",
+  "fix": {}
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "Victory Sweet Shop",
+  "verdict": "fix",
+  "reason": "Passes on the other two. The Edible Queens link is dead (404), and the pick of the month honor it was credited with is Give Me Astoria's, March 2024, so the entry was misattributed. That piece is by the same outlet as the 2018 one and counts once.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Culinary Backstreets",
+     "author": "Dave Cook",
+     "url": "https://culinarybackstreets.com/stories/queens/pastry-party",
+     "year": 2024,
+     "says": "Picks out the almond baklava that Giorgos Sakalis still cuts by hand."
+    },
+    {
+     "source": "Give Me Astoria",
+     "author": null,
+     "url": "https://givemeastoria.com/2018/12/03/victory-garden-cafe-serving-some-of-the-most-delicious-greek-treats-in-astoria/",
+     "year": 2018,
+     "says": "Rates its Greek sweets among the best in Astoria, galaktoboureko included."
+    },
+    {
+     "source": "Give Me Astoria",
+     "author": "James Delgenio",
+     "url": "https://givemeastoria.com/?p=72483",
+     "year": 2024,
+     "says": "Made it the March pick of the month; covers the tsoureki and galaktoboureko."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "Kape't Torta",
+  "verdict": "fix",
+  "reason": "Praise holds. The phone has a wrong digit: The Infatuation and Culinary Backstreets both print 899.",
+  "fix": {
+   "phone": "(718) 899-0240"
+  }
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "Arya Cafe",
+  "verdict": "ok",
+  "reason": "Thin; keep at medium. Culinary Backstreets holds, including the crumbly dried-cheese cheesecake. Untapped is closer to a listing. I did not confirm the line about talk in Tibetan.",
+  "fix": {}
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "sweetleaf-coffee-roasters",
+  "verdict": "fix",
+  "reason": "Passes. The Time Out text dates from 2010. Sprudge (2025) carries it. About four shops.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-queens-new-york-260396.html",
+     "year": 2025,
+     "says": "Still a Queens landmark after more than 15 years; likes the odd rooms, the records and the cold brew."
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/sweetleaf",
+     "year": 2010,
+     "says": "Credits it as the neighborhood's first specialty shop and notes the latte art."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "little-flower-cafe",
+  "verdict": "ok",
+  "reason": "Praise holds (The Infatuation 8.5). Inspected 2026-03-27; no closure news found.",
+  "fix": {}
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "melting-cups",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-12-07.",
+  "fix": {}
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "kora",
+  "verdict": "ok",
+  "reason": "Praise holds; inspected 2026-10-09.",
+  "fix": {}
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "969-nyc-coffee",
+  "verdict": "fix",
+  "reason": "All three praise links hold. Fills the CBS year.",
+  "fix": {
+   "praise": [
+    {
+     "source": "CBS New York",
+     "author": "Elle McLogan",
+     "url": "https://www.cbsnews.com/newyork/news/969-nyc-coffee-the-dig",
+     "year": 2019,
+     "says": "Features the heart onigiri and rice-wrapped chicken sandwiches, and tips that go to charity."
+    },
+    {
+     "source": "Barista Magazine",
+     "author": "Ellie Peña",
+     "url": "https://www.baristamagazine.com/a-coffee-lovers-guide-to-queens-new-york-city/",
+     "year": 2025,
+     "says": "Recommends the mocha and heart onigiri; advises bringing cash for orders under $15."
+    },
+    {
+     "source": "Culinary Backstreets",
+     "author": "Dave Cook",
+     "url": "https://culinarybackstreets.com/stories/queens/969-nyc-coffee",
+     "year": 2022,
+     "says": "Calls it a hidden find for Japanese treats, matcha and onigiri above all."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "cannelle-patisserie",
+  "verdict": "fix",
+  "reason": "Passes at medium, but nothing newer than about 2013 was found, and NYC Tourism is a tourist board listing. The open proof gave no year; a city inspection is better. Has a second shop in Long Island City.",
+  "fix": {
+   "phone": "(718) 565-6200",
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-09-04",
+    "what": "City health inspection, listed as 7559 31 Avenue"
+   },
+   "praise": [
+    {
+     "source": "Brownstoner",
+     "author": null,
+     "url": "https://www.brownstoner.com/queens/jackson-heights/breton-invasion-two-extraordinary-french-bakeries-in-jackson-heights-and-forest-hills",
+     "year": 2013,
+     "says": "Praises serious but friendly baking, with the gateau breton and St. Honoré singled out."
+    },
+    {
+     "source": "NYC Tourism",
+     "author": null,
+     "url": "https://www.nyctourism.com/venues/cannelle-patisserie-jackson-heights",
+     "year": null,
+     "says": "Notes the weekend crowds that come for the croissants."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "yedang",
+  "verdict": "fix",
+  "reason": "Passes. Gothamist (2025) is strong. Patch (2022) only relays an Eater list. Also has a New Jersey shop.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Gothamist",
+     "author": null,
+     "url": "https://api-prod.gothamist.com/arts-entertainment/the-queens-cafe-thats-a-go-to-spot-for-korean-cultural-celebrations",
+     "year": 2025,
+     "says": "A writer raised nearby on why local Korean families go there for celebrations and rice cakes."
+    },
+    {
+     "source": "Patch",
+     "author": null,
+     "url": "https://patch.com/new-york/bayside/bayside-cafe-tops-list-nycs-best-asian-dessert-spots",
+     "year": 2022,
+     "says": "Reports Eater put it among 18 top Asian dessert spots, for its honey sesame and chestnut jujube cakes."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "la-boulangerie-de-francois",
+  "verdict": "fix",
+  "reason": "Passes. Fills the Brownstoner year.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Brownstoner",
+     "author": null,
+     "url": "https://www.brownstoner.com/queens/jackson-heights/breton-invasion-two-extraordinary-french-bakeries-in-jackson-heights-and-forest-hills",
+     "year": 2013,
+     "says": "Praises the crisp baguettes, huge croissants and open kitchen."
+    },
+    {
+     "source": "ABC7 New York",
+     "author": null,
+     "url": "https://abc7ny.com/post/neighborhood-eats-customers-love-la-boulangerie-de-franois-forest-hills-queens/15440735/",
+     "year": 2024,
+     "says": "Local regulars on the croissants and baguettes from an engineer turned baker."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "rockaway-beach-bakery",
+  "verdict": "fix",
+  "reason": "Praise holds. Its own page says it opened in 2016, first on Rockaway Beach Boulevard.",
+  "fix": {
+   "since": 2016
+  }
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "fang-gourmet-tea",
+  "verdict": "ok",
+  "reason": "Praise holds; its own events page shows it open this month.",
+  "fix": {}
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "kong-sihk-tong",
+  "verdict": "fix",
+  "reason": "Passes. Fills the Southerner byline and year. Two shops.",
+  "fix": {
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Neha Talreja",
+     "url": "https://www.theinfatuation.com/new-york/reviews/kong-sihk-tong-flushing",
+     "year": 2024
+    },
+    {
+     "source": "The Southerner",
+     "author": "Erin Wong",
+     "url": "https://shssoutherner.org/10595/entertainment/reviews/kong-sihk-tong-the-right-balance-between-authenticity-and-creativity/",
+     "year": 2024,
+     "says": "A student critic who knows Hong Kong says the milk tea and French toast taste like the real thing."
+    }
+   ]
+  }
+ },
+ {
+  "file": "picks-6-queens.json",
+  "id_or_name": "under-pressure-coffee",
+  "verdict": "fix",
+  "reason": "Passes at medium. The National Herald piece is an interview with the owner dated 29 January 2026 that reports a local award, so it is not a review. Two Astoria shops; the Whitestone one has closed.",
+  "fix": {
+   "praise": [
+    {
+     "source": "Give Me Astoria",
+     "author": null,
+     "url": "https://givemeastoria.com/?p=72949",
+     "year": 2024,
+     "says": "Likes the freddo drinks, spinach pie and outdoor tables, and warns that they fill early."
+    },
+    {
+     "source": "The National Herald",
+     "author": null,
+     "url": "https://www.thenationalherald.com/mike-papadopoulos-on-under-pressures-future-and-win-for-best-cafe-in-astoria/",
+     "year": 2026,
+     "says": "Owner interview reporting that local guide BOAST named it best cafe and best coffee for 2025."
+    }
+   ]
+  }
+ }
+]

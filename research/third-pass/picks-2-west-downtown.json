@@ -1,0 +1,1544 @@
+{
+ "keep": [
+  {
+   "id": "mee-sum-cafe",
+   "name": "Mee Sum Cafe",
+   "addr": "26 Pell St",
+   "boro": "Manhattan",
+   "hood": "Chinatown",
+   "zip": "10013",
+   "lat": 40.71503,
+   "lon": -73.998316,
+   "cats": [
+    "chinese",
+    "oldschool"
+   ],
+   "feat": [
+    "cashonly"
+   ],
+   "known": "Tiny Pell Street coffee shop from the 1960s, still serving congee, dim sum, sticky rice bundles and rice boxes from a few counter stools and back tables.",
+   "order": "Rice box with salted chicken, sausage and egg, or a joong",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "(212) 349-5260",
+   "why": "A cheap, real Chinatown breakfast in a room that has barely changed in half a century.",
+   "room": "Narrow and fluorescent-lit, with counter stools by old cash registers and a few tables at the back.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Bryan Kim",
+     "url": "https://www.theinfatuation.com/new-york/reviews/mee-sum-cafe",
+     "year": 2023
+    },
+    {
+     "source": "Eater NY",
+     "author": "Robert Sietsema and others",
+     "url": "https://ny.eater.com/maps/best-restaurants-chinatown-manhattan-nyc",
+     "year": 2026
+    }
+   ],
+   "open_proof": {
+    "url": "https://ny.eater.com/maps/best-restaurants-chinatown-manhattan-nyc",
+    "date": "2026-12-11",
+    "what": "Listed on Eater NY's updated Chinatown map; also inspected by the city 2026-07-13"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "kam-hing-coffee-shop",
+   "name": "Kam Hing Coffee Shop",
+   "addr": "118 Baxter St",
+   "boro": "Manhattan",
+   "hood": "Chinatown",
+   "zip": "10013",
+   "lat": 40.71806,
+   "lon": -73.999265,
+   "cats": [
+    "chinese",
+    "dessert",
+    "oldschool"
+   ],
+   "feat": [],
+   "known": "Family-run Baxter Street counter known since 1984 for airy, paper-wrapped sponge cakes, now also in flavors such as pandan, ube, matcha and black sesame.",
+   "order": "Original sponge cake, still warm, with a milk tea",
+   "since": 1984,
+   "web": null,
+   "instagram": null,
+   "phone": "(212) 925-0425",
+   "why": "The sponge cake many people in Chinatown measure the others against, for pocket change.",
+   "room": "Plain Chinatown bakery counter with cartoon sponge cakes on the wall.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Izzy Chen",
+     "url": "https://www.theinfatuation.com/new-york/reviews/kam-hing-coffee-shop",
+     "year": 2021
+    },
+    {
+     "source": "Five Things I Ate",
+     "author": "Sophie C",
+     "url": "https://fivethingsiate.substack.com/p/the-great-sponge-cake-off",
+     "year": 2022,
+     "says": "Scored the plain cake 9 out of 10 in a side-by-side test, second only to Spongies."
+    },
+    {
+     "source": "Mott Street Girls",
+     "author": null,
+     "url": "https://mottstreetgirls.squarespace.com/chinatown/kam-hing-coffee-shop",
+     "year": 2022,
+     "says": "Says the cakes are best fresh from the oven and loved by older locals because they are not too sweet."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-12-07",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "mabu-cafe",
+   "name": "Mabu Cafe",
+   "addr": "18 Doyers St",
+   "boro": "Manhattan",
+   "hood": "Chinatown",
+   "zip": "10013",
+   "lat": 40.714708,
+   "lon": -73.997995,
+   "cats": [
+    "chinese",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Playful Hong Kong style cafe down a neon staircase on Doyers Street, with mahjong-tile tables, stuffed French toast, baked macaroni and milk tea.",
+   "order": "Ovaltine condensed milk French toast and a milk tea",
+   "since": 2023,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "The French toast and the silly, generous Hong Kong diner menu make it a fun stop with friends.",
+   "room": "Basement room with tables made from mahjong tiles; good for groups, no reservations.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/chinatown-restaurant-guide",
+     "year": 2025,
+     "says": "Four of five stars; singles out the Ovaltine condensed milk French toast."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Carina Finn",
+     "url": "https://www.theinfatuation.com/new-york/reviews/mabu-cafe",
+     "year": 2023
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-08-15",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "sorate",
+   "name": "Sōrate",
+   "addr": "103 Sullivan St",
+   "boro": "Manhattan",
+   "hood": "SoHo",
+   "zip": "10012",
+   "lat": 40.72562,
+   "lon": -74.002814,
+   "cats": [
+    "tea",
+    "japanese",
+    "music"
+   ],
+   "feat": [],
+   "known": "Quiet SoHo teahouse with a few seats at a long counter, whisking matcha and brewing Uji green teas to order, with wagashi sweets and booked tea ceremonies.",
+   "order": "Matcha whisked to order, with a wagashi sweet",
+   "since": 2023,
+   "web": "https://sorate.co/",
+   "instagram": "sorate.co",
+   "phone": "(212) 256-0268",
+   "why": "Matcha made slowly by people who care about it, in a calm room off a busy street.",
+   "room": "Long counter, old tin ceiling, wood and stone, soft jazz. Very few seats and often a line.",
+   "best_time": "Weekend mornings, which Washington Square News found quieter",
+   "price": "Tea ceremony at the SoHo shop $120 (seen on own site 2026-12-22)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Washington Square News",
+     "author": "Kyra Mehta",
+     "url": "https://nyunews.com/culture/dining/2025/03/20/japanese-teahouse-nyu",
+     "year": 2025,
+     "says": "Describes a hushed four-seat room that lets you notice the smell and taste of the tea."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Bryan Kim",
+     "url": "https://www.theinfatuation.com/new-york/reviews/sorate",
+     "year": 2025
+    },
+    {
+     "source": "Untapped New York",
+     "author": null,
+     "url": "https://www.untappedcities.com/japanese-tea-house-soho/",
+     "year": 2024,
+     "says": "Likes how Japanese and Italian ideas meet in a tranquil room."
+    }
+   ],
+   "open_proof": {
+    "url": "https://resident.com/food-and-drink/2026/12/11/sorate-jazz-kissa-soho",
+    "date": "2026-12-11",
+    "what": "Report on December 2026 vinyl and tea evenings at the Sullivan Street shop"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "dominique-ansel-bakery",
+   "name": "Dominique Ansel Bakery",
+   "addr": "189 Spring St",
+   "boro": "Manhattan",
+   "hood": "SoHo",
+   "zip": "10012",
+   "lat": 40.725208,
+   "lon": -74.002924,
+   "cats": [
+    "french",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Dominique Ansel's original SoHo bakery, famous for the Cronut but just as good for its plain croissant, kouign amann and chocolate chip cookies.",
+   "order": "DKA kouign amann or the plain croissant",
+   "since": null,
+   "web": "https://www.dominiqueanselny.com/",
+   "instagram": null,
+   "phone": "(212) 219-2773",
+   "why": "Behind the Cronut fame, critics still rate its croissants and cookies among the best in the city.",
+   "room": null,
+   "best_time": "Weekday mornings, when the line is short",
+   "price": null,
+   "hours": "Daily 8am-7pm",
+   "hours_src": "https://www.dominiqueanselny.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-croissants-nyc",
+     "year": 2026
+    },
+    {
+     "source": "Eater NY",
+     "author": null,
+     "url": "https://ny.eater.com/maps/best-restaurants-soho-nyc",
+     "year": 2026
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-chocolate-chip-cookies-nyc",
+     "year": 2026
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.dominiqueanselny.com/",
+    "date": "2026-12-22",
+    "what": "Own site shows current holiday hours; also inspected by the city 2026-12-02"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "black-fox-coffee",
+   "name": "Black Fox Coffee",
+   "addr": "70 Pine St",
+   "boro": "Manhattan",
+   "hood": "Financial District",
+   "zip": "10005",
+   "lat": 40.706487,
+   "lon": -74.007752,
+   "cats": [
+    "specialty",
+    "aussie"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Roaster-cafe in the Art Deco tower at 70 Pine Street, pouring its own beans beside guest coffees from respected roasters in Oslo, Copenhagen and beyond.",
+   "order": "Espresso or filter from the guest roaster",
+   "since": 2016,
+   "web": "https://www.blackfoxcoffee.com/",
+   "instagram": "blackfoxcoffeeco",
+   "phone": "(917) 742-0133",
+   "why": "One of the few downtown shops where you can sit and compare beans from some of the best roasters anywhere.",
+   "room": "The Pine Street shop is the one with proper seating; the others are mostly grab and go.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon-Fri 7am-5pm, Sat-Sun 8am-4pm",
+   "hours_src": "https://blackfoxcoffee.com/pages/locations",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Roadbook",
+     "author": "Kat Odell",
+     "url": "https://roadbook.com/new-york/city-guide/best-coffee-shops-cafes/",
+     "year": 2026,
+     "says": "Picks it for beans from top roasters and a highly trained team; notes Pine Street has the seats."
+    },
+    {
+     "source": "Trade Coffee guide",
+     "author": null,
+     "url": "https://drinktrade.com/blog/guides/manhattan-best-coffee-shops",
+     "year": 2026,
+     "says": "Says no shop in the city is better for trying a range of US and Scandinavian roasters."
+    },
+    {
+     "source": "Brian's Coffee Spot",
+     "author": "Brian Williams",
+     "url": "https://www.brian-coffee-spot.com/2023/07/22/black-fox-coffee-w-33rd-street/",
+     "year": 2023,
+     "says": "At the West 33rd Street sister shop, enjoyed a rich, smooth flat white of the house blend."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-07-24",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "yu-me-books",
+   "name": "Yu & Me Books",
+   "addr": "44 Mulberry St",
+   "boro": "Manhattan",
+   "hood": "Chinatown",
+   "zip": "10013",
+   "lat": 40.714963,
+   "lon": -73.999441,
+   "cats": [
+    "books",
+    "community"
+   ],
+   "feat": [
+    "alcohol"
+   ],
+   "known": "Independent Chinatown bookstore and cafe-bar centered on immigrant stories, where people settle in with coffee, a beer or a board game among the shelves.",
+   "order": "Oat latte, or a Makku in the evening",
+   "since": 2021,
+   "web": "https://www.yuandmebooks.com/",
+   "instagram": "yuandmebooks",
+   "phone": null,
+   "why": "A warm place to stay a while with a book you would not have found elsewhere.",
+   "room": "One large room lined with books, lamps and fairy lights, with a table at the front.",
+   "best_time": null,
+   "price": "Drip coffee $3, oat latte $4 (seen on own site 2026-12-22)",
+   "hours": "Sun-Wed 11am-7pm, Thu-Sat 11am-11pm",
+   "hours_src": "https://yuandmebooks.com/pages/cafe-bar-menu",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "World Literature Today",
+     "author": null,
+     "url": "https://worldliteraturetoday.org/node/5804",
+     "year": null,
+     "says": "Found it a cozy winter escape where strangers were playing board games by the door."
+    },
+    {
+     "source": "Literary Hub",
+     "author": null,
+     "url": "https://lithub.com/inside-yu-and-me-books-manhattans-first-asian-american-woman-owned-bookstore-cafe",
+     "year": 2021,
+     "says": "Glad to see a bookstore-cafe built around immigrant stories and community."
+    },
+    {
+     "source": "Secret NYC",
+     "author": null,
+     "url": "https://secretnyc.co/yu-and-me-books-nyc/",
+     "year": 2026,
+     "says": "Points to its careful book choices and weekly local events."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-11-05",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "interlude",
+   "name": "Interlude",
+   "addr": "145 Hudson St",
+   "boro": "Manhattan",
+   "hood": "Tribeca",
+   "zip": "10013",
+   "lat": 40.72108,
+   "lon": -74.00869,
+   "cats": [
+    "specialty",
+    "tea"
+   ],
+   "feat": [],
+   "known": "Sibling-run Tribeca coffee bar pouring George Howell beans and carefully made matcha, with cookies and scones baked in house.",
+   "order": "Iced latte or matcha with a malted chocolate chip cookie",
+   "since": 2018,
+   "web": "https://www.interludenyc.com/",
+   "instagram": null,
+   "phone": "(212) 297-2067",
+   "why": "Topped one writer's ranking of 100 New York coffee shops, and the matcha and baking are as good as the coffee.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": "Mon-Fri 7am-4pm, Sat-Sun 8am-3pm (the site footer shows longer hours, so check)",
+   "hours_src": "https://www.interludenyc.com/visit",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Lonely Planet",
+     "author": "Catie Kelly",
+     "url": "https://www.lonelyplanet.com/articles/best-coffee-nyc",
+     "year": 2026,
+     "says": "Ranked first of 100 shops for its creamy iced latte and honey butter scone."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-coffee-nyc",
+     "year": 2025
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.interludenyc.com/visit",
+    "date": "2026-12-22",
+    "what": "Own site lists current hours for Hudson Street; Infatuation coffee guide still listed it in June 2026"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "caffe-reggio",
+   "name": "Caffe Reggio",
+   "addr": "119 MacDougal St",
+   "boro": "Manhattan",
+   "hood": "Greenwich Village",
+   "zip": "10012",
+   "lat": 40.73032,
+   "lon": -74.000378,
+   "cats": [
+    "italian",
+    "oldschool"
+   ],
+   "feat": [
+    "late"
+   ],
+   "known": "Greenwich Village caffe open since 1927, crowded with dark oil paintings, a Renaissance bench and a retired 1902 espresso machine, and open deep into the night.",
+   "order": "Cappuccino, late",
+   "since": 1927,
+   "web": "https://www.caffereggio.com/",
+   "instagram": null,
+   "phone": "(212) 475-9557",
+   "why": "You go for the room and the hour: few places this old still let you sit with a coffee past midnight.",
+   "room": "Cramped and dim, with tiny mismatched tables, iron-backed chairs, opera and old canvases.",
+   "best_time": "Late evening; The Infatuation says it serves until 3 or 4am most nights",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Sonal Shah",
+     "url": "https://www.theinfatuation.com/new-york/reviews/caffe-reggio",
+     "year": 2025
+    },
+    {
+     "source": "Food & Wine, via Patch",
+     "author": null,
+     "url": "https://patch.com/new-york/west-village/greenwich-village-coffee-shop-one-best-america",
+     "year": 2019,
+     "says": "Named among the best coffee shops in the country after anonymous visits."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-07-15",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "pasticceria-rocco",
+   "name": "Pasticceria Rocco",
+   "addr": "243 Bleecker St",
+   "boro": "Manhattan",
+   "hood": "West Village",
+   "zip": "10014",
+   "lat": 40.730884,
+   "lon": -74.002518,
+   "cats": [
+    "italian",
+    "dessert",
+    "oldschool"
+   ],
+   "feat": [],
+   "known": "Bleecker Street pastry shop open since 1974, with cannoli filled to order, soft pignoli cookies, sfogliatelle and a few small tables for coffee.",
+   "order": "Cannoli filled to order, or a pignoli cookie",
+   "since": 1974,
+   "web": "https://roccos.nyc/",
+   "instagram": null,
+   "phone": "(212) 242-6031",
+   "why": "The cannoli are filled when you ask, and you can sit down with a coffee to eat one.",
+   "room": "Long pastry cases with a handful of small tables.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Bryan Kim",
+     "url": "https://www.theinfatuation.com/new-york/reviews/pasticceria-rocco",
+     "year": 2026
+    },
+    {
+     "source": "Legoktm",
+     "author": "Rayna, guest post",
+     "url": "https://blog.legoktm.com/2025/02/03/cannoli-crawl-in-the-city.html",
+     "year": 2025,
+     "says": "Clear winner of a four-shop cannoli crawl because the shell was filled fresh."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/reviews/pasticceria-rocco",
+    "date": "2026-09-09",
+    "what": "Infatuation review dated September 2026; also inspected by the city 2026-06-23"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "bar-pisellino",
+   "name": "Bar Pisellino",
+   "addr": "52 Grove St",
+   "boro": "Manhattan",
+   "hood": "West Village",
+   "zip": "10014",
+   "lat": 40.73291,
+   "lon": -74.003471,
+   "cats": [
+    "italian"
+   ],
+   "feat": [
+    "late",
+    "outdoor",
+    "alcohol"
+   ],
+   "known": "All-day Italian bar from the Via Carota team on a West Village corner: espresso and cornetti at the counter by day, spritzes and small sandwiches later.",
+   "order": "Espresso and a cornetto early; a spritz after four",
+   "since": null,
+   "web": "https://www.barpisellino.com/",
+   "instagram": null,
+   "phone": null,
+   "why": "The closest thing downtown to standing at a bar in Italy, if you come when it is quiet.",
+   "room": "Two small, intricately decorated rooms with wide windows, plus tables outside. Lines at peak times.",
+   "best_time": "Weekday, late afternoon before 4pm, or first thing",
+   "price": null,
+   "hours": "Daily 8am-11pm",
+   "hours_src": "https://www.barpisellino.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/bar-pisellino",
+     "year": 2025
+    },
+    {
+     "source": "Drake's journal",
+     "author": null,
+     "url": "https://us.drakes.com/blogs/news/is-this-the-perfect-new-york-bar",
+     "year": 2025,
+     "says": "Says it feels like stepping into Italy, best on a slow weekday around 4pm."
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/bar-pisellino",
+     "year": 2019,
+     "says": "Calls it an Italian jewel box, good for coffee by day and drinks by night."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-09-23",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "te-company",
+   "name": "Té Company",
+   "addr": "163 W 10th St",
+   "boro": "Manhattan",
+   "hood": "West Village",
+   "zip": "10014",
+   "lat": 40.734592,
+   "lon": -74.001929,
+   "cats": [
+    "tea",
+    "chinese"
+   ],
+   "feat": [],
+   "known": "Small, hushed West Village tearoom run by Elena Liao and chef Frederico Ribeiro, brewing Taiwanese oolongs with a few careful snacks.",
+   "order": "A pot of Taiwanese oolong and the pineapple linzer",
+   "since": 2012,
+   "web": "https://tecompanytea.com/",
+   "instagram": "tecompany",
+   "phone": "(929) 335-3168",
+   "why": "Serious Taiwanese tea without the stiffness, plus a pineapple linzer cookie with a following of its own.",
+   "room": "Tiny townhouse room with few tables; walk-in only, and they text you when a table opens.",
+   "best_time": "Weekdays, or before 1:30pm on weekends",
+   "price": null,
+   "hours": "Tue-Fri 12-6pm, Sat-Sun 11am-6pm, closed Mon",
+   "hours_src": "https://tecompanytea.com/pages/west-village",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Esther Cho",
+     "url": "https://www.theinfatuation.com/new-york/reviews/te-company",
+     "year": 2021
+    },
+    {
+     "source": "Sprudge",
+     "author": null,
+     "url": "https://sprudge.com/?p=140675",
+     "year": null,
+     "says": "Ranks it with the best tea bars in the city and a place to lose an afternoon."
+    },
+    {
+     "source": "Remodelista",
+     "author": null,
+     "url": "https://www.remodelista.com/posts/best-tea-room-nyc-te-company-taiwanese-tea-room",
+     "year": 2021,
+     "says": "A favorite hidden spot for oolong and braised pork over rice."
+    }
+   ],
+   "open_proof": {
+    "url": "https://tecompanytea.com/pages/west-village",
+    "date": "2026-12-22",
+    "what": "Own site shows current hours and walk-in rules for West 10th Street"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "tea-sympathy",
+   "name": "Tea & Sympathy",
+   "addr": "108 Greenwich Ave",
+   "boro": "Manhattan",
+   "hood": "West Village",
+   "zip": "10011",
+   "lat": 40.738255,
+   "lon": -74.001896,
+   "cats": [
+    "tea",
+    "oldschool"
+   ],
+   "feat": [],
+   "known": "Snug British tearoom run since 1990 by Nicky Perry, with mismatched teapots, scones and finger sandwiches, plus pies, pasties and Sunday roasts.",
+   "order": "Afternoon tea with scones and finger sandwiches",
+   "since": 1990,
+   "web": "https://www.teaandsympathy.com/",
+   "instagram": null,
+   "phone": "(212) 989-9735",
+   "why": "A proper pot of tea and a scone in a room that feels like somebody's English aunt runs it.",
+   "room": "Small and close-set, decorated with teapots and pictures of the late Queen.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Eater NY",
+     "author": "Robert Sietsema and others",
+     "url": "https://ny.eater.com/maps/best-west-village-restaurants",
+     "year": 2026
+    },
+    {
+     "source": "amNewYork",
+     "author": null,
+     "url": "https://www.amny.com/lifestyle/eat-and-drink/tea-and-sympathy-west-village-1-23418521/",
+     "year": 2018,
+     "says": "Reported it as a neighborhood staple when the owner asked for help to stay open."
+    }
+   ],
+   "open_proof": {
+    "url": "https://ny.eater.com/maps/best-west-village-restaurants",
+    "date": "2026-08-20",
+    "what": "Listed on Eater NY's updated West Village map; also inspected by the city 2026-04-28"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "do-not-feed-alligators",
+   "name": "Do Not Feed Alligators",
+   "addr": "337 Bleecker St",
+   "boro": "Manhattan",
+   "hood": "West Village",
+   "zip": "10014",
+   "lat": 40.733678,
+   "lon": -74.004256,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "nolaptop",
+    "outdoor"
+   ],
+   "known": "Photographer-owned Bleecker Street coffee shop with a no-laptop rule, single origins from small roasters, simple bread-and-egg breakfasts and a heated backyard.",
+   "order": "A single-origin pour-over with bread, butter and eggs",
+   "since": null,
+   "web": "https://www.donotfeedalligators.com/",
+   "instagram": "donotfeedalligators",
+   "phone": null,
+   "why": "Careful coffee and a quiet heated backyard, with nobody working at the next table.",
+   "room": "Small, spare front room with a roomy heated backyard. No laptops.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon-Wed 8am-7pm, Thu-Sun 8am-9pm",
+   "hours_src": "https://donotfeedalligators.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Carina Finn",
+     "url": "https://www.theinfatuation.com/new-york/reviews/do-not-feed-alligators",
+     "year": 2023
+    },
+    {
+     "source": "Lonely Planet",
+     "author": "Catie Kelly",
+     "url": "https://www.lonelyplanet.com/articles/best-coffee-nyc",
+     "year": 2026,
+     "says": "In her top tier of places she plans to return to often."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-11-02",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "the-uncommons",
+   "name": "The Uncommons",
+   "addr": "230 Thompson St",
+   "boro": "Manhattan",
+   "hood": "Greenwich Village",
+   "zip": "10012",
+   "lat": 40.729348,
+   "lon": -73.99866,
+   "cats": [
+    "games"
+   ],
+   "feat": [
+    "late",
+    "alcohol"
+   ],
+   "known": "Board game cafe open since 2013 near Washington Square, with a library of more than 750 games to play at your table, coffee, beer and Magic nights.",
+   "order": "Coffee or a cider with a game from the library",
+   "since": 2013,
+   "web": "https://uncommonsnyc.com/",
+   "instagram": null,
+   "phone": null,
+   "why": "A friendly way to spend a whole evening out without a bar: pick a game, and stay for hours.",
+   "room": "About 65 seats, wooden floors, close tables; it gets crowded at peak times.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/things-to-do/the-uncommons",
+     "year": 2024,
+     "says": "Says it keeps you busy for hours and suits Magic players especially."
+    },
+    {
+     "source": "Toy Tales",
+     "author": null,
+     "url": "https://toytales.ca/the-uncommons-new-york-city-new-york/",
+     "year": 2018,
+     "says": "Enjoyed the huge game choice and generous time limit, even when the room is full."
+    },
+    {
+     "source": "Spoon University",
+     "author": null,
+     "url": "https://spoonuniversity.com/school/hamilton/the-uncommons-new-york-city-s-only-board-game-cafe/",
+     "year": 2017,
+     "says": "Found it snug and storybook-like, with games she had never heard of."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-06-23",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "medium"
+  }
+ ],
+ "drop": [
+  {
+   "id": "pi-bakerie",
+   "name": "Pi Bakerie",
+   "reason": "Liked by The Infatuation (2019) and Tasting Table (2014), but nothing newer, and no dated 2026 sign that it is open. Worth restoring if someone confirms it."
+  },
+  {
+   "id": "cafe-patoro",
+   "name": "Cafe Patoro",
+   "reason": "Close call. One real critic visit (The Infatuation, 7.6, 2023) loved the cheese bread but found other food just okay; the rest is business-district promotion. Open in August 2026."
+  },
+  {
+   "id": "frenchette-bakery-at-the-whitney",
+   "name": "Frenchette Bakery at the Whitney",
+   "reason": "Close call. Open, and rated 8.0 by The Infatuation in 2024, but that is the only independent review I could read. A second one would bring it back."
+  },
+  {
+   "id": "rapha-new-york",
+   "name": "Rapha New York",
+   "reason": "A cycling brand's shop with a cafe in it. Only brand and club sources; found nobody recommending it as a cafe."
+  },
+  {
+   "id": "laughing-man-coffee",
+   "name": "Laughing Man Coffee",
+   "reason": "Known for its celebrity founder. Found neighborhood news mentions but no critic or local writer recommending the coffee or the room; Yelp score 4.0."
+  },
+  {
+   "id": "rosecrans",
+   "name": "Rosecrans",
+   "reason": "Pretty flower-shop cafe, and open, but found only listings and tour-company mentions, no independent account of why it is worth the trip."
+  }
+ ],
+ "add": [
+  {
+   "name": "Arcane Estate Coffee",
+   "addr": "37 Cornelia St",
+   "boro": "Manhattan",
+   "hood": "West Village",
+   "zip": "10014",
+   "lat": 40.731255,
+   "lon": -74.002616,
+   "cats": [
+    "specialty",
+    "latin"
+   ],
+   "feat": [
+    "nolaptop"
+   ],
+   "known": "Tiny Cornelia Street coffee bar serving only coffees from Panama, some from the founder's family farm, brewed slowly by hand with no laptops around.",
+   "order": "A pour-over; ask which Panama lot is on",
+   "since": 2025,
+   "web": "https://arcaneestatecoffee.com/",
+   "instagram": "arcaneestatecoffee",
+   "phone": null,
+   "why": "Few shops anywhere show one country's coffee this closely, and it is all about the cup.",
+   "room": "Small, dark wood and brass with botanical prints. Laptop-free.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Time Out New York",
+     "author": "Laura Ratliff",
+     "url": "https://www.timeout.com/newyork/news/this-tiny-nyc-cafe-was-just-named-one-of-the-worlds-best-coffee-shops-022026",
+     "year": 2026,
+     "says": "Reports its No. 12 place on a world list and says its focus on Panama stands out."
+    },
+    {
+     "source": "Dripos Counter Talk",
+     "author": "Jack Pawlik",
+     "url": "https://www.dripos.com/counter-talk/5-must-visit-west-village-coffee-shops",
+     "year": 2026,
+     "says": "A West Village must-visit for carefully made coffee and baristas who know it."
+    }
+   ],
+   "open_proof": {
+    "url": "https://abc7ny.com/post/neighborhood-eats-new-coffee-shop-west-village-makes-list-worlds-top-100-shops/18901707/",
+    "date": "2026-04-17",
+    "what": "ABC7 news visit to the shop"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Suited",
+   "addr": "45 John St",
+   "boro": "Manhattan",
+   "hood": "Financial District",
+   "zip": "10038",
+   "lat": 40.709234,
+   "lon": -74.008,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [],
+   "known": "Stylish Financial District coffee bar with a changing line-up of beans from roasters such as Sey and Datura, and a real kitchen for pancakes and sandwiches.",
+   "order": "Espresso or drip, with the ricotta pancakes",
+   "since": 2020,
+   "web": "https://suitednyc.com/",
+   "instagram": "suited_nyc",
+   "phone": "(917) 244-2795",
+   "why": "The best-sourced coffee in the Financial District, with food that is more than an afterthought.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Eater NY",
+     "author": null,
+     "url": "https://ny.eater.com/maps/best-cafe-coffee-shop-new-york-city-brooklyn-queens",
+     "year": 2025
+    },
+    {
+     "source": "Eater NY",
+     "author": null,
+     "url": "https://ny.eater.com/maps/best-financial-district-fidi-battery-park-city-restaurants-bars-nyc",
+     "year": 2026
+    },
+    {
+     "source": "The Coffeevine",
+     "author": null,
+     "url": "https://thecoffeevine.com/reviews/cafes/usa/new-york/suited-coffee-in-new-york/",
+     "year": 2023,
+     "says": "Crossed town in the rain for it and found excellent coffee and food."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-11-20",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Koré Coffee",
+   "addr": "26A Elizabeth St",
+   "boro": "Manhattan",
+   "hood": "Chinatown",
+   "zip": "10013",
+   "lat": 40.716145,
+   "lon": -73.997215,
+   "cats": [
+    "korean",
+    "dessert",
+    "specialty"
+   ],
+   "feat": [],
+   "known": "Pint-size, family-run Korean coffee shop off Canal Street, making its own tiramisu and black sesame lattes and croffles with whipped mascarpone.",
+   "order": "Tiramisu latte, or the black sesame Tahni latte",
+   "since": 2022,
+   "web": null,
+   "instagram": null,
+   "phone": "(929) 257-1255",
+   "why": "Dessert-like lattes that a serious coffee drinker ranked among the best things she had in the city.",
+   "room": "Very small, with white brick, the owner's photographs and only a few seats.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Lonely Planet",
+     "author": "Catie Kelly",
+     "url": "https://www.lonelyplanet.com/articles/best-coffee-nyc",
+     "year": 2026,
+     "says": "Ranked fifth of 100 shops; the tiramisu latte impressed her more than anything else."
+    },
+    {
+     "source": "Roxy Hotel stories",
+     "author": "Alex Catarinella",
+     "url": "https://www.roxyhotelnyc.com/stories/coziest-downtown-coffee-shops-and-what-to-order-this-fall/",
+     "year": 2024,
+     "says": "Recommends the tiramisu latte and croffles with black sesame mascarpone."
+    },
+    {
+     "source": "Mott Street Girls",
+     "author": null,
+     "url": "https://mottstreetgirls.squarespace.com/chinatown/kore-coffee",
+     "year": 2022,
+     "says": "Tells how the Kim family runs it, and likes the flaky, buttery croffles."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-04-06",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Claude Bakery",
+   "addr": "187 W 4th St",
+   "boro": "Manhattan",
+   "hood": "West Village",
+   "zip": "10014",
+   "lat": 40.732614,
+   "lon": -74.001916,
+   "cats": [
+    "french",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Village French bakery open since 1982 and revived in 2024 by chef Anthony Roonchareon, best known now for a deep, dark chocolate cake sold by the slice.",
+   "order": "A slice of the chocolate blackout cake",
+   "since": 1982,
+   "web": null,
+   "instagram": null,
+   "phone": "(212) 255-5911",
+   "why": "Come for the chocolate cake: two separate food writers say that is the thing to get here.",
+   "room": "Small and mostly for takeout.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Eater NY",
+     "author": "Food Baby NY",
+     "url": "https://ny.eater.com/maps/the-best-slices-of-cake-nyc",
+     "year": 2025
+    },
+    {
+     "source": "The Carboholic",
+     "author": "Rachel Brotman",
+     "url": "https://thecarboholic.substack.com/p/croissant-crossover-crawl",
+     "year": 2025,
+     "says": "Found the croissant a little dry but says to come for the chocolate cake."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-04-02",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Tall Poppy",
+   "addr": "156 W 20th St",
+   "boro": "Manhattan",
+   "hood": "Chelsea",
+   "zip": "10011",
+   "lat": 40.741924,
+   "lon": -73.996323,
+   "cats": [
+    "aussie",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Small-batch Chelsea bakery by former lawyer Nina McGrath, whose three-day croissants get a honey glaze and seasonal fillings, sweet and savory.",
+   "order": "Plain croissant, or the seasonal filled one",
+   "since": 2024,
+   "web": null,
+   "instagram": null,
+   "phone": "(917) 426-7524",
+   "why": "Puffy, glossy croissants with a character of their own, baked in small batches through the morning.",
+   "room": null,
+   "best_time": "Morning; it closes when sold out",
+   "price": "Croissants $6.50 to $9 (Eater, April 2025)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Bryan Kim",
+     "url": "https://www.theinfatuation.com/new-york/reviews/tall-poppy",
+     "year": 2025
+    },
+    {
+     "source": "Eater NY",
+     "author": null,
+     "url": "https://ny.eater.com/maps/best-croissants-nyc",
+     "year": 2025
+    },
+    {
+     "source": "Julie's Dining Club",
+     "author": null,
+     "url": "https://juliesdiningclub.blogspot.com/2026_01_25_archive.html?m=1",
+     "year": 2026,
+     "says": "Thought the sugar cookie almond croissant was flawless."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-07-24",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "L'Appartement 4F",
+   "addr": "119 W 10th St",
+   "boro": "Manhattan",
+   "hood": "West Village",
+   "zip": "10011",
+   "lat": 40.734744,
+   "lon": -73.999574,
+   "cats": [
+    "french"
+   ],
+   "feat": [],
+   "known": "Takeout window from the Brooklyn Heights bakery of Gautier and Ashley Coiffard, with crackly, very buttery croissants, sourdough and coffee.",
+   "order": "A croissant while it is still warm",
+   "since": 2025,
+   "web": "https://www.lappartement4f.com/",
+   "instagram": null,
+   "phone": "(646) 998-3033",
+   "why": "A warm croissant from this window is one of the best in the city, and worth eating on the sidewalk.",
+   "room": "A takeout window only; no seats inside.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon-Fri 8am-6pm, Sat-Sun 8am-4pm",
+   "hours_src": "https://www.lappartement4f.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-croissants-nyc",
+     "year": 2026
+    },
+    {
+     "source": "Dripos Counter Talk",
+     "author": "Jack Pawlik",
+     "url": "https://www.dripos.com/counter-talk/5-must-visit-west-village-coffee-shops",
+     "year": 2026,
+     "says": "Enjoyed the coffee and pastries at the window on a neighborhood coffee walk."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/guides/best-croissants-nyc",
+    "date": "2026-11-12",
+    "what": "Infatuation croissant guide updated with this shop on it"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Yanni's Coffee",
+   "addr": "96 7th Ave",
+   "boro": "Manhattan",
+   "hood": "Chelsea",
+   "zip": "10011",
+   "lat": 40.739739,
+   "lon": -73.998824,
+   "cats": [
+    "specialty",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Little Chelsea coffee shop run by Yanni Blentzas, pairing Sey beans with rough, hand-shaped cookies packed with walnuts and chocolate.",
+   "order": "Walnut chocolate chip cookie and an espresso",
+   "since": 2018,
+   "web": "https://www.yanniscoffee.com/",
+   "instagram": null,
+   "phone": "(646) 833-7333",
+   "why": "An owner-run corner of Seventh Avenue with first-rate beans and a cookie good enough to rank citywide.",
+   "room": "Not much space; a few stools by the front windows.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Bryan Kim",
+     "url": "https://www.theinfatuation.com/new-york/reviews/yanni-s-coffee",
+     "year": 2025
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-chocolate-chip-cookies-nyc",
+     "year": 2026
+    },
+    {
+     "source": "Lonely Planet",
+     "author": "Catie Kelly",
+     "url": "https://www.lonelyplanet.com/articles/best-coffee-nyc",
+     "year": 2026,
+     "says": "In her top tier of places she plans to return to often."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/guides/best-chocolate-chip-cookies-nyc",
+    "date": "2026-10-15",
+    "what": "Infatuation cookie ranking updated with this shop on it"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Papa d'Amour",
+   "addr": "64 University Pl",
+   "boro": "Manhattan",
+   "hood": "Greenwich Village",
+   "zip": "10003",
+   "lat": 40.732946,
+   "lon": -73.993635,
+   "cats": [
+    "french",
+    "japanese",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Dominique Ansel's Greenwich Village bakery mixing French and Asian baking: scallion basil blossoms, pretzel salt egg tarts, shokupan and iced souffle lattes.",
+   "order": "Scallion basil blossom and a pretzel salt egg tart",
+   "since": 2025,
+   "web": "https://www.papadamourny.com/",
+   "instagram": "papadamournyc",
+   "phone": "(917) 675-6151",
+   "why": "The savory pastries are the reason to come, and one critic prefers them to the Cronut.",
+   "room": null,
+   "best_time": null,
+   "price": "Scallion basil blossom $9, pretzel salt egg tart $5 (seen on own site 2026-12-22)",
+   "hours": "Daily 8am-7pm",
+   "hours_src": "https://www.papadamourny.com/menu/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Will Hartman",
+     "url": "https://www.theinfatuation.com/new-york/reviews/papa-amour",
+     "year": 2025
+    },
+    {
+     "source": "Eater NY",
+     "author": null,
+     "url": "https://ny.eater.com/maps/new-bakeries-nyc-heatmap",
+     "year": 2025
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.papadamourny.com/menu/",
+    "date": "2026-12-22",
+    "what": "Own site shows holiday hours and an October 2026 menu; also inspected by the city 2026-10-16"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Spongies Cafe",
+   "addr": "121 Baxter St",
+   "boro": "Manhattan",
+   "hood": "Chinatown",
+   "zip": "10013",
+   "lat": 40.718108,
+   "lon": -73.998947,
+   "cats": [
+    "chinese",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Family-run sponge cake shop opened by Fernando Ponce after nearly 30 years baking at Kam Hing across the street, with cakes from about a dollar.",
+   "order": "Original sponge cake, plus one flavored one",
+   "since": 2020,
+   "web": "https://spongiescafe.com/",
+   "instagram": "spongiescafe",
+   "phone": "(646) 666-0036",
+   "why": "A dollar buys a warm, almost custardy sponge cake made by someone who has done it for decades.",
+   "room": "Small storefront with fairy lights and four little bistro tables.",
+   "best_time": "Morning, when the cakes come out",
+   "price": "Sponge cakes from $1, iced coffee $3.50 (seen on own site 2026-12-22)",
+   "hours": "Daily 6am-7pm",
+   "hours_src": "https://spongiescafe.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Molly Fitzpatrick",
+     "url": "https://www.theinfatuation.com/new-york/reviews/spongies-cafe",
+     "year": 2024
+    },
+    {
+     "source": "Five Things I Ate",
+     "author": "Sophie C",
+     "url": "https://fivethingsiate.substack.com/p/the-great-sponge-cake-off",
+     "year": 2022,
+     "says": "Won her sponge cake comparison with 10 out of 10 for softness and moisture."
+    },
+    {
+     "source": "Mott Street Girls",
+     "author": null,
+     "url": "https://mottstreetgirls.squarespace.com/chinatown/spongies-cafe",
+     "year": 2022,
+     "says": "Tells the owner's story and picks the original as the favorite."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-07-31",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Takahachi Bakery",
+   "addr": "25 Murray St",
+   "boro": "Manhattan",
+   "hood": "Tribeca",
+   "zip": "10007",
+   "lat": 40.713581,
+   "lon": -74.008361,
+   "cats": [
+    "japanese",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Cozy Japanese bakery on a quiet Tribeca street, making green tea crepes, matcha sweets, soft breads and croquette sandwiches.",
+   "order": "Green tea crepe with red bean and cream",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "(212) 791-5550",
+   "why": "An everyday Japanese bakery whose matcha crepe is the thing to order.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Izzy Chen",
+     "url": "https://www.theinfatuation.com/new-york/reviews/takahachi-bakery",
+     "year": 2021
+    },
+    {
+     "source": "The Village Voice",
+     "author": null,
+     "url": "https://www.villagevoice.com/takahachi-bakerys-croquette-sandwiches-and-almond-miso-cookies/",
+     "year": 2010,
+     "says": "Loved the croquette sandwich and the chewy, salty-sweet almond miso cookie."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-10-26",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Terremoto Coffee",
+   "addr": "328 W 15th St",
+   "boro": "Manhattan",
+   "hood": "Chelsea",
+   "zip": "10011",
+   "lat": 40.740843,
+   "lon": -74.003006,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Easy-to-miss coffee bar near Chelsea Market, owned by Richard Agudelo, with several single origins on espresso and pour-over and a bench outside.",
+   "order": "A single-origin espresso or a pour-over",
+   "since": 2016,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "A tiny neighborhood shop with a far deeper coffee list than its size suggests.",
+   "room": "Three small tables inside, brick walls, and a bench out front.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Brian's Coffee Spot",
+     "author": "Brian Williams",
+     "url": "https://www.brian-coffee-spot.com/2020/03/11/terremoto-coffee",
+     "year": 2020,
+     "says": "Says the size hides real ambition: a wide choice of single origins on espresso and pour-over."
+    },
+    {
+     "source": "Double Skinny Macchiato",
+     "author": "Bex",
+     "url": "https://www.doubleskinnymacchiato.com/2017/03/new-york-nyc-speciality-coffee-terremoto-the-elk-coffee-project-gotan.html",
+     "year": 2017,
+     "says": "Praises the excellent coffee and handsome copper espresso machine in a rustic room."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/d/43nn-pn8j",
+    "date": "2026-04-16",
+    "what": "City health inspection recorded at this address"
+   },
+   "confidence": "medium"
+  }
+ ],
+ "considered": [
+  {
+   "name": "Hien From Vietnam",
+   "hood": "Chinatown",
+   "why_not": "Nearly made it. One-woman shop with crushed-ice Vietnamese coffee, on Eater's map in December 2026, but the write-ups describe it without anyone judging the coffee."
+  },
+  {
+   "name": "Voyager Espresso",
+   "hood": "Financial District",
+   "why_not": "Serious roaster hidden in a subway passage, but the independent praise found dates from 2016, and the Infatuation says it has not visited."
+  },
+  {
+   "name": "Pâtisserie Fouet",
+   "hood": "Union Square",
+   "why_not": "Loved by the Infatuation (2021) and Washington Square News (2022), but no dated 2026 sign that it is open."
+  },
+  {
+   "name": "Buvette",
+   "hood": "West Village",
+   "why_not": "Well loved, but really a restaurant with breakfast rather than a cafe."
+  },
+  {
+   "name": "Rigor Hill Market",
+   "hood": "Tribeca",
+   "why_not": "Good market and breakfast sandwich; more a grocer with a counter."
+  },
+  {
+   "name": "Frenchette Bakery",
+   "hood": "Tribeca",
+   "why_not": "Excellent, mostly takeout; a loaf-and-croissant stop rather than a place to stay."
+  },
+  {
+   "name": "Third Rail Coffee",
+   "hood": "Greenwich Village",
+   "why_not": "Open and a Lonely Planet runner-up, but the detailed praise found is from 2017 or earlier."
+  },
+  {
+   "name": "Amano Cafe",
+   "hood": "West Village",
+   "why_not": "Praised by two smaller guides; not enough detail on why, and not verified further."
+  },
+  {
+   "name": "Conwell Coffee Hall",
+   "hood": "Financial District",
+   "why_not": "Striking Art Deco hall; praise is for the room and working there, little about what you drink."
+  },
+  {
+   "name": "Mei Lai Wah",
+   "hood": "Chinatown",
+   "why_not": "Famous pork buns with long lines, but mostly a takeout counter now, and city records show a different address."
+  },
+  {
+   "name": "Sun's Organic Garden",
+   "hood": "Chinatown",
+   "why_not": "Fine loose-leaf tea shop, but not really a place to sit with a cup."
+  },
+  {
+   "name": "Neighborhood Coffee Shop (Neiberhud)",
+   "hood": "SoHo",
+   "why_not": "High public scores, but no independent writer found."
+  },
+  {
+   "name": "Chess Forum",
+   "hood": "Greenwich Village",
+   "why_not": "A wonderful chess parlor with $1 coffee, but you go for chess; no 2026 sign found."
+  },
+  {
+   "name": "Joys' Cafe",
+   "hood": "Chinatown",
+   "why_not": "More a restaurant, and the Infatuation had not visited."
+  },
+  {
+   "name": "Cafe Lyria",
+   "hood": "SoHo",
+   "why_not": "Liked by Lonely Planet, but the main draw is the scene."
+  },
+  {
+   "name": "Sift Cakes and Cookies",
+   "hood": "Financial District",
+   "why_not": "On one Eater map; no second independent endorsement found."
+  },
+  {
+   "name": "McNally Jackson Seaport cafe",
+   "hood": "Seaport",
+   "why_not": "Good place to work in a bookstore; only one independent write-up of the cafe."
+  },
+  {
+   "name": "Aoko Matcha",
+   "hood": "West Village",
+   "why_not": "No strong independent endorsement found."
+  },
+  {
+   "name": "Charlotte Patisserie",
+   "hood": "Chelsea",
+   "why_not": "Opened January 2026; found only an opening story."
+  },
+  {
+   "name": "The Walkers Espresso",
+   "hood": "West Village",
+   "why_not": "Ranked by Lonely Planet, but signs suggest it may have closed."
+  },
+  {
+   "name": "Hello Halloumi",
+   "hood": "Greenwich Village",
+   "why_not": "The Infatuation did not like it."
+  },
+  {
+   "name": "Salswee",
+   "hood": "Flatiron",
+   "why_not": "The Infatuation was lukewarm."
+  },
+  {
+   "name": "Bibliotheque",
+   "hood": "SoHo",
+   "why_not": "Wine bar and scene more than a cafe."
+  },
+  {
+   "name": "Postcard Bakery",
+   "hood": "West Village",
+   "why_not": "Closed."
+  },
+  {
+   "name": "Alf Bakery",
+   "hood": "Chelsea",
+   "why_not": "Closed."
+  },
+  {
+   "name": "Devoción, La Cabra, WatchHouse, Fabrique and similar groups",
+   "hood": "Several",
+   "why_not": "Part of larger groups; left out in favor of independents."
+  }
+ ]
+}

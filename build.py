@@ -27,16 +27,18 @@ def usable(r):
 def build():
     cafes = json.loads(read('data/cafes.json'))
     ids = [c['id'] for c in cafes]
-    assert len(ids) == len(set(ids)), 'duplicate cafe ids'
+    also = [c['id'] for c in json.loads(read('data/also.json'))]  # written up, but not picks
+    assert len(ids + also) == len(set(ids + also)), 'duplicate cafe ids'
     ratings = {r['id']: r['ratings'] for r in json.loads(read('data/ratings.json'))}
-    assert set(ratings) <= set(ids), 'ratings for unknown cafes'
+    assert set(ratings) <= set(ids + also), 'ratings for unknown cafes'
     for c in cafes:
         c['ratings'] = [{'source': r['source'].strip(), 'rating': r['rating'], 'scale': r.get('scale') or 5,
                          'count': r.get('count'), 'url': r['url']} for r in ratings.get(c['id'], []) if usable(r)]
     photos = json.loads(read('data/photos.json'))
-    assert set(photos) <= set(ids), 'photos for unknown cafes'
+    assert set(photos) <= set(ids + also), 'photos for unknown cafes'
+    photos = {i: p for i, p in photos.items() if i in ids}
     js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
-    data = f"<script>window.CAFES={js(cafes)};window.STATIONS={js(json.loads(read('data/stations.json')))};window.PHOTOS={js(photos)};</script>"
+    data = f"<script>window.CAFES={js(cafes)};window.STATIONS={js(json.loads(read('data/stations.json')))};window.PHOTOS={js(photos)};window.CORPORATE={js(json.loads(read('data/corporate.json')))};</script>"
     page = read('src/index.html')
     for mark, text in (('CSS', f"<style>\n{read('src/styles.css')}</style>"), ('DATA', data),
                        ('SCRIPTS', f"<script>\n{read('src/map.js')}</script>\n<script>\n{read('src/app.js')}</script>")):

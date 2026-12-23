@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quiz test page</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&display=swap">
+<link rel="stylesheet" href="../gestures.css"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../quiz.css">
+<script src="../../kit/data.js"></script><script src="../../kit/core.js"></script><script src="../../kit/more.js"></script><script src="../types.js"></script>
+</head>
+<body data-view="list" class="view-list">
+<nav class="tools" id="tools"><button type="button" id="t-quiz" onclick="Quiz.open()">Quiz</button></nav>
+<main class="left" id="left"><div class="list" id="list" tabindex="-1" style="padding:28px"><h1 id="title">The list would be here</h1><p><button type="button" class="bar go" onclick="Quiz.open()">Take the quiz</button></p></div><div class="pages" id="pages"></div></main>
+<section class="mapside" id="mapside"><div id="map"></div></section>
+<script src="stand-in.js"></script><script src="../quiz.js"></script>
+</body>
+</html>

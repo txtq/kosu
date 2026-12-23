@@ -1,0 +1,1646 @@
+{
+ "keep": [
+  {
+   "id": "sey-coffee",
+   "name": "SEY Coffee",
+   "addr": "18 Grattan St",
+   "boro": "Brooklyn",
+   "hood": "East Williamsburg",
+   "zip": "11206",
+   "lat": 40.705306,
+   "lon": -73.932414,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "roasts",
+    "nolaptop"
+   ],
+   "known": "Skylit, plant-hung roastery cafe pouring its own very light single-origin coffees, among the most respected cups in the city.",
+   "order": "Filter coffee from the single-origin list",
+   "since": 2017,
+   "web": "https://www.seycoffee.com/",
+   "instagram": "seycoffee",
+   "phone": null,
+   "why": "One of the best places in New York to taste light-roasted single-origin coffee, poured by the people who roast it.",
+   "room": "Bright skylit warehouse full of plants. Limited laptops on weekdays, none on weekends.",
+   "best_time": "A weekday morning",
+   "price": null,
+   "hours": "Mon-Fri 7am-5pm, Sat-Sun 8am-5pm",
+   "hours_src": "https://www.seycoffee.com/pages/cafe",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-north-brooklyn-262429.html",
+     "year": 2025,
+     "says": "Skylit and full of plants, friendlier than its fame suggests; go for the filter coffee."
+    },
+    {
+     "source": "Time Out",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+     "year": 2026,
+     "says": "Ranks it fifth among the best coffee shops in the city."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Neha Talreja",
+     "url": "https://www.theinfatuation.com/new-york/reviews/sey-coffee",
+     "year": 2024
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.seycoffee.com/pages/cafe",
+    "date": "2026-12-22",
+    "what": "Site banner says the cafe is open while the roastery is shut until 28 Dec 2026"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "win-son-bakery",
+   "name": "Win Son Bakery",
+   "addr": "164 Graham Ave",
+   "boro": "Brooklyn",
+   "hood": "East Williamsburg",
+   "zip": "11206",
+   "lat": 40.707225,
+   "lon": -73.942914,
+   "cats": [
+    "chinese",
+    "dessert"
+   ],
+   "feat": [
+    "late",
+    "alcohol"
+   ],
+   "known": "Taiwanese-American bakery cafe where scallion pancake egg sandwiches and chewy millet mochi doughnuts sit beside coffee, wine and dinner.",
+   "order": "Millet mochi doughnut and a scallion pancake BEC",
+   "since": 2019,
+   "web": "https://winsonbrooklyn.com/bakery",
+   "instagram": null,
+   "phone": "(917) 909-1725",
+   "why": "Nobody else in the city does Taiwanese-American baking this well, from breakfast sandwich to mochi doughnut.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": "Mon 9am-3pm, Tue-Wed 9am-9pm, Thu-Sat 9am-10pm, Sun 9am-9pm",
+   "hours_src": "https://winsonbrooklyn.com/bakery",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Time Out",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/best-bakeries-in-NYC",
+     "year": 2026,
+     "says": "Among the city's best bakeries, for the millet mochi and red rice doughnuts."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/win-son-bakery",
+     "year": 2022
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/17/brooklyn-bites-the-boroughs-9-best-doughnut-shops/",
+     "year": 2024,
+     "says": "One of nine best doughnut shops in Brooklyn."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50093700",
+    "date": "2026-10-19",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "fortunato-brothers",
+   "name": "Fortunato Brothers",
+   "addr": "289 Manhattan Ave",
+   "boro": "Brooklyn",
+   "hood": "Williamsburg",
+   "zip": "11211",
+   "lat": 40.713766,
+   "lon": -73.946188,
+   "cats": [
+    "italian",
+    "oldschool",
+    "dessert"
+   ],
+   "feat": [
+    "late"
+   ],
+   "known": "Family-run Italian pasticceria and caffe, open since 1976, with cannoli, sfogliatelle, gelato and proper espresso until late.",
+   "order": "Sfogliatella and an espresso; nocciola gelato in summer",
+   "since": 1976,
+   "web": "https://www.fortunatobrothers.com/",
+   "instagram": "fortunatobrosnyc",
+   "phone": "(718) 387-2281",
+   "why": "A real old Williamsburg Italian cafe where you can still sit with an espresso and a pastry at eleven at night.",
+   "room": null,
+   "best_time": "After dinner, when most cafes nearby are shut",
+   "price": null,
+   "hours": "Sun-Thu 8am-10pm, Fri-Sat 8am-midnight",
+   "hours_src": "https://www.fortunatobrothers.com/location/fortunato-brothers/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Village Voice",
+     "author": "Kevin Kessler",
+     "url": "https://www.villagevoice.com/?p=380134",
+     "year": 2014,
+     "says": "Excellent espresso, plus the pine nut cookies and hazelnut gelato."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/fortunato-brothers",
+     "year": 2024
+    },
+    {
+     "source": "Time Out",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/best-dessert-in-nyc",
+     "year": 2024,
+     "says": "Included among the best desserts in New York."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=40400561",
+    "date": "2026-09-08",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "peter-pan-donut-pastry-shop",
+   "name": "Peter Pan Donut & Pastry Shop",
+   "addr": "727 Manhattan Ave",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "zip": "11222",
+   "lat": 40.726052,
+   "lon": -73.95232,
+   "cats": [
+    "oldschool",
+    "dessert"
+   ],
+   "feat": [
+    "cashonly"
+   ],
+   "known": "Greenpoint doughnut shop open since 1953, with an S-shaped counter where regulars eat hand-made doughnuts and drink plain coffee.",
+   "order": "A classic doughnut and a coffee at the counter",
+   "since": 1953,
+   "web": "https://www.peterpandonuts.com/",
+   "instagram": "peterpandonut",
+   "phone": "(718) 389-3676",
+   "why": "The benchmark old-style New York doughnut, still eaten on a stool at the counter.",
+   "room": "S-shaped lunch counter with stools; expect a weekend line.",
+   "best_time": "Early on a weekday",
+   "price": "Doughnuts $1.75 each (Sept 2024)",
+   "hours": "Mon-Wed 4:30am-6pm, Thu-Fri 4:30am-7pm, Sat 5am-7pm, Sun 5:30am-6pm",
+   "hours_src": "https://www.peterpandonuts.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/17/brooklyn-bites-the-boroughs-9-best-doughnut-shops/",
+     "year": 2024,
+     "says": "Ranks it first among Brooklyn doughnut shops."
+    },
+    {
+     "source": "Secret NYC",
+     "author": "Corey Fuller",
+     "url": "https://secretnyc.co/peter-pan-donut-shop-brooklyn/",
+     "year": 2026,
+     "says": "Praises the 1953 shop and its curving counter."
+    }
+   ],
+   "open_proof": {
+    "url": "https://secretnyc.co/peter-pan-donut-shop-brooklyn/",
+    "date": "2026-06-03",
+    "what": "Feature on the shop as open; its own site still lists hours on 22 Dec 2026"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "rudys-bakery-cafe",
+   "name": "Rudy's Bakery & Cafe",
+   "addr": "905 Seneca Ave",
+   "boro": "Queens",
+   "hood": "Ridgewood",
+   "zip": "11385",
+   "lat": 40.700723,
+   "lon": -73.903742,
+   "cats": [
+    "oldschool",
+    "easteuro",
+    "dessert"
+   ],
+   "feat": [
+    "laptop"
+   ],
+   "known": "Ridgewood's 1934 German bakery with a sit-down cafe, where strudel and Black Forest cake share the case with Italian and vegan pastries.",
+   "order": "Black Forest cake or strudel with coffee",
+   "since": 1934,
+   "web": "https://www.rudysbakeryandcafe.com",
+   "instagram": "rudysbakeryandcafe",
+   "phone": "(718) 821-5890",
+   "why": "A neighborhood German bakery of more than 90 years that still tastes good, with tables to eat your cake at.",
+   "room": null,
+   "best_time": null,
+   "price": "Black and white cookie $4 (undated MTA guide)",
+   "hours": "Mon-Tue 6am-4pm, Wed-Fri 6am-7pm, Sat 7am-7pm, Sun 7am-5pm",
+   "hours_src": "https://www.rudysbakeryandcafe.com",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+     "year": 2026
+    },
+    {
+     "source": "MTA Away",
+     "author": "Scott Lynch",
+     "url": "https://away.mta.info/articles/ridgewood-queens-nyc-food-guide",
+     "year": null,
+     "says": "Beloved, with a huge spread of baked goods and a solid black and white cookie."
+    },
+    {
+     "source": "Time Out",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/best-ridgewood-restaurants-in-nyc",
+     "year": 2022,
+     "says": "Likes that you can sit down there with coffee and a whole cake."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+    "date": "2026-11-10",
+    "what": "Listed in a guide updated on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "molasses-books",
+   "name": "Molasses Books",
+   "addr": "770 Hart St",
+   "boro": "Brooklyn",
+   "hood": "Bushwick",
+   "zip": "11237",
+   "lat": 40.700618,
+   "lon": -73.923765,
+   "cats": [
+    "books"
+   ],
+   "feat": [
+    "late",
+    "alcohol"
+   ],
+   "known": "Tiny used bookshop with a bar at the back, pouring coffee by day and beer at night for people reading and writing.",
+   "order": "Coffee by day, a beer after dark",
+   "since": 2012,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "The bookshop that Bushwick writers actually use, where you can trade books and stay for coffee or a beer.",
+   "room": "Small and tightly packed; the window seat is the prize. A 2021 visitor noted no laptops after 8pm.",
+   "best_time": "Early evening, before it fills",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Bookstore Quest",
+     "author": "Jacob Ready",
+     "url": "https://nycbookquest.substack.com/p/15-molasses-books",
+     "year": 2021,
+     "says": "Shabby in a charming way, and buzzing at night with people reading and writing."
+    },
+    {
+     "source": "Only One Pen",
+     "author": "Alex Hysel",
+     "url": "https://onlyonepen.substack.com/p/top-10-bushwick-coffee-shops",
+     "year": 2025,
+     "says": "A favorite find on a day of Bushwick cafes: cozy, and clearly an institution."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/molasses-books",
+     "year": 2019
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=41681330",
+    "date": "2026-07-28",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "topos-bookstore-cafe",
+   "name": "Topos Bookstore Cafe",
+   "addr": "788 Woodward Ave",
+   "boro": "Queens",
+   "hood": "Ridgewood",
+   "zip": "11385",
+   "lat": 40.703586,
+   "lon": -73.903701,
+   "cats": [
+    "books"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Ridgewood used bookshop and cafe since 2014, with a sharp secondhand selection, strong poetry and zines, and a few sidewalk seats.",
+   "order": "Coffee and a used paperback",
+   "since": 2014,
+   "web": "https://www.toposbookstore.com",
+   "instagram": null,
+   "phone": null,
+   "why": "One of the best-chosen used book selections in the city, with a coffee counter and a regular crowd.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Bookstore Quest",
+     "author": "Jacob Ready",
+     "url": "https://nycbookquest.substack.com/p/40-topos-bookstore",
+     "year": 2022,
+     "says": "Bigger inside than it looks, with a top-notch used selection and good coffee smells."
+    },
+    {
+     "source": "Chapter Book",
+     "author": "Annie Kiyonaga",
+     "url": "https://anniekiyonaga.substack.com/p/topos-bookstore",
+     "year": 2025,
+     "says": "A real scene, with great poetry and zines."
+    },
+    {
+     "source": "Time Out",
+     "author": "Melissa Kravitz Hoeffner",
+     "url": "https://www.timeout.com/newyork/things-to-do/the-best-bookstore-cafes-in-nyc",
+     "year": 2024,
+     "says": "A Ridgewood staple among the best bookstore cafes."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50072266",
+    "date": "2026-11-06",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "honey-moon-coffee-shop",
+   "name": "Honey Moon Coffee Shop",
+   "addr": "517 Onderdonk Ave",
+   "boro": "Queens",
+   "hood": "Ridgewood",
+   "zip": "11385",
+   "lat": 40.706161,
+   "lon": -73.91041,
+   "cats": [
+    "music",
+    "books",
+    "specialty"
+   ],
+   "feat": [
+    "roasts",
+    "outdoor"
+   ],
+   "known": "Roaster's cafe in an old bodega that is also a record shop and a bookshop, with a front patio and music on some evenings.",
+   "order": "House-roasted drip coffee and a local pastry",
+   "since": 2023,
+   "web": "https://honeymooncoffee.shop",
+   "instagram": "coffeehoneymoon",
+   "phone": null,
+   "why": "Good self-roasted drip coffee in a room where you can also leave with a record and a used book.",
+   "room": "Former bodega with records, books and chairs on a front patio.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": null,
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-queens-new-york-260396.html",
+     "year": 2025,
+     "says": "Great drip coffee, top records and a welcoming room without the snobbery."
+    },
+    {
+     "source": "Indagare",
+     "author": null,
+     "url": "https://indagare.com/restaurant/honey-moon-coffee-shop",
+     "year": 2026,
+     "says": "An eclectic, laid-back stop for coffee, vinyl and well-chosen books."
+    },
+    {
+     "source": "The Deligram",
+     "author": "Teddy Wolff",
+     "url": "https://thedeligram.substack.com/p/three-ny-based-coffee-roasters-we",
+     "year": 2022,
+     "says": "On the beans, not the shop: approachable coffee the brothers import themselves."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50132093",
+    "date": "2026-07-09",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "kettl",
+   "name": "Kettl",
+   "addr": "70 Greenpoint Ave",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "zip": "11222",
+   "lat": 40.729591,
+   "lon": -73.958171,
+   "cats": [
+    "tea",
+    "japanese"
+   ],
+   "feat": [],
+   "known": "Flagship cafe of a Japanese tea importer: matcha milled in house, hojicha roasted on site, and a reserved six-seat tasting counter.",
+   "order": "House-milled matcha, or book the tasting counter",
+   "since": 2021,
+   "web": "https://kettl.co/pages/locations",
+   "instagram": "kettltea",
+   "phone": "(917) 909-1309",
+   "why": "The most serious place in Brooklyn to drink fresh Japanese tea, run by people who buy it from the growers.",
+   "room": "Matcha bar to go, plus a six-seat tasting counter by reservation.",
+   "best_time": null,
+   "price": "Tasting counter takes a $5 deposit (Dec 2026)",
+   "hours": "Mon-Fri and Sun 9am-7pm, Sat 9am-8pm",
+   "hours_src": "https://kettl.co/pages/locations",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Imbibe",
+     "author": "Max Falkowitz",
+     "url": "https://imbibemagazine.com/imbibe-75-place-to-watch-kettl/",
+     "year": 2021,
+     "says": "Picks it as a place to watch, for matcha milled in house and hojicha roasted on site."
+    },
+    {
+     "source": "Greenpointers",
+     "author": "Emma Davey",
+     "url": "https://greenpointers.com/2022/01/07/kettls-greenpoint-flagship-store-is-a-tea-drinkers-paradise/",
+     "year": 2022,
+     "says": "Calls the flagship a paradise for tea drinkers."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50113677",
+    "date": "2026-06-30",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "acre",
+   "name": "ACRE",
+   "addr": "64 Meserole Ave",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "zip": "11222",
+   "lat": 40.726269,
+   "lon": -73.954679,
+   "cats": [
+    "japanese"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Japanese cafe and shop run by Nami Torimaru and Ayaka Suzuki, with handmade bento lunches, house pastries and a back garden.",
+   "order": "A bento at lunch, eaten in the garden",
+   "since": 2020,
+   "web": "https://acrenyc.com/",
+   "instagram": "acre_nyc",
+   "phone": "(718) 954-9074",
+   "why": "A calm Japanese lunch and coffee with a garden, cooked with more care than a cafe needs to.",
+   "room": null,
+   "best_time": "Weekday lunch, when bento is served",
+   "price": null,
+   "hours": "Cafe daily 8am-5pm; lunch Mon-Fri 11am-4pm, Sat-Sun 10am-4pm",
+   "hours_src": "https://acrenyc.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/acre",
+     "year": 2021
+    },
+    {
+     "source": "Wythe Hotel guide",
+     "author": null,
+     "url": "https://www.wythehotel.com/wythe-guide-little-tokyo",
+     "year": null,
+     "says": "Calls it a must: carefully kept, warmly run, with everyday Japanese food that is not ordinary."
+    },
+    {
+     "source": "Star-Advertiser",
+     "author": null,
+     "url": "https://www.staradvertiser.com/?p=1222372",
+     "year": 2023,
+     "says": "Japanese visitors drove in from New Jersey for lunch; one called it true Japanese food."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50167267",
+    "date": "2026-07-17",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "dun-well-doughnuts",
+   "name": "Dun-Well Doughnuts",
+   "addr": "222 Montrose Ave",
+   "boro": "Brooklyn",
+   "hood": "East Williamsburg",
+   "zip": "11206",
+   "lat": 40.707374,
+   "lon": -73.940254,
+   "cats": [
+    "vegan",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "All-vegan doughnut shop frying yeast doughnuts by hand each day, good enough that visitors often do not notice they are vegan.",
+   "order": "Whichever doughnuts are freshest, with a coffee",
+   "since": null,
+   "web": "https://www.dunwelldoughnuts.com/",
+   "instagram": "dunwelldoughnuts",
+   "phone": "(347) 294-0871",
+   "why": "Vegan doughnuts that people who do not care about vegan food go back for.",
+   "room": null,
+   "best_time": null,
+   "price": "Doughnuts $1.50 to $2.75 (Sept 2024)",
+   "hours": "Daily 8am-6pm",
+   "hours_src": "https://www.dunwelldoughnuts.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/17/brooklyn-bites-the-boroughs-9-best-doughnut-shops/",
+     "year": 2024,
+     "says": "One of nine best doughnut shops in Brooklyn."
+    },
+    {
+     "source": "Only One Pen",
+     "author": "Alex Hysel",
+     "url": "https://onlyonepen.substack.com/p/top-10-bushwick-coffee-shops",
+     "year": 2025,
+     "says": "Phenomenal doughnuts; only later noticed the shop was vegan. Coffee is solid."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=41622930",
+    "date": "2026-07-10",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "caffe-panna",
+   "name": "Caffè Panna",
+   "addr": "16 Norman Ave",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "zip": "11222",
+   "lat": 40.724316,
+   "lon": -73.954629,
+   "cats": [
+    "italian",
+    "dessert"
+   ],
+   "feat": [
+    "late"
+   ],
+   "known": "Italian-style ice cream shop with flavors that change daily, espresso drinks and affogatos, and granita sundaes found only at this branch.",
+   "order": "An affogato, or the granita with soft serve",
+   "since": 2024,
+   "web": "https://www.caffepanna.com/",
+   "instagram": "caffepanna",
+   "phone": "(718) 362-6026",
+   "why": "Some of the best ice cream in the city, and the affogato makes it a coffee stop too.",
+   "room": "Mostly standing room, with a pickup window for pints.",
+   "best_time": "Wed to Sun afternoons; closed Mon and Tue",
+   "price": "Granita $8.50 (July 2024)",
+   "hours": "Wed-Sun 1:30pm-9:30pm",
+   "hours_src": "https://www.caffepanna.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/caffe-panna-greenpoint",
+     "year": 2024
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/07/16/caffe-panna/",
+     "year": 2024,
+     "says": "Welcomes the branch for its granitas and affogatos."
+    },
+    {
+     "source": "Time Out",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/restaurants/caffe-panna-1",
+     "year": 2025,
+     "says": "Reviewed as an ice cream shop worth going to."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50169553",
+    "date": "2026-10-03",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "head-hi",
+   "name": "Head Hi",
+   "addr": "146 Flushing Ave",
+   "boro": "Brooklyn",
+   "hood": "Fort Greene",
+   "zip": "11205",
+   "lat": 40.697543,
+   "lon": -73.970975,
+   "cats": [
+    "art",
+    "books"
+   ],
+   "feat": [
+    "nolaptop"
+   ],
+   "known": "Espresso bar inside an art and architecture bookshop by the Navy Yard, with a serious hi-fi, a yearly lamp show and no laptops or calls.",
+   "order": "An espresso while you browse the design books",
+   "since": 2018,
+   "web": "https://www.headhi.net/",
+   "instagram": "headhi_ny",
+   "phone": "(917) 909-0005",
+   "why": "A rare cafe that asks you to put the screen away and gives you design books and a great sound system instead.",
+   "room": "Books, zines and vintage Klipsch speakers. No laptops, tablets or phone calls.",
+   "best_time": "A weekday morning; closed Sun and Mon",
+   "price": null,
+   "hours": "Tue-Fri 8am-4pm, Sat 10am-5pm",
+   "hours_src": "https://www.headhi.net/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Okayplayer",
+     "author": null,
+     "url": "https://www.okayplayer.com/cities/best-brooklyn-coffee-shops",
+     "year": 2023,
+     "says": "Among Brooklyn's best coffee shops, for the books, the hi-fi and the no-device rule."
+    },
+    {
+     "source": "Bedford + Bowery",
+     "author": "Amanda Feinman",
+     "url": "https://bedfordandbowery.com/2019/07/coffee-books-and-art-find-a-nook-near-the-navy-yard/",
+     "year": 2019,
+     "says": "Already felt like a neighborhood favorite, with busy regulars."
+    },
+    {
+     "source": "Lampoon",
+     "author": "Enrico Chhibber",
+     "url": "https://lampoonmagazine.com/head-hi-fort-greene-brooklyn-alexandra-hodkowski-mosco-alcocer/",
+     "year": 2022,
+     "says": "Profile of a bookshop cafe built around its community."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.headhi.net/",
+    "date": "2026-12-22",
+    "what": "Site lists regular hours and closures for 24 to 26 Dec 2026"
+   },
+   "confidence": "high"
+  }
+ ],
+ "drop": [
+  {
+   "id": "la-cabra-roastery",
+   "name": "La Cabra Roastery",
+   "reason": "The coffee and cardamom bun are praised by Sprudge, Time Out and The Infatuation, but it belongs to a Danish group with well over six shops. Dropped on size, not quality."
+  },
+  {
+   "id": "devocion-williamsburg",
+   "name": "Devoción",
+   "reason": "Well liked by Time Out and The Infatuation and a handsome room, but the company runs more than six cafes. Dropped on size, not quality."
+  },
+  {
+   "id": "as-you-like",
+   "name": "As You Like",
+   "reason": "Open, and a nice idea, but I found no independent writer who went and loved it."
+  },
+  {
+   "id": "kinhfolk",
+   "name": "Kinhfolk",
+   "reason": "Open Thursday to Sunday. Only short opening notices found, no real endorsement yet."
+  },
+  {
+   "id": "joy-flower-pot",
+   "name": "Joy Flower Pot",
+   "reason": "New in 2026, with opening news only. Nobody independent has written about loving it yet."
+  },
+  {
+   "id": "peek-in-cafe",
+   "name": "Peek In Cafe",
+   "reason": "New in 2026. Only opening news and short previews found."
+  },
+  {
+   "id": "kuttley-house",
+   "name": "Kuttley House",
+   "reason": "Recent Yemeni cafe with opening coverage only; no critic or local writer found who recommends it for a reason."
+  },
+  {
+   "id": "cafe-alula",
+   "name": "Cafe Alula",
+   "reason": "One critic liked the backyard in 2021. I found no second endorsement, and comments on the food are mixed."
+  },
+  {
+   "id": "balkan-grind",
+   "name": "Balkan Grind",
+   "reason": "The Infatuation only previewed it without a visit in 2024. No real endorsement found."
+  },
+  {
+   "id": "lions-milk",
+   "name": "Lion's Milk",
+   "reason": "Popular, but the independent write-ups are mixed; one 2025 review found it underwhelming."
+  },
+  {
+   "id": "charlotte-patisserie",
+   "name": "Charlotte Patisserie",
+   "reason": "Called a Greenpoint favorite in passing, but the only longer piece found is from 2014 and nobody says what it does better than others. A near miss."
+  },
+  {
+   "id": "cafe-riviera",
+   "name": "Cafe Riviera",
+   "reason": "Old Polish bakery with one 2014 local mention. Affection for the place, but not enough evidence that it stands out."
+  },
+  {
+   "id": "pueblo-querido-coffee-roasters",
+   "name": "Pueblo Querido Coffee Roasters",
+   "reason": "The Infatuation praised the pandebono in 2024, but that is one endorsement, and 2026 local news reports a rent case and a lost lease at the group."
+  },
+  {
+   "id": "for-the-record",
+   "name": "For the Record",
+   "reason": "Coverage is about the record shop opening and its events. Nobody found praising it as a cafe."
+  },
+  {
+   "id": "last-place-on-earth",
+   "name": "Last Place on Earth",
+   "reason": "A board game room first. The coverage is listings and event news, not praise for the cafe."
+  },
+  {
+   "id": "hive-mind-books",
+   "name": "Hive Mind Books",
+   "reason": "A valued queer bookshop, but coverage is about its mission and opening. I found no two endorsements of it as a cafe."
+  },
+  {
+   "id": "jane-motorcycles",
+   "name": "Jane Motorcycles",
+   "reason": "Known for the theme. No recent, specific praise for the coffee or the room was found."
+  },
+  {
+   "id": "flower-cat",
+   "name": "Flower Cat",
+   "reason": "Local features cover the concept, not a visit that somebody loved. The city now lists it at 837 Manhattan Ave, so the address needs a check too."
+  },
+  {
+   "id": "the-concrete-jungle",
+   "name": "The Concrete Jungle - Coffee & Plant Shop",
+   "reason": "One line in a Bushwick coffee roundup and directory entries; no clear reason to cross town for it."
+  }
+ ],
+ "add": [
+  {
+   "name": "Radio Bakery",
+   "addr": "135 India St",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "zip": "11222",
+   "lat": 40.73227,
+   "lon": -73.955175,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Counter bakery with lines for its inventive croissants and focaccia sandwiches; a few stools and sidewalk tables, and it closes when sold out.",
+   "order": "Twice-baked pistachio croissant and a coffee",
+   "since": 2023,
+   "web": "https://radiobakery.nyc",
+   "instagram": "radiobakerynyc",
+   "phone": null,
+   "why": "Some of the best croissants in New York, worth the line.",
+   "room": "A few stools inside and tables on the sidewalk; mostly people eat and move on.",
+   "best_time": "A weekday near opening; weekend mornings have a line",
+   "price": null,
+   "hours": "Daily 7:30am-3:30pm or until sold out",
+   "hours_src": "https://radiobakery.nyc",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+     "year": 2026
+    },
+    {
+     "source": "Time Out",
+     "author": "Rachel Pelz",
+     "url": "https://www.timeout.com/newyork/restaurants/radio-bakery",
+     "year": 2026,
+     "says": "Four stars out of five."
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/03/brooklyn-bites-eight-great-new-school-bakeries-in-the-borough/",
+     "year": 2024,
+     "says": "Among the great new-school bakeries of Brooklyn."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50127974",
+    "date": "2026-12-09",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Land to Sea",
+   "addr": "402 Graham Ave",
+   "boro": "Brooklyn",
+   "hood": "Williamsburg",
+   "zip": "11211",
+   "lat": 40.716813,
+   "lon": -73.944753,
+   "cats": [
+    "chinese",
+    "art",
+    "community"
+   ],
+   "feat": [],
+   "known": "Cafe and art space run by two Asian American friends, with egg tarts, small pineapple buns, corn hojicha lattes and shows by local artists.",
+   "order": "Corn hojicha latte and an egg tart",
+   "since": 2021,
+   "web": "https://landtoseanyc.com",
+   "instagram": "landtoseanyc",
+   "phone": null,
+   "why": "Original Asian American drinks and pastries in a room that gives local artists real space.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": "Daily 8am-6pm",
+   "hours_src": "https://landtoseanyc.com",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/land-to-sea",
+     "year": 2026
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Nick Youssef",
+     "url": "https://www.bkmag.com/2023/01/24/land-to-sea/",
+     "year": 2023,
+     "says": "Feature on the cafe and the creative community around it."
+    },
+    {
+     "source": "Cool Hunting",
+     "author": "Kelly Pau",
+     "url": "https://coolhunting.com/culture/land-to-sea-diversifies-nycs-cafe-culture-creative-community/",
+     "year": 2021,
+     "says": "More than a cafe: it shows work by artists of color and builds community."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50115009",
+    "date": "2026-11-25",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Café Miguel",
+   "addr": "636 Grand St",
+   "boro": "Brooklyn",
+   "hood": "East Williamsburg",
+   "zip": "11211",
+   "lat": 40.711362,
+   "lon": -73.946691,
+   "cats": [
+    "latin"
+   ],
+   "feat": [
+    "laptop"
+   ],
+   "known": "Mexican cafe run by Miguel Guadarrama with his mother, known for house tortillas, chorizo breakfast burritos and coffee from Mexican beans.",
+   "order": "Chorizo breakfast burrito and a coffee",
+   "since": 2023,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "House-made tortillas and Mexican-grown coffee in a small family cafe people linger in.",
+   "room": "People on dates, people working, and a burrito on most tables.",
+   "best_time": null,
+   "price": "Mushroom and cactus quesadilla $11 (undated review)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/?p=75707",
+     "year": 2023,
+     "says": "Exceptional house tortillas from the owner and his mother."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Will Hartman",
+     "url": "https://www.theinfatuation.com/new-york/reviews/cafe-miguel",
+     "year": 2026
+    },
+    {
+     "source": "Eat This NY",
+     "author": "Brian Hoffman",
+     "url": "https://eatthisny.com/?p=24559",
+     "year": null,
+     "says": "Enjoyed the mushroom and cactus quesadilla and the Mexican coffee."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/guides/coffee-shops-nyc-for-doing-work",
+    "date": "2026-09-22",
+    "what": "Listed in a guide updated on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Salty Lunch Lady's Little Luncheonette",
+   "addr": "565 Woodward Ave",
+   "boro": "Queens",
+   "hood": "Ridgewood",
+   "zip": "11385",
+   "lat": 40.706774,
+   "lon": -73.908874,
+   "cats": [
+    "oldschool",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Mint-green daytime luncheonette by chef Dria Atencio, with a short sandwich list, layer cakes and salty-crusted pies on mismatched china.",
+   "order": "The Dill Party sandwich and a slice of cake",
+   "since": 2023,
+   "web": "https://saltylunchlady.com/",
+   "instagram": "saltylunchlady",
+   "phone": "(929) 337-7629",
+   "why": "A tiny owner-run lunch counter whose cakes, pies and sandwiches rank with the best in the city.",
+   "room": "Retro counter, mint walls and mismatched china.",
+   "best_time": "Early lunch; it is a short daytime service on some days only, so check first",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sweet City",
+     "author": "Mahira Rivers",
+     "url": "https://sweetcity.substack.com/p/salty-lunch-lady-luncheonette-cake",
+     "year": 2024,
+     "says": "A pastry critic on the chocolate marzipan cake and the salty crust of the pies."
+    },
+    {
+     "source": "Time Out",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/the-best-diners-and-luncheonettes-in-new-york-city",
+     "year": 2026,
+     "says": "Almost too cute, but the sandwiches win; one of the best luncheonettes."
+    },
+    {
+     "source": "Hell Gate",
+     "author": null,
+     "url": "https://hellgatenyc.com/salty-lunch-lady-dria-atencio-killer-sandwiches-cakes-ridgewood",
+     "year": 2023,
+     "says": "Killer sandwiches and cakes."
+    },
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/salty-lunch-ladys-luncheonette",
+     "year": 2024
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.timeout.com/newyork/restaurants/the-best-diners-and-luncheonettes-in-new-york-city",
+    "date": "2026-09-23",
+    "what": "Listed as open in a guide updated on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Loveless Coffees",
+   "addr": "86 Central Ave",
+   "boro": "Brooklyn",
+   "hood": "Bushwick",
+   "zip": "11206",
+   "lat": 40.70077,
+   "lon": -73.929908,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "roasts",
+    "outdoor"
+   ],
+   "known": "Pink-tiled Bushwick roastery cafe pouring its own light, Nordic-leaning coffees, with oatmeal and a few sidewalk seats.",
+   "order": "A pour-over of a house roast",
+   "since": null,
+   "web": "https://lovelesscoffees.coffee/",
+   "instagram": "loveless_coffees",
+   "phone": null,
+   "why": "A small Bushwick roaster whose light coffees hold up against far more famous names.",
+   "room": "About 12 tables, few plugs, quiet; better for a chat than a long work day.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-north-brooklyn-262429.html",
+     "year": 2025,
+     "says": "On most coffee people's list of local roasters; expert pour-overs in a pink room."
+    },
+    {
+     "source": "WFHish NYC",
+     "author": "Andy Hirschfeld",
+     "url": "https://wfhishnyc.substack.com/p/review-loveless-coffee",
+     "year": 2026,
+     "says": "The coffee stands out; few plugs, so better for catching up than working."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50132482",
+    "date": "2026-12-04",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Alita Cafe",
+   "addr": "797 Grand St",
+   "boro": "Brooklyn",
+   "hood": "East Williamsburg",
+   "zip": "11211",
+   "lat": 40.711887,
+   "lon": -73.94141,
+   "cats": [
+    "specialty",
+    "latin"
+   ],
+   "feat": [],
+   "known": "Small neighborhood cafe by two old friends, one a co-founder of Regalia roasters, with chorizo cheddar biscuits and a much-loved cookie.",
+   "order": "Coffee, the chocolate chip cookie, or the chorizo biscuit BEC",
+   "since": 2021,
+   "web": "https://www.alitacafe.com/",
+   "instagram": null,
+   "phone": null,
+   "why": "Consistently excellent coffee and home baking in a small cafe the block built its mornings around.",
+   "room": null,
+   "best_time": "Morning; the egg sandwich sells out by mid-afternoon",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Tasting Table",
+     "author": null,
+     "url": "https://www.tastingtable.com/1308124/best-coffee-shops-nyc-ranked/",
+     "year": 2023,
+     "says": "Ranked first in the city for consistent coffee, warmth and the chorizo biscuit."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Neha Talreja",
+     "url": "https://www.theinfatuation.com/new-york/reviews/alita-cafe",
+     "year": 2023
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50107342",
+    "date": "2026-08-11",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Paloma the Bakery",
+   "addr": "163 Nassau Ave",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "zip": "11222",
+   "lat": 40.725092,
+   "lon": -73.946806,
+   "cats": [
+    "dessert",
+    "specialty"
+   ],
+   "feat": [
+    "roasts"
+   ],
+   "known": "The baking home of a three-shop Greenpoint coffee roaster, with savory and sweet croissants that go well beyond the usual flavors.",
+   "order": "Hazelnut mocha croissant and a house-roasted coffee",
+   "since": 2024,
+   "web": "https://palomacoffeebakery.com",
+   "instagram": "palomacoffeebakery",
+   "phone": null,
+   "why": "Playful, well-made croissants with coffee from the same small local roaster.",
+   "room": null,
+   "best_time": null,
+   "price": "Hazelnut mocha croissant $7.50, spanakopita escargot $8 (Sept 2024)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/03/brooklyn-bites-eight-great-new-school-bakeries-in-the-borough/",
+     "year": 2024,
+     "says": "One of eight great new-school bakeries; the mocha croissant and spanakopita swirl."
+    },
+    {
+     "source": "Atlas Obscura",
+     "author": null,
+     "url": "https://atlasobscura.com/places/paloma-the-bakery-brooklyn",
+     "year": null,
+     "says": "Has its own entry there. Seen only in search results; the page did not load."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50147222",
+    "date": "2026-10-01",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Nick + Sons Bakery",
+   "addr": "892 Lorimer St",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "zip": "11222",
+   "lat": 40.723241,
+   "lon": -73.951199,
+   "cats": [
+    "french",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Croissant bakery by McCarren Park with an open kitchen, za'atar croissants, cardamom buns and standing counters instead of tables.",
+   "order": "Plain or za'atar croissant, or a cardamom bun",
+   "since": 2024,
+   "web": "https://www.nickandsonsbakery.com/",
+   "instagram": "nickandsonsbakery",
+   "phone": null,
+   "why": "Croissants with some of the best lamination in the city, a minute from the park.",
+   "room": "No seats inside, but plenty of counter space to stand and eat.",
+   "best_time": null,
+   "price": null,
+   "hours": "Daily 7:30am-2pm",
+   "hours_src": "https://www.nickandsonsbakery.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/nick-and-sons-bakery-mccarren-park",
+     "year": 2024
+    },
+    {
+     "source": "Resy",
+     "author": "Gabrielle Macafee",
+     "url": "https://blog.resy.com/ultimate-guides/best-eats-williamsburg-brooklyn/",
+     "year": 2026,
+     "says": "Some of its favorite baking in Brooklyn; do not miss the chewy cardamom buns."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/guides/best-croissants-nyc",
+    "date": "2026-11-12",
+    "what": "Listed in a guide updated on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Ceremonia Bakeshop",
+   "addr": "743 Driggs Ave",
+   "boro": "Brooklyn",
+   "hood": "Williamsburg",
+   "zip": "11211",
+   "lat": 40.712513,
+   "lon": -73.960671,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Family-run bakeshop with a light glazed cinnamon roll, mochi doughnuts and a saucy chorizo breakfast burrito made to order.",
+   "order": "Chorizo breakfast burrito with avocado, and a cinnamon roll",
+   "since": 2019,
+   "web": "https://www.ceremoniabakeshop.com",
+   "instagram": "ceremoniabakeshop",
+   "phone": "(347) 384-2212",
+   "why": "A small family bakery with a breakfast burrito and cinnamon roll that critics cross the borough for.",
+   "room": null,
+   "best_time": "Near opening; the cinnamon rolls sell out",
+   "price": "Burrito with avocado just under $20 (May 2025)",
+   "hours": "Wed-Fri 8:30am-4pm, Sat 9:30am-4pm, Sun 9:30am-3pm",
+   "hours_src": "https://www.ceremoniabakeshop.com",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/ceremonia-bakeshop",
+     "year": 2025
+    },
+    {
+     "source": "Food52",
+     "author": null,
+     "url": "https://vercel.food52.com/story/28734-snackshop-best-nyc-breakfast-burrito",
+     "year": null,
+     "says": "A burrito feature that also praises the cinnamon roll. Seen only as a search excerpt."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/guides/best-cinnamon-rolls-nyc",
+    "date": "2026-08-25",
+    "what": "Listed in a guide updated on this date"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "The Twisted Spine",
+   "addr": "306 Grand St",
+   "boro": "Brooklyn",
+   "hood": "Williamsburg",
+   "zip": "11211",
+   "lat": 40.712901,
+   "lon": -73.957255,
+   "cats": [
+    "books"
+   ],
+   "feat": [
+    "laptop",
+    "outdoor",
+    "alcohol"
+   ],
+   "known": "Horror bookshop and cafe with armchairs by an electric fireplace, a graveyard-themed patio, pandan lattes, beer and wine.",
+   "order": "Mary Shelley (pandan latte) and a zombie pie",
+   "since": 2025,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "The theme is done with real care: a deep horror bookshop with good coffee and a room you want to stay in.",
+   "room": "Black tin ceiling, armchairs, plenty of laptop space at the counter and a back patio.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Molly Fitzpatrick",
+     "url": "https://www.theinfatuation.com/new-york/reviews/the-twisted-spine",
+     "year": 2025
+    },
+    {
+     "source": "Hell Gate",
+     "author": null,
+     "url": "https://hellgatenyc.com/twisted-spine-horror-bookstore-williamsburg/",
+     "year": 2025,
+     "says": "Homey rather than scary, with a roomy backyard and readers settling in with new books."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/guides/coffee-shops-nyc-for-doing-work",
+    "date": "2026-09-22",
+    "what": "Listed in a guide updated on this date"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Edy's Grocer",
+   "addr": "136 Meserole Ave",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "zip": "11222",
+   "lat": 40.727435,
+   "lon": -73.950988,
+   "cats": [
+    "mideast"
+   ],
+   "feat": [],
+   "known": "Pastel Lebanese deli and coffee counter by chef Edouard Massih, with borek, man'oushe, dips and shelves of Middle Eastern pantry goods.",
+   "order": "Spinach and cheese borek with a coffee",
+   "since": null,
+   "web": "https://edysgrocer.com",
+   "instagram": "edysgrocer",
+   "phone": null,
+   "why": "Home-style Lebanese baking and mezze from a chef-owner, easy to turn into a coffee stop.",
+   "room": null,
+   "best_time": "A weekend brunch, or early on a weekday for borek",
+   "price": null,
+   "hours": "Tue-Fri 9am-7pm, Sat-Sun 10am-5pm",
+   "hours_src": "https://edysgrocer.com",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/edys-grocer",
+     "year": 2020
+    },
+    {
+     "source": "Time Out",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/restaurants/edys-grocer",
+     "year": 2024,
+     "says": "Deli, coffee shop and brunch spot in one; go early for flaky borek."
+    }
+   ],
+   "open_proof": {
+    "url": "https://greenpointers.com/2026/11/13/the-2026-thanksgiving-guide-for-greenpoint-and-williamsburg/",
+    "date": "2026-11-13",
+    "what": "Tagged in the local 2026 Thanksgiving food guide"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Moe's Doughs",
+   "addr": "126 Nassau Ave",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "zip": "11222",
+   "lat": 40.7245,
+   "lon": -73.948538,
+   "cats": [
+    "oldschool",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Plain neighborhood doughnut shop opened in 2014 by a former Peter Pan baker, with blueberry doughnuts and cheap egg sandwiches.",
+   "order": "Blueberry doughnut and a breakfast sandwich",
+   "since": 2014,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "Doughnuts critics rate level with Peter Pan's, usually without the line.",
+   "room": null,
+   "best_time": null,
+   "price": "Doughnuts $1.50 (Sept 2024)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/moes-doughs",
+     "year": 2022
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/2024/09/17/brooklyn-bites-the-boroughs-9-best-doughnut-shops/",
+     "year": 2024,
+     "says": "One of nine best doughnut shops in Brooklyn."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50013222",
+    "date": "2026-09-30",
+    "what": "City health inspection of the working kitchen on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "The Lot Radio Kiosk",
+   "addr": "17 Nassau Ave",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "zip": "11222",
+   "lat": 40.72282,
+   "lon": -73.95411,
+   "cats": [
+    "music",
+    "community"
+   ],
+   "feat": [
+    "outdoor",
+    "late",
+    "alcohol"
+   ],
+   "known": "Coffee and beer kiosk on a triangular lot beside an independent radio station, where you sit outside while DJs play live.",
+   "order": "An americano, or a beer once the sun goes down",
+   "since": 2016,
+   "web": "https://www.thelotradio.com/about",
+   "instagram": null,
+   "phone": null,
+   "why": "There is nowhere else in the city where you drink a coffee outdoors beside a live radio booth.",
+   "room": "Outdoor only: tables and chairs on an open lot. The setting is the draw, more than the coffee.",
+   "best_time": "A dry, mild afternoon",
+   "price": null,
+   "hours": "Daily 10am-midnight",
+   "hours_src": "https://www.thelotradio.com/about",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": null,
+     "url": "https://www.theinfatuation.com/new-york/reviews/the-lot-radio",
+     "year": 2017
+    },
+    {
+     "source": "Okayplayer",
+     "author": null,
+     "url": "https://www.okayplayer.com/cities/best-brooklyn-coffee-shops",
+     "year": 2023,
+     "says": "Included among the best coffee shops in Brooklyn."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.thelotradio.com/about",
+    "date": "2026-12-22",
+    "what": "Site says the outdoor kiosk is open every day; the live schedule is dated today"
+   },
+   "confidence": "medium"
+  }
+ ],
+ "considered": [
+  {
+   "name": "Three Legged Cat",
+   "hood": "East Williamsburg",
+   "why_not": "Strongest near miss. Small multi-roaster bar, open daily 8am to 6pm, praised by Sprudge, but I found only that one outlet."
+  },
+  {
+   "name": "Obscure Coffee Roasters",
+   "hood": "Bushwick",
+   "why_not": "Near miss. Tiny roaster with Puerto Rican coffees and excellent public scores, but only trade news (Daily Coffee News) has covered it."
+  },
+  {
+   "name": "Cholita",
+   "hood": "Ridgewood",
+   "why_not": "Near miss. Sibling-run Ecuadorian cafe, named favorite cafe by chef Yara Herrera in NYC Tourism; no second endorsement found."
+  },
+  {
+   "name": "PPL",
+   "hood": "Williamsburg",
+   "why_not": "Near miss. The Infatuation rates the espresso and Japanese teas highly; no second endorsement found."
+  },
+  {
+   "name": "Nhà Minh",
+   "hood": "Ridgewood",
+   "why_not": "Near miss. The Infatuation loves the iced coffee and pandan cookies but not all the food; the only other article found needs a login and could not be read."
+  },
+  {
+   "name": "Altbau",
+   "hood": "Williamsburg",
+   "why_not": "Near miss. The Infatuation puts its bread among the best in the city, but it opened in autumn 2026 and no second critic was found."
+  },
+  {
+   "name": "Bakeri",
+   "hood": "Greenpoint, Williamsburg, Ridgewood",
+   "why_not": "Open and long liked, but every endorsement found is from 2017 or earlier."
+  },
+  {
+   "name": "Odd Fox Coffee",
+   "hood": "Greenpoint",
+   "why_not": "Pleasant laptop cafe with two kind reviews, but neither gives a reason to cross town."
+  },
+  {
+   "name": "Jessi's Coffee Shop",
+   "hood": "East Williamsburg",
+   "why_not": "Cash-only deli counter with a chorizo burrito The Infatuation loves. One endorsement, and more deli than cafe."
+  },
+  {
+   "name": "La Cantine",
+   "hood": "Bushwick",
+   "why_not": "Pretty luncheonette with design and opening coverage; no clear food or coffee endorsement could be read."
+  },
+  {
+   "name": "Kijitora",
+   "hood": "Williamsburg and elsewhere",
+   "why_not": "Good matcha and yuzu drinks, but it is now at five shops and praise is thin."
+  },
+  {
+   "name": "Dayglow",
+   "hood": "Bushwick",
+   "why_not": "Praised by Sprudge, but it is part of a multi-city group, not a small local place."
+  },
+  {
+   "name": "La Bicyclette Bakery",
+   "hood": "Williamsburg",
+   "why_not": "Excellent baguettes and croissants per The Infatuation, but takeaway only with four shops; no second endorsement collected."
+  },
+  {
+   "name": "Smør Bakery",
+   "hood": "Williamsburg",
+   "why_not": "The praise is for the East Village shop, not this one."
+  },
+  {
+   "name": "Birdee",
+   "hood": "Williamsburg",
+   "why_not": "Very good pastry per The Infatuation, but from a large restaurant group and described as a bit corporate."
+  },
+  {
+   "name": "Common Meadows Creamery",
+   "hood": "Williamsburg",
+   "why_not": "Superb gelato by one critic's account, but it is not a cafe."
+  },
+  {
+   "name": "Field Study Coffee",
+   "hood": "East Williamsburg",
+   "why_not": "Reservation-only coffee tastings, opened 2026. News coverage only so far."
+  },
+  {
+   "name": "Driftaway Coffee",
+   "hood": "Greenpoint",
+   "why_not": "Respected roaster, but the tasting room opens weekends only and the praise is for the beans."
+  },
+  {
+   "name": "Sieve Cafe",
+   "hood": "Ridgewood",
+   "why_not": "The Infatuation likes the banana cream matcha but says the room is not one to linger in."
+  },
+  {
+   "name": "Kitaro",
+   "hood": "Bushwick",
+   "why_not": "New Japanese rice ball cafe with no independent write-up yet. Worth another look in 2027."
+  },
+  {
+   "name": "High & Dry",
+   "hood": "Bushwick",
+   "why_not": "Alcohol-free cafe open late; coverage is a profile and one work-from-cafe review."
+  },
+  {
+   "name": "Syrena Bakery",
+   "hood": "Greenpoint",
+   "why_not": "Polish bakery with well-known paczki, but takeaway only."
+  },
+  {
+   "name": "Lella Alimentari",
+   "hood": "Williamsburg",
+   "why_not": "Good Italian sandwiches, but the endorsements are from 2019 and before."
+  },
+  {
+   "name": "Ashbox Cafe",
+   "hood": "Greenpoint",
+   "why_not": "Reported closed in August 2026."
+  },
+  {
+   "name": "Drip",
+   "hood": "Bushwick",
+   "why_not": "Much loved pour-over bar; the Bushwick shop closed in late 2024."
+  },
+  {
+   "name": "L'Imprimerie",
+   "hood": "Bushwick",
+   "why_not": "Permanently closed."
+  }
+ ]
+}

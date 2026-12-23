@@ -1,0 +1,426 @@
+[
+{
+"id": "egidio-pastry-shop",
+"name": "Egidio Pastry Shop",
+"addr": "622 E 187th St",
+"boro": "Bronx",
+"hood": "Belmont",
+"zip": "10458",
+"cats": [
+"italian",
+"oldschool",
+"dessert"
+],
+"feat": [],
+"known": "The oldest pastry shop on Arthur Avenue, open since 1912: espresso and cappuccino beside cases of cannoli, sfogliatelle and Italian cookies, with a few seats by the window.",
+"order": "Cappuccino with chocolate mousse cake; rainbow cookies to take home",
+"since": 1912,
+"web": "https://www.egidiopastry.com",
+"src": [
+"https://www.egidiopastry.com",
+"https://www.theinfatuation.com/new-york/reviews/egidio-pastry-shop",
+"https://www.yelp.com/biz/egidio-pastry-shop-bronx"
+],
+"chk": 2,
+"scores": [
+"Google 4.2/5 (343)",
+"Tripadvisor 4.5/5 (54)"
+]
+},
+{
+"id": "delillo-pastry-shop",
+"name": "DeLillo Pastry Shop",
+"addr": "610 E 187th St",
+"boro": "Bronx",
+"hood": "Belmont",
+"zip": "10458",
+"cats": [
+"italian",
+"oldschool",
+"dessert"
+],
+"feat": [
+"outdoor"
+],
+"known": "Family-run Italian pastry shop from 1925 with a spacious sit-down caffe: foamy cappuccinos, gelato and trays of pignoli cookies just off Arthur Avenue.",
+"order": "Cappuccino with pignoli cookies, a lobster tail or cannoli",
+"since": 1925,
+"web": "https://www.delillopastryshop.com",
+"src": [
+"https://www.delillopastryshop.com/contact-us",
+"https://www.nyctourism.com/places/delillo-pastry-shop",
+"https://www.bxtimes.com/nyc-real-little-italy-arthur-avenue-family-shops-keep-tradition-alive/"
+],
+"chk": 2,
+"scores": [
+"Google 4.5/5 (519)",
+"Tripadvisor 4.5/5 (97)"
+]
+},
+{
+"id": "prince-coffee-house",
+"name": "Prince Coffee House",
+"addr": "2306 Arthur Ave",
+"boro": "Bronx",
+"hood": "Belmont",
+"zip": "10458",
+"cats": [
+"mediterranean"
+],
+"feat": [
+"late",
+"laptop",
+"outdoor"
+],
+"known": "Table-service European coffee house on Arthur Avenue with tin Turkish coffee cups hanging from the ceiling, Viennese cappuccinos, cakes and a basement quiet room for laptops.",
+"order": "Viennese cappuccino with the coconut Raffaello cake",
+"since": null,
+"web": "https://www.princecoffeehouse.com",
+"src": [
+"https://www.yelp.com/biz/prince-coffee-house-bronx",
+"https://www.theinfatuation.com/new-york/reviews/prince-coffee-house",
+"https://thefordhamram.com/culture/prince-coffee-house-offers-a-glimpse-of-italian-culture-right-in-our-own-backyard/"
+],
+"chk": 2,
+"scores": [
+"Google 4.5/5 (1073)",
+"Tripadvisor 4.5/5 (8)"
+]
+},
+{
+"id": "bledix-gaming-cafe",
+"name": "Bledix Gaming Cafe",
+"addr": "608 E Fordham Rd",
+"boro": "Bronx",
+"hood": "Belmont",
+"zip": "10458",
+"cats": [
+"games"
+],
+"feat": [
+"late",
+"laptop"
+],
+"known": "Tirana-style gaming cafe from an Albanian owner: Lavazza espresso and frappes up front, rentable gaming PCs and consoles behind, a study spot by day and hangout at night.",
+"order": "Greek frappe or iced matcha latte, with tiramisu",
+"since": null,
+"web": "https://www.bledixgamingcafe.com/",
+"src": [
+"https://www.bxtimes.com/bledix-gaming-cafe-creates-a-neighborhood-hangout/",
+"https://www.bledixgamingcafe.com/",
+"https://bronxlittleitaly.com/merchants/specialty-stores/bledix-gaming-cafe/"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "nefer-bookcafe",
+"name": "Nefer Bookcafé",
+"addr": "694 E 241st St",
+"boro": "Bronx",
+"hood": "Wakefield",
+"zip": "10470",
+"cats": [
+"books"
+],
+"feat": [],
+"known": "Black woman-owned bookstore cafe steps from the Wakefield-241st St station, pairing espresso drinks with shelves strong on history and nonfiction, and hosting community gatherings.",
+"order": "A house specialty latte or a classic cappuccino",
+"since": 2025,
+"web": "https://www.neferbookcafe.com",
+"src": [
+"https://www.neferbookcafe.com",
+"https://www.bxtimes.com/nefer-bookcafe-wakefield-much-needed-third-space/",
+"https://hoodline.com/2026/08/wakefield-bookcafe-s-crown-affair-turns-braids-into-a-block-party/"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "mottley-kitchen",
+"name": "Mottley Kitchen",
+"addr": "402 E 140th St",
+"boro": "Bronx",
+"hood": "Mott Haven",
+"zip": "10454",
+"cats": [
+"community"
+],
+"feat": [
+"laptop"
+],
+"known": "Big, sunny Mott Haven cafe and catering kitchen that works as the neighborhood's living room, with house-baked pastries, Bronx-made merchandise and a Moroccan-spiced coffee.",
+"order": "Spiced Moroccan coffee and the rancheros egg sandwich",
+"since": null,
+"web": "https://www.mottleykitchen.com",
+"src": [
+"https://www.eventbrite.com/e/craft-chat-bring-your-own-craft-tickets-2000321590725",
+"https://luma.com/ybxmjwls",
+"https://www.restaurantji.com/ny/bronx/mottley-kitchen-/"
+],
+"chk": 2,
+"scores": [
+"Google 4.7/5 (783)",
+"Tripadvisor 4.5/5 (8)"
+]
+},
+{
+"id": "mae-mae-cafe-plant-shop",
+"name": "Mae Mae Café & Plant Shop",
+"addr": "2417 Third Ave",
+"boro": "Bronx",
+"hood": "Mott Haven",
+"zip": "10451",
+"cats": [
+"vegan",
+"plants"
+],
+"feat": [
+"alcohol"
+],
+"known": "Plant-based cafe that is also a plant shop, run by caterer Great Performances with produce from its own upstate organic farm and a Latin-leaning menu.",
+"order": "House-baked vegan pastry with coffee; the menu rotates seasonally",
+"since": 2022,
+"web": "https://www.maemaecafe.com",
+"src": [
+"https://nycrestaurantinspections.com/facility/mae-mae-cafe",
+"https://www.liveshowsnearme.com/open-mics/mae-mae-cafe-and-plant-shop-comedy-open-mic-bronx",
+"https://www.facebook.com/maemaecafe/"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "the-boogie-down-grind-cafe",
+"name": "The Boogie Down Grind Café",
+"addr": "868 Hunts Point Ave",
+"boro": "Bronx",
+"hood": "Hunts Point",
+"zip": "10474",
+"cats": [
+"community",
+"music",
+"art"
+],
+"feat": [
+"alcohol"
+],
+"known": "Majora Carter's Hunts Point cafe-bar with a South Bronx hip-hop flavor, built as a neighborhood third space with weekly open mics, art shows and community events.",
+"order": "Latte or matcha with a grilled cheese; beer and wine too",
+"since": null,
+"web": "https://www.boogiedowngrind.com",
+"src": [
+"https://www.corner.inc/place/psks4v53T7Az",
+"https://ma.to/venue/boogiedowngrind",
+"https://venunite.com/ny/venues/boogie-down-grind-bronx-ny"
+],
+"chk": 2,
+"scores": [
+"Google 4.7/5 (472)"
+]
+},
+{
+"id": "clipper-coffee",
+"name": "Clipper Coffee",
+"addr": "274 City Island Ave",
+"boro": "Bronx",
+"hood": "City Island",
+"zip": "10464",
+"cats": [
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "City Island's salty little coffee house brews beans its owner roasts himself as Bronx Roasting Company, sourced from a friend's organic farm in Colombia.",
+"order": "Cappuccino or cold brew made with the house-roasted Colombian beans",
+"since": 2018,
+"web": "https://bronxroastingcompany.squarespace.com",
+"src": [
+"https://longisland.news12.com/2026/07/27/made-in-the-bronx-bronx-roasting-company-brings-locally-roasted-coffee-to-city-island/1W7kWxDEAfBZcOuIIqBsHk",
+"https://hoodline.com/2026/07/wall-street-survivor-s-bronx-bean-bet-wakes-up-city-island-7034885/",
+"https://www.facebook.com/clippercoffeenyc/"
+],
+"chk": 2,
+"scores": [
+"Google 4.8/5 (204)",
+"Tripadvisor 3.0/5 (1)"
+]
+},
+{
+"id": "la-casa-del-caffe",
+"name": "La Casa del Caffè",
+"addr": "1036 Morris Park Ave",
+"boro": "Bronx",
+"hood": "Morris Park",
+"zip": "10461",
+"cats": [
+"italian",
+"oldschool"
+],
+"feat": [
+"late",
+"cashonly"
+],
+"known": "Old-neighborhood Italian espresso bar where owner-barista Anna Agovino pulls shots regulars call the city's best, with Italian news and sports on the TV.",
+"order": "Espresso, or a cappuccino dusted with cinnamon",
+"since": null,
+"web": null,
+"src": [
+"https://www.storyhunt.io/en/articles/best-coffee-in-the-bronx",
+"https://www.cbsnews.com/newyork/news/casa-del-caffe-the-dig"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (224)",
+"Tripadvisor 4.5/5 (6)"
+]
+},
+{
+"id": "sheza-coffee-house",
+"name": "Sheza Coffee House",
+"addr": "6050 Riverdale Ave",
+"boro": "Bronx",
+"hood": "Riverdale",
+"zip": "10471",
+"cats": [
+"southasia"
+],
+"feat": [],
+"known": "Pakistani-American owner's flower-ceilinged North Riverdale cafe, known for a family-recipe whipped coffee with spiced foam and proper desi chai.",
+"order": "Whipped coffee with spiced foam, or desi chai",
+"since": 2022,
+"web": null,
+"src": [
+"https://thesciencesurvey.com/spotlight/2025/07/03/love-at-first-sip-a-profile-of-sheza-coffee-house/",
+"https://bxtimes.com/new-sheza-coffee-house-riverdale",
+"https://timeout.com/newyork/news/get-pakistani-style-whipped-coffee-at-this-new-spot-in-the-bronx-051822"
+],
+"chk": 1,
+"scores": [
+"Google 4.4/5 (378)"
+]
+},
+{
+"id": "every-thing-goes-book-cafe-neighborhood-stage",
+"name": "Every Thing Goes Book Cafe & Neighborhood Stage",
+"addr": "208 Bay St",
+"boro": "Staten Island",
+"hood": "Tompkinsville",
+"zip": "10301",
+"cats": [
+"books",
+"music",
+"community"
+],
+"feat": [
+"outdoor"
+],
+"known": "Three rooms of used books, vinyl and a listening station around a fair-trade coffee counter, with a small stage for open mics, poetry and concerts.",
+"order": "Equal Exchange fair-trade coffee or one of 30-plus teas",
+"since": null,
+"web": "https://www.etgstores.com/bookcafe/",
+"src": [
+"https://www.etgstores.com/bookcafe/",
+"https://www.timeout.com/newyork/shopping/every-thing-goes-book-cafe-and-neighborhood-stage"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (320)",
+"Tripadvisor 3.9/5 (11)"
+]
+},
+{
+"id": "the-vintage-tea-parlour",
+"name": "The Vintage Tea Parlour",
+"addr": "23 Nelson Ave",
+"boro": "Staten Island",
+"hood": "Great Kills",
+"zip": "10308",
+"cats": [
+"tea"
+],
+"feat": [],
+"known": "Reservation-only afternoon tea parlour filled with vintage furniture and decor, serving timed tea services plus tea-leaf readings, bingo nights and a monthly book club.",
+"order": "Afternoon tea: pot of tea, finger sandwiches, scone, petit fours",
+"since": null,
+"web": null,
+"src": [
+"https://www.opentable.com/r/the-vintage-tea-staten-island"
+],
+"chk": 1,
+"scores": [
+"OpenTable 5.0/5 (49)"
+]
+},
+{
+"id": "bloom-cafe",
+"name": "Bloom Cafe",
+"addr": "1203 Bay St",
+"boro": "Staten Island",
+"hood": "Rosebank",
+"zip": "10305",
+"cats": [
+"vegan"
+],
+"feat": [],
+"known": "Meat-free Rosebank cafe with a clearly marked, mostly vegan breakfast menu and vegan pastries, plus a quiet plant-filled back room.",
+"order": "Vegan potato, egg and cheese wrap with a Spanish latte",
+"since": null,
+"web": null,
+"src": [
+"https://spinach.guide/venues/bloom-cafe-142969/",
+"https://joe.coffee/locations/ny/staten-island/bloom-cafe-staten-island"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "on-your-mark-cafe-chocolatiers",
+"name": "On Your Mark Cafe & Chocolatiers",
+"addr": "639 Forest Ave",
+"boro": "Staten Island",
+"hood": "West Brighton",
+"zip": "10310",
+"cats": [
+"community",
+"dessert"
+],
+"feat": [],
+"known": "Nonprofit cafe and chocolate shop run by On Your Mark, which trains and employs people with developmental disabilities; inexpensive breakfasts up front, a chocolate room in back.",
+"order": "Coffee and pancakes, then a box of house-made chocolates",
+"since": null,
+"web": "https://www.onyourmark.org",
+"src": [
+"https://www.onyourmark.org",
+"https://whereyoueat.com/on-your-mark-13152.html"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "flower-lab-coffee",
+"name": "Flower Lab Coffee",
+"addr": "95 Page Ave",
+"boro": "Staten Island",
+"hood": "Pleasant Plains",
+"zip": "10309",
+"cats": [
+"plants"
+],
+"feat": [],
+"known": "South Shore florist and espresso bar in one room, begun in the owner's garage, selling made-to-order bouquets alongside lattes, matcha and coffee-and-flower combos.",
+"order": "Bumblebee (coffee with fresh orange juice) and a mini bouquet",
+"since": null,
+"web": null,
+"src": [
+"https://briefly-prod.herokuapp.com/anchor/NYC_food/story/staten-island-mom-built-a-gourmet-coffee-business-out-of-her-garage-the-flower-lab",
+"https://joe.coffee/locations/ny/staten-island/flower-lab-coffee-staten-island",
+"https://www.atly.com/location/FlowerLabCoffee"
+],
+"chk": 1,
+"scores": [
+"Birdeye 4.4/5 (38)"
+]
+}
+]

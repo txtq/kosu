@@ -1,0 +1,667 @@
+[
+{
+"id": "sweetleaf-coffee-roasters",
+"name": "Sweetleaf Coffee Roasters",
+"addr": "10-93 Jackson Ave",
+"boro": "Queens",
+"hood": "Long Island City",
+"zip": "11101",
+"cats": [
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "The original Sweetleaf: a salvage-decor corner shop in Long Island City that roasts its own beans and is known for its Rocket Fuel cold brew.",
+"order": "Rocket Fuel, the chicory-and-maple cold brew",
+"since": 2008,
+"web": "https://www.sweetleafcoffee.com/",
+"src": [
+"https://www.sweetleafcoffee.com/",
+"https://www.instagram.com/reel/DgC-lQwlGCt/",
+"https://www.restaurantji.com/ny/long-island-city/sweetleaf-coffee-roasters-/"
+],
+"chk": 2,
+"scores": [
+"Google 4.4/5 (480)",
+"Tripadvisor 4.2/5 (45)"
+]
+},
+{
+"id": "under-pressure-coffee",
+"name": "Under Pressure Coffee",
+"addr": "30-19 31st Ave",
+"boro": "Queens",
+"hood": "Astoria",
+"zip": "11106",
+"cats": [
+"mediterranean",
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "Greek-owned espresso bar that roasts its own European-leaning blend and pours the freddo espresso, freddo cappuccino and frappe Astoria's Greek community grew up on.",
+"order": "Freddo cappuccino",
+"since": null,
+"web": null,
+"src": [
+"https://www.thenationalherald.com/mike-papadopoulos-on-under-pressures-future-and-win-for-best-cafe-in-astoria/",
+"https://www.restaurantji.com/ny/astoria/under-pressure-espresso-bar-/",
+"https://order.online/en-US/store/under-pressure-coffee-31st-avenue-23703851"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "little-flower-cafe",
+"name": "Little Flower Cafe",
+"addr": "25-35 36th Ave",
+"boro": "Queens",
+"hood": "Astoria",
+"zip": "11106",
+"cats": [
+"southasia",
+"specialty"
+],
+"feat": [],
+"known": "Halal all-day cafe from the family behind Sami's Kabab House, threading Afghan flavors like pink chai, cardamom and firni custard through a specialty coffee menu.",
+"order": "Afghan pink chai and the firni-filled cardamom doughnut",
+"since": 2022,
+"web": null,
+"src": [
+"https://mio.travel/p/little-flower-cafe",
+"https://www.restaurantji.com/ny/queens/little-flower-/",
+"https://starved.io/nyc/restaurant/50162392/little_flower_cafe"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (773)",
+"Tripadvisor 4.0/5 (1)"
+]
+},
+{
+"id": "3coffee-roasters",
+"name": ":3Coffee Roasters",
+"addr": "30-27 Steinway St",
+"boro": "Queens",
+"hood": "Astoria",
+"zip": "11103",
+"cats": [
+"latin",
+"specialty"
+],
+"feat": [],
+"known": "Tiny Colombian-run coffee bar built around beans sourced from Colombia and house-made Colombian pastries; the Astoria original of a small independent group.",
+"order": "A Colombian espresso",
+"since": null,
+"web": null,
+"src": [
+"https://www.restaurantji.com/ny/queens/3coffee-100-caf-de-colombia-/",
+"https://qns.com/2026/08/astoria-3coffee-roasters-halletts-point/",
+"https://manhattanmetro.org/best-matcha-in-astoria"
+],
+"chk": 2,
+"scores": [
+"Yelp 4.5/5 (15)"
+]
+},
+{
+"id": "chateau-le-woof",
+"name": "Château le Woof",
+"addr": "31-01 Vernon Blvd",
+"boro": "Queens",
+"hood": "Astoria",
+"zip": "11106",
+"cats": [
+"animals"
+],
+"feat": [],
+"known": "Self-described first dog cafe in the US: a coffee bar and pet boutique with a separate off-leash play room, across from Socrates Sculpture Park.",
+"order": "Cappuccino for you, something from the dog menu for them",
+"since": 2015,
+"web": "https://www.chateaulewoof.com/",
+"src": [
+"https://www.chateaulewoof.com/",
+"https://www.corner.inc/place/pDuXzaeLc564",
+"https://www.facebook.com/chateaulewoof/"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (813)",
+"Tripadvisor 4.3/5 (4)"
+]
+},
+{
+"id": "melting-cups",
+"name": "Melting Cups",
+"addr": "43-45 40th St",
+"boro": "Queens",
+"hood": "Sunnyside",
+"zip": "11104",
+"cats": [
+"art"
+],
+"feat": [],
+"known": "Black-owned cafe that grew out of a coffee cart, with a back lounge and gallery called All the While showing local artists.",
+"order": null,
+"since": 2024,
+"web": "https://www.instagram.com/meltingcups",
+"src": [
+"https://www.meetup.com/silentbookclubnyc/events/317527854/",
+"https://qns.com/2024/11/sunnysides-new-cafe-and-art-hub-melting-cups-blends-culture-creativity-and-community/",
+"https://joe.coffee/locations/ny/sunnyside/melting-cups-sunnyside"
+],
+"chk": 2,
+"scores": [
+"Yelp 5.0/5 (9)"
+]
+},
+{
+"id": "kora",
+"name": "Kora",
+"addr": "45-12 Greenpoint Ave",
+"boro": "Queens",
+"hood": "Sunnyside",
+"zip": "11104",
+"cats": [
+"seasia",
+"dessert"
+],
+"feat": [],
+"known": "Filipino-inspired bakery that began as a waitlisted pop-up in a Woodside apartment; the flan-filled donuts and ube bakes still draw weekend lines.",
+"order": "Leche flan donut",
+"since": 2025,
+"web": "https://www.instagram.com/fromkora/",
+"src": [
+"https://www.corner.inc/place/pq6o5KgSGr24",
+"https://mio.travel/p/kora",
+"https://qns.com/2025/03/koras-sweet-debut-sunnyside-bakery-with-filipino-inspired-donuts-opens-first-brick-and-mortar-location/"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (998)"
+]
+},
+{
+"id": "969-nyc-coffee",
+"name": "969 NYC Coffee",
+"addr": "37-61 80th St",
+"boro": "Queens",
+"hood": "Jackson Heights",
+"zip": "11372",
+"cats": [
+"japanese"
+],
+"feat": [],
+"known": "Small Japanese cafe in Jackson Heights pairing espresso and matcha with heart-shaped onigiri and rice-wrapped onigiri sandwiches.",
+"order": "An onigiri sandwich with a latte",
+"since": null,
+"web": null,
+"src": [
+"https://www.restaurantji.com/ny/jackson-heights/969-nyc-coffee-/",
+"https://foodeist.com/place/969-nyc-coffee",
+"https://thebeaconfhhs.org/category/beacons-bites/"
+],
+"chk": 2,
+"scores": [
+"Yelp 4.5/5 (423)"
+]
+},
+{
+"id": "espresso-77",
+"name": "Espresso 77",
+"addr": "35-57 77th St",
+"boro": "Queens",
+"hood": "Jackson Heights",
+"zip": "11372",
+"cats": [
+"art"
+],
+"feat": [
+"late",
+"alcohol"
+],
+"known": "Jackson Heights' living room: an espresso and wine bar whose Gallery 77 walls rotate local artists and host monthly neighborhood art talks.",
+"order": "Honey Mint Limonata, or a cappuccino that becomes a glass of wine",
+"since": null,
+"web": "https://www.espresso77.com/",
+"src": [
+"https://www.espresso77.com/",
+"https://www.corner.inc/place/pp2dYAQGDBhX",
+"https://therepressions.substack.com/p/friday-december-11th-at-espresso"
+],
+"chk": 2,
+"scores": [
+"Yelp 3.0/5 (498)"
+]
+},
+{
+"id": "santuario-cafe",
+"name": "Santuario Cafe",
+"addr": "81-17 37th Ave",
+"boro": "Queens",
+"hood": "Jackson Heights",
+"zip": "11372",
+"cats": [
+"latin"
+],
+"feat": [],
+"known": "Colombian-inspired cafe near the 82nd St station serving specialty coffee, baked empanadas and Japanese matcha.",
+"order": "A matcha and a baked empanada",
+"since": 2026,
+"web": null,
+"src": [
+"https://www.whatsopening.com/opening/santuario-cafe-queens-ny",
+"https://nycrestaurantinspections.com/inspection/santuario-cafe-20260829",
+"https://www.facebook.com/jacksonheightsinsider/posts/new-restaurants-caf%C3%A9s-shopping-and-fitness-studios-have-arrived-in-jackson-heigh/122174877992820127/"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "cannelle-patisserie",
+"name": "Cannelle Patisserie",
+"addr": "75-59 31st Ave",
+"boro": "Queens",
+"hood": "Jackson Heights",
+"zip": "11370",
+"cats": [
+"french",
+"dessert"
+],
+"feat": [],
+"known": "Serious French patisserie hiding in a strip mall on the Jackson Heights border, known for baguettes, croissants and canelés at neighborhood prices.",
+"order": "Croissant or pain au chocolat, plus a canelé",
+"since": null,
+"web": "https://cannellepatisserie.com/",
+"src": [
+"https://cannellepatisserie.com/",
+"https://www.toasttab.com/cannelle-patisserie-jackson-heights-75-59-31st-ave",
+"https://happy-hour.nyc/deals/best-bakery-nyc"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (1779)",
+"Tripadvisor 4.5/5 (88)"
+]
+},
+{
+"id": "qahwah-valley",
+"name": "Qahwah Valley",
+"addr": "75-15 37th Ave",
+"boro": "Queens",
+"hood": "Jackson Heights",
+"zip": "11372",
+"cats": [
+"mideast"
+],
+"feat": [],
+"known": "Roomy, ornate Yemeni coffee house from a two-shop New York group, pouring cardamom-spiced Adeni chai and Yemeni coffees late into the night, alcohol-free.",
+"order": null,
+"since": null,
+"web": "https://www.qahwahvalley.com",
+"src": [
+"https://www.facebook.com/61563294219213/",
+"https://www.instagram.com/reel/DgfcczFhZUO/",
+"https://www.eventbrite.com/o/batabeet-122026000292"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "fang-gourmet-tea",
+"name": "Fang Gourmet Tea",
+"addr": "36-60 Main St",
+"boro": "Queens",
+"hood": "Flushing",
+"zip": "11354",
+"cats": [
+"tea",
+"chinese"
+],
+"feat": [],
+"known": "Flushing's connoisseur tea room: staff brew Taiwanese and Chinese teas gongfu-style at the tasting table and explain every leaf and pot.",
+"order": "A seated tasting of Taiwanese high-mountain oolong",
+"since": null,
+"web": "https://www.fangtea.com",
+"src": [
+"https://www.fangtea.com",
+"https://www.timeout.com/newyork/shopping/fang-gourmet-tea"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (61)"
+]
+},
+{
+"id": "kong-sihk-tong",
+"name": "Kong Sihk Tong",
+"addr": "42-35 Main St",
+"boro": "Queens",
+"hood": "Flushing",
+"zip": "11355",
+"cats": [
+"chinese"
+],
+"feat": [
+"late"
+],
+"known": "Pastel, retro-styled Hong Kong cha chaan teng where milk tea, pineapple buns and salted-egg lava French toast anchor an all-day cafe menu.",
+"order": "Golden lava French toast with Hong Kong milk tea",
+"since": null,
+"web": null,
+"src": [
+"https://theinfatuation.com/new-york/reviews/kong-sikh-tong-flushing",
+"https://wanderlog.com/place/details/5778265/kong-sihk-tong"
+],
+"chk": 1,
+"scores": [
+"Google 4.3/5 (528)"
+]
+},
+{
+"id": "kokoro-cat-cafe",
+"name": "Kokoro Cat Café",
+"addr": "133-36 37th Ave",
+"boro": "Queens",
+"hood": "Flushing",
+"zip": "11354",
+"cats": [
+"animals",
+"japanese"
+],
+"feat": [],
+"known": "Queens' first cat cafe, a Japanese-inspired lounge inside Tangram mall where timed sessions are spent with adoptable rescue cats.",
+"order": "A 40-minute session; add the Japanese drink package",
+"since": 2025,
+"web": "https://www.kokorocatcafe.com",
+"src": [
+"https://www.kokorocatcafe.com/faq",
+"https://qns.com/2025/07/celebrate-national-kitten-day-queens-cat-cafes/"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.0/5 (8)"
+]
+},
+{
+"id": "florist-bar-co",
+"name": "Florist Bar Co.",
+"addr": "135-18 Northern Blvd",
+"boro": "Queens",
+"hood": "Flushing",
+"zip": "11354",
+"cats": [
+"plants"
+],
+"feat": [
+"late",
+"alcohol"
+],
+"known": "Flower shop and cafe in one: fresh and preserved blooms sold up front, lattes by day, and a serious whisky bar after dark.",
+"order": "Crème brûlée latte",
+"since": null,
+"web": null,
+"src": [
+"https://qns.com/2025/09/the-ultimate-guide-national-coffee-day-in-queens/",
+"https://www.opentable.com/r/florist-bar-co-queens-county",
+"https://joe.coffee/locations/ny/flushing/florist-bar-co-flushing"
+],
+"chk": 1,
+"scores": [
+"Yelp 5.0/5 (18)"
+]
+},
+{
+"id": "caphe-en",
+"name": "Càphê Đen",
+"addr": "134-16 36th Rd",
+"boro": "Queens",
+"hood": "Flushing",
+"zip": "11354",
+"cats": [
+"seasia"
+],
+"feat": [],
+"known": "Small Vietnamese coffee bar in downtown Flushing built on strong phin-style brews, condensed-milk cold brew and egg-cream-topped coffee.",
+"order": "Egg cream Vietnamese coffee",
+"since": null,
+"web": "https://caphedennyc.com",
+"src": [
+"https://caphedennyc.com",
+"https://cremaapp.com/shop/b5abc910-37c6-4a50-92a9-849a0f4e7688",
+"https://joe.coffee/locations/ny/flushing/c-ph-en-flushing"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.0/5 (183)"
+]
+},
+{
+"id": "yedang",
+"name": "Yedang",
+"addr": "210-03 Northern Blvd",
+"boro": "Queens",
+"hood": "Bayside",
+"zip": "11361",
+"cats": [
+"korean",
+"dessert",
+"tea"
+],
+"feat": [],
+"known": "Traditional Korean rice-cake cafe making dozens of kinds of tteok, with old-style patbingsu, red bean porridge and medicinal teas.",
+"order": "Assorted tteok with jujube tea; patbingsu in summer",
+"since": null,
+"web": null,
+"src": [
+"https://api-prod.gothamist.com/arts-entertainment/the-queens-cafe-thats-a-go-to-spot-for-korean-cultural-celebrations",
+"https://patch.com/new-york/bayside/bayside-cafe-tops-list-nycs-best-asian-dessert-spots"
+],
+"chk": 1,
+"scores": [
+"Yelp 3.5/5 (74)"
+]
+},
+{
+"id": "cospire-cafe",
+"name": "CoSpire Cafe",
+"addr": "36-28 Bell Blvd",
+"boro": "Queens",
+"hood": "Bayside",
+"zip": "11361",
+"cats": [
+"community",
+"art"
+],
+"feat": [],
+"known": "Nonprofit training cafe run by CIDA, where adults with disabilities learn barista and service jobs; the walls show work by artists with disabilities.",
+"order": "Drip coffee or an iced latte with a house cookie",
+"since": null,
+"web": null,
+"src": [
+"https://qns.com/2026/07/cospire-bayside-inclusivity-adults-disabilities/",
+"https://patch.com/new-york/queens/calendar/event/20251121/0d818005-257c-47cf-9abe-ee39eae937bb/yuzuade-tasting-week-at-cospire-cafe"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "tutto-calcio-espresso-bar",
+"name": "Tutto Calcio Espresso Bar",
+"addr": "12-44 Clintonville St",
+"boro": "Queens",
+"hood": "Whitestone",
+"zip": "11357",
+"cats": [
+"italian"
+],
+"feat": [],
+"known": "Soccer-mad Italian espresso bar: stand at the counter with an espresso while a match plays, the way you would in Italy.",
+"order": "Espresso at the bar with a cannoli",
+"since": null,
+"web": null,
+"src": [
+"https://qns.com/2025/09/the-ultimate-guide-national-coffee-day-in-queens/",
+"https://order.toasttab.com/online/tuttocalcio"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (74)"
+]
+},
+{
+"id": "marthas-country-bakery",
+"name": "Martha's Country Bakery",
+"addr": "70-28 Austin St",
+"boro": "Queens",
+"hood": "Forest Hills",
+"zip": "11375",
+"cats": [
+"dessert",
+"oldschool"
+],
+"feat": [
+"late"
+],
+"known": "Queens' late-night cake institution: towering layer cakes, pies and cheesecakes by the slice with cappuccino until midnight.",
+"order": "Berry Napoleon or strawberry shortcake with a cappuccino",
+"since": 1972,
+"web": "https://www.marthascountrybakery.com",
+"src": [
+"https://www.marthascountrybakery.com/locations",
+"https://takingthekids.com/?p=89141"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.0/5 (2756)"
+]
+},
+{
+"id": "la-boulangerie-de-francois",
+"name": "La Boulangerie de François",
+"addr": "109-01 72nd Rd",
+"boro": "Queens",
+"hood": "Forest Hills",
+"zip": "11375",
+"cats": [
+"french"
+],
+"feat": [],
+"known": "Breton baker François Danielo's corner boulangerie, with an open kitchen, a communal table and baguettes that anchor the neighborhood's mornings.",
+"order": "Baguette and the almond croissant",
+"since": null,
+"web": null,
+"src": [
+"https://abc7ny.com/post/neighborhood-eats-customers-love-la-boulangerie-de-franois-forest-hills-queens/15440735/",
+"https://takingthekids.com/?p=89141"
+],
+"chk": 1,
+"scores": [
+"Google 4.3/5 (1296)",
+"Tripadvisor 4.5/5 (103)"
+]
+},
+{
+"id": "red-pipes-cafe",
+"name": "Red Pipes Cafe",
+"addr": "71-60 Austin St",
+"boro": "Queens",
+"hood": "Forest Hills",
+"zip": "11375",
+"cats": [
+"vegan",
+"art"
+],
+"feat": [],
+"known": "Meat-free neighborhood coffeehouse pouring organic Counter Culture coffee, with vegan sandwiches and pastries and local artists' work on the walls.",
+"order": "Organic coffee with a vegan sandwich or quinoa bowl",
+"since": 2014,
+"web": "https://www.redpipescafe.com/",
+"src": [
+"https://www.redpipescafe.com/",
+"https://wanderlog.com/place/details/4570303/red-pipes-cafe",
+"https://patch.com/new-york/foresthills/locally-owned-organic-coffee-shop-celebrates-5-years-business"
+],
+"chk": 1,
+"scores": [
+"Google 4.0/5 (542)"
+]
+},
+{
+"id": "the-panorama-of-my-silence-heart-cafe",
+"name": "The Panorama of My Silence-Heart Cafe",
+"addr": "84-73 Parsons Blvd",
+"boro": "Queens",
+"hood": "Jamaica Hills",
+"zip": "11432",
+"cats": [
+"vegan",
+"community"
+],
+"feat": [],
+"known": "Serene vegetarian cafe opened in 2007 by meditation students of Sri Chinmoy, who named it; flowers, greenery and house specialty lattes.",
+"order": "Panorama latte with the grilled cheese",
+"since": 2007,
+"web": "https://www.panoramacafe.org",
+"src": [
+"https://www.panoramacafe.org",
+"https://wanderlog.com/place/details/464781/the-panorama-of-my-silence-heart-cafe",
+"https://www.brownstoner.com/queens/jamaica/panorama-of-my-silence-heart-vegetarian-fare-great-coffee-and-world-records/"
+],
+"chk": 1,
+"scores": [
+"Google 4.7/5 (437)",
+"Tripadvisor 4.6/5 (13)"
+]
+},
+{
+"id": "locals-collective",
+"name": "Locals Collective",
+"addr": "190 Beach 69th St",
+"boro": "Queens",
+"hood": "Arverne",
+"zip": "11692",
+"cats": [
+"hobby"
+],
+"feat": [],
+"known": "Rockaway surf-town cafe run by the Locals Surf School crew, where wetsuited surfers refuel on coffee, smoothies and breakfast a short walk from the break.",
+"order": "Breakfast sandwich and a coffee after a morning surf",
+"since": null,
+"web": null,
+"src": [
+"https://theinfatuation.com/new-york/guides/rockaway-beach-restaurants"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.0/5 (58)"
+]
+},
+{
+"id": "rockaway-beach-bakery",
+"name": "Rockaway Beach Bakery",
+"addr": "108-10 Rockaway Beach Dr",
+"boro": "Queens",
+"hood": "Rockaway Park",
+"zip": "11694",
+"cats": [
+"dessert"
+],
+"feat": [],
+"known": "The beach's from-scratch bakery, born in 2016 and now on the ground floor of The Rockaway Hotel; croissants and sticky buns a block from the sand.",
+"order": "Ham-and-cheese croissant or guava-cream cheese danish",
+"since": 2016,
+"web": "https://www.therockawayhotel.com/rockaway-beach-bakery",
+"src": [
+"https://www.therockawayhotel.com/rockaway-beach-bakery",
+"https://theinfatuation.com/new-york/guides/rockaway-beach-restaurants"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (198)",
+"Tripadvisor 5.0/5 (5)"
+]
+}
+]

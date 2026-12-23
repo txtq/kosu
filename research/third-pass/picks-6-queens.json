@@ -1,0 +1,1280 @@
+{
+ "keep": [
+  {
+   "id": "sweetleaf-coffee-roasters",
+   "name": "Sweetleaf Coffee Roasters",
+   "addr": "10-93 Jackson Ave",
+   "boro": "Queens",
+   "hood": "Long Island City",
+   "zip": "11101",
+   "lat": 40.74313,
+   "lon": -73.95154,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "roasts",
+    "laptop",
+    "outdoor"
+   ],
+   "known": "The first Sweetleaf, a string of rooms built from salvaged pieces, with its own roasts and baking and a record room at the back where you can play vinyl.",
+   "order": "Rocket Fuel, the chicory cold brew",
+   "since": 2008,
+   "web": "https://www.sweetleafcoffee.com/",
+   "instagram": null,
+   "phone": "(917) 832-6726",
+   "why": "Good coffee roasted in house, in rooms with more character than most, including one with records to play.",
+   "room": "Several small salvage-furnished rooms, a small laptop zone, a record room at the back and a long bench outside.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-queens-new-york-260396.html",
+     "year": 2025,
+     "says": "Still a Queens landmark after more than 15 years; likes the odd rooms, the records and the cold brew."
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/sweetleaf",
+     "year": null,
+     "says": "Credits it as the neighborhood's first specialty shop and notes the latte art."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='SWEETLEAF%20COFFEE%20ROASTERS'",
+    "date": "2026-04-23",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "little-flower-cafe",
+   "name": "Little Flower Cafe",
+   "addr": "25-35 36th Ave",
+   "boro": "Queens",
+   "hood": "Astoria",
+   "zip": "11106",
+   "lat": 40.75818,
+   "lon": -73.93315,
+   "cats": [
+    "southasia",
+    "specialty"
+   ],
+   "feat": [],
+   "known": "Halal cafe from the Sami's Kabab House family that puts Afghan flavors into doughnuts, danishes and egg sandwiches, and brews Sey coffee.",
+   "order": "Firni doughnut and a coffee",
+   "since": 2022,
+   "web": null,
+   "instagram": "littleflowercafe",
+   "phone": "(917) 742-8759",
+   "why": "The firni doughnut and halal breakfast sandwiches are hard to find elsewhere, and the coffee is just as serious.",
+   "room": "Pale wood, grey slab tables and plenty of light. It fills up, and tables can be hard to get at weekend brunch.",
+   "best_time": "A weekday; weekends are packed",
+   "price": "Beef bacon egg sandwich $11, $14 with halal bacon (Eat This NY, 2026)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Carina Finn",
+     "url": "https://www.theinfatuation.com/new-york/reviews/little-flower-cafe",
+     "year": 2022
+    },
+    {
+     "source": "Eat This NY",
+     "author": "Brian Hoffman",
+     "url": "https://eatthisny.com/?p=27215",
+     "year": 2026,
+     "says": "Found it full on a weekday morning and thought the egg sandwich on a house milk bun was worth the wait."
+    },
+    {
+     "source": "Natural Selections",
+     "author": "Maya Wyse, Mia Haraguchi, Stephen Thornquist",
+     "url": "https://selections.rockefeller.edu/a-freezing-saturday-afternoon-in-astoria-brought-to-you-by-zohran-mamdani/",
+     "year": 2026,
+     "says": "Firni doughnut and persimmon danish were the highlights; the chai could have been stronger."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='LITTLE%20FLOWER%20CAFE'",
+    "date": "2026-03-27",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "melting-cups",
+   "name": "Melting Cups",
+   "addr": "43-45 40th St",
+   "boro": "Queens",
+   "hood": "Sunnyside",
+   "zip": "11104",
+   "lat": 40.74481,
+   "lon": -73.92405,
+   "cats": [
+    "specialty",
+    "art"
+   ],
+   "feat": [
+    "alcohol",
+    "outdoor",
+    "late"
+   ],
+   "known": "Sunnyside coffee bar that grew out of a cart, pouring Sey coffee and matcha up front with a soft, laptop-free lounge and gallery behind.",
+   "order": "A Sey pour-over or the rose matcha latte",
+   "since": 2024,
+   "web": "https://www.meltingcups.com/",
+   "instagram": "meltingcups",
+   "phone": "(518) 926-9112",
+   "why": "Careful coffee with a back room meant for talking and looking at art, not for working.",
+   "room": "A few laptop seats in front, a velvety laptop-free lounge with art at the back, and two small tables outside.",
+   "best_time": "Friday or Saturday evening for cocktails",
+   "price": null,
+   "hours": "Mon-Fri 7am-5pm, Sat-Sun 8am-5pm; cocktails Fri-Sat 6pm-12am",
+   "hours_src": "https://www.meltingcups.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-queens-new-york-260396.html",
+     "year": 2025,
+     "says": "Likes the Sey coffee, the plush back lounge without laptops and the evening drinks."
+    },
+    {
+     "source": "Barista Magazine",
+     "author": "Ellie Peña",
+     "url": "https://www.baristamagazine.com/a-coffee-lovers-guide-to-queens-new-york-city/",
+     "year": 2025,
+     "says": "Describes a real third space for the neighborhood, with a gallery at the back."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='MELTING%20CUPS%20COFFEE%20CO.'",
+    "date": "2026-12-07",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "kora",
+   "name": "Kora",
+   "addr": "45-12 Greenpoint Ave",
+   "boro": "Queens",
+   "hood": "Sunnyside",
+   "zip": "11104",
+   "lat": 40.7419,
+   "lon": -73.91968,
+   "cats": [
+    "seasia",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Filipino American bakery that began as a waitlisted pop-up, known for filled doughnuts, including one with a tiny leche flan set inside.",
+   "order": "Leche flan doughnut",
+   "since": 2025,
+   "web": "https://fromkora.com/",
+   "instagram": "fromkora",
+   "phone": "(646) 509-6962",
+   "why": "One critic calls these the best doughnuts in the city, and there are seats to eat them in.",
+   "room": "Bright room with about two dozen seats and a window into the kitchen.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Molly Fitzpatrick",
+     "url": "https://www.theinfatuation.com/new-york/reviews/kora",
+     "year": 2025
+    },
+    {
+     "source": "QNS",
+     "author": null,
+     "url": "https://qns.com/2025/07/kora-sunnyside-best-bakery-queens-chamber/",
+     "year": 2025,
+     "says": "Reports that it won the Queens Chamber of Commerce contest for best bakery."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='KORA'",
+    "date": "2026-10-09",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "969-nyc-coffee",
+   "name": "969 NYC Coffee",
+   "addr": "37-61 80th St",
+   "boro": "Queens",
+   "hood": "Jackson Heights",
+   "zip": "11372",
+   "lat": 40.74919,
+   "lon": -73.88609,
+   "cats": [
+    "japanese"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Tiny Japanese coffee shop opened by Mitsumine Oda, who makes heart-shaped onigiri and rice sandwiches to go with matcha and coffee.",
+   "order": "Heart-shaped onigiri with a matcha or mocha",
+   "since": 2016,
+   "web": null,
+   "instagram": null,
+   "phone": "(646) 203-7304",
+   "why": "One man's small, personal shop with handmade onigiri and a loyal neighborhood following.",
+   "room": "A small shop with a little covered patio up a few steps.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "CBS New York",
+     "author": "Elle McLogan",
+     "url": "https://www.cbsnews.com/newyork/news/969-nyc-coffee-the-dig",
+     "year": null,
+     "says": "Features the heart onigiri and rice-wrapped chicken sandwiches, and tips that go to charity."
+    },
+    {
+     "source": "Barista Magazine",
+     "author": "Ellie Peña",
+     "url": "https://www.baristamagazine.com/a-coffee-lovers-guide-to-queens-new-york-city/",
+     "year": 2025,
+     "says": "Recommends the mocha and heart onigiri; advises bringing cash for orders under $15."
+    },
+    {
+     "source": "Culinary Backstreets",
+     "author": "Dave Cook",
+     "url": "https://culinarybackstreets.com/stories/queens/969-nyc-coffee",
+     "year": 2022,
+     "says": "Calls it a hidden find for Japanese treats, matcha and onigiri above all."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='969%20NYC%20COFFEE'",
+    "date": "2026-09-02",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "cannelle-patisserie",
+   "name": "Cannelle Patisserie",
+   "addr": "75-59 31st Ave",
+   "boro": "Queens",
+   "hood": "Jackson Heights",
+   "zip": "11370",
+   "lat": 40.75993,
+   "lon": -73.89235,
+   "cats": [
+    "french",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Serious French pastry in an unlikely strip mall, from a Breton chef who once worked at the Waldorf Astoria; croissants, gateau breton and St. Honoré.",
+   "order": "Croissant and a slice of gateau breton",
+   "since": 2007,
+   "web": "https://cannellepatisserie.com/",
+   "instagram": null,
+   "phone": null,
+   "why": "Hotel-level French pastry in a plain neighborhood shop that locals line up for at weekends.",
+   "room": null,
+   "best_time": "A weekday; weekends draw crowds",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Brownstoner",
+     "author": null,
+     "url": "https://www.brownstoner.com/queens/jackson-heights/breton-invasion-two-extraordinary-french-bakeries-in-jackson-heights-and-forest-hills",
+     "year": null,
+     "says": "Praises serious but friendly baking, with the gateau breton and St. Honoré singled out."
+    },
+    {
+     "source": "NYC Tourism",
+     "author": null,
+     "url": "https://www.nyctourism.com/venues/cannelle-patisserie-jackson-heights",
+     "year": null,
+     "says": "Notes the weekend crowds that come for the croissants."
+    }
+   ],
+   "open_proof": {
+    "url": "https://cannellepatisserie.com/",
+    "date": "2026-12-22",
+    "what": "Own site has a holiday pickup notice for Dec 23 to 25 and takes orders for this shop; the notice gives no year"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "yedang",
+   "name": "Yedang",
+   "addr": "210-03 Northern Blvd",
+   "boro": "Queens",
+   "hood": "Bayside",
+   "zip": "11361",
+   "lat": 40.75944,
+   "lon": -73.77277,
+   "cats": [
+    "korean",
+    "dessert",
+    "tea"
+   ],
+   "feat": [],
+   "known": "Korean rice cake cafe where owner Hee Soon Kim, in her eighties, still makes about 30 kinds of tteok, along with red bean porridge and traditional teas.",
+   "order": "Assorted tteok and red bean porridge",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "(718) 631-0088",
+   "why": "A rare place to sit down with traditional tteok made by somebody who trained in Seoul and never stopped.",
+   "room": null,
+   "best_time": "Winter, for the red bean porridge",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Gothamist",
+     "author": null,
+     "url": "https://api-prod.gothamist.com/arts-entertainment/the-queens-cafe-thats-a-go-to-spot-for-korean-cultural-celebrations",
+     "year": 2025,
+     "says": "A writer raised nearby on why local Korean families go there for celebrations and rice cakes."
+    },
+    {
+     "source": "Patch",
+     "author": null,
+     "url": "https://patch.com/new-york/bayside/bayside-cafe-tops-list-nycs-best-asian-dessert-spots",
+     "year": null,
+     "says": "Reports Eater put it among 18 top Asian dessert spots, for its honey sesame and chestnut jujube cakes."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='YEDANG'",
+    "date": "2026-06-02",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "la-boulangerie-de-francois",
+   "name": "La Boulangerie de François",
+   "addr": "109-01 72nd Rd",
+   "boro": "Queens",
+   "hood": "Forest Hills",
+   "zip": "11375",
+   "lat": 40.71904,
+   "lon": -73.8415,
+   "cats": [
+    "french"
+   ],
+   "feat": [],
+   "known": "Corner French bakery run by former engineer François Danielo, with crisp baguettes, very large croissants, a shared table and the kitchen in view.",
+   "order": "Almond croissant and a baguette",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "(917) 903-3453",
+   "why": "Proper baguettes and croissants from an owner-baker, with a table to sit at while you eat them.",
+   "room": "A communal table with the kitchen on view.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Brownstoner",
+     "author": null,
+     "url": "https://www.brownstoner.com/queens/jackson-heights/breton-invasion-two-extraordinary-french-bakeries-in-jackson-heights-and-forest-hills",
+     "year": null,
+     "says": "Praises the crisp baguettes, huge croissants and open kitchen."
+    },
+    {
+     "source": "ABC7 New York",
+     "author": null,
+     "url": "https://abc7ny.com/post/neighborhood-eats-customers-love-la-boulangerie-de-franois-forest-hills-queens/15440735/",
+     "year": 2024,
+     "says": "Local regulars on the croissants and baguettes from an engineer turned baker."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='LA%20BOULANGERIE'",
+    "date": "2026-08-31",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "rockaway-beach-bakery",
+   "name": "Rockaway Beach Bakery",
+   "addr": "108-10 Rockaway Beach Dr",
+   "boro": "Queens",
+   "hood": "Rockaway Park",
+   "zip": "11694",
+   "lat": 40.58155,
+   "lon": -73.83014,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Pastry chef Tracy Obolsky's beach bakery, now inside the Rockaway Hotel, for ham and swiss everything croissants, sticky buns and biscuit sandwiches.",
+   "order": "Everything ham and swiss croissant",
+   "since": null,
+   "web": "https://www.therockawayhotel.com/rockaway-beach-bakery",
+   "instagram": null,
+   "phone": null,
+   "why": "A former restaurant pastry chef bakes from scratch a block from the ocean, which is reason enough for the trip.",
+   "room": "On the hotel's ground floor, a block from the beach.",
+   "best_time": "Early, before a walk on the beach",
+   "price": null,
+   "hours": "Mon-Fri 7am-3pm, Sat-Sun 7am-4pm",
+   "hours_src": "https://www.therockawayhotel.com/rockaway-beach-bakery",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/guides/rockaway-beach-restaurants",
+     "year": 2026
+    },
+    {
+     "source": "Culinary Backstreets",
+     "author": "Dave Cook",
+     "url": "https://culinarybackstreets.com/stories/queens/pastry-party",
+     "year": 2024,
+     "says": "Includes it in a short tour of the best pastry in Queens."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.therockawayhotel.com/rockaway-beach-bakery",
+    "date": "2026-12-20",
+    "what": "Own page takes Christmas orders with a deadline of Sunday, December 20"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "fang-gourmet-tea",
+   "name": "Fang Gourmet Tea",
+   "addr": "36-60 Main St",
+   "boro": "Queens",
+   "hood": "Flushing",
+   "zip": "11354",
+   "lat": 40.76156,
+   "lon": -73.83146,
+   "cats": [
+    "tea",
+    "chinese"
+   ],
+   "feat": [],
+   "known": "Quiet tea shop at the back of a Flushing building, with a deep range of Chinese and Taiwanese teas and people who will teach you to brew them.",
+   "order": "A dancong or Taiwanese oolong, brewed at the shop",
+   "since": null,
+   "web": "https://www.fangtea.com",
+   "instagram": "fang_tea",
+   "phone": "(888) 888-0216",
+   "why": "A place where serious tea drinkers learned their tea, and where a beginner can be taught.",
+   "room": "First floor, at the rear of the building.",
+   "best_time": "Until January 10, 2027, for its winter tea exhibition with guided tastings; reserve ahead",
+   "price": "Songzhong dancong oolong $20 for 10g or $89 for 50g (Leafhopper, March 2024)",
+   "hours": "Daily 10:30am-6pm",
+   "hours_src": "https://www.fangtea.com",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Leafhopper",
+     "author": "Max Falkowitz",
+     "url": "https://leafhopper.substack.com/p/dancong-oolong-tea",
+     "year": 2024,
+     "says": "A tea writer credits much of his own education to this shop and buys its best oolongs."
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/shopping/fang-gourmet-tea",
+     "year": 2013,
+     "says": "Points to more than 50 teas and lessons in brewing them (at its earlier address)."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.fangtea.com/event",
+    "date": "2026-12-05",
+    "what": "Own events page lists a tea exhibition with guided tastings from December 5, 2026 to January 10, 2027"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "kong-sihk-tong",
+   "name": "Kong Sihk Tong",
+   "addr": "42-35 Main St",
+   "boro": "Queens",
+   "hood": "Flushing",
+   "zip": "11355",
+   "lat": 40.75442,
+   "lon": -73.82788,
+   "cats": [
+    "chinese"
+   ],
+   "feat": [],
+   "known": "Loud, pastel Hong Kong style cafe for strong milk tea, lava-filled golden toast and inexpensive breakfast sets, in downtown Flushing.",
+   "order": "Golden lava toast with Hong Kong milk tea",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "(646) 552-8898",
+   "why": "The nearest thing in Queens to a Hong Kong cafe breakfast, with milk tea two reviewers rate highly.",
+   "room": "Big, bright and noisy, in pastel colors with booths and tables.",
+   "best_time": "A weekday; expect waits at weekends",
+   "price": "Breakfast sets $8 to $9 (The Infatuation, August 2024)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Neha Talreja",
+     "url": "https://www.theinfatuation.com/new-york/reviews/kong-sihk-tong-flushing",
+     "year": 2024
+    },
+    {
+     "source": "The Southerner",
+     "author": null,
+     "url": "https://shssoutherner.org/10595/entertainment/reviews/kong-sihk-tong-the-right-balance-between-authenticity-and-creativity/",
+     "year": null,
+     "says": "A student critic who knows Hong Kong says the milk tea and French toast taste like the real thing."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='KONG%20SIHK%20TONG'",
+    "date": "2026-10-19",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "under-pressure-coffee",
+   "name": "Under Pressure Coffee",
+   "addr": "30-19 31st Ave",
+   "boro": "Queens",
+   "hood": "Astoria",
+   "zip": "11106",
+   "lat": 40.76462,
+   "lon": -73.92402,
+   "cats": [
+    "mediterranean",
+    "specialty"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Greek espresso bar where Astoria sits outside over freddo cappuccinos and spinach pie; a local guide named it the best cafe of 2025.",
+   "order": "Freddo cappuccino and spinach pie",
+   "since": 2019,
+   "web": "https://underpressurecoffeenyc.com",
+   "instagram": null,
+   "phone": "(347) 233-0318",
+   "why": "The freddo drinks are right and the sidewalk tables feel like a Greek cafe, which is the point of coffee in Astoria.",
+   "room": "About a dozen tables outside, which fill early.",
+   "best_time": "Early, to get a table",
+   "price": "Freddo espresso $5.00, freddo cappuccino $5.50 (its ordering page, December 2026)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Give Me Astoria",
+     "author": null,
+     "url": "https://givemeastoria.com/?p=72949",
+     "year": null,
+     "says": "Likes the freddo drinks, spinach pie and outdoor tables, and warns that they fill early."
+    },
+    {
+     "source": "The National Herald",
+     "author": null,
+     "url": "https://www.thenationalherald.com/mike-papadopoulos-on-under-pressures-future-and-win-for-best-cafe-in-astoria/",
+     "year": 2025,
+     "says": "Reports that local guide BOAST named it best cafe and best coffee for 2025."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='UNDER%20PRESSURE'",
+    "date": "2026-10-02",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "medium"
+  }
+ ],
+ "drop": [
+  {
+   "id": "3coffee-roasters",
+   "name": ":3Coffee Roasters",
+   "reason": "Growing (Steinway, Flatiron and, per QNS in August 2026, Halletts Point) and well scored, but I found no critic or local writer recommending the coffee."
+  },
+  {
+   "id": "chateau-le-woof",
+   "name": "Château le Woof",
+   "reason": "Liked by dog owners (about 4.5) and written up by Time Out in 2017, but that praise is for the dogs. The coffee is La Colombe, which you can get anywhere."
+  },
+  {
+   "id": "espresso-77",
+   "name": "Espresso 77",
+   "reason": "Open and well liked as a hangout, but the praise I found is old and public scores are weak (about 3.0 on one site, 4.1 on another)."
+  },
+  {
+   "id": "santuario-cafe",
+   "name": "Santuario Cafe",
+   "reason": "Opened in 2026. The only coverage is an Infatuation listing that says it had not visited yet. Worth another look next year."
+  },
+  {
+   "id": "qahwah-valley",
+   "name": "Qahwah Valley",
+   "reason": "One of several similar Yemeni coffee houses. A search found only customer reviews, no writer recommending this one."
+  },
+  {
+   "id": "kokoro-cat-cafe",
+   "name": "Kokoro Cat Café",
+   "reason": "You go for the cats, not the coffee or pastry, and its public score is about 4.0. I found no critic who praises the cafe side."
+  },
+  {
+   "id": "florist-bar-co",
+   "name": "Florist Bar Co.",
+   "reason": "A flower shop and bar with a good look, but the only coverage I saw was one local news list."
+  },
+  {
+   "id": "caphe-en",
+   "name": "Càphê Đen",
+   "reason": "Only directory listings turned up, no critic or local writer, and its public score is about 4.0."
+  },
+  {
+   "id": "cospire-cafe",
+   "name": "CoSpire Cafe",
+   "reason": "A good cause, and worth supporting, but I found nobody recommending the coffee or food for its own sake."
+  },
+  {
+   "id": "tutto-calcio-espresso-bar",
+   "name": "Tutto Calcio Espresso Bar",
+   "reason": "Open (inspected September 2026) and liked by customers, but I found only listings and one local news list, no independent recommendation."
+  },
+  {
+   "id": "marthas-country-bakery",
+   "name": "Martha's Country Bakery",
+   "reason": "A small group with several shops, a public score of about 4.0 and no critic I could find who praises it now."
+  },
+  {
+   "id": "red-pipes-cafe",
+   "name": "Red Pipes Cafe",
+   "reason": "No independent praise came up, its public score is about 4.0, and the last city inspection I found was November 2025."
+  },
+  {
+   "id": "the-panorama-of-my-silence-heart-cafe",
+   "name": "The Panorama of My Silence-Heart Cafe",
+   "reason": "Kind, calm and well liked locally, but the written praise is old and the latest dated sign it is open is a December 2025 inspection."
+  },
+  {
+   "id": "locals-collective",
+   "name": "Locals Collective",
+   "reason": "A likeable surfers' cafe, but only The Infatuation recommends it (7.5). The other article is a profile of the surf community."
+  }
+ ],
+ "add": [
+  {
+   "name": "Masa Madre",
+   "addr": "47-55 46th St",
+   "boro": "Queens",
+   "hood": "Sunnyside",
+   "zip": "11377",
+   "lat": 40.74016,
+   "lon": -73.91929,
+   "cats": [
+    "latin",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Mexican bakery where José Luis Flores gives conchas a sourdough rise of nearly two days; also banderillas, sourdough loaves and cinnamon hot chocolate.",
+   "order": "Concha with a cinnamon hot chocolate",
+   "since": 2024,
+   "web": "https://www.masasunnyside.com/",
+   "instagram": null,
+   "phone": "(347) 527-2145",
+   "why": "Slow-risen conchas that are softer and better than the usual, from a baker following his grandmother.",
+   "room": null,
+   "best_time": "Morning; it closes early if the bread sells out",
+   "price": null,
+   "hours": "Daily 7:30am-7pm, or until the bread sells out",
+   "hours_src": "https://www.masasunnyside.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Molly Fitzpatrick",
+     "url": "https://www.theinfatuation.com/new-york/reviews/masa-madre",
+     "year": 2025
+    },
+    {
+     "source": "Epicenter NYC",
+     "author": null,
+     "url": "https://epicenter-nyc.com/from-mexico-city-to-queens-a-baker-builds-a-legacy-in-abuelas-conchas/",
+     "year": 2025,
+     "says": "Profiles the baker and his nearly two-day sourdough conchas, based on his grandmother's."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='MASA%20MADRE'",
+    "date": "2026-10-21",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Kinship Coffee Roasters",
+   "addr": "30-05 Steinway St",
+   "boro": "Queens",
+   "hood": "Astoria",
+   "zip": "11103",
+   "lat": 40.76342,
+   "lon": -73.91536,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "roasts"
+   ],
+   "known": "Husband-and-wife roaster in Astoria since 2014. The Steinway shop is a wedge-shaped room with a window bar, a round table and Balthazar pastry.",
+   "order": "A single-origin coffee, roasted in Astoria",
+   "since": 2014,
+   "web": "https://www.kinshipcoffee.com/",
+   "instagram": null,
+   "phone": "(646) 512-2106",
+   "why": "Coffee roasted in the neighborhood by the couple who own the place, and it is taken seriously without fuss.",
+   "room": "A small wedge-shaped room with one round table and a window bar; no outdoor seats here.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-queens-new-york-260396.html",
+     "year": 2025,
+     "says": "Recommends this small family roaster and its odd triangular Steinway room."
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Carina Finn",
+     "url": "https://www.theinfatuation.com/new-york/reviews/kinship-coffee-roasters",
+     "year": 2022
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='KINSHIP%20COFFEE%20ROASTERS'",
+    "date": "2026-07-07",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Dovetail Bakery",
+   "addr": "31-05 35th Ave",
+   "boro": "Queens",
+   "hood": "Astoria",
+   "zip": "11106",
+   "lat": 40.75806,
+   "lon": -73.92835,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Kate Kadet's bakery uses stone-milled regional flour for sourdough, scones and brownies, sold in a room with a piano and a view of the bakers.",
+   "order": "Fig scone, or a fudgy brownie",
+   "since": null,
+   "web": "https://www.dovetailbakery.com/",
+   "instagram": null,
+   "phone": "(929) 216-5156",
+   "why": "Excellent bread and scones from a small baker who has only just got a room of her own.",
+   "room": "A seating area with a piano, and the bakers in view.",
+   "best_time": null,
+   "price": null,
+   "hours": "Sun-Thu 8am-4pm, Fri-Sat 8am-9pm",
+   "hours_src": "https://www.dovetailbakery.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Molly Fitzpatrick",
+     "url": "https://www.theinfatuation.com/new-york/reviews/dovetail-bakery",
+     "year": 2026
+    },
+    {
+     "source": "ABC7 New York",
+     "author": null,
+     "url": "https://abc7ny.com/post/neighborhood-eats-dovetail-bakery-brings-fresh-baked-creativity-sunnyside-queens/18624459/",
+     "year": 2026,
+     "says": "Covered it while it shared a Sunnyside gelato shop, with a menu that changes about monthly."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='DOVETAIL%20BAKERY'",
+    "date": "2026-12-14",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Bukas Cafe",
+   "addr": "56-14 Van Horn St",
+   "boro": "Queens",
+   "hood": "Elmhurst",
+   "zip": "11373",
+   "lat": 40.73277,
+   "lon": -73.87693,
+   "cats": [
+    "seasia"
+   ],
+   "feat": [],
+   "known": "Small Filipino cafe where salts from the Philippines are grated over lattes and the kitchen makes kalamansi ensaymada and adobo melts.",
+   "order": "A salted latte and the kalamansi ensaymada",
+   "since": 2026,
+   "web": null,
+   "instagram": "bukas.cafe",
+   "phone": "(929) 781-4080",
+   "why": "Filipino coffee and baking with ideas of its own, on a quiet residential street in Elmhurst.",
+   "room": "Jade walls, books and plants. Busy at weekends.",
+   "best_time": "A weekday; weekends are busy",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Will Hartman",
+     "url": "https://www.theinfatuation.com/new-york/reviews/bukas-cafe",
+     "year": 2026
+    },
+    {
+     "source": "QNS",
+     "author": "Jessica Militello",
+     "url": "https://qns.com/2026/02/bukas-cafe-filipino-dishes-modern-twist/",
+     "year": 2026,
+     "says": "Says it became a neighborhood favorite within weeks of opening."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/reviews/bukas-cafe",
+    "date": "2026-03-10",
+    "what": "Reviewed as open by The Infatuation; no later dated sign found"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Verse Cafe",
+   "addr": "28-13 Astoria Blvd",
+   "boro": "Queens",
+   "hood": "Astoria",
+   "zip": "11102",
+   "lat": 40.77067,
+   "lon": -73.92033,
+   "cats": [
+    "japanese"
+   ],
+   "feat": [
+    "laptop"
+   ],
+   "known": "Japanese cafe on a plain stretch of Astoria Blvd, known for strawberry and Earl Grey lavender matcha, iced einspänner and weekend chirashi.",
+   "order": "Iced matcha einspänner",
+   "since": null,
+   "web": null,
+   "instagram": "versecafenyc",
+   "phone": "(646) 639-6068",
+   "why": "Two writers single out its matcha, and there is real food if you want to stay.",
+   "room": "Tables are often full.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Anne Cruz",
+     "url": "https://www.theinfatuation.com/new-york/reviews/verse-cafe",
+     "year": 2025
+    },
+    {
+     "source": "DiningOut",
+     "author": "Christina Heiser",
+     "url": "https://diningout.com/new-york/best-matcha-nyc/",
+     "year": 2026,
+     "says": "Puts it among the best matcha in the city, for the strawberry and Earl Grey lavender versions."
+    }
+   ],
+   "open_proof": {
+    "url": "https://diningout.com/new-york/best-matcha-nyc/",
+    "date": "2026-06-22",
+    "what": "Listed as a current pick in a guide updated on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Yeh's Bakery",
+   "addr": "57-25 Main St",
+   "boro": "Queens",
+   "hood": "Flushing",
+   "zip": "11355",
+   "lat": 40.74587,
+   "lon": -73.82604,
+   "cats": [
+    "chinese",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Tiny Taiwanese bakery known for its Boston pie: light sponge around whipped cream, dusted with sugar and nothing like the chocolate-topped kind.",
+   "order": "Boston pie",
+   "since": null,
+   "web": "http://yehsbakery.com",
+   "instagram": null,
+   "phone": "(718) 939-1688",
+   "why": "The Boston pie is that good. There is no seating, so take it to the botanical garden nearby.",
+   "room": "A very small counter shop with no seating.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Carina Finn",
+     "url": "https://www.theinfatuation.com/new-york/reviews/yehs-bakery",
+     "year": 2023
+    },
+    {
+     "source": "Culinary Backstreets",
+     "author": "Dave Cook",
+     "url": "https://culinarybackstreets.com/stories/queens/pastry-party",
+     "year": 2024,
+     "says": "Thinks the sponge pie would be hard to improve."
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/yehs-bakery",
+     "year": 2013,
+     "says": "Likes the Boston pie and the green tea roll at this very small shop."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='YEH''S%20BAKERY'",
+    "date": "2026-09-14",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Victory Sweet Shop",
+   "addr": "21-69 Steinway St",
+   "boro": "Queens",
+   "hood": "Astoria",
+   "zip": "11105",
+   "lat": 40.77351,
+   "lon": -73.90524,
+   "cats": [
+    "mediterranean",
+    "oldschool"
+   ],
+   "feat": [],
+   "known": "Greek pastry shop run by the Sakalis family since 1968, with hand-cut almond baklava, galaktoboureko and the Victory Garden Cafe beside it.",
+   "order": "Almond baklava and a Greek coffee",
+   "since": 1968,
+   "web": null,
+   "instagram": null,
+   "phone": "(718) 274-2087",
+   "why": "Half a century of one family making baklava by hand, and a table to eat it at.",
+   "room": "The cafe room has a garden around it.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Culinary Backstreets",
+     "author": "Dave Cook",
+     "url": "https://culinarybackstreets.com/stories/queens/pastry-party",
+     "year": 2024,
+     "says": "Picks out the almond baklava that Giorgos Sakalis still cuts by hand."
+    },
+    {
+     "source": "Give Me Astoria",
+     "author": null,
+     "url": "https://givemeastoria.com/2018/12/03/victory-garden-cafe-serving-some-of-the-most-delicious-greek-treats-in-astoria/",
+     "year": 2018,
+     "says": "Rates its Greek sweets among the best in Astoria, galaktoboureko included."
+    },
+    {
+     "source": "Edible Queens",
+     "author": null,
+     "url": "https://ediblequeens.ediblecommunities.com/eat/victory-garden-cafe",
+     "year": null,
+     "says": "Made it a pick of the month for its pastries and tsoureki."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='VICTORY%20SWEET%20SHOP'",
+    "date": "2026-09-25",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Kape't Torta",
+   "addr": "83-13 Queens Blvd",
+   "boro": "Queens",
+   "hood": "Elmhurst",
+   "zip": "11373",
+   "lat": 40.73722,
+   "lon": -73.8797,
+   "cats": [
+    "seasia",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Filipino bakery and coffee counter that brews barako, a strong Philippine coffee you rarely see here, with mamon, ube bakes and tortas.",
+   "order": "Barako coffee and a mamon",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "(718) 889-0240",
+   "why": "Barako coffee is very hard to find in New York, and the home-style tortas taste of somebody's hometown.",
+   "room": null,
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Paolo Española",
+     "url": "https://www.theinfatuation.com/new-york/reviews/kapet-torta-1",
+     "year": 2021
+    },
+    {
+     "source": "Culinary Backstreets",
+     "author": "Dave Cook",
+     "url": "https://culinarybackstreets.com/stories/queens/kapet-torta",
+     "year": 2019,
+     "says": "Says the plain-looking tortas taste of home cooking; returned to it in a 2024 pastry tour."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='KAPE''T%20TORTA'",
+    "date": "2026-12-07",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Arya Cafe",
+   "addr": "81-05 Queens Blvd",
+   "boro": "Queens",
+   "hood": "Elmhurst",
+   "zip": "11373",
+   "lat": 40.73779,
+   "lon": -73.88272,
+   "cats": [
+    "southasia"
+   ],
+   "feat": [],
+   "known": "Tibetan-owned corner cafe with tall windows, serving butter tea, lassis and a crumbly Tibetan dried-cheese cheesecake, with a shop of Tibetan goods at the back.",
+   "order": "Butter tea with the Tibetan dry cheesecake",
+   "since": 2020,
+   "web": null,
+   "instagram": null,
+   "phone": "(718) 440-8558",
+   "why": "A calm room where most of the talk is in Tibetan, with butter tea and a dried-cheese cheesecake that is rare in New York.",
+   "room": "Open corner room with tall windows; Tibetan home goods, clothes and jewelry for sale at the back.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Culinary Backstreets",
+     "author": "Dave Cook",
+     "url": "https://culinarybackstreets.com/stories/queens/arya-cafe",
+     "year": 2023,
+     "says": "Enjoys the calm off Queens Boulevard, the talk in Tibetan and the crumbly dried-cheese cheesecake."
+    },
+    {
+     "source": "Untapped New York",
+     "author": null,
+     "url": "https://untappedcities.com/2023/08/29/themed-queens-cafes/9/",
+     "year": 2023,
+     "says": "Lists it among the most distinctive cafes in Queens, for its Tibetan shop, tall windows, lassis and teas."
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?$where=dba='ARYA%20CAFE'",
+    "date": "2026-08-31",
+    "what": "City health inspection on this date"
+   },
+   "confidence": "medium"
+  }
+ ],
+ "considered": [
+  {
+   "name": "Baruir's Coffee",
+   "hood": "Sunnyside",
+   "why_not": "Old in-house roaster (40-07 Queens Blvd) that Barista Magazine liked in 2025, but mostly bags and coffee to go, and I found no dated sign from 2026 that it is open."
+  },
+  {
+   "name": "Ngatso Cafe",
+   "hood": "Woodside",
+   "why_not": "Tibetan butter tea and butter coffee in a bright room. The Infatuation likes it (2025); a second writer only points to it without visiting. Next in line."
+  },
+  {
+   "name": "Mishie's",
+   "hood": "Sunnyside",
+   "why_not": "Key lime pie that The Infatuation rates among the best in the city (November 2026), but one critic so far and room for about two people."
+  },
+  {
+   "name": "YuanYang",
+   "hood": "Flushing",
+   "why_not": "Ginger milk pudding The Infatuation likes (2026); I searched for a second independent writer and found none."
+  },
+  {
+   "name": "Overflow Coffee",
+   "hood": "Long Island City",
+   "why_not": "Good espresso and a kids' play area; The Infatuation gives it 7.6 and the only other coverage is an opening story."
+  },
+  {
+   "name": "The Sconery",
+   "hood": "Sunnyside",
+   "why_not": "Scones that sell out early; only The Infatuation has written about it as far as I found."
+  },
+  {
+   "name": "Better Half Coffee x Kitchen",
+   "hood": "Elmhurst",
+   "why_not": "Barista Magazine likes the salted maple latte; no second endorsement found."
+  },
+  {
+   "name": "Bee Cafe",
+   "hood": "Woodside",
+   "why_not": "Barista Magazine only."
+  },
+  {
+   "name": "Chakra Cafe",
+   "hood": "Sunnyside",
+   "why_not": "Barista Magazine only."
+  },
+  {
+   "name": "Déjà Brew Café",
+   "hood": "Richmond Hill",
+   "why_not": "Warm local stories about the coconut cold brew, but they are profiles more than recommendations."
+  },
+  {
+   "name": "Artion Bakery",
+   "hood": "Astoria",
+   "why_not": "The Infatuation praised the Greek pastries in 2023; no second current endorsement found."
+  },
+  {
+   "name": "Elm Roastery",
+   "hood": "Elmhurst",
+   "why_not": "Very high public score, but I found no critic, blog or local writer on it."
+  },
+  {
+   "name": "Make Believe Bakeshop",
+   "hood": "Astoria",
+   "why_not": "One local news list only."
+  },
+  {
+   "name": "Balancero",
+   "hood": "Astoria",
+   "why_not": "A glowing 2019 blog post, but it has become a walk-up window since."
+  },
+  {
+   "name": "Al-Sham Sweets",
+   "hood": "Astoria",
+   "why_not": "Loved for Middle Eastern sweets, but it is a takeout sweet shop."
+  },
+  {
+   "name": "Paris Oven Bakery",
+   "hood": "Astoria",
+   "why_not": "Culinary Backstreets liked it in 2025; no second endorsement found."
+  },
+  {
+   "name": "Muted Entity",
+   "hood": "Astoria",
+   "why_not": "Too new: The Infatuation listed it in December 2026 before visiting."
+  },
+  {
+   "name": "Somedays Bakery",
+   "hood": "Astoria",
+   "why_not": "Five shops from the founder of a cookie chain, and the one critic found it close to too sweet."
+  },
+  {
+   "name": "Koukla Espresso Bar",
+   "hood": "Astoria",
+   "why_not": "Listed by The Infatuation before a visit; no real endorsement yet."
+  },
+  {
+   "name": "Cafe W",
+   "hood": "Flushing",
+   "why_not": "The Infatuation was not convinced by its viral item."
+  },
+  {
+   "name": "Eddie's Sweet Shop",
+   "hood": "Forest Hills",
+   "why_not": "Wonderful, but an ice cream parlor and not a cafe."
+  },
+  {
+   "name": "Hana Gelateria",
+   "hood": "Queens",
+   "why_not": "Gelato, with no seating."
+  },
+  {
+   "name": "Tea Cup Cafe",
+   "hood": "Elmhurst",
+   "why_not": "Mainly Thai meals."
+  },
+  {
+   "name": "Khao Nom",
+   "hood": "Elmhurst",
+   "why_not": "Thai desserts, but one listing marks it closed and I could not confirm it is open."
+  },
+  {
+   "name": "Little House Cafe",
+   "hood": "Elmhurst",
+   "why_not": "Good Malaysian baking in its day; travel listings now show it permanently closed."
+  },
+  {
+   "name": "Meadow Dessert",
+   "hood": "Astoria",
+   "why_not": "Reported closed."
+  },
+  {
+   "name": "Qahwah House",
+   "hood": "Astoria",
+   "why_not": "A large chain."
+  }
+ ]
+}

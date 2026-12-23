@@ -1,0 +1,93 @@
+{
+ "reviewer": "owner",
+ "on": "first joined version, Dec 23, 2026",
+ "note": "Not yet acted on. Two more reviews (visitor, breaker) were stopped for the move to the cloud.",
+ "verdict": "Edan would like this. It is a big step up from peek/home.png and close to showable. The seven real signs (mosaic, neon, vault lights, awning, marquee, taped paper, pasted poster) make it exciting and plainly New York, while the page stays white and calm around them. One loud thing per cafe page works. I would fix four things first: misleading searches, walking times that are too short, the phone map after closing the quiz, and food shown first where the place should be.\n\nOWNER'S WORDS, ONE BY ONE\n- City signs with refinement and simplicity: done.\n- Map animations with care: done. Opening Te Company and Surprise me on desktop had no gap over 34 ms in the film tool. Surprise me on phone had one, 50 ms.\n- Train durations: half. They are everywhere, but too low (finding 2).\n- Random option, throw, playfulness: done. I watched Surprise me, not the throw.\n- Types of places: done. The new symbols read as places.\n- Photos: half. 88 of 164 picks have website photos, and the first one is usually food.\n- Easy what-to-order: done, in bold words.\n- No cartoony food: done, no food drawing left that I saw.\n- Not dark, not cluttered, clear order: mostly. The first screen is the busiest one, because street plates lie on every photo there.\n- Distinctly NYC, eclectic, dynamic, exciting: done, the best part.\n- You can picture the place: half. The one-line description is excellent, the pictures often are not of the place.\n- Sidebar scales: done. Measured from stills at 1360: list about 42%, cafe with photos 48%, without 38%, quiz 34%.\n- Icons per type of place, new Surprise me icon: done.\n- Quiz to one specific cafe: done on desktop, half on phone.\n- No Staten Island: done in the data. Its empty land shows after closing the quiz on a phone.\n- No corporate chains: I saw none, but office cafes such as 'Accenture Water St.' are listed.\n- kosu. with the period and the pink and blue bird: done, small, top left.\n- Every cafe with info: done as far as the data goes. The plain grey page is honest.\n- Reviews, descriptions, Instagram: done, with one research note left in the text.\n\nORDER OF IMPORTANCE: clear on type, cafe, search, saved, filter and quiz questions. Weak on the quiz answer and on pages without website photos.\n\nNOT TESTED: a real phone, the real Safari app, throwing the bird, saving by hand, the photo view, keyboard use, reduced motion. It was about 3 AM in New York, so I never saw an 'Open now' page.",
+ "findings": [
+  {
+   "severity": "must",
+   "where": "Search, all sizes: 'laptop', 'open now' and similar plain wishes",
+   "problem": "Search matches words without their meaning, so it recommends the opposite of what was asked. 'laptop' puts cafes that ban laptops at the top. 'open now' lists cafes whose text says 'open since 1982', though none are open.",
+   "evidence": "'laptop' results in order: SEY ('Limited laptops on weekdays, none on weekends'), Do Not Feed Alligators ('no laptops'), Head Hi ('no laptops or calls'), Sweetleaf, Abraço ('no laptops'), Arcane Estate ('no laptops'), Cafe Cotton Bean ('Laptops discouraged'). The filter knows 42 laptop friendly cafes. 'open now' at about 2:47 AM gave The Lot Radio Kiosk, Kam Hing, Claude Bakery, Lloyd's and Michaeli, while the filter said Open now 0.",
+   "fix": "Read these words as the filter's own choices before text search: laptop, open now, open late, quiet, wifi, outdoor, wine, cash only. Show them as the same word in the title. In text search, a hit after 'no', 'none' or 'discouraged' must not count for the plain word."
+  },
+  {
+   "severity": "must",
+   "where": "Train walking times: map plate, 'Get there', quiz reason, Close by",
+   "problem": "Minutes come from the straight line, but the map draws the real way along the streets. The number is too low, and the drawn route shows it. Edan named the train durations as something he likes, so they have to be true.",
+   "evidence": "words.js, map.js and quiz.js all use straight-line miles x 20. Scaling the drawn routes from my stills at 80 m a minute (rough): Four & Twenty Blackbirds says 2 min, drawn way about 350 m, 4 to 5 min. Dolly's says 2, about 300 m, 4 min. Chaotic Good Cafe says 3, about 330 m, 4 min. Stills: $WORK/rev-join/qd-end.png, d-c-sweet.png, d-c-todo.png.",
+   "fix": "Use one walking time everywhere. Best: work out street distances from the nearest station once, ahead of time, and store them. Until then use straight line x about 1.3 for the grid, rounded up, and let the drawn route's length correct the plate and the page together."
+  },
+  {
+   "severity": "must",
+   "where": "Phone (390): map after closing the quiz, and after coming back from a cafe",
+   "problem": "Leaving the quiz leaves the map in the wrong state. Opened from the list, New York sits squashed at the top and the lower half is empty water and blank Staten Island land. Opened from the map, the Uptown button and map credit stay stuck in the middle of the screen. The three named answers also lose their names.",
+   "evidence": "Repeated with graphics on, 3 s after settling: $WORK/rev-join/Y.png. Second picture: Quiz, X, Map. Third: Map, Quiz, X, with Uptown at y 362 and the credit at y 403 of a map that ends at 780. Fourth: after opening Té Company and going back, only one of the three names returned.",
+   "fix": "When the quiz closes, set the map's padding and the button and credit positions back to the normal phone map, and frame the current results again. Bring back the three names after the quiz and after a cafe closes. Add these three walks to the visitor test."
+  },
+  {
+   "severity": "must",
+   "where": "Cafe page first photo, first three rows, map card",
+   "problem": "The big picture is usually food, so you cannot see where you would be sitting. That misses 'you should be able to visualize the place'. C&B Café shows four plates of food, Cha-An a bento box, Dominique Ansel a pile of cookies.",
+   "evidence": "Counted from the data: of 88 picks with website photos, the first shows food, a drink or a detail in 48, and a room, counter, front or outside in 40. 36 of those 48 have more photos to choose from. Stills d-c-world.png, d-c-tea.png and ph-domini.png in $WORK/rev-join.",
+   "fix": "Label every photo, not only the first, with what it shows. Put room, front, counter or outside first on the page, the rows and the card, then food. If all photos are food, keep them smaller and let the place line and facts lead. This is a job for whoever builds the photo data."
+  },
+  {
+   "severity": "should",
+   "where": "Cafe pages without website photos (76 of 164 picks)",
+   "problem": "After the one-line description, the biggest thing on the page is Instagram. It is first a large grey box, then follower counts, then often posters and notices. The facts that describe the place come below all of it.",
+   "evidence": "Abraço and Principles still showed the grey box 4.5 s after opening (d-c-coffee.png, d-c-cause.png). Loaded, Abraço's grid shows 'CLOSED TOMORROW' and event posters (d-ig.png). 'The place' stop is not on the first screen. 969 NYC Coffee, with no Instagram, shows its place facts at once and reads better.",
+   "fix": "With no website photo, put 'The place' and 'Order' right under the description and Instagram after them. Keep the waiting box to one short line until pictures arrive."
+  },
+  {
+   "severity": "should",
+   "where": "Quiz answer, phone and desktop",
+   "problem": "The ending should be the reveal, but it opens with small text, 'Not this one', 'Start again' and the two runners-up, all above the winner's sign. You see how to reject the answer before you see it.",
+   "evidence": "At 390 x 844 the sign begins at about y 360, its street plates at 305, and the photo at 694 behind the bottom buttons (p-quizend.png). On desktop the sign starts about 325 px down (qd-end.png).",
+   "fix": "Sign first, with its entrance, then the reason in two lines right under it, then the place and photos. Put 'Not this one', the runners-up and 'Start again' after the photos, with a small 'Not this one' beside the back arrow."
+  },
+  {
+   "severity": "should",
+   "where": "First three rows and phone map card: street plates over photos",
+   "problem": "The plates and their pole sit on top of every photo, on pictures only 112 to 132 px wide. They hide part of the one thing that shows the place, and make the first screen its busiest spot. In rows without a photo the same plates look clean and very New York.",
+   "evidence": "Measured on phone: the green plates alone cover 19 to 24% of the 112 x 112 photo, before the pole and white edges. On SEY Coffee, Interlude and T Shop they cover the subject (d-t-coffee.png, d-search.png, d-t-tea.png). Compare Kora and Brooklyn Tea without photos.",
+   "fix": "Hang the plates just under the photo, or let only the top edge touch it. If height is short, show one plate with the street and keep the corner for the page and map."
+  },
+  {
+   "severity": "should",
+   "where": "Desktop, Tea & matcha chosen",
+   "problem": "The second of the three top answers is not on the map. The map zooms into lower Manhattan, so Brooklyn Tea is only an arrow at the edge and most of the 131 results are out of view. The other six types showed far more of the city.",
+   "evidence": "dt-tea.png, 1360 wide, from a fresh start and 3.5 s after choosing. Compare d-t-coffee.png, d-t-world.png and d-t-cause.png.",
+   "fix": "Always frame the three top answers with their name plates. Only a very distant one, such as the Rockaways, should become an edge arrow."
+  },
+  {
+   "severity": "should",
+   "where": "Cha-An Teahouse, 'What people say'",
+   "problem": "A research note is printed as if it were part of the review: 'Calls it one of the calmest places to eat in the city (seen in search results)'. It looks careless and tells a visitor nothing.",
+   "evidence": "d-low2.png and p-low2.png. A search of all pick texts for this kind of note found only this one shown on a page.",
+   "fix": "Remove the note where the data is made, and check whether the source was really read. If it was not, show it as a name and link without the line. Add a build check for words such as 'search results'."
+  },
+  {
+   "severity": "nice",
+   "where": "City list",
+   "problem": "Some entries are not cafes a visitor can use or would want. 'Accenture Water St.' looks like an office cafe with only an address and a phone. 'Lili And Cata' is described as a nail salon with a cafe and appears twice in a search for 'cat'.",
+   "evidence": "d-cityplain.png and the 'cat' search. I did not check whether the Accenture address is open to the public.",
+   "fix": "Go through city names for offices, hospitals and staff canteens, and remove the ones closed to the public. Put cafes with only an address last."
+  },
+  {
+   "severity": "nice",
+   "where": "Small fit and spacing",
+   "problem": "The 'Old New York' button lettering touches or crosses its white inner frame. On phone the longer station and symbol lines on the mosaic sign sit tight against the score. On desktop Caffè Panna's name plate starts exactly at the panel's edge.",
+   "evidence": "m-home.png and p-home.png (Old New York), p-c-tea0.png and ph-kettl.png (sign line against the star), do-3.png (map plate at the panel edge).",
+   "fix": "Set 'Old New York' a little smaller or drop the inner frame in the small form. Break the sign's second line before it meets the score. Keep at least 12 px between any name plate and the panel."
+  },
+  {
+   "severity": "nice",
+   "where": "Phone quiz map without graphics acceleration",
+   "problem": "In plain headless Chromium the upper two thirds of the quiz map had no streets, water or parks, only dots on white, for as long as I waited (9 s). I could not repeat it with graphics on or in Safari's engine, so it is probably the test browser. The builder's own still shows it too and nobody mentioned it.",
+   "evidence": "pq-1 to pq-4.png against g-gpu844.png and g-wk844.png, and design/_shots/site/quiz-p1.png.",
+   "fix": "Check once on a real phone. If it appears there, redraw the map after the quiz panel changes its size. Take quiz stills with graphics on."
+  }
+ ],
+ "keep": "- The seven family signs and their entrances. Neon, mosaic, marquee and the taped pink paper are what people will remember, and text stays readable from the first frame.\n- The one large line about the place ('Cramped, dim 1927 room crowded with old paintings'). It does more to picture a cafe than anything else here.\n- Caffe Reggio and Chaotic Good Cafe as the model page: sign, buttons, place line, then a wide real photo of the place.\n- Green street plates on the cafe page and at the real corner on the map, the darker building with its door side, the black station plate with train letters, and the walk drawn along the streets.\n- Small sign buttons for the types, going pale around the chosen one, with the chosen sign carried into the title. The pale water tints now read as water.\n- The bird, the same in the logo, Surprise me and no results, with 'Leave it to the pigeon' listing each stop. About 2.6 s to the page, and Skip is always there.\n- The panel that changes width with what it shows, and the map gliding with it.\n- Compact rows: name, kind and area, order, score in one column, nothing cut off on phone.\n- Search for 'quiet tea east village' now finds exactly Setsugekka and Cha-An with the matching words underlined. 'bedford' puts Bedford Ave first.\n- The quiz questions: dry, quick and funny ('Somebody here owns a scale'), with the count dropping and the dots going out.\n- The honest plain page for a cafe we know little about, and 'The street nearby, not the cafe'.\n- White space and one text family everywhere outside the signs. Do not add more decoration to the first screen."
+}

@@ -11,7 +11,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHOTS = ROOT / 'tests' / 'shots'
 LIVE = '--live' in sys.argv
 CITY = [{'camis': '1', 'dba': 'MEE SUM CAFE', 'boro': 'Manhattan', 'building': '26', 'street': 'PELL STREET', 'zipcode': '10013',
-         'latitude': '40.714860', 'longitude': '-73.998199', 'last': '2026-07-13T00:00:00.000'}] + [
+         'latitude': '40.714860', 'longitude': '-73.998199', 'last': '2026-07-13T00:00:00.000'},
+        {'camis': '2', 'dba': 'STARBUCKS COFFEE #14090', 'boro': 'Manhattan', 'building': '1', 'street': 'BROADWAY', 'zipcode': '10004', 'latitude': '40.7050', 'longitude': '-74.0140'},
+        {'camis': '3', 'dba': "DUNKIN' / BASKIN ROBBINS", 'boro': 'Manhattan', 'building': '1', 'street': 'BROADWAY', 'zipcode': '10004', 'latitude': '40.7050', 'longitude': '-74.0140'},
+        {'camis': '4', 'dba': 'KUNG FU TEA', 'boro': 'Manhattan', 'building': '1', 'street': 'BROADWAY', 'zipcode': '10004', 'latitude': '40.7050', 'longitude': '-74.0140'}] + [
         {'camis': str(100 + i), 'dba': f'TEST CAFE {i}', 'boro': 'Brooklyn', 'building': str(i), 'street': 'BEDFORD AVENUE', 'zipcode': '11211',
          'latitude': str(40.70 + i * 4e-5), 'longitude': str(-73.96 + i * 3e-5), 'last': '2026-03-02T00:00:00.000'} for i in range(700)]
 GRADES = [{'camis': '1', 'grade': 'A', 'grade_date': '2026-07-13T00:00:00.000'}]
@@ -63,6 +66,9 @@ def main():
             assert pg.locator('.row:not(.cityrow)').count() == total, 'hand-picked cafes missing from the list'
             assert pg.locator('.star').count() == total, 'pins missing from the map'
             print(name, pg.locator('#count').inner_text())
+            for q, some in (('starbucks', False), ('dunkin', False), ('kung fu tea', True)):
+                pg.fill('#q', q)
+                assert (pg.locator('.cityrow').count() > 0) == some, f'{q}: corporate chains are left out, smaller chains stay'
             pg.fill('#q', 'mee sum')
             assert pg.locator('.row').count() == 1, 'a hand-picked cafe should absorb its own city record'
             pg.locator('.row h2 button').first.click()

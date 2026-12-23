@@ -1,0 +1,5 @@
+if __name__=='__main__':
+    h='<body style="margin:24px;font:11px Helvetica;display:grid;grid-template-columns:repeat(5,1fr);gap:26px 40px">'
+    for i,(n,g,s) in enumerate(I,1):
+        h+=f'<div style="display:flex;gap:10px;align-items:end"><div style="flex:1"><svg viewBox="0 0 100 100" style="background:{g};width:100%;display:block">{s}</svg><p style="margin:5px 0">{i} {n}</p></div><svg viewBox="0 0 100 100" width=32>{s}</svg><svg viewBox="0 0 100 100" width=16>{s}</svg></div>'
+    open('r4.html','w').write(h); shoot(os.path.abspath('r4.html'),'r4.png',1600)

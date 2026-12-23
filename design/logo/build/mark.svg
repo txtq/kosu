@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="kosu.">
+  <path fill="#14181b" d="M0 0H192V192H0Z"/>
+  <path class="kosu-k" fill="#fff" d="M24 24H60V110L81.1 72H132V96.4A42 42 0 0 0 108.6 168H83.3L60 126V168H24Z"/>
+  <path class="kosu-dot" fill="#fff" d="M108 138a30 30 0 1 1 60 0a30 30 0 1 1 -60 0Z"/>
+</svg>

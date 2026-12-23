@@ -4,8 +4,25 @@
     {
       "name": "cafes",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["build.py", "--serve"],
+      "runtimeArgs": [
+        "build.py",
+        "--serve"
+      ],
       "port": 8770
+    },
+    {
+      "name": "designs",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8771",
+        "--bind",
+        "127.0.0.1",
+        "-d",
+        "design"
+      ],
+      "port": 8771
     }
   ]
 }

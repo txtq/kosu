@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405.6 149" role="img" aria-label="kosu." color="#14181b" fill="currentColor">
+  <path class="kosu-k" d="M0 0H38V87L60.2 47H100.7A63 63 0 0 0 100.7 147H60.7L38 106V147H0Z"/>
+  <path class="kosu-o" d="M87 97a52 52 0 1 1 104 0a52 52 0 1 1 -104 0ZM117.5 97a21.5 21.5 0 1 0 43 0a21.5 21.5 0 1 0 -43 0Z"/>
+  <path class="kosu-s" d="M177.3 47H276V73H230V84H276V147H177.3A63 63 0 0 0 197.2 121H247V110H200.6A63 63 0 0 0 177.3 47Z"/>
+  <path class="kosu-u" d="M287 47H324.5V106H335.5V47H378V93.5A33.5 33.5 0 0 0 357.5 147H287Z"/>
+  <path class="kosu-dot" d="M362.5 126.5a21.5 21.5 0 1 1 43 0a21.5 21.5 0 1 1 -43 0Z"/>
+</svg>

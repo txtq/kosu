@@ -1,0 +1,348 @@
+{
+ "coffeespot": {
+  "found": true,
+  "sure": "high",
+  "kind": "kitchen",
+  "record": {
+   "id": "coffee-spot-cafe",
+   "name": "Coffee Spot Cafe",
+   "addr": "1617 Jerome Ave",
+   "boro": "Brooklyn",
+   "hood": "Sheepshead Bay",
+   "zip": "11235",
+   "lat": 40.587347,
+   "lon": -73.952709,
+   "cats": [
+    "easteuro"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Small family-owned Sheepshead Bay coffee shop, open since 2001, serving Russian home cooking: borscht, pelmeni, vareniki and filled blintzes, plus egg breakfasts.",
+   "order": "A latte with the mushroom barley soup, or the cheese blintzes",
+   "since": 2001,
+   "web": "https://www.coffeespotnyc.com/",
+   "chk": 3,
+   "phone": "(718) 769-6666",
+   "why": "A neighborhood coffee shop where you can follow a latte with pelmeni, buckwheat or a slice of smetanik, a layered cake.",
+   "room": "Counter seats under colorful hanging lamps, a few tables in the back and brass kettles for decoration, as described in 2015. Tables outside too.",
+   "best_time": "Outside the lunch hour, when lines can be long",
+   "price": "Hot coffee $1.50, latte $2.85, borscht $6, cheese blintzes $8.50 (its ordering page, seen 2026-12-23)",
+   "hours": "Mon-Fri 8am-6:30pm, Sat-Sun 9am-5:30pm",
+   "hours_src": "https://cremaapp.com/shop/b6d3e798-4424-403a-b9e2-79a13cfa6232",
+   "hours_seen": "2026-12-23",
+   "praise": [
+    {
+     "source": "Bklyner",
+     "author": "Alex Ellefson",
+     "url": "https://bklyner.com/the-bite-unthaw-with-hot-brew-soup-at-coffee-spot-cafe-sheepshead-bay",
+     "year": 2015,
+     "says": "Warmed up on mushroom barley soup and a smooth latte, and found the room cheerier than other local diners."
+    },
+    {
+     "source": "amNewYork",
+     "author": "Shaye Weaver",
+     "url": "https://www.amny.com/entertainment/things-to-do/sheepshead-bay-things-to-do-1-36870287",
+     "year": 2019
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=41417952",
+    "date": "2026-06-01",
+    "what": "City inspection with an A grade on June 1, 2026, still in the city's restaurant list refreshed Dec 22, 2026. The city also issued its sidewalk dining licence on May 8, 2026, valid to 2030."
+   },
+   "confidence": "medium",
+   "src": [
+    "https://www.coffeespotnyc.com/our-story",
+    "https://www.coffeespotnyc.com/menu",
+    "https://direct.chownow.com/order/27594/locations/40868",
+    "https://bklyner.com/the-bite-unthaw-with-hot-brew-soup-at-coffee-spot-cafe-sheepshead-bay",
+    "https://www.amny.com/entertainment/things-to-do/sheepshead-bay-things-to-do-1-36870287",
+    "https://cremaapp.com/shop/b6d3e798-4424-403a-b9e2-79a13cfa6232",
+    "https://www.atly.com/location/CoffeeSpotCafe",
+    "https://data.cityofnewyork.us/resource/fpeh-f7ci.json?$q=COFFEE%20SPOT"
+   ]
+  },
+  "place": {
+   "size": "small",
+   "seats": "counter, a few tables, outside",
+   "setting": "colorful hanging lamps, brass kettles",
+   "line": "Small Russian coffee shop with a counter and a few back tables"
+  },
+  "score": {
+   "value": 4.2,
+   "votes": 536,
+   "source": "Google",
+   "url": "https://cremaapp.com/shop/b6d3e798-4424-403a-b9e2-79a13cfa6232"
+  },
+  "pages": [],
+  "notes": "IDENTITY: confirmed, high confidence. Coffee Spot Cafe, 1617 Jerome Ave at Sheepshead Bay Road, is the only cafe of this name in the city's Brooklyn restaurant list, and searches found no Coffee Spot in Bensonhurst, Bay Ridge, Gravesend, Dyker Heights or Bath Beach.\n\nALL CANDIDATES (I re-ran the 43nn-pn8j query for Brooklyn, all cuisines and dates; last inspection shown). Places that closed long ago may not appear in this list.\n- COFFEE SPOT CAFE, 1617 Jerome Ave 11235, 2026-06-01, grade A. The pick.\n- COFFEE SPOT GELATO, 1623 Jerome Ave 11235, 2025-07-21. A few doors away; no source confirms a link.\n- THE SPOT CAFE, 358 Bainbridge St 11233, 2026-06-17. Not south Brooklyn.\n- HEMO'S SPOT JUICE BAR & CAFE, 486 Bay Ridge Ave 11220, 2025-08-14. Different name.\n- TEA SPOT, 1276 Fulton St 11216, 2026-03-27. Not a match.\n\nCORRECTIONS TO THE FIRST RESULT\n1. amNewYork: its robots.txt blocks Claude's crawlers. I had already opened the article in the same step as the robots check, so I saw it before I knew. The page exists and mentions the cafe, but I removed the paraphrase and kept only name, author, year and link.\n2. Room and setting: removed the old French ads and small spoons, which came only from amNewYork. The hanging lamps, counter, back tables and brass kettles are confirmed by Bklyner (Oct 7, 2015).\n3. Order: no source recommends the red borscht. Changed to the latte and mushroom barley soup, which Bklyner's writer had and liked and which are both on today's ordering page. Cheese blintzes stay as a menu item, not a reviewer's pick.\n4. Why: dropped the comparison with \"the usual cafe menu\", which was opinion, and \"corner\". Pelmeni, buckwheat and smetanik are all on the ordering page.\n5. Open proof: removed the line about the cafe's site and ordering page being live, because neither shows a date.\n6. Price: added the latte at $2.85.\n\nCONFIRMED: address and map point (city geocoder returns 1617 JEROME AVENUE with these coordinates), phone, website, family-owned and 2001 (its own story page), all prices, June 1, 2026 A grade, sidewalk licence May 8, 2026 to May 8, 2030.\n\nOPEN NOW: no closure news found. The newest dated proof is the June 2026 inspection. Crema shows customer reviews about 5 months old. Nothing dated from autumn 2026, so confidence stays medium.\n\nHOURS: still unsettled. Crema gives the hours used, and best-brooklyn.pages.dev gives the same, though both probably copy one listing. The cafe's own site has different hours in its page code, not shown to visitors: Mon-Fri 7am-6:30pm, Sat 8am-5:30pm, Sun 9am-5:30pm. The hours used fall inside both versions, so at worst it opens an hour earlier. Online ordering runs Mon-Fri 8:30am-5:45pm and Sat 9am-4:45pm, with no Sunday listed. A phone call would settle it.\n\nCREMA: its robots.txt allows reading and the page opened normally, but a later plain command-line request was refused; I did not try to get around that.\n\nLEFT OUT: cash only (Atly, undated, says cash only but also cards from $15), laptop friendly (Crema tag only), Instagram (none found).\n\nWEAKER SUPPORT: best time rests on Atly's undated remark about lunch lines. Outdoor seating means sidewalk tables, not a garden; it is backed by the city licence, Crema and Atly.\n\nSCORE: a Google rating read second-hand on Crema, so label it \"via Crema\".\n\nPHOTOS: I did not re-check the site's images. The first researcher found none that show the cafe, so pages stays empty."
+ },
+ "clockface": {
+  "found": true,
+  "sure": "high",
+  "kind": "cafe",
+  "record": {
+   "id": "clockface-coffee",
+   "name": "Clockface Coffee",
+   "addr": "275 74th St",
+   "boro": "Brooklyn",
+   "hood": "Bay Ridge",
+   "zip": "11209",
+   "lat": 40.632359,
+   "lon": -74.027846,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Tiny Bay Ridge coffee shop in a former pet groomer, with a blue corrugated metal front, Cafe Integral coffee, Balthazar pastries and bags from guest roasters on the shelves.",
+   "order": "A turmeric latte and a Balthazar pastry",
+   "web": "https://clockfacecoffee.com/",
+   "chk": 3,
+   "instagram": "clockfacecoffee",
+   "phone": "(347) 578-7176",
+   "why": "A small neighborhood shop that takes its beans seriously: more than two dozen guest roasters have been on its shelves, from Metric to Little Waves.",
+   "room": "A tiny nook with an old tile floor and a walk-up window. Out front, a wooden bench and a few small blue tables by the sidewalk.",
+   "best_time": "Morning; it closes at 4pm",
+   "hours": "Mon-Sat 7am-4pm, Sun 8am-4pm",
+   "hours_src": "https://clockfacecoffee.com/contact",
+   "hours_seen": "2026-12-23",
+   "praise": [
+    {
+     "source": "Your Brooklyn Guide",
+     "author": "Quinn Rosciano",
+     "url": "https://yourbrooklynguide.com/bay-ridge-coffee-shops/",
+     "year": 2023,
+     "says": "Counts it among the writer's favorite Bay Ridge cafes: small, colorful and best for coffee to go."
+    },
+    {
+     "source": "Brooklyn Coffee Guide",
+     "author": "Henrique do Valle",
+     "url": "https://brooklyncoffeeshops.com/blog/bay-ridge-coffee-guide",
+     "year": 2026,
+     "says": "Its 74th Street pick for a morning coffee, though not for an afternoon of work."
+    }
+   ],
+   "open_proof": {
+    "url": "https://brooklyncoffeeshops.com/blog/bay-ridge-coffee-guide",
+    "date": "2026-09-21",
+    "what": "September 2026 neighborhood guide lists it with the same hours as its own live site; the city also inspected it on September 30, 2026"
+   },
+   "confidence": "high",
+   "src": [
+    "https://clockfacecoffee.com/about",
+    "https://clockfacecoffee.com/coffee",
+    "https://clockfacecoffee.com/menu",
+    "https://clockfacecoffee.com/roasters",
+    "https://clockfacecoffee.com/contact",
+    "https://yourbrooklynguide.com/bay-ridge-coffee-shops/",
+    "https://brooklyncoffeeshops.com/blog/bay-ridge-coffee-guide",
+    "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50095924"
+   ]
+  },
+  "place": {
+   "size": "tiny",
+   "seats": "bench and tables outside",
+   "setting": "blue corrugated metal front, old tile floor, walk-up window",
+   "line": "Tiny blue metal-fronted shop with a bench and tables outside"
+  },
+  "score": {
+   "value": 4.8,
+   "votes": 275,
+   "source": "Google (via Brooklyn Coffee Guide)",
+   "url": "https://brooklyncoffeeshops.com/shop/clockface-coffee-bay-ridge"
+  },
+  "pages": [
+   "https://clockfacecoffee.com/",
+   "https://clockfacecoffee.com/about",
+   "https://clockfacecoffee.com/gallery"
+  ],
+  "notes": "RESULT: the first record held up. No fact had to be removed; only wording changed.\n\nCORRECTIONS\n1. known: \"blue corrugated metal walls\" is now \"a blue corrugated metal front\". The storefront photo shows blue metal outside; the counter photo shows brick and plain walls inside.\n2. room: \"under an awning\" is now \"by the sidewalk\". In the photo the awning is short and the tables stand in front of it.\n3. praise, Your Brooklyn Guide: reworded. The writer calls it a personal favorite, which the first version missed. The byline is \"Quinn R\"; the surname Rosciano comes from the site's own author page address. Published September 2023, updated November 2023.\n4. praise, Brooklyn Coffee Guide: reworded closer to what the page says. Author and date (September 21, 2026) confirmed.\n\nCONFIRMED\n- Name: \"Clockface Coffee\" on the shop sign, window logo and its own site. Only the city list writes \"CLOCK FACE COFFEE\" (camis 50095924), so match on that to avoid a duplicate pin.\n- Open: own site is live with hours; city inspection 2026-09-30; guide dated 2026-09-21; the guide's shop page says last verified 2026-12-21. No closure news found. Search summaries mention a MapQuest \"Closed\" label. I did not open it, and it may only mean closed at that hour.\n- Hours, address and Instagram name: read on the live contact page on 2026-12-23.\n- Coordinates: settled in favor of the first researcher's. The NYC geocoder and OpenStreetMap's mapped cafe building (40.632353, -74.027844) agree almost exactly. The city restaurant list's point is about 45 m too far west; the nearest addresses to it are 252-261 74 St.\n- Order: turmeric latte and Balthazar pastries are on the live menu pages on 2026-12-23. The seasonal specials list is empty.\n- Guest roasters: I counted 27 on its Roasters page, so \"more than two dozen\" is right, Metric and Little Waves included.\n- Former pet groomer, tile floor and walk-up window: from its own About page only.\n\nSTILL UNCERTAIN\n- Phone: (347) 578-7176 matches the city record and the guide's shop page. The cafe's site shows no phone on its contact page, but hidden data in the site's code gives 718-748-2583. I found no other source for that number, and the map point in the same hidden data is also off, so I kept the 347 number. Nobody has called either.\n- Indoor seats: the 2023 guide says none; two listing pages say yes; the About page invites people to pull up a chair. Left out.\n- Opening year and owner's name: not found, left out.\n- Price: left out. The cafe's site shows none. An undated SinglePlatform menu lists a latte at $4.00, possibly old.\n- Laptops: no tag. There is a WiFi sign in the window, but the recent guide says it is not an afternoon desk, and nothing shows a no-laptop rule.\n- Roasting: no sign it roasts its own; it serves Cafe Integral.\n- Outdoor tag: this is seating in front of the shop, not a garden or patio.\n- Health grade: latest inspection (2026-09-30) scored 19 with no letter posted in the data; the last posted grade was A (June 2025).\n\nSCORE: second-hand from Google. The shop page says 4.8 from 275; the same site's September article says 4.9 from 265. Google was not opened.\n\nPHOTOS: https://clockfacecoffee.com/assets/storefront-Cwm9s4MK.jpg is the best one (whole shopfront, checked by eye). https://clockfacecoffee.com/assets/gallery-1-7_E5x4QY.jpg shows the counter with three staff faces and looks like an Instagram screenshot. gallery-2 was downloaded but I did not look at it. File names include a build code, so links may break when the site is updated."
+ },
+ "devocion": {
+  "found": true,
+  "record": {
+   "id": "devocion-williamsburg",
+   "name": "Devoción",
+   "addr": "148 Grand St",
+   "boro": "Brooklyn",
+   "hood": "Williamsburg",
+   "zip": "11249",
+   "lat": 40.71457,
+   "lon": -73.9621,
+   "cats": [
+    "specialty",
+    "latin"
+   ],
+   "feat": [
+    "roasts",
+    "laptop"
+   ],
+   "known": "Flagship cafe and training lab of a Colombian coffee company that buys direct from growers, flies the beans to New York and roasts them in Brooklyn.",
+   "order": "A pour-over and a guava croissant",
+   "since": 2014,
+   "web": "https://www.devocion.com/pages/new-york-coffee-shop-williamsburg-brooklyn",
+   "chk": 3,
+   "instagram": "devocionusa",
+   "phone": "(929) 262-1241",
+   "why": "Go for all-Colombian coffee, roasted soon after it lands, in a skylit room full of plants. It has five other city cafes; this is the flagship.",
+   "room": "A brick corridor opens into a skylit room with a plant wall, leather sofas, cafe tables and a few counter stools. Seats go fast at busy times; Wi-Fi is listed for weekdays only.",
+   "best_time": "Weekdays if you need Wi-Fi",
+   "hours": "Mon-Fri 7am-6pm, Sat-Sun 7:30am-6pm",
+   "hours_src": "https://www.devocion.com/pages/new-york-coffee-shop-williamsburg-brooklyn",
+   "hours_seen": "2026-12-23",
+   "praise": [
+    {
+     "source": "Time Out",
+     "author": "Morgan Carter",
+     "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+     "year": 2026,
+     "says": "Puts the company's cafes on its best coffee shops list, for the calming greenery and the direct ties to Colombian growers."
+    },
+    {
+     "source": "Filter Notes",
+     "url": "https://www.filternotes.com/new-york/devocion",
+     "year": 2026,
+     "says": "Lively, skylit and full of plants; be flexible, because seats go fast."
+    },
+    {
+     "source": "The Infatuation",
+     "url": "https://www.theinfatuation.com/new-york/reviews/devocion"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.eventbrite.com/o/devocion-coffee-119652760091",
+    "date": "2026-12-23",
+    "what": "Coffee classes on sale for January 16 and 17 at 148 Grand Street; its own site lists current hours there"
+   },
+   "confidence": "high",
+   "src": [
+    "https://www.devocion.com/pages/new-york-coffee-shop-williamsburg-brooklyn",
+    "https://www.devocion.com/pages/cafes",
+    "https://www.devocion.com/policies/contact-information",
+    "https://www.eventbrite.com/o/devocion-coffee-119652760091",
+    "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+    "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+    "https://www.filternotes.com/new-york/devocion",
+    "https://appleeats.com/?p=13725",
+    "https://bedfordandbowery.com/2014/12/inside-williamsburgs-super-high-end-colombian-cafe-roastery-devocion/",
+    "https://awifiplace.com/cafes/devocion-brooklyn-2"
+   ]
+  },
+  "place": {
+   "size": "large",
+   "seats": "sofas, tables and a counter",
+   "sound": "lively",
+   "stay": "linger",
+   "setting": "skylight, brick, plant wall, leather sofas",
+   "line": "Big skylit brick room with leather sofas and a wall of plants"
+  },
+  "kind": "roastery",
+  "score": {
+   "value": 4.5,
+   "votes": 2843,
+   "source": "Google, via Brooklyn Coffee Shops",
+   "url": "https://brooklyncoffeeshops.com/shop/devocion-williamsburg"
+  },
+  "pages": [
+   "https://www.devocion.com/pages/new-york-coffee-shop-williamsburg-brooklyn"
+  ],
+  "notes": "CORRECTIONS TO THE FIRST PASS\n1. Phone added: (929) 262-1241. Devoción's own contact policy page lists it, and Brooklyn Coffee Shops gives the same number for this shop. It is the company line, not necessarily one that rings in this cafe. The city inspection record for 148 Grand has 718-285-6180, which it also uses for three other branches, so I did not use that one.\n2. Order simplified. Pour-over and guava croissant are both on the cafe menu on its own site. I dropped 'Limited Edition' because no source ties those coffees to the pour-over menu.\n3. Time Out paraphrase corrected: the entry covers the company's cafes together (address 'Multiple locations') and singles out Downtown Brooklyn for its plants, not Williamsburg. The page is dated Oct 8, 2026.\n4. Open proof strengthened: the Eventbrite page has classes for Jan 16 and 17 at 148 Grand Street. The city also inspected Devoción at 148 Grand on Feb 19, 2026 (grade A).\n5. Room text: added the counter stools seen in the cafe's photos and made the Wi-Fi 'weekdays only'. Took out 'past the glass-fronted coffee lab': the site says only that the lab is visible from the street.\n\nCONFIRMED: address, zip, coordinates (city geocoder label 148 GRAND STREET, Brooklyn), hours on two pages of its own site, Instagram devocionusa (linked from its site), exactly six city cafes, brick corridor, skylight and plants.\n\nSINCE 2014 is the Williamsburg cafe, which opened at 69 Grand St in late November 2014. The move to 148 Grand was announced on Nov 2, 2025 for Nov 5, 2025. No report after the fact confirms the exact day; Apple Eats calls it a Tuesday, but Nov 5, 2025 was a Wednesday. If the app shows 'since' as the age of this room, use 2025 instead.\n\nA June 2024 fire (Greenpointers) was at the old address, 69 Grand, and does not affect this one.\n\nROASTING: own site says beans are roasted in Brooklyn; nothing confirms a roaster inside 148 Grand. Kind 'roastery' describes the company. Use 'cafe' if the label should mean roasting on the premises.\n\nLAPTOPS: supported by the cafe's own photo of people on laptops, awifiplace (laptops welcome) and Brooklyn Coffee Shops (laptop friendly). No official policy found. awifiplace reviewers report no weekend Wi-Fi, few outlets and a time limit of about 30 to 60 minutes. The Help New York article's Wi-Fi speed matches a 2020 listing for the old address, so I ignored it.\n\nPRAISE: The Infatuation page appears in search results but was not opened, so it is name and link only; author and year are unknown and it may describe the old room. Filter Notes has no named author; it was updated Dec 11, 2026.\n\nLEFT OUT: outdoor seating (one current directory only; the 'sunlit courtyard' looks like the glass-roofed room in photos), price ('$$' from one directory, no drink prices found), holiday hours (none seen).\n\nSCORE: Google's number restated by a directory that says it was last verified Dec 21, 2026. Many votes probably date from the old address. ratings.json already has a Google 4.5 (2,812) for this id, so replace that entry and do not add a second. I did not check the first researcher's source for it.\n\nPHOTOS: I viewed four from its site. Three show this room: Devocion_Wburg_1025_LizClayman_012_3.jpg (best empty-room shot), DSCF9982_2 and DSCF9566 (with people). IMG_0049_4 is coffee and pastries.\n\nThe first researcher reported text in the site's robots.txt aimed at AI assistants. I did not open that file.",
+  "sure": "high"
+ },
+ "portorico": {
+  "found": true,
+  "sure": "high",
+  "kind": "takeout",
+  "record": {
+   "id": "porto-rico-importing-co",
+   "name": "Porto Rico Importing Co.",
+   "addr": "201 Bleecker St",
+   "boro": "Manhattan",
+   "hood": "Greenwich Village",
+   "zip": "10012",
+   "lat": 40.729579,
+   "lon": -74.00155,
+   "cats": [
+    "oldschool",
+    "specialty",
+    "tea"
+   ],
+   "feat": [
+    "roasts"
+   ],
+   "known": "Coffee and tea merchant founded on Bleecker Street in 1907, now in its third generation under the Longo family, selling beans from open sacks, loose tea from glass jars, and cups to go from a coffee bar at the back.",
+   "order": "A house coffee or latte from the back counter, and a bag of Peter's Blend to take home",
+   "since": 1907,
+   "web": "https://www.portorico.com/store/",
+   "chk": 3,
+   "phone": "(212) 477-5421",
+   "why": "More bean shop than cafe: well over 100 coffees sold by the pound, custom blends on request, and a cup to drink on your way out.",
+   "room": "Tin ceiling, old-school fans, floor tile from its bakery days, sacks of beans and a wall of tea jars. No seats inside, just a bench or two out front.",
+   "price": "House Blend beans $18.99 a pound (seen on own site 2026-12-23)",
+   "hours": "Mon-Fri 8am-7pm, Sat 9am-7pm, Sun 10am-6pm",
+   "hours_src": "https://portorico.com/store/page68.html",
+   "hours_seen": "2026-12-23",
+   "praise": [
+    {
+     "source": "ABC7 New York",
+     "author": "Joelle Garguilo",
+     "url": "https://abc7ny.com/post/porto-rico-importing-keeps-coffee-tradition-alive-west-village-manhattan/19464428/",
+     "year": 2026,
+     "says": "A survivor on a much-changed block, where loyal regulars can earn a blend of their own."
+    },
+    {
+     "source": "Untapped New York",
+     "author": "Noah Sheidlower",
+     "url": "https://www.untappedcities.com/inside-porto-rico-importing-co-one-of-nycs-oldest-coffee-stores/",
+     "year": 2020,
+     "says": "Early 1900s tin ceilings and fans, open sacks of beans and a handmade wall of tea jars."
+    },
+    {
+     "source": "New York Cliché",
+     "author": "Mary Lane",
+     "url": "https://newyorkcliche.com/2017/12/12/cheap-coffee-nyc-porto-rico-importing/",
+     "year": 2017,
+     "says": "Good, cheap coffee from the bar at the back, in a shop that feels like an old general store."
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.portorico.com/store/holidaysale.html",
+    "date": "2026-12-23",
+    "what": "Own site is selling holiday specials valid through January 2, 2027, on a page updated December 2, 2026; its store page lists current hours for 201 Bleecker St"
+   },
+   "confidence": "high",
+   "src": [
+    "https://www.portorico.com/store/",
+    "https://portorico.com/store/page68.html",
+    "https://www.portorico.com/store/holidaysale.html",
+    "https://www.portorico.com/store/weeklysale.html",
+    "https://www.portorico.com/store/blends.html",
+    "https://portorico.com/store/page70.html",
+    "https://abc7ny.com/post/porto-rico-importing-keeps-coffee-tradition-alive-west-village-manhattan/19464428/",
+    "https://www.untappedcities.com/inside-porto-rico-importing-co-one-of-nycs-oldest-coffee-stores/",
+    "https://newyorkcliche.com/2017/12/12/cheap-coffee-nyc-porto-rico-importing/",
+    "https://www.novacircle.com/spots/north-america/united-states/new-york/jersey-city/jersey-city-nj/porto-rico-importing-co-4f2da3",
+    "https://www.atly.com/location/new-york/Porto-Rico-Importing-Co1",
+    "https://www.thelodownny.com/leslog/2015/04/sponsored-post-meet-porto-rico-importing-co.html"
+   ]
+  },
+  "place": {
+   "size": "counter",
+   "seats": "a bench or two outside",
+   "stay": "quick",
+   "setting": "sacks of beans, tea jars, tin ceiling",
+   "line": "Old bean and tea shop with a to-go counter, no seats inside"
+  },
+  "score": {
+   "value": 4.7,
+   "votes": 883,
+   "source": "Google",
+   "url": "https://cremaapp.com/shop/c5022838-0324-4532-a532-d5cf7d7aaf6c"
+  },
+  "pages": [],
+  "notes": "CORRECTIONS TO THE FIRST PASS\n1. ABC7 praise line reworded. \"Time has passed by\" could be read as outdated; the piece says the opposite, that the shop has lasted.\n2. Untapped praise line replaced. I could not confirm the \"heart of the company\" wording in the article; the new line uses interior details it does give.\n3. Order: \"dark roast\" changed to \"house coffee\". House coffee is backed by New York Cliché 2017 and an undated Atly listing; latte by Atly and Nova Circle (both undated). The shop's own site has no drinks menu, so no source from 2026 confirms the drinks. Peter's Blend is on its site at $18.99 a pound.\n4. Price: swapped the bean that is in this week's sale for the regular House Blend price, which will go stale less quickly.\n5. \"Known\" reworded: the Longos did not found it. Patsy Albanese did, and they bought it later.\n6. Open proof: the hours are on the store page, not the holiday sale page.\n\nCONFIRMED\n- Open: sale pages on its own site were updated Dec 2 and Dec 17, 2026. ABC7 profiled the shop on July 8, 2026. I found no closure news.\n- Address, phone and hours: from its own site. The home page and store page agree. Holiday hours are not stated.\n- Location: 201 Bleecker geocodes to exactly the given point, 10012, Greenwich Village.\n- \"Well over 100 coffees\": I counted about 160 separate listings on its own site, including flavored and decaf.\n- Custom blends on request: stated on its own help page.\n- All three praise pages exist and the authors and years are right.\n- Score: 4.7 from 883, a Google rating read second-hand on Crema. Label it \"via\" and expect it to be somewhat stale.\n\nBREWED COFFEE: yes, to go. Untapped 2020 says every branch has a coffee bar; New York Cliché puts it at the back. An undated Foods of NY post (images from 2015) lists cold brew and says the focus has always been beans and tea rather than the cafe. Atly gives $2.40 for a small house coffee, undated, so it is left out.\n\nSEATING: none inside (New York Cliché 2017, Nova Circle). Nova Circle says one bench outside, Atly says two, both undated, so \"a bench or two\" stands but is the weakest claim here. Not a sit-down cafe. \"outdoor\" is not set.\n\nOTHER SHOPS on its own site: 40 1/2 St. Marks Place, East Village (212-533-1982, Mon-Fri 8-6, Sat 9-6, Sun 10-5) and Essex Market (212-677-1210, Mon-Sat 8-6, Sun 10-5). The market's own page gives 88 Essex St and a 4pm close; the shop's site says 120 Essex St. The state food licence also says 88 Essex. 636 Grand St, Williamsburg is in 2015 and 2020 articles but not on the shop's site now; no closure report found. The Thompson St shop closed around the end of 2011.\n\nSOURCES DISAGREE\n- Roasting place: ABC7 2026 says the back of the shop; the Lo-Down (2015, sponsored) and Shopkeepers say Brooklyn. \"roasts\" holds either way.\n- Longo purchase: 1956, 1958 or 1964. Move from 195 to 201 Bleecker: 1958 or 1965. \"since\" 1907 is the business, not this address.\n\nINSTAGRAM: left out. The Shopkeepers directory links to portoricoimportingco, but the shop's own site links to no account and I could not confirm it another way. Worth a quick look by eye before adding.\n\nCASH: Atly advises bringing cash because of payment problems (undated). The shop's site says it takes cards, so \"cashonly\" is not set.\n\nCITY DATA: not in the restaurant inspection set, so no health grade and no duplicate in the live list. It holds state food store licence 629092 at 201 Bleecker.\n\nPHOTOS: its own site has only drawings, small banners and product shots on the pages checked, so \"pages\" is empty."
+ }
+}

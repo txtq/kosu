@@ -1,0 +1,156 @@
+/* THE SYSTEM
+   1. The order is the picture: every cafe is its own drink or bake, cut through the middle, standing on a shelf.
+   2. Blue holds, colour is held: crockery, shelves, lines and buttons are one china blue; every other colour is something in a cup.
+   3. On means full: whatever is switched on or open fills from the bottom with the colour of its drink. Cherry red only ever means saved.
+   4. One shape, square at the top and round at the bottom like a cup, and one typeface, Gabarito, on white.
+   5. The map is the same china: white land, pale blue water, matcha parks, pins that are tiny drinks. Things grow from where they stood. */
+:root {
+  --ink: #2A1610; --soft: #6E5E58; --china: #1F55D0; --china-d: #17429F; --line: #BCD3F5; --glass: #EDF4FE; --white: #fff; --cherry: #DA1E3C;
+  --crema: #FFDF8C; --leaf: #CFE99A; --peach: #FFD6AB; --rose: #FFCCD7; --ice: #CBE6FB;
+  --tone: var(--crema); --cup: 4px 4px 16px 16px; --cup-l: 4px 4px 32px 32px; --ease: cubic-bezier(.2, .8, .25, 1);
+}
+[data-tone=crema] { --tone: var(--crema) } [data-tone=leaf] { --tone: var(--leaf) } [data-tone=peach] { --tone: var(--peach) } [data-tone=rose] { --tone: var(--rose) } [data-tone=ice] { --tone: var(--ice) } [data-tone=none] { --tone: var(--glass) }
+* { box-sizing: border-box; margin: 0 }
+[hidden] { display: none !important }
+html, body { height: 100%; overflow: hidden }
+body { font: 400 16px/1.4 Gabarito, system-ui, sans-serif; color: var(--ink); background: var(--white); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; text-wrap: pretty }
+button, input { font: inherit; color: inherit; border: 0; background: none; padding: 0 } button { cursor: pointer; text-align: left }
+a { color: var(--china); text-underline-offset: 3px; text-decoration-thickness: 1px }
+:focus-visible { outline: 3px solid var(--china); outline-offset: 2px; border-radius: 4px } .cafe :focus-visible { outline-offset: -3px } #detail:focus { outline: 0 }
+.ic { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+
+/* controls: a pale cup, and a full one when it is on */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: var(--cup); color: var(--china); font-weight: 600; white-space: nowrap; text-decoration: none;
+  background: linear-gradient(var(--tone), var(--tone)) bottom / 100% 0 no-repeat var(--glass); transition: background-size .28s var(--ease) }
+.btn[aria-pressed=true], .btn.on { background-size: 100% 100%; color: var(--ink) }
+.btn.quiet { background-color: transparent; padding: 0 10px }
+.btn.main { background: var(--china); color: #fff }
+.btn.sq { width: 44px; padding: 0 }
+@media (hover: hover) { .btn:hover { background-color: #DCE9FD } .btn.main:hover { background: var(--china-d) } }
+
+/* frame: phone first */
+body { display: grid; grid-template: minmax(0, 1fr) auto / minmax(0, 1fr) }
+#side { display: flex; flex-direction: column; min-height: 0; min-width: 0; grid-area: 1 / 1; position: relative; background: #fff }
+#mapbox { display: none; position: relative; background: #fff }
+#pane { flex: 1; overflow: hidden auto; min-height: 0; overscroll-behavior: contain }
+#top { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 16px 8px; position: relative; z-index: 2; background: #fff }
+#search { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; height: 48px; padding-left: 14px; background: var(--glass); border-radius: var(--cup); color: var(--china) }
+#search:focus-within { box-shadow: inset 0 0 0 2px var(--china) }
+#q { flex: 1; min-width: 0; height: 48px; font-size: 17px; color: var(--ink); outline: 0; appearance: none } #q::placeholder { color: #56657F; opacity: 1 } #q::-webkit-search-cancel-button { display: none }
+#clear { width: 44px; height: 48px; display: grid; place-items: center }
+#filter { height: 48px }
+#tokens { flex-basis: 100%; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none } #tokens:empty { display: none }
+#tokens button { display: flex; align-items: center; gap: 6px; height: 44px; padding: 0 10px 0 14px; border-radius: var(--cup); background: var(--tone); font-weight: 600; white-space: nowrap; animation: fill .28s var(--ease) } #tokens .ic { width: 18px; height: 18px }
+@keyframes fill { from { background: linear-gradient(var(--tone), var(--tone)) bottom / 100% 0 no-repeat var(--glass) } to { background: linear-gradient(var(--tone), var(--tone)) bottom / 100% 100% no-repeat var(--glass) } }
+
+/* vibes: ten cups in a row */
+#vibes { display: flex; overflow-x: auto; scrollbar-width: none; padding: 4px 8px 0 }
+#vibes button { position: relative; display: flex; flex-direction: column; align-items: center; flex: 0 0 88px; padding: 10px 4px 12px; text-align: center; font-size: 15px; line-height: 1.15; border-radius: 4px 4px 24px 24px; background: linear-gradient(var(--tone), var(--tone)) bottom / 100% 0 no-repeat; transition: background-size .34s var(--ease) }
+#vibes button[aria-pressed=true] { background-size: 100% 100%; font-weight: 700 }
+#vibes .ic { position: absolute; top: 3px; right: 3px; width: 18px; height: 18px; margin: 0; display: none } #vibes [aria-pressed=true] .ic { display: block }
+#vibes svg:not(.ic) { display: block; width: 72px; height: 58px; margin: 0 auto 8px; transition: transform .25s var(--ease) }
+@media (hover: hover) { #vibes button:hover svg:not(.ic) { transform: translateY(-4px) } }
+
+#line { display: flex; align-items: center; padding: 14px 6px 0 16px }
+#count { flex: 1; font-size: 16px; font-weight: 400; color: var(--soft) } #count b { color: var(--ink); font-weight: 700 }
+
+/* the shelf */
+.shelf { display: grid; overflow-x: clip; grid-template-columns: 1fr 1fr; padding-bottom: 32px }
+.cafe { position: relative; min-width: 0; display: flex; flex-direction: column; content-visibility: auto; contain-intrinsic-size: auto 270px }
+.cafe .open { display: flex; flex-direction: column; align-items: stretch; width: 100%; flex: 1; border-radius: 4px }
+.art { display: block; position: relative; margin-right: -1px; padding: 18px 13px 0 12px; border-bottom: 3px solid var(--line); transition: border-color .2s } .art svg { display: block; width: 100%; height: auto; transform-origin: 50% 100%; transition: transform .25s var(--ease) }
+.txt { display: block; padding: 12px 40px 22px 16px }
+.hook { display: block; font-size: 18px; line-height: 1.16; font-weight: 700; letter-spacing: -.005em; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden }
+.who { display: block; margin-top: 6px; font-size: 15px; line-height: 1.3 } .where { display: block; font-size: 15px; line-height: 1.3; color: var(--soft) }
+.score { white-space: nowrap } .score .ic { width: 13px; height: 13px; fill: currentColor; stroke: none; vertical-align: -1px; margin-right: 2px }
+/* the reason wears the colour of the vibe that is on */
+.why { display: block; width: fit-content; margin-top: 8px; padding: 2px 9px 4px; font-size: 14px; line-height: 1.2; background: var(--tone); border-radius: 2px 2px 9px 9px }
+.heart { position: absolute; right: 2px; width: 44px; height: 44px; display: grid; place-items: center; color: var(--china) } .shelf .heart { bottom: auto; right: 2px; top: calc(var(--arth, 0px) + 2px) }
+.heart[aria-pressed=true] { color: var(--cherry) } .heart[aria-pressed=true] .ic, .saved .ic { fill: currentColor } .heart.pop .ic { animation: pop .35s var(--ease) }
+@keyframes pop { 40% { transform: scale(1.35) } }
+.cafe.first { grid-column: 1 / -1 } .first .art { padding: 8px 24px 0 } .first .art svg { max-width: 380px; margin: 0 auto } .first .hook { font-size: 27px; line-height: 1.08; letter-spacing: -.01em } .first .who, .first .where { font-size: 16px } .first .txt { padding: 14px 56px 26px 16px }
+/* a shelf runs on past its last cafe */
+.shelf .cafe:last-child { content-visibility: visible } .shelf .cafe:last-child:not(.first) .art::after { content: ''; position: absolute; left: 100%; bottom: -3px; width: 100vw; height: 3px; background: var(--line) }
+.cafe.hot .art, .cafe:has(:focus-visible) .art { border-color: var(--china) } .cafe.hot .art svg { transform: scale(1.05) }
+@media (hover: hover) { .cafe:hover .art { border-color: var(--china) } .cafe:hover .art svg { transform: scale(1.05) } }
+.shelf.fresh .cafe:nth-child(-n+8) .art svg { animation: set .36s var(--ease) backwards } .shelf.fresh .cafe:nth-child(2) .art svg { animation-delay: .04s } .shelf.fresh .cafe:nth-child(3) .art svg { animation-delay: .08s } .shelf.fresh .cafe:nth-child(n+4) .art svg { animation-delay: .12s }
+@keyframes set { from { transform: translateY(-14px); opacity: 0 } }
+.sub { padding: 10px 16px 0; font-size: 20px; font-weight: 700 } .sub + p { padding: 2px 16px 8px; color: var(--soft) }
+
+/* the list */
+.list { padding: 8px 0 32px } .list .cafe { contain-intrinsic-size: auto 72px }
+.list .open { display: grid; grid-template-columns: 60px minmax(0, 1fr) auto; gap: 12px; align-items: center; min-height: 72px; padding: 8px 52px 8px 16px }
+.list .art { padding: 0; border: 0 } .list .txt { padding: 0 } .list .who { margin: 0; font-size: 17px; font-weight: 700; line-height: 1.2 } .list .where { white-space: nowrap; overflow: hidden; text-overflow: ellipsis } .list .why { margin-top: 4px }
+.list .heart { top: 14px; right: 6px }
+@media (hover: hover) { .list .open:hover { background: var(--glass) } } .list .hot .open { background: var(--glass) }
+.more { margin: 8px 16px 32px }
+
+/* nothing here */
+.none { padding: 40px 24px; text-align: center; max-width: 440px; margin: auto } .none svg { width: 200px; height: auto; border-bottom: 3px solid var(--line); margin-bottom: 20px } .none h3 { font-size: 24px; line-height: 1.15 } .none p { margin: 8px 0 18px; color: var(--soft) } .none .btn { margin: 4px }
+
+/* a cafe, opened */
+#detail { position: absolute; inset: 0; z-index: 5; background: #fff; overflow: hidden auto; overscroll-behavior: contain }
+.hero { background: linear-gradient(var(--tone), var(--tone)) bottom / 100% 100% no-repeat; padding: 8px 8px 22px; border-radius: 0 0 40px 40px }
+.hero nav { display: flex; justify-content: space-between } .hero .btn { background: none; color: var(--ink); padding: 0 12px }
+.hero .art { padding: 0 12px; border-color: var(--china) } .hero .art svg { max-width: 400px; margin: auto }
+.hero .hook { font-size: 23px; line-height: 1.12; padding: 14px 16px 0; text-align: center; -webkit-line-clamp: none; text-wrap: balance } .hook small { display: block; font-size: 16px; font-weight: 500; color: var(--ink); opacity: .75; margin-bottom: 4px }
+#detail.pour .hero { animation: pour .5s var(--ease) } @keyframes pour { from { background-size: 100% 0 } }
+#detail.pour .body > * { animation: up .4s .12s var(--ease) backwards } @keyframes up { from { opacity: 0; transform: translateY(14px) } }
+.body { padding: 24px 20px 120px; display: grid; gap: 28px } .body h2 { font-size: 34px; line-height: 1.02; font-weight: 800; letter-spacing: -.015em; text-wrap: balance } .body h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px }
+.meta { margin-top: 8px; font-size: 17px; color: var(--soft) } .meta .score { color: var(--ink); font-weight: 700 }
+.known { font-size: 19px; line-height: 1.42 }
+.acts { position: fixed; z-index: 6; left: 0; right: 0; bottom: 0; display: flex; gap: 8px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 3px solid var(--line) } .acts .btn { flex: 1; min-height: 50px } .acts .saved { --tone: var(--rose); background-size: 100% 100%; color: var(--ink) } .acts .saved .ic { color: var(--cherry) }
+.fit { display: grid; gap: 8px; list-style: none; padding: 0 } .fit li { display: grid; grid-template-columns: 24px 1fr; gap: 10px } .fit .ic { color: var(--china); margin-top: 1px } .fit .no { color: var(--soft) } .fit .no .ic { color: var(--soft) }
+.pics { display: grid; gap: 16px } .pics img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--cup-l); background: var(--glass) } figcaption, .fine { font-size: 14px; color: var(--soft); line-height: 1.35 } figcaption { margin-top: 4px } figcaption a, .fine a { color: inherit } figcaption a { padding: 12px 0 }
+.pics.near { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px } .pics.near img { border-radius: 4px 4px 20px 20px } .pics.near figcaption { font-size: 13px }
+.facts { display: grid; grid-template-columns: 92px 1fr; gap: 10px 12px } .facts dt { color: var(--soft) } .facts dd { margin: 0; overflow-wrap: anywhere }
+.src { list-style: none; padding: 0 } .src a { display: flex; gap: 12px; align-items: center; min-height: 44px; text-decoration: none; color: var(--ink) } .src b { min-width: 34px; font-size: 18px } .src .ic { color: var(--china); width: 18px; height: 18px; margin-left: auto }
+.links { display: flex; flex-wrap: wrap; gap: 8px } .kin { margin: 0 -20px } .kin h3 { padding: 0 20px } .kin .shelf { padding: 0 }
+
+/* map */
+#map { position: absolute; inset: 0; font: inherit } .maplibregl-map { font: inherit } #mapwait { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; text-align: center; padding: 24px; background: #fff; color: var(--soft); transition: opacity .4s } #mapwait.done { opacity: 0; pointer-events: none } #mapwait svg { width: 120px; height: auto }
+#mapctl { position: absolute; right: 12px; top: 12px; display: grid; gap: 8px } #mapbox .btn { background-color: #fff; box-shadow: 0 0 0 1.5px var(--line) } #mapfoot { position: absolute; left: 12px; bottom: 36px; display: flex; gap: 8px } #mcount { display: grid; align-items: center; height: 44px; padding: 0 14px; background: #fff; border-radius: var(--cup); font-weight: 700 } .aiming #mapfoot, #mapbox:has(#peek:not([hidden])) #mapfoot { display: none }
+.maplibregl-ctrl-attrib { font: 12px Gabarito, sans-serif; color: var(--soft); background: #ffffffd9 !important } .maplibregl-ctrl-attrib a { color: inherit }
+.mark { pointer-events: none; display: grid; justify-items: center; z-index: 3 } .mark .cupshape { width: 60px; height: 62px; padding: 6px; display: grid; align-items: end; border-radius: 6px 6px 28px 28px; border: 3px solid var(--china); background: var(--tone) } .mark svg { width: 100%; height: auto; display: block } .mark.lite .cupshape { width: 50px; height: 52px; background: #fff } .mark .tag { margin-top: 4px; max-width: 190px; font-size: 16px; font-weight: 700; line-height: 1.1; text-align: center; text-wrap: balance; -webkit-text-stroke: 5px #fff; paint-order: stroke fill }
+.mark .cupshape { transform-origin: 50% 50%; animation: grow .26s var(--ease) } @keyframes grow { from { transform: scale(.55) } }
+.here { width: 24px; height: 24px; border-radius: 50%; background: var(--china); border: 4px solid #fff; box-shadow: 0 0 0 2px var(--china) }
+#map.aim canvas { cursor: crosshair !important }
+#peek { position: absolute; left: 0; right: 0; bottom: 0; background: #fff; border-top: 3px solid var(--china); animation: up .28s var(--ease) } #peek .open { display: grid; grid-template-columns: 116px 1fr; gap: 14px; align-items: center; width: 100%; padding: 14px 52px 32px 16px } #peek .art { padding: 0; border: 0 } #peek .txt { padding: 0 } #peek .heart { top: 6px; right: 6px } #peek .cafe { content-visibility: visible }
+
+/* bottom bar */
+#bar .x { display: none } #bar { grid-area: 2 / 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); border-top: 3px solid var(--line); background: #fff; z-index: 3 }
+#bar button { display: grid; justify-items: center; gap: 2px; padding: 7px 0 7px; min-height: 52px; font-size: 14px; line-height: 1.1; border-radius: 4px 4px 20px 20px; color: var(--china); background: linear-gradient(var(--crema), var(--crema)) bottom / 100% 0 no-repeat; transition: background-size .28s var(--ease) } #bar button[aria-current=page] { background-size: 100% 100%; color: var(--ink); font-weight: 700 }
+
+/* filter sheet */
+dialog { border: 0; padding: 0; color: inherit; width: 100%; max-width: none; max-height: 88dvh; margin: auto 0 0; border-top: 3px solid var(--china); background: #fff } dialog::backdrop { background: #1F55D033 } dialog:is(:focus, :focus-visible) { outline: 0 }
+:is(.searching, [data-view=saved]) #vibes { display: none } dialog[open] { animation: up .28s var(--ease) }
+.sheet { padding: 8px 20px 20px } .sheet h3 { margin: 22px 0 10px; font-size: 18px } .sheet h4 { margin: 14px 0 8px; font-size: 15px; font-weight: 400; color: var(--soft) } .opts { display: flex; flex-wrap: wrap; gap: 8px } .opts .btn { font-weight: 400; color: var(--ink); white-space: normal; padding: 6px 14px } .opts .btn[aria-pressed=true] { font-weight: 600 }
+.sheethead { display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; background: #fff; padding: 8px 8px 0 20px; font-size: 22px; font-weight: 700; z-index: 1 } .sheetfoot { position: sticky; bottom: 0; display: flex; gap: 8px; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); background: #fff; border-top: 3px solid var(--line) } .sheetfoot .main { flex: 1; min-height: 50px }
+#toast { position: fixed; z-index: 20; left: 16px; right: 16px; bottom: 92px; margin: auto; width: fit-content; max-width: 420px; display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 18px; min-height: 52px; background: var(--china); color: #fff; border-radius: var(--cup); animation: up .25s var(--ease) } #toast .btn { background: #fff; min-height: 44px } #toast:not(:has(.btn)) { padding-right: 18px }
+
+/* phone: the map is a second mode under the same search and the same vibes */
+@media (max-width: 899px) {
+  [data-view=map] { grid-template-rows: auto minmax(0, 1fr) auto } [data-view=map] #mapbox { display: block; grid-area: 2 / 1 } [data-view=map] #bar { grid-area: 3 / 1 } [data-view=map] #side { position: static } [data-view=map] #detail { position: fixed; inset: 0 }
+  [data-view=map] :is(#line, #results) { display: none } [data-view=map] #pane { flex: none; overflow: visible } #detail { z-index: 8 }
+  [data-view=map] #vibes { padding: 0 8px 6px } [data-view=map] #vibes button { flex: none; flex-direction: row; align-items: center; gap: 6px; padding: 5px 14px 5px 6px; white-space: nowrap; border-radius: var(--cup) } [data-view=map] #vibes svg:not(.ic) { width: 42px; height: 34px; margin: 0 } [data-view=map] #vibes .ic { position: static }
+  .list .also, .long { display: none } #zin, #zout { display: none } #detail:not([hidden]) ~ * { visibility: visible } #filter span { display: none } #filter { width: 48px; padding: 0 }
+  body.reading #side { z-index: 9; grid-row: 1 / -1 } #detail { position: fixed }
+}
+@media (min-width: 600px) and (max-width: 899px) { .shelf { grid-template-columns: repeat(3, 1fr) } #vibes { justify-content: space-between } #vibes button { flex: 1 0 76px } }
+/* wide: shelf and map side by side */
+@media (min-width: 900px) {
+  #mcount { display: none } #bar [aria-current=page] .x { display: block; width: 18px; height: 18px } #toast { margin: 0; right: auto; left: 24px } .aiming #toast { left: calc(57% + 24px) }
+  body { grid-template: minmax(0, 1fr) / minmax(560px, 57%) minmax(0, 1fr) } #mapbox { display: block; grid-area: 1 / 2; border-left: 3px solid var(--line) } #side { grid-area: 1 / 1 }
+  #bar { position: absolute; top: 16px; right: calc(100% - 57% + 16px); display: flex; padding: 0; border: 0; background: none } #bar [data-go=map] { display: none } #bar button { display: flex; align-items: center; gap: 6px; padding: 0 10px; min-height: 48px; font-size: 16px; font-weight: 600 } #bar [data-go=shelf] { display: none } body.reading #bar { display: none }
+  #top { padding: 16px 330px 8px 24px } #tokens { flex: 0 0 calc(100% + 300px) } #vibes { padding: 8px 14px 0; justify-content: space-between } #vibes button { flex: 1 1 0; min-width: 70px; max-width: 96px } #vibes svg:not(.ic) { width: 100%; max-width: 76px; height: auto }
+  #line { padding: 16px 16px 0 24px } .shelf { grid-template-columns: repeat(3, 1fr) } .txt { padding-left: 24px } .art { padding: 22px 23px 0 22px }
+  .first .open { display: grid; grid-template-columns: 46% 1fr; align-items: stretch } .first .art { padding: 14px 24px 0; display: flex; align-items: flex-end } .first .txt { padding: 20px 64px 22px 12px; border-bottom: 3px solid var(--line); display: flex; flex-direction: column; justify-content: flex-end } .first .hook { font-size: 34px; line-height: 1.03 } .shelf .first .heart { top: auto; bottom: 18px; right: 16px }
+  .list .open { padding-left: 24px } .list .heart { right: 16px } .list .open { padding-right: 68px } .sub, .sub + p { padding-left: 24px }
+  .hero { display: grid; grid-template-columns: 1fr 1fr; padding: 12px 16px 0; border-radius: 0 0 48px 48px } .hero nav { grid-column: 1 / -1 } .hero .art { padding: 0 8px 0 24px; margin-bottom: 30px } .hero .hook { text-align: left; font-size: 32px; line-height: 1.05; align-self: end; padding: 0 28px 12px 24px; margin-bottom: 30px; border-bottom: 3px solid var(--china) }
+  .body { padding: 32px 40px 56px; gap: 32px } .body h2 { font-size: 44px } .acts { position: static; border: 0; padding: 0 } .acts .btn { flex: none; padding: 0 24px } .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px } .kin { margin: 0 -40px } .kin h3 { padding: 0 40px } .kin .shelf { grid-template-columns: repeat(4, 1fr) } .kin .txt { padding-left: 18px } .kin .art { padding: 18px 14px 0 } .kin .hook { font-size: 16px }
+  .pics:not(.near):has(figure + figure) { grid-template-columns: 1fr 1fr } #peek { display: none }
+  dialog { margin: 76px 0 auto 24px; width: min(640px, calc(57% - 48px)); max-height: calc(100dvh - 100px); border: 3px solid var(--china); border-radius: 4px 4px 32px 32px } dialog::backdrop { background: #ffffff99 } #toast { bottom: 24px }
+}
+@media (max-width: 899px) { .two { display: grid; gap: 28px } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important } }

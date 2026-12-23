@@ -1,0 +1,1266 @@
+{
+ "keep": [
+  {
+   "id": "the-hungarian-pastry-shop",
+   "name": "The Hungarian Pastry Shop",
+   "addr": "1030 Amsterdam Ave",
+   "boro": "Manhattan",
+   "hood": "Morningside Heights",
+   "zip": "10025",
+   "lat": 40.803503,
+   "lon": -73.963849,
+   "cats": [
+    "easteuro",
+    "oldschool",
+    "dessert"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Family-run since 1976 and open since 1961, a no-wifi pastry shop across from St. John the Divine where people read, write and argue for hours.",
+   "order": "Carrot cake or a linzer tart with coffee",
+   "since": 1961,
+   "web": "https://hungarianpastryshop.com/",
+   "instagram": "hungarianpastryshopnyc",
+   "phone": "(212) 866-4230",
+   "why": "Go to sit with a cake and a book in a room that has never bothered with wifi and lets you stay as long as you like.",
+   "room": "Small tables packed close together and nearly always full, with more seats outside. No wifi.",
+   "best_time": "A weekday; weekends bring lines",
+   "price": "Carrot cake $5.67 (Jan 2025)",
+   "hours": "Mon-Fri 7:30am-8:30pm, Sat-Sun 8:30am-8:30pm",
+   "hours_src": "https://hungarianpastryshop.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Carina Finn",
+     "url": "https://www.theinfatuation.com/new-york/reviews/the-hungarian-pastry-shop",
+     "year": 2022
+    },
+    {
+     "source": "West Side Rag",
+     "author": "Abigael T. Sidi",
+     "url": "https://www.westsiderag.com/2025/01/20/heres-the-uws-dish-the-hungarian-pastry-shops-carrot-cake",
+     "year": 2025,
+     "says": "Found the carrot cake moist and light, and liked the cappuccino"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=40423654",
+    "date": "2026-06-22",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "cafe-sabarsky",
+   "name": "Café Sabarsky",
+   "addr": "1048 5th Ave",
+   "boro": "Manhattan",
+   "hood": "Upper East Side",
+   "zip": "10028",
+   "lat": 40.781227,
+   "lon": -73.960228,
+   "cats": [
+    "easteuro",
+    "art",
+    "dessert"
+   ],
+   "feat": [
+    "late"
+   ],
+   "known": "Viennese kaffeehaus inside the Neue Galerie: dark wood, marble tables, whipped-cream-topped Einspänner and a case of Sachertorte, Klimt torte and strudel.",
+   "order": "Einspänner with Sachertorte or apple strudel",
+   "since": null,
+   "web": "https://www.neuegalerie.org/cafesabarsky",
+   "instagram": null,
+   "phone": "(212) 288-0665",
+   "why": "Go for coffee under whipped cream and a slice of torte in a dark wood Viennese room that few places in the city can match.",
+   "room": "Chandelier, bistro chairs and upholstered banquettes. An overflow room downstairs has less atmosphere.",
+   "best_time": "A weekday; otherwise expect a wait of about 30 minutes",
+   "price": null,
+   "hours": "Mon 9am-6pm, Wed-Sun 9am-9pm, closed Tue",
+   "hours_src": "https://www.neuegalerie.org/cafesabarsky",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Will Hartman",
+     "url": "https://www.theinfatuation.com/new-york/reviews/cafe-sabarsky",
+     "year": 2026
+    },
+    {
+     "source": "Hungry Onion forum",
+     "author": "Phoenikia",
+     "url": "https://www.hungryonion.org/t/coffee-and-sweets-nyc/45595",
+     "year": 2025,
+     "says": "Names it a favorite for an unhurried coffee and cake"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.neuegalerie.org/cafesabarsky/modified-dining-hours",
+    "date": "2026-12-22",
+    "what": "Cafe page lists holiday hours from Dec 24, 2026 into Feb 2027; it reopened Oct 1, 2026 after a renovation"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "superhet-coffee",
+   "name": "Superhet Coffee",
+   "addr": "390 Manhattan Ave",
+   "boro": "Manhattan",
+   "hood": "Harlem",
+   "zip": "10026",
+   "lat": 40.805346,
+   "lon": -73.956327,
+   "cats": [
+    "specialty",
+    "music"
+   ],
+   "feat": [
+    "roasts"
+   ],
+   "known": "Self-described heavy metal coffee shop: a tiny counter of band posters and loud guitars with rotating guest roasters and owner-roasted beans.",
+   "order": "A pour-over",
+   "since": null,
+   "web": "https://www.superhetcoffee.com/",
+   "instagram": "superhetcoffee",
+   "phone": null,
+   "why": "Go for very careful pour-overs made by a veteran barista who plays metal while he brews.",
+   "room": "A tiny counter with metal posters and loud guitars. Take the cup to Morningside Park nearby.",
+   "best_time": null,
+   "price": "Regular coffee $3 to $6, cortado $5.50 (seen Dec 2026)",
+   "hours": "Mon-Tue 7am-1pm, Wed-Fri 7am-3pm, Sat-Sun 9am-3pm",
+   "hours_src": "https://www.superhetcoffee.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Sonal Shah",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-coffee-nyc",
+     "year": 2025
+    },
+    {
+     "source": "The Curious Uptowner",
+     "author": null,
+     "url": "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+     "year": 2026,
+     "says": "Recommends its filter and espresso drinks, taken to Morningside Park"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50163161",
+    "date": "2026-08-12",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "buunni-coffee",
+   "name": "Buunni Coffee",
+   "addr": "4961 Broadway",
+   "boro": "Manhattan",
+   "hood": "Inwood",
+   "zip": "10034",
+   "lat": 40.868159,
+   "lon": -73.920548,
+   "cats": [
+    "african",
+    "specialty",
+    "community"
+   ],
+   "feat": [
+    "roasts",
+    "laptop"
+   ],
+   "known": "Ethiopian coffee company founded in 2012 by Sarina Prabasi and Elias Gurmu. Inwood is the roomy branch; the tiny original is on Pinehurst Ave.",
+   "order": "Ethiopian coffee with an injera wrap",
+   "since": null,
+   "web": "https://www.buunnicoffee.com/",
+   "instagram": "buunnicoffee",
+   "phone": "(212) 568-8700",
+   "why": "Go for coffee from small Ethiopian growers in a calm, bright room with space to stay.",
+   "room": "The largest of its cafes: natural light, plenty of seats, and regular events including a Saturday 9am Spanish group.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon-Fri 7:30am-4:30pm, Sat-Sun 8am-4:30pm (Inwood)",
+   "hours_src": "https://www.buunnicoffee.com/pages/locations",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Infatuation staff",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-coffee-nyc",
+     "year": 2025
+    },
+    {
+     "source": "The Curious Uptowner, on The Infatuation",
+     "author": "The Curious Uptowner",
+     "url": "https://www.theinfatuation.com/new-york/reviews/buunni-coffee",
+     "year": 2021
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50087216",
+    "date": "2026-07-10",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "plowshares-coffee-roasters",
+   "name": "Plowshares Coffee Roasters",
+   "addr": "1351 Amsterdam Ave",
+   "boro": "Manhattan",
+   "hood": "West Harlem",
+   "zip": "10027",
+   "lat": 40.81374,
+   "lon": -73.955642,
+   "cats": [
+    "specialty",
+    "music"
+   ],
+   "feat": [
+    "roasts",
+    "alcohol"
+   ],
+   "known": "Large Harlem roastery and cafe where the beans are roasted in view, with a piano and Sunday afternoon jazz. A smaller shop is at 2730 Broadway.",
+   "order": "House-roasted single-origin coffee",
+   "since": 2019,
+   "web": "https://www.plowsharescoffee.com/",
+   "instagram": "plowsharescoffee",
+   "phone": null,
+   "why": "Go to drink coffee roasted a few steps away, and on Sundays to hear live jazz with it.",
+   "room": "About 3,000 square feet of blond wood and concrete, with a piano, restrooms and step-free access. No outdoor seats.",
+   "best_time": "Sunday 2-4:30pm for jazz; paused over the holidays, back in January",
+   "price": "Small house blend $4.25 at the Broadway shop (Dec 2025)",
+   "hours": "Mon-Wed and Fri 8am-5pm, Thu 8am-10pm, Sat-Sun 8am-5pm",
+   "hours_src": "https://www.plowsharescoffee.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-upper-manhattan-312336.html",
+     "year": 2025,
+     "says": "Says it makes the most of its space as a real neighborhood hangout"
+    },
+    {
+     "source": "I Love the Upper West Side",
+     "author": "Bobby Panza",
+     "url": "https://www.ilovetheupperwestside.com/our-picks-the-best-coffee-spots-on-the-upper-west-side/",
+     "year": 2025,
+     "says": "Picks the Broadway shop among the best local coffee, with a devoted following"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.plowsharescoffee.com/",
+    "date": "2026-12-17",
+    "what": "Dated post on its own site about the Sunday jazz holiday break"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "little-collins",
+   "name": "Little Collins",
+   "addr": "708 3rd Ave",
+   "boro": "Manhattan",
+   "hood": "Midtown East",
+   "zip": "10017",
+   "lat": 40.752421,
+   "lon": -73.973761,
+   "cats": [
+    "aussie",
+    "specialty"
+   ],
+   "feat": [
+    "alcohol"
+   ],
+   "known": "Melbourne-style cafe that has brought Australian coffee and brunch habits to Midtown office blocks for more than a decade.",
+   "order": "The Smash: avocado toast with feta and chili",
+   "since": null,
+   "web": "https://www.littlecollinsnyc.com/",
+   "instagram": "littlecollinsnyc",
+   "phone": "(212) 308-1969",
+   "why": "Go for a proper flat white and a real breakfast close to Grand Central.",
+   "room": "Plenty of indoor seating and a restroom. No outdoor seats.",
+   "best_time": null,
+   "price": "Flat white $4.75, the Smash $14.75 (undated menu, seen Dec 2026)",
+   "hours": "Mon 7am-4pm, Tue-Fri 7am-6pm, Sat-Sun 7:30am-6pm",
+   "hours_src": "https://www.littlecollinsnyc.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-upper-manhattan-312336.html",
+     "year": 2025,
+     "says": "Calls it unpretentious and friendly, with guest-roaster pour-overs and a strong kitchen"
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Chris Stang",
+     "url": "https://www.theinfatuation.com/new-york/reviews/little-collins",
+     "year": null
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.littlecollinsnyc.com/",
+    "date": "2026-12-22",
+    "what": "Own site live with hours and online ordering; no dated 2026 notice found. Last city inspection Nov 25, 2025"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "salento-colombian-coffee-kitchen",
+   "name": "Salento Colombian Coffee & Kitchen",
+   "addr": "2112 Amsterdam Ave",
+   "boro": "Manhattan",
+   "hood": "Washington Heights",
+   "zip": "10032",
+   "lat": 40.837903,
+   "lon": -73.938755,
+   "cats": [
+    "latin"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Plant-filled Colombian cafe for pandebono, buñuelos, corn-crust empanadas and café con leche.",
+   "order": "Beef empanada with café con leche",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "(646) 767-0680",
+   "why": "Go for the crisp corn-crust beef empanada and guava pastries, more than for the coffee itself.",
+   "room": "A sunny corner with light wood, plants and some outdoor seats.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Willa Moore",
+     "url": "https://www.theinfatuation.com/new-york/reviews/salento",
+     "year": 2024
+    },
+    {
+     "source": "Eater critic, reported by Patch",
+     "author": "Ryan Sutton",
+     "url": "https://patch.com/new-york/washington-heights-inwood/wash-height-eatery-named-among-best-new-pastry-shops-nyc",
+     "year": 2021
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50105185",
+    "date": "2026-07-27",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "bird-branch",
+   "name": "Bird & Branch",
+   "addr": "359 W 45th St",
+   "boro": "Manhattan",
+   "hood": "Hell's Kitchen",
+   "zip": "10036",
+   "lat": 40.760335,
+   "lon": -73.990848,
+   "cats": [
+    "specialty",
+    "community"
+   ],
+   "feat": [],
+   "known": "Coffee shop opened in 2018 by Brandon and Faith Lee to train people facing barriers to work, with inventive bird-named drinks. A second shop is at Pier 57.",
+   "order": "Nightingale: Earl Grey and espresso",
+   "since": 2018,
+   "web": "https://www.birdandbranch.com/",
+   "instagram": "birdandbranchnyc",
+   "phone": "(917) 265-8444",
+   "why": "Go for thoughtful drinks you will not find elsewhere, at a shop built around a job training program.",
+   "room": "Designed to feel light and open, as a place to pause.",
+   "best_time": null,
+   "price": null,
+   "hours": "Mon 7am-6pm, Tue-Fri 7am-7:30pm, Sat 8am-7:30pm, Sun 8am-6pm",
+   "hours_src": "https://www.birdandbranch.com/pages/visit-us",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Esther Cho",
+     "url": "https://www.theinfatuation.com/new-york/reviews/bird-branch",
+     "year": 2021
+    },
+    {
+     "source": "Cool Hunting",
+     "author": "David Graver",
+     "url": "https://coolhunting.com/food-drink/manhattan-speciality-coffee-shop-bird-branchs-mission-to-restore",
+     "year": 2020,
+     "says": "Singles out the Snowy Owl, the black sesame cappuccino and a crisp kouign-amann"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50073848",
+    "date": "2026-08-24",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "ginjan-cafe",
+   "name": "Ginjan Café",
+   "addr": "85 E 125th St",
+   "boro": "Manhattan",
+   "hood": "East Harlem",
+   "zip": "10035",
+   "lat": 40.805398,
+   "lon": -73.939271,
+   "cats": [
+    "african"
+   ],
+   "feat": [],
+   "known": "West African cafe started by two brothers from Guinea beside the 125th St Metro-North, built around their spicy ginger juice, bissap and kinkeliba tea.",
+   "order": "Ginjan ginger juice: cold, steamed or as a latte",
+   "since": 2019,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "Go for fresh ginjan, a sharp West African ginger juice you can have cold, steamed or as a latte.",
+   "room": "Spacious ground floor of the old Corn Exchange Building, right by the 125th St Metro-North station.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Curious Uptowner",
+     "author": null,
+     "url": "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+     "year": 2026,
+     "says": "Finds the ginger drink invigorating and the cafe spacious"
+    },
+    {
+     "source": "Brooklyn Magazine",
+     "author": "Scott Lynch",
+     "url": "https://www.bkmag.com/?p=74104",
+     "year": 2023,
+     "says": "Thought the food excellent, at the same owners' Bed-Stuy branch"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50134796",
+    "date": "2026-08-20",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "kaafi",
+   "name": "Kaafi",
+   "addr": "171 Lenox Ave",
+   "boro": "Manhattan",
+   "hood": "Harlem",
+   "zip": "10026",
+   "lat": 40.80385,
+   "lon": -73.948761,
+   "cats": [
+    "southasia",
+    "tea"
+   ],
+   "feat": [
+    "late",
+    "laptop"
+   ],
+   "known": "Pakistani chai cafe with South Asian indie music on the speakers, pouring traditional and modern chais such as iced Kashmiri chai.",
+   "order": "Kashmiri chai with a house-made samosa",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": null,
+   "why": "Go for salty-pink Kashmiri chai and homemade rusks, and stay late with a laptop.",
+   "room": "Pakistani music sessions play on a framed TV. Some seats have outlets.",
+   "best_time": "Early or late evening; lunch gets crowded",
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Sonal Shah",
+     "url": "https://www.theinfatuation.com/new-york/reviews/kaafi",
+     "year": 2025
+    },
+    {
+     "source": "The Curious Uptowner",
+     "author": null,
+     "url": "https://thecuriousuptowner.com/post/7-harlem-coffee-shops-with-terrific-outdoor-seating",
+     "year": 2026,
+     "says": "Likes its inventive chais, and suggests a house samosa or tahini loaf with them"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50156668",
+    "date": "2026-10-18",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "grace-street-coffee-desserts",
+   "name": "Grace Street Coffee & Desserts",
+   "addr": "17 W 32nd St",
+   "boro": "Manhattan",
+   "hood": "Koreatown",
+   "zip": "10001",
+   "lat": 40.747832,
+   "lon": -73.986505,
+   "cats": [
+    "korean",
+    "dessert"
+   ],
+   "feat": [
+    "late"
+   ],
+   "known": "Korean dessert cafe open late on 32nd St, known for hot hodduk filled with brown sugar and nuts and for very fine shaved ice.",
+   "order": "Hodduk with ice cream, or mango shaved ice",
+   "since": null,
+   "web": "https://www.bygracestreet.com/",
+   "instagram": "gracestreetcafe",
+   "phone": null,
+   "why": "Go after dinner for a hot nut-filled hodduk or a bowl of shaved ice; come for dessert, not for the coffee.",
+   "room": "A small counter in front hides a big room with high tables and picnic tables. Almost always full.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Emma Greenberg",
+     "url": "https://www.theinfatuation.com/new-york/reviews/grace-street-cafe",
+     "year": 2019
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Infatuation staff",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-shaved-ice-nyc",
+     "year": 2025
+    },
+    {
+     "source": "Time Out New York",
+     "author": null,
+     "url": "https://www.timeout.com/newyork/restaurants/grace-street",
+     "year": 2014,
+     "says": "Recommends it for hodduk with melted brown sugar, cinnamon and walnuts"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50001398",
+    "date": "2026-05-26",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "medium"
+  }
+ ],
+ "drop": [
+  {
+   "id": "dominique-ansel-workshop",
+   "name": "Dominique Ansel Workshop",
+   "reason": "Opinions split: The Infatuation loved it in 2022, but a 2025 food blog found the pastry lackluster and Yelp sits at 4.0. Its own workshop page now gives an error and there is no recent sign it is open."
+  },
+  {
+   "id": "hex-co",
+   "name": "Hex & Co.",
+   "reason": "A small game shop group serving La Colombe. Only listings turned up, no one praising the cafe. Chaotic Good does the same thing with better coffee."
+  },
+  {
+   "id": "alices-tea-cup",
+   "name": "Alice's Tea Cup",
+   "reason": "Known for its theme more than its food. No recent critic praise found, and 4.3 on Google over 1,774 votes and 4.0 on Yelp back that up."
+  },
+  {
+   "id": "bjork-cafe-bistro",
+   "name": "Björk Cafe & Bistro",
+   "reason": "A sit-down restaurant inside Scandinavia House, not a cafe, and the only support is its own site and its host's."
+  },
+  {
+   "id": "remi43-flower-coffee",
+   "name": "Remi43 Flower & Coffee",
+   "reason": "One outlet only, praising the flowers and the setting more than the coffee. It is now growing to several shops."
+  },
+  {
+   "id": "the-monkey-cup",
+   "name": "The Monkey Cup",
+   "reason": "Near miss. Open (city inspection Nov 20, 2026) and liked by The Curious Uptowner, but that is the only real endorsement found."
+  },
+  {
+   "id": "dellaria",
+   "name": "Dell'Aria",
+   "reason": "Near miss. A real Italian roastery, open (city inspection Sept 29, 2026), 4.7 on Google, but coverage describes it without anyone saying they loved it."
+  },
+  {
+   "id": "indomable-coffee",
+   "name": "Indomable Coffee",
+   "reason": "Near miss. Open, but only one local roundup mentions it, with no verdict."
+  },
+  {
+   "id": "the-studio-cafe",
+   "name": "The Studio Cafe",
+   "reason": "A museum cafe run by Settepani. Only listings and opening news found, no praise for the coffee or food."
+  },
+  {
+   "id": "silvana",
+   "name": "Silvana",
+   "reason": "Mainly a music bar with food. Yelp is 3.5 over 364 votes and no one was found praising the cafe itself."
+  },
+  {
+   "id": "i-like-it-black",
+   "name": "I Like It Black",
+   "reason": "Near miss. A 2023 Epicenter NYC profile and one local roundup are warm about the owner and muffins, but give little verdict on the coffee."
+  },
+  {
+   "id": "semicolon-cafe",
+   "name": "Semicolon Cafe",
+   "reason": "One endorsement only, from January 2022, and mixed opinions since."
+  },
+  {
+   "id": "frenchy-coffee-nyc",
+   "name": "Frenchy Coffee NYC",
+   "reason": "Near miss. Family-run and open (city inspection July 14, 2026), but the two write-ups found, from Frenchly and The Curious Uptowner, describe it more than recommend it."
+  }
+ ],
+ "add": [
+  {
+   "name": "Épices Bakery",
+   "addr": "104 W 70th St",
+   "boro": "Manhattan",
+   "hood": "Upper West Side",
+   "zip": "10023",
+   "lat": 40.776213,
+   "lon": -73.980023,
+   "cats": [
+    "french",
+    "african",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Small bakery run by Ali and Biba Naouai, who are from Tunisia, for crisp croissants, fruit pastries and jars of harissa.",
+   "order": "Plain croissant, or the ham and cheese",
+   "since": null,
+   "web": null,
+   "instagram": null,
+   "phone": "(646) 692-3226",
+   "why": "Go for one of the best croissants on the Upper West Side, baked by a couple who also sell their own harissa.",
+   "room": "Takeaway only, with no indoor seating.",
+   "best_time": null,
+   "price": "Croissant $4.50, pastries $7 to $11 (Mar 2026)",
+   "hours": "Tue-Sat 8am-7pm, Sun 8am-3pm, closed Mon",
+   "hours_src": "https://www.westsiderag.com/2026/03/09/heres-the-uws-dish-epices-bakerys-croissant-pastries-and-harissa",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "West Side Rag",
+     "author": "Abigael T. Sidi",
+     "url": "https://www.westsiderag.com/2026/03/09/heres-the-uws-dish-epices-bakerys-croissant-pastries-and-harissa",
+     "year": 2026,
+     "says": "Devotes a column to the croissant, pastries and harissa, and recommends them"
+    },
+    {
+     "source": "I Love the Upper West Side",
+     "author": "Bobby Panza",
+     "url": "https://www.ilovetheupperwestside.com/the-upper-west-side-croissant-quest/",
+     "year": 2025,
+     "says": "The best find of his neighborhood croissant hunt: crisp and feathery"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50108935",
+    "date": "2026-07-01",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Lee Lee's Baked Goods",
+   "addr": "283 W 118th St",
+   "boro": "Manhattan",
+   "hood": "Harlem",
+   "zip": "10026",
+   "lat": 40.805627,
+   "lon": -73.954142,
+   "cats": [
+    "oldschool",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Small Harlem bakery where Alvin Lee Smalls has made crisp, nutty rugelach since the 1980s, plus pies and black-and-white cookies.",
+   "order": "Rugelach, all three flavors",
+   "since": null,
+   "web": "https://leeleesrugelach.com/",
+   "instagram": null,
+   "phone": "(917) 493-6633",
+   "why": "Go for some of the best rugelach in the city, made by the baker who has spent decades on it.",
+   "room": "A few seats up front, under framed clippings and photos.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Sonal Shah",
+     "url": "https://www.theinfatuation.com/new-york/reviews/lee-lees-baked-goods",
+     "year": 2025
+    },
+    {
+     "source": "AFAR",
+     "author": null,
+     "url": "https://www.afar.com/magazine/at-lee-lees-baked-goods-in-harlem-rugelach-reigns",
+     "year": null,
+     "says": "Profiles Smalls as the maker of the city's best rugelach"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+    "date": "2026-11-10",
+    "what": "Listed in the guide updated on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Culture Espresso",
+   "addr": "72 W 38th St",
+   "boro": "Manhattan",
+   "hood": "Midtown",
+   "zip": "10018",
+   "lat": 40.751843,
+   "lon": -73.984855,
+   "cats": [
+    "specialty",
+    "dessert"
+   ],
+   "feat": [],
+   "known": "Garment District coffee shop since 2009, one of three nearby, known for solid espresso and chocolate chip cookies served warm.",
+   "order": "Cortado and a warm chocolate chip cookie",
+   "since": 2009,
+   "web": "https://www.cultureespresso.com/",
+   "instagram": "cultureespresso",
+   "phone": "(212) 302-0200",
+   "why": "Go for a well-made espresso and a warm cookie a short walk from Bryant Park.",
+   "room": "Ornate wallpaper and warm lighting, as described at the sister shop on W 36th St.",
+   "best_time": null,
+   "price": null,
+   "hours": "Daily 7am-7pm",
+   "hours_src": "https://www.cultureespresso.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "The Infatuation",
+     "author": "Carina Finn",
+     "url": "https://www.theinfatuation.com/new-york/reviews/culture-espresso",
+     "year": 2022
+    },
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-upper-manhattan-312336.html",
+     "year": 2025,
+     "says": "Calls it the cafe you always needed; visited the W 36th St shop"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.theinfatuation.com/new-york/guides/best-chocolate-chip-cookies-nyc",
+    "date": "2026-10-15",
+    "what": "Its cookie is ranked in the guide updated on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Rex",
+   "addr": "864 10th Ave",
+   "boro": "Manhattan",
+   "hood": "Hell's Kitchen",
+   "zip": "10019",
+   "lat": 40.768844,
+   "lon": -73.98874,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Small neighborhood coffee shop on 10th Ave since 2013, with egg sandwiches and pastries baked in-house, from bomboloni to ube loaf.",
+   "order": "Egg sandwich with avocado on brioche",
+   "since": 2013,
+   "web": null,
+   "instagram": null,
+   "phone": "(212) 757-0580",
+   "why": "Go for good coffee and a very good egg sandwich on a stretch of 10th Ave with little else like it.",
+   "room": "About ten seats at shared tables, busy decor, a restroom and a bench out front.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-upper-manhattan-312336.html",
+     "year": 2025,
+     "says": "Enjoys finding good coffee and a good bite here, with pastries made in-house"
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Bryan Kim",
+     "url": "https://www.theinfatuation.com/new-york/reviews/rex",
+     "year": 2017
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50125902",
+    "date": "2026-05-29",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Janie's Life-Changing Baked Goods",
+   "addr": "434 Amsterdam Ave",
+   "boro": "Manhattan",
+   "hood": "Upper West Side",
+   "zip": "10024",
+   "lat": 40.784317,
+   "lon": -73.977478,
+   "cats": [
+    "dessert"
+   ],
+   "feat": [
+    "late"
+   ],
+   "known": "Janie Deegan's bakery, founded in 2015 and known for cookies built on a pie crust base. One of three small Manhattan shops.",
+   "order": "Pie crust cookie",
+   "since": 2015,
+   "web": "https://janiebakes.com/",
+   "instagram": "janiedbakes",
+   "phone": null,
+   "why": "Go for the pie crust cookie, a small pie and a cookie in one, sold until late in the evening.",
+   "room": null,
+   "best_time": null,
+   "price": "Nutella cookie pie $6 (Nov 2026)",
+   "hours": "Daily 10am-11pm",
+   "hours_src": "https://www.westsiderag.com/2026/11/16/heres-the-uws-dish-janies-nutella-cookie-pie",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "West Side Rag",
+     "author": "Yana Krasnitskaya",
+     "url": "https://www.westsiderag.com/2026/11/16/heres-the-uws-dish-janies-nutella-cookie-pie",
+     "year": 2026,
+     "says": "Recommends the Nutella cookie pie as a dish worth seeking out"
+    },
+    {
+     "source": "The Infatuation",
+     "author": "Infatuation staff",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-bakeries-nyc",
+     "year": 2026
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.westsiderag.com/2026/11/16/heres-the-uws-dish-janies-nutella-cookie-pie",
+    "date": "2026-11-16",
+    "what": "Food column about a visit to this shop"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "Chaotic Good Cafe",
+   "addr": "200 W 84th St",
+   "boro": "Manhattan",
+   "hood": "Upper West Side",
+   "zip": "10024",
+   "lat": 40.78645,
+   "lon": -73.976206,
+   "cats": [
+    "games",
+    "specialty",
+    "community"
+   ],
+   "feat": [
+    "late",
+    "alcohol"
+   ],
+   "known": "Independent board game cafe with around 500 games and D&D nights that also takes its coffee seriously, down to rotating pour-overs.",
+   "order": "Black pour-over and a game",
+   "since": null,
+   "web": "https://www.chaoticgoodcafe.com/",
+   "instagram": "chaoticgoodcafe",
+   "phone": null,
+   "why": "Go to play a board game with coffee that would be worth ordering without the games.",
+   "room": "Blue tile floor and wooden shelves full of board games.",
+   "best_time": null,
+   "price": "Black pour-over $7 (Dec 2025)",
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "I Love the Upper West Side",
+     "author": "Bobby Panza",
+     "url": "https://www.ilovetheupperwestside.com/our-picks-the-best-coffee-spots-on-the-upper-west-side/",
+     "year": 2025,
+     "says": "Loved a sweet pour-over with dried berry notes; the beans rotate"
+    },
+    {
+     "source": "Time Out New York",
+     "author": "Shaye Weaver",
+     "url": "https://www.timeout.com/newyork/things-to-do/chaotic-good-cafe",
+     "year": 2025,
+     "says": "Recommends it for its large game library and D&D nights"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50154076",
+    "date": "2026-08-24",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "high"
+  },
+  {
+   "name": "La Bomboniera",
+   "addr": "203 W 82nd St",
+   "boro": "Manhattan",
+   "hood": "Upper West Side",
+   "zip": "10024",
+   "lat": 40.785196,
+   "lon": -73.977127,
+   "cats": [
+    "italian",
+    "dessert"
+   ],
+   "feat": [
+    "outdoor",
+    "alcohol"
+   ],
+   "known": "Italian cafe run by Artie and Nela Hidric, opened here in November 2025, with filled bomboloni, espresso and table service. The first is on Lexington Ave.",
+   "order": "Nutella bombolone and a cappuccino",
+   "since": 2025,
+   "web": "https://labombonieranyc.com/",
+   "instagram": "labombonieranyc",
+   "phone": "(347) 439-5842",
+   "why": "Go for a fresh Nutella bombolone and an Italian-style espresso at a sidewalk table.",
+   "room": "Sidewalk tables and table service, with wine and cocktails.",
+   "best_time": null,
+   "price": "Cappuccino $5, Nutella bombolone $5 (May 2026)",
+   "hours": "Mon-Wed 7:30am-8pm, Thu-Fri 7:30am-9pm, Sat 8am-9pm, Sun 8am-8pm",
+   "hours_src": "https://labombonieranyc.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "West Side Rag",
+     "author": "Abigael T. Sidi",
+     "url": "https://www.westsiderag.com/2026/05/25/heres-the-uws-dish-la-bombonieras-nutella-bomboloni-other-delicacies",
+     "year": 2026,
+     "says": "Recommends the Nutella bomboloni and other sweets"
+    },
+    {
+     "source": "West Side Rag readers",
+     "author": null,
+     "url": "https://www.westsiderag.com/2025/11/13/perk-up-the-buzz-on-upper-west-side-coffee-spots",
+     "year": 2025,
+     "says": "Several commenters praise the Italian coffee, pastries and friendly staff"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.westsiderag.com/2026/05/25/heres-the-uws-dish-la-bombonieras-nutella-bomboloni-other-delicacies",
+    "date": "2026-05-25",
+    "what": "Food column about a visit to this shop"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "St Kilda Coffee",
+   "addr": "374 W 46th St",
+   "boro": "Manhattan",
+   "hood": "Hell's Kitchen",
+   "zip": "10036",
+   "lat": 40.760593,
+   "lon": -73.989853,
+   "cats": [
+    "specialty"
+   ],
+   "feat": [
+    "outdoor"
+   ],
+   "known": "Tiny pink and green coffee bar on Restaurant Row pouring bright, fruity coffees. The older basement shop is two blocks south at 328 W 44th St.",
+   "order": "Flat white",
+   "since": null,
+   "web": null,
+   "instagram": "stkildacoffeenyc",
+   "phone": null,
+   "why": "Go for bright, carefully made coffee a few steps from the theaters.",
+   "room": "Two or three seats inside and a couple of sidewalk tables in good weather. No restroom.",
+   "best_time": null,
+   "price": null,
+   "hours": null,
+   "hours_src": null,
+   "hours_seen": null,
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Liz Clayton",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-upper-manhattan-312336.html",
+     "year": 2025,
+     "says": "Likes the vivid, fruity coffees and the fun decor of this tiny shop"
+    },
+    {
+     "source": "Brian's Coffee Spot",
+     "author": "Brian Williams",
+     "url": "https://www.brian-coffee-spot.com/2023/02/28/st-kilda-coffee-chelsea",
+     "year": 2023,
+     "says": "Enjoyed a flat white on W 44th St and a fruity cortado at the Chelsea shop"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50158026",
+    "date": "2026-06-26",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Church of Sweden Cafe",
+   "addr": "5 E 48th St",
+   "boro": "Manhattan",
+   "hood": "Midtown East",
+   "zip": "10017",
+   "lat": 40.757217,
+   "lon": -73.97739,
+   "cats": [
+    "nordic",
+    "books",
+    "community"
+   ],
+   "feat": [],
+   "known": "Church cafe beside a tall library with stained glass, serving Swedish buns baked daily and open sandwiches. Everyone is welcome.",
+   "order": "Cinnamon or cardamom bun with coffee",
+   "since": null,
+   "web": "https://www.svenskakyrkan.se/newyork/",
+   "instagram": null,
+   "phone": "(212) 832-8443",
+   "why": "Go for a fresh Swedish bun beside a quiet library just off Fifth Avenue.",
+   "room": "Homely kitchen counter opening onto a double-height library with round tables, a mezzanine and free wifi.",
+   "best_time": null,
+   "price": null,
+   "hours": "Wed-Sat 12-6pm, Sun 12:30-4pm (posted for Nov 20 to Dec 20, 2026)",
+   "hours_src": "https://www.svenskakyrkan.se/newyork/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Untapped New York",
+     "author": "Michelle Young",
+     "url": "https://www.untappedcities.com/the-hidden-coffee-shop-in-the-swedish-seamens-church-in-midtown/",
+     "year": 2019,
+     "says": "Calls it a cozy secret with friendly staff and the feel of a home kitchen"
+    },
+    {
+     "source": "Secret NYC",
+     "author": "Brianna Perry",
+     "url": "https://secretnyc.co/nyc-church-of-sweden-cafe/",
+     "year": 2024,
+     "says": "Recommends it to fans of Swedish coffee and buns; may not be a first-hand visit"
+    }
+   ],
+   "open_proof": {
+    "url": "https://www.svenskakyrkan.se/newyork/",
+    "date": "2026-12-20",
+    "what": "Own site posts opening hours for Nov 20 to Dec 20, 2026"
+   },
+   "confidence": "medium"
+  },
+  {
+   "name": "Floating Mountain",
+   "addr": "239 W 72nd St, 2nd floor",
+   "boro": "Manhattan",
+   "hood": "Upper West Side",
+   "zip": "10023",
+   "lat": 40.779221,
+   "lon": -73.983069,
+   "cats": [
+    "tea",
+    "chinese",
+    "art"
+   ],
+   "feat": [],
+   "known": "Upstairs tea house and ceramics gallery where Elina Medvedeva pours single-origin Chinese teas gongfu style. Shoes come off at the door.",
+   "order": "A pot of Phoenix oolong",
+   "since": 2017,
+   "web": "https://www.floating-mountain.com/",
+   "instagram": "floating.mountain",
+   "phone": "(646) 541-0636",
+   "why": "Go to slow down over a pot of carefully chosen Chinese tea, with someone who can explain it.",
+   "room": "Quiet, spare and gallery-like, with four low tables and a tea bar, as described in 2019.",
+   "best_time": "Early afternoon; reserve a table",
+   "price": null,
+   "hours": "Mon 2-8pm, Thu-Sat 12-8pm, Sun 12-6pm",
+   "hours_src": "https://www.floating-mountain.com/",
+   "hours_seen": "2026-12-22",
+   "praise": [
+    {
+     "source": "Sprudge",
+     "author": "Scott Norton",
+     "url": "https://sprudge.com/6-remarkable-destinations-for-tea-in-new-york-city-139650.html",
+     "year": 2019,
+     "says": "Rates it among the best places in the country to learn regional Chinese teas"
+    },
+    {
+     "source": "Spill the Tea, Baruch College blog",
+     "author": "c.lam",
+     "url": "https://blogs.baruch.cuny.edu/spillthetea/?p=132",
+     "year": 2018,
+     "says": "Loved the visit, above all the owner's care for the tea and the space"
+    }
+   ],
+   "open_proof": {
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50063168",
+    "date": "2026-09-14",
+    "what": "City health inspection recorded at this address on this date"
+   },
+   "confidence": "medium"
+  }
+ ],
+ "considered": [
+  {
+   "name": "Solid State Coffee",
+   "hood": "Upper West Side",
+   "why_not": "Closest miss. One good write-up (Bobby Panza, Dec 2025) plus reader praise; no second real endorsement found. Open: inspected Sept 3, 2026."
+  },
+  {
+   "name": "Pabade Bakery & Cafe",
+   "hood": "East Harlem",
+   "why_not": "The Curious Uptowner likes the almond croissants, but no second independent endorsement was found. Open: inspected Sept 3, 2026."
+  },
+  {
+   "name": "Kenny Bakery",
+   "hood": "Inwood",
+   "why_not": "Infatuation calls the cafe con leche a must (2022); a second endorsement could not be confirmed. Mainly takeout and reported cash only."
+  },
+  {
+   "name": "Sullivan Street Bakery",
+   "hood": "Hell's Kitchen",
+   "why_not": "Praised by The Infatuation (2020) and forum posters, but no dated 2026 sign for the W 47th St shop, and it is largely a wholesale bakery."
+  },
+  {
+   "name": "Little Pie Company",
+   "hood": "Hell's Kitchen",
+   "why_not": "Sweet City named its sour cream apple walnut pie a best in Dec 2026. A pie shop; coffee and seating could not be confirmed."
+  },
+  {
+   "name": "Enoch's",
+   "hood": "Hudson Yards",
+   "why_not": "Warm May 2026 Infatuation write-up for its grungy room and open mics, but it is the only one and does not praise the coffee."
+  },
+  {
+   "name": "Boogie Lab",
+   "hood": "Washington Heights",
+   "why_not": "Infatuation praises its croissants (2026), but it is an outpost of a Croatian chain and has no second endorsement yet."
+  },
+  {
+   "name": "Croissant et Cafe",
+   "hood": "Upper West Side",
+   "why_not": "West Side Rag loved the plain croissant (Oct 2026), but several readers there reported greasy or burnt ones."
+  },
+  {
+   "name": "Jin Yun Fu Tea Shop",
+   "hood": "NoMad",
+   "why_not": "Guest ratings for its tea tastings are high, but no independent write-up with a verdict was found."
+  },
+  {
+   "name": "Amy's Bread",
+   "hood": "Hell's Kitchen",
+   "why_not": "Local favorite, but a group with several cafes, and its W42ST award write-up could not be opened to check."
+  },
+  {
+   "name": "The Townhouse Cafe",
+   "hood": "East Harlem",
+   "why_not": "Only The Infatuation recommends it."
+  },
+  {
+   "name": "Dear Coffee",
+   "hood": "Upper East Side",
+   "why_not": "Praise found in one neighborhood thread only."
+  },
+  {
+   "name": "Oslo Coffee Roasters",
+   "hood": "Upper East Side",
+   "why_not": "Small Brooklyn roaster with a Yorkville shop; no recent independent praise found for this shop."
+  },
+  {
+   "name": "Sojourner Coffee",
+   "hood": "Harlem",
+   "why_not": "Back open and listed locally, but only opening news and one reader comment say why to go."
+  },
+  {
+   "name": "Copperleaf Bakery",
+   "hood": "Harlem",
+   "why_not": "Opened Dec 2025. Features and a listing, no clear verdict yet."
+  },
+  {
+   "name": "Same Time Tomorrow",
+   "hood": "Harlem",
+   "why_not": "Opened May 2026. Sprudge covered the build, but nobody has reviewed it yet."
+  },
+  {
+   "name": "The Chipped Cup",
+   "hood": "Hamilton Heights",
+   "why_not": "Long popular, but the praise is over ten years old and Yelp is 4.0."
+  },
+  {
+   "name": "Simpl Coffee",
+   "hood": "Midtown East",
+   "why_not": "One Feb 2026 trade feature only."
+  },
+  {
+   "name": "Copper Mug Coffee",
+   "hood": "NoMad",
+   "why_not": "One forum post praising the cappuccino and pastel de nata; no second endorsement."
+  },
+  {
+   "name": "Mika's Direction",
+   "hood": "Koreatown",
+   "why_not": "Only directory ratings found."
+  },
+  {
+   "name": "Zibetto Espresso Bar",
+   "hood": "Midtown",
+   "why_not": "Italian standing bar whose praise is mostly from around 2010."
+  },
+  {
+   "name": "The Jolly Goat Coffee Bar",
+   "hood": "Hell's Kitchen",
+   "why_not": "Liked by W42ST readers some years ago; nothing recent found."
+  },
+  {
+   "name": "Padoca Bakery",
+   "hood": "Upper East Side",
+   "why_not": "Now mostly a cake and catering business. The blog praise is old and came from a free meal."
+  },
+  {
+   "name": "Ippodo Tea",
+   "hood": "Murray Hill",
+   "why_not": "The New York shop closed in September 2022."
+  },
+  {
+   "name": "The Oma Shop",
+   "hood": "Harlem",
+   "why_not": "Closing December 23, 2026."
+  }
+ ]
+}

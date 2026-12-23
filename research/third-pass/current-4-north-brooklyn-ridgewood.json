@@ -1,0 +1,837 @@
+[
+{
+"id": "sey-coffee",
+"name": "SEY Coffee",
+"addr": "18 Grattan St",
+"boro": "Brooklyn",
+"hood": "East Williamsburg",
+"zip": "11206",
+"cats": [
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "Skylit micro-roastery famous for very light, Scandinavian-leaning single-origin roasts, with the roasting floor in view of the bar.",
+"order": "A filter coffee from the rotating single-origin list",
+"since": null,
+"web": "https://www.seycoffee.com/",
+"src": [
+"https://www.seycoffee.com/",
+"https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+"https://sprudge.com/the-sprudge-guide-to-coffee-in-north-brooklyn-262429.html"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (1169)",
+"Tripadvisor 5.0/5 (7)"
+]
+},
+{
+"id": "la-cabra-roastery",
+"name": "La Cabra Roastery",
+"addr": "1329 Willoughby Ave",
+"boro": "Brooklyn",
+"hood": "Bushwick",
+"zip": "11237",
+"cats": [
+"nordic",
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "North American roastery of the Danish coffee company, where you drink bright Nordic-style roasts beside the working roaster.",
+"order": "Cardamom bun with a filter coffee",
+"since": null,
+"web": "https://lacabra.com/pages/locations",
+"src": [
+"https://lacabra.com/pages/locations",
+"https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+"https://sprudge.com/the-sprudge-guide-to-coffee-in-north-brooklyn-262429.html"
+],
+"chk": 2,
+"scores": [
+"Yelp 4.0/5 (32)"
+]
+},
+{
+"id": "devocion-williamsburg",
+"name": "Devoción",
+"addr": "148 Grand St",
+"boro": "Brooklyn",
+"hood": "Williamsburg",
+"zip": "11249",
+"cats": [
+"latin",
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "Roaster devoted to farm-fresh Colombian beans, served in a skylit, plant-filled flagship with a street-facing coffee laboratory for cuppings and classes.",
+"order": "Pour-over or espresso of single-farm Colombian coffee",
+"since": null,
+"web": "https://www.devocion.com/pages/new-york-coffee-shop-williamsburg-brooklyn",
+"src": [
+"https://www.devocion.com/pages/new-york-coffee-shop-williamsburg-brooklyn",
+"https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york"
+],
+"chk": 2,
+"scores": [
+"Google 4.5/5 (2812)",
+"Tripadvisor 4.5/5 (105)"
+]
+},
+{
+"id": "kettl",
+"name": "Kettl",
+"addr": "70 Greenpoint Ave",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"tea",
+"japanese"
+],
+"feat": [],
+"known": "Japanese tea specialist that imports directly from growers; the flagship pairs a to-go matcha bar with a six-seat reserved tasting counter and ceramics.",
+"order": "Matcha to go, or book the tea tasting counter",
+"since": null,
+"web": "https://kettl.co/pages/locations",
+"src": [
+"https://kettl.co/pages/locations",
+"https://www.wythehotel.com/neighborhood-guide-japanese-greenpoint"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (418)",
+"Yelp 4.5/5 (117)"
+]
+},
+{
+"id": "acre",
+"name": "ACRE",
+"addr": "64 Meserole Ave",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"japanese"
+],
+"feat": [
+"outdoor"
+],
+"known": "Japanese cafe and general store built around handmade everyday food, fermentation and a garden, with home goods to browse while you wait.",
+"order": "Hojicha latte, then a karaage bento at lunch",
+"since": null,
+"web": "https://acrenyc.com/",
+"src": [
+"https://www.wythehotel.com/neighborhood-guide-japanese-greenpoint",
+"https://www.atly.com/location/ACRE"
+],
+"chk": 2,
+"scores": [
+"Yelp 4.5/5 (211)"
+]
+},
+{
+"id": "as-you-like",
+"name": "As You Like",
+"addr": "428 Humboldt St",
+"boro": "Brooklyn",
+"hood": "Williamsburg",
+"zip": "11211",
+"cats": [
+"japanese",
+"art"
+],
+"feat": [],
+"known": "Japanese-style coffee shop that doubles as a ceramics store, selling work by local potters alongside onigiri, matcha and seasonal drinks.",
+"order": "Onigiri and a matcha latte",
+"since": null,
+"web": "https://www.asyoulike.nyc/",
+"src": [
+"https://greenpointers.com/2022/08/31/a-new-japanese-coffee-shop-as-you-like-doubles-as-a-ceramics-store"
+],
+"chk": 2,
+"scores": [
+"Yelp 4.5/5 (17)"
+]
+},
+{
+"id": "win-son-bakery",
+"name": "Win Son Bakery",
+"addr": "164 Graham Ave",
+"boro": "Brooklyn",
+"hood": "East Williamsburg",
+"zip": "11206",
+"cats": [
+"chinese",
+"dessert"
+],
+"feat": [
+"late",
+"alcohol"
+],
+"known": "Taiwanese-American bakery cafe where made-to-order mochi doughnuts and scallion pancake breakfast sandwiches meet French and American baking.",
+"order": "Millet mochi donut and a scallion pancake BEC",
+"since": 2019,
+"web": "https://winsonbrooklyn.com/bakery",
+"src": [
+"https://winsonbrooklyn.com/bakery",
+"https://www.timeout.com/newyork/restaurants/win-son-bakery"
+],
+"chk": 2,
+"scores": [
+"Google 4.5/5 (1636)"
+]
+},
+{
+"id": "kinhfolk",
+"name": "Kinhfolk",
+"addr": "710 Metropolitan Ave",
+"boro": "Brooklyn",
+"hood": "Williamsburg",
+"zip": "11211",
+"cats": [
+"seasia"
+],
+"feat": [],
+"known": "Vietnamese coffee shop brewing specialty robusta sourced directly from Vietnam, with house-made syrups; it grew out of a roaming coffee cart.",
+"order": "Ca phe sua da, or the pandan coconut latte",
+"since": null,
+"web": "https://kinhfolk.com/",
+"src": [
+"https://kinhfolk.com/",
+"https://whatnow.com/new-york/restaurants/an-authentic-vietnamese-coffee-concept-is-brewing-in-williamsburg"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "joy-flower-pot",
+"name": "Joy Flower Pot",
+"addr": "713 Lorimer St",
+"boro": "Brooklyn",
+"hood": "Williamsburg",
+"zip": "11211",
+"cats": [
+"plants",
+"seasia"
+],
+"feat": [],
+"known": "Florist studio and coffee bar in one room, run by a Vietnam-raised florist who pours Vietnamese coffee among buckets of seasonal stems.",
+"order": "Vietnamese coffee, plus a bouquet to take home",
+"since": 2026,
+"web": "https://www.joyflowerpot.com/",
+"src": [
+"https://greenpointers.com/2026/02/04/joy-flower-pot-a-coffee-and-flower-shop-soft-opens-in-williamsburg/",
+"https://www.joyflowerpot.com/"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "peek-in-cafe",
+"name": "Peek In Cafe",
+"addr": "80 Franklin St",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"korean"
+],
+"feat": [
+"alcohol"
+],
+"known": "Modern Korean brunch cafe that turns into a small-plates drinking spot some evenings; known for kimbap, mentaiko baguette and Jeju matcha.",
+"order": "Jambon kimbap with a Jeju matcha",
+"since": 2026,
+"web": "https://toast.app/r/peek-in-cafe-80-franklin-street/order",
+"src": [
+"https://greenpointers.com/2026/01/27/peek-in-cafe-soft-opens-this-week/",
+"https://www.theinfatuation.com/new-york/reviews/peek-in-cafe",
+"https://toast.app/r/peek-in-cafe-80-franklin-street/order"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "kuttley-house",
+"name": "Kuttley House",
+"addr": "216 Driggs Ave",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"mideast"
+],
+"feat": [
+"outdoor"
+],
+"known": "New Yemeni-run coffee house bringing Yemeni beans and hospitality to Greenpoint, with a large back room and a patio.",
+"order": "Yemeni coffee, or the pistachio white mocha latte",
+"since": null,
+"web": "https://www.kuttleyhouse.com/",
+"src": [
+"https://www.theinfatuation.com/new-york/reviews/kuttley-house",
+"https://greenpointers.com/2026/09/18/new-yemeni-coffee-shop-kuttley-house-soft-opens-in-greenpoint/",
+"https://kuttleyhousecafe.godaddysites.com/"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "cafe-alula",
+"name": "Cafe Alula",
+"addr": "252 Franklin St",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"mideast"
+],
+"feat": [
+"outdoor",
+"alcohol"
+],
+"known": "Lebanese-inspired neighborhood cafe at the quiet north end of Franklin Street, with a garden courtyard and drinks scented with rose and orange blossom.",
+"order": "Orange blossom chai or rose lemonade",
+"since": null,
+"web": "https://alulabrooklyn.com",
+"src": [
+"https://greenpointers.com/2018/09/12/food-news-franklin-streets-new-lebanese-cafe-annicka-temporarily-closes-greenpoint-supperclubs-more",
+"https://cremaapp.com/shop/c2313e85-d915-40aa-a060-b79c9ae6775f"
+],
+"chk": 2,
+"scores": [
+"Google 4.5/5 (319)"
+]
+},
+{
+"id": "balkan-grind",
+"name": "Balkan Grind",
+"addr": "5 Withers St",
+"boro": "Brooklyn",
+"hood": "Williamsburg",
+"zip": "11211",
+"cats": [
+"mediterranean"
+],
+"feat": [],
+"known": "Family-run Balkan coffee shop from two siblings born in Tuzi, Montenegro, built around handmade burek, baklava and Turkish coffee.",
+"order": "Burek with a Turkish coffee, baklava after",
+"since": 2024,
+"web": "https://balkangrind.com/",
+"src": [
+"https://greenpointers.com/2024/11/04/balkan-grind-a-new-cafe-with-burek-baklava-and-turkish-coffee-opens-in-williamsburg",
+"https://balkangrind.com/"
+],
+"chk": 2,
+"scores": [
+"Yelp 4.5/5 (11)"
+]
+},
+{
+"id": "lions-milk",
+"name": "Lion's Milk",
+"addr": "104 Roebling St",
+"boro": "Brooklyn",
+"hood": "Williamsburg",
+"zip": "11211",
+"cats": [
+"mediterranean"
+],
+"feat": [
+"outdoor"
+],
+"known": "Turkish neighborhood cafe pouring Turkish coffee and salep, with simit, borek and pistachio baklava on the counter and a backyard behind.",
+"order": "Turkish coffee with potato borek or simit",
+"since": null,
+"web": "https://www.lionsmilkbk.com/",
+"src": [
+"https://www.lionsmilkbk.com/",
+"https://joe.coffee/locations/ny/brooklyn/lion-s-milk-brooklyn"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (413)",
+"Tripadvisor 4.0/5 (1)"
+]
+},
+{
+"id": "fortunato-brothers",
+"name": "Fortunato Brothers",
+"addr": "289 Manhattan Ave",
+"boro": "Brooklyn",
+"hood": "Williamsburg",
+"zip": "11211",
+"cats": [
+"italian",
+"oldschool",
+"dessert"
+],
+"feat": [
+"late"
+],
+"known": "Family-run Italian pasticceria and caffe opened by three brothers from Italy in 1976, still serving cannoli, cookies, gelato and cappuccino late into the evening.",
+"order": "Cannoli and a cappuccino; gelato in summer",
+"since": 1976,
+"web": "https://www.fortunatobrothers.com/",
+"src": [
+"https://www.fortunatobrothers.com/"
+],
+"chk": 2,
+"scores": [
+"Google 4.5/5 (1855)",
+"Tripadvisor 4.5/5 (63)"
+]
+},
+{
+"id": "caffe-panna",
+"name": "Caffè Panna",
+"addr": "16 Norman Ave",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"italian",
+"dessert"
+],
+"feat": [
+"late"
+],
+"known": "Italian-inspired ice cream and coffee shop churning daily-changing flavors on site, with affogatos, sundaes and Brooklyn-only soft serve and granita.",
+"order": "An affogato, or a sundae of the day's flavors",
+"since": 2024,
+"web": "https://www.caffepanna.com/",
+"src": [
+"https://www.caffepanna.com/",
+"https://greenpointers.com/2024/07/09/caffe-pannas-greenpoint-location-will-open-this-thursday",
+"https://www.bkmag.com/2024/07/16/caffe-panna/"
+],
+"chk": 2,
+"scores": [
+"Yelp 5.0/5 (90)"
+]
+},
+{
+"id": "charlotte-patisserie",
+"name": "Charlotte Patisserie",
+"addr": "596 Manhattan Ave",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"french",
+"easteuro",
+"dessert"
+],
+"feat": [],
+"known": "Brother-and-sister patisserie making classic French cakes and tarts in house alongside traditional Polish paczki, a nod to Greenpoint's Polish roots.",
+"order": "Paczki (rose hip or plum butter) or opera cake",
+"since": null,
+"web": "https://www.charlottepatisserie.com/",
+"src": [
+"https://www.timeout.com/newyork/news/beloved-greenpoint-bakery-charlotte-patisserie-is-opening-in-manhattan-this-week-011326",
+"https://www.charlottepatisserie.com/"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (478)"
+]
+},
+{
+"id": "cafe-riviera",
+"name": "Cafe Riviera",
+"addr": "830 Manhattan Ave",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"easteuro",
+"dessert"
+],
+"feat": [],
+"known": "Long-running Polish bakery cafe on Greenpoint's main street, where locals queue for cheesecake, poppy-seed roll and cheese babka at old-neighborhood prices.",
+"order": "Sernik (cheesecake) or makowiec with a coffee",
+"since": null,
+"web": null,
+"src": [
+"https://helpnewyork.com/polish-food-greenpoint-brooklyn-pierogi-borscht-kotlet-schabowy-little-poland-guide/",
+"https://joe.coffee/locations/ny/brooklyn/cafe-riviera-greenpoint-brooklyn",
+"https://greenpointers.com/2014/05/29/the-polish-pastry-experience-cafe-riviera-and-a-hidden-gallery-visit"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "peter-pan-donut-pastry-shop",
+"name": "Peter Pan Donut & Pastry Shop",
+"addr": "727 Manhattan Ave",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"oldschool",
+"dessert"
+],
+"feat": [
+"cashonly"
+],
+"known": "Decades-old, cash-only doughnut shop with a curved lunch counter, turning out about twenty kinds of hand-made doughnuts from before dawn.",
+"order": "Honey dip doughnut and a cup of coffee",
+"since": null,
+"web": "https://www.peterpandonuts.com/",
+"src": [
+"https://brooklyn.news12.com/2026/07/08/beloved-greenpoint-doughnut-shop-owner-dies-at-69-leaving-community-in-mourning/25SuLNhdKdDkpvjnOBCgUh",
+"https://www.thenationalherald.com/donna-siafakas-owner-of-brooklyns-legendary-peter-pan-donut-pastry-shop-is-mourned/",
+"https://newjersey.news12.com/beloved-greenpoint-doughnut-shop-owner-dies-at-69-leaving-community-in-mourning"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (3305)",
+"Tripadvisor 4.5/5 (224)"
+]
+},
+{
+"id": "pueblo-querido-coffee-roasters",
+"name": "Pueblo Querido Coffee Roasters",
+"addr": "195 Greenpoint Ave",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"latin",
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "Family-owned Colombian roaster cafe in bright Colombian colors, pairing its own beans with arepas, empanadas and house-made desserts.",
+"order": "Colombian coffee with a corn arepa or empanada",
+"since": null,
+"web": "https://www.puebloquerido.com/",
+"src": [
+"https://greenpointers.com/2026/10/09/pueblo-querido-to-remain-on-manhattan-avenue-after-court-dismisses-a-rent-lawsuit/",
+"https://yourbrooklynguide.com/coffee-shops-in-greenpoint/"
+],
+"chk": 2,
+"scores": [
+"Google 4.8/5 (300)"
+]
+},
+{
+"id": "for-the-record",
+"name": "For the Record",
+"addr": "1107 Manhattan Ave",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"music"
+],
+"feat": [
+"laptop"
+],
+"known": "Independent record shop and cafe that roasts its own beans in the basement and hosts album listening parties, concerts and comedy nights.",
+"order": "House-roasted espresso while you dig through the vinyl",
+"since": 2021,
+"web": "https://fortherecordnyc.com/",
+"src": [
+"https://greenpointers.com/2021/10/13/for-the-record-brings-coffee-and-vinyl-to-manhattan-ave",
+"https://fortherecordnyc.com/",
+"https://www.brooklynpaper.com/for-the-record-brooklyn-vinyl-community"
+],
+"chk": 2,
+"scores": [
+"Yelp 5.0/5 (24)"
+]
+},
+{
+"id": "last-place-on-earth",
+"name": "Last Place on Earth",
+"addr": "531 Graham Ave",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"games"
+],
+"feat": [
+"late"
+],
+"known": "Board game cafe and event room with more than 1,400 games on the shelves, weekly D&D tables, murder mysteries and comedy nights.",
+"order": "Pot of tea and a table for open play",
+"since": 2020,
+"web": "https://lastplacebk.com/",
+"src": [
+"https://greenpointers.com/2025/03/17/last-place-on-earth-celebrates-five-years-of-game-nights-and-good-times-in-greenpoint/",
+"https://www.timeout.com/newyork/things-to-do/last-place-on-earth",
+"https://lastplacebk.com/"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "molasses-books",
+"name": "Molasses Books",
+"addr": "770 Hart St",
+"boro": "Brooklyn",
+"hood": "Bushwick",
+"zip": "11237",
+"cats": [
+"books"
+],
+"feat": [
+"late",
+"alcohol"
+],
+"known": "Tiny used bookshop with a bar counter that pours coffee by day and beer by night, full of people reading and writing until midnight.",
+"order": "Coffee by day, a cheap beer after dark",
+"since": null,
+"web": "https://www.molassesbooks.com/",
+"src": [
+"https://www.timeout.com/newyork/shopping/molasses-books",
+"https://onlyonepen.substack.com/p/top-10-bushwick-coffee-shops",
+"https://nycbookquest.substack.com/p/15-molasses-books"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "hive-mind-books",
+"name": "Hive Mind Books",
+"addr": "219 Irving Ave",
+"boro": "Brooklyn",
+"hood": "Bushwick",
+"zip": "11237",
+"cats": [
+"books",
+"community"
+],
+"feat": [
+"laptop"
+],
+"known": "Queer-focused bookstore and coffee shop stocking LGBTQIA+ authors, run as a sober community space with open mics, writing circles and book clubs.",
+"order": "Coffee or a latte from the counter while you browse",
+"since": 2024,
+"web": "https://www.hivemindbooks.com/",
+"src": [
+"https://www.hivemindbooks.com/contact-hours",
+"https://www.eventbrite.com/o/hive-mind-books-79929425663",
+"https://shelf-awareness.com/theshelf/2024-10-28/hive_mind_books_opens_physical_store_in_brooklyn_n.y..html"
+],
+"chk": 2,
+"scores": [
+"Yelp 5.0/5 (6)"
+]
+},
+{
+"id": "jane-motorcycles",
+"name": "Jane Motorcycles",
+"addr": "396 Wythe Ave",
+"boro": "Brooklyn",
+"hood": "Williamsburg",
+"zip": "11249",
+"cats": [
+"hobby"
+],
+"feat": [],
+"known": "Custom motorcycle and riding-apparel shop with an espresso bar up front, where you drink coffee among bikes, helmets and leather jackets.",
+"order": "Cappuccino at the espresso bar",
+"since": 2013,
+"web": "https://janemotorcycles.com/",
+"src": [
+"https://janemotorcycles.com/",
+"https://nycrestaurantinspections.com/inspection/jane-motorcycle-20251222-2",
+"https://www.corner.inc/place/pVynoBMGnhDh"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "flower-cat",
+"name": "Flower Cat",
+"addr": "162 Noble St",
+"boro": "Brooklyn",
+"hood": "Greenpoint",
+"zip": "11222",
+"cats": [
+"plants",
+"community"
+],
+"feat": [
+"alcohol"
+],
+"known": "Flower shop and cafe in Greenpoint pouring coffee and wine among vintage armchairs, with Friday-night events for cat lovers.",
+"order": "Maple Cardamom Latte",
+"since": 2023,
+"web": "https://www.flowercat.nyc/",
+"src": [
+"https://www.flowercat.nyc/visit",
+"https://www.yelp.com/biz/flower-cat-brooklyn-2",
+"https://greenpointers.com/2023/09/22/new-cafe-flower-cat-is-celebrating-florals-and-felines/"
+],
+"chk": 2,
+"scores": []
+},
+{
+"id": "the-concrete-jungle",
+"name": "The Concrete Jungle - Coffee & Plant Shop",
+"addr": "13 Jefferson St",
+"boro": "Brooklyn",
+"hood": "Bushwick",
+"zip": "11206",
+"cats": [
+"plants"
+],
+"feat": [],
+"known": "Coffee shop and plant store in one, with houseplants and planters for sale, playground-swing seats and the odd vinyl DJ weekend.",
+"order": "A coffee or chai from a swing seat",
+"since": null,
+"web": null,
+"src": [
+"https://www.eventbrite.com/e/the-jungle-weekender-coffee-plants-w-free-live-vinyl-dj-live-jazz-tickets-2003318510593",
+"https://ma.to/event/jungle-boogie-saturdays-11-july-2026",
+"https://shopcoffee.com/coffee-shops/new-york/the-concrete-jungle-coffee-plant-shop"
+],
+"chk": 2,
+"scores": [
+"Yelp 4.5/5 (38)"
+]
+},
+{
+"id": "dun-well-doughnuts",
+"name": "Dun-Well Doughnuts",
+"addr": "222 Montrose Ave",
+"boro": "Brooklyn",
+"hood": "East Williamsburg",
+"zip": "11206",
+"cats": [
+"vegan",
+"dessert"
+],
+"feat": [],
+"known": "All-vegan doughnut shop frying handmade yeast doughnuts in rotating flavors, with fair-trade coffee and a little seating inside and out.",
+"order": "Whatever doughnut flavors are fresh, with a coffee",
+"since": null,
+"web": "https://www.dunwelldoughnuts.com/",
+"src": [
+"https://www.dunwelldoughnuts.com/",
+"https://www.restaurantji.com/ny/brooklyn/dun-well-doughnuts-/",
+"https://www.grubhub.com/restaurant/dun-well-doughnuts-222-montrose-ave-brooklyn/2988851/reviews"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (1367)",
+"Tripadvisor 4.5/5 (92)"
+]
+},
+{
+"id": "honey-moon-coffee-shop",
+"name": "Honey Moon Coffee Shop",
+"addr": "517 Onderdonk Ave",
+"boro": "Queens",
+"hood": "Ridgewood",
+"zip": "11385",
+"cats": [
+"music",
+"books",
+"specialty"
+],
+"feat": [
+"roasts"
+],
+"known": "Roaster's cafe in a former bodega that doubles as a record shop and used bookstore, with occasional evening shows.",
+"order": "House-roasted drip coffee and a local pastry",
+"since": null,
+"web": "https://honeymooncoffee.shop",
+"src": [
+"https://sprudge.com/the-sprudge-guide-to-coffee-in-queens-new-york-260396.html"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.0/5 (11)"
+]
+},
+{
+"id": "topos-bookstore-cafe",
+"name": "Topos Bookstore Cafe",
+"addr": "788 Woodward Ave",
+"boro": "Queens",
+"hood": "Ridgewood",
+"zip": "11385",
+"cats": [
+"books"
+],
+"feat": [],
+"known": "Ridgewood's used bookstore with an espresso counter: floor-to-ceiling secondhand shelves, strong art and theory sections, coffee to sip while browsing.",
+"order": "Coffee or tea, a pastry and a used paperback",
+"since": null,
+"web": "https://www.toposbookstore.com",
+"src": [
+"https://qns.com/2025/08/queens-bookstores-literary-treasures",
+"https://nyctourism.com/shopping/topos-bookstore-cafe/"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (462)"
+]
+},
+{
+"id": "rudys-bakery-cafe",
+"name": "Rudy's Bakery & Cafe",
+"addr": "905 Seneca Ave",
+"boro": "Queens",
+"hood": "Ridgewood",
+"zip": "11385",
+"cats": [
+"oldschool",
+"easteuro",
+"dessert"
+],
+"feat": [
+"laptop"
+],
+"known": "Ridgewood's oldest German bakery, baking since 1934: Black Forest cake, Bienenstich and strudel now sit beside vegan and gluten-free pastries in a sit-down cafe.",
+"order": "Black Forest cake or Bienenstich with coffee",
+"since": 1934,
+"web": "https://www.rudysbakeryandcafe.com",
+"src": [
+"https://www.rudysbakeryandcafe.com",
+"https://qns.com/2024/10/ridgewood-rudys-bakery-and-cafe-90th-anniversary"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (783)",
+"Tripadvisor 4.5/5 (26)"
+]
+},
+{
+"id": "head-hi",
+"name": "Head Hi",
+"addr": "146 Flushing Ave",
+"boro": "Brooklyn",
+"hood": "Fort Greene",
+"zip": "11205",
+"cats": [
+"art",
+"books"
+],
+"feat": [],
+"known": "An espresso bar inside an art, architecture and design bookshop beside the Navy Yard, with exhibitions, talks, a book club and an annual lamp show.",
+"order": "Espresso while browsing art and architecture books",
+"since": null,
+"web": "https://www.headhi.net/",
+"src": [
+"https://www.headhi.net/",
+"https://bedfordandbowery.com/2019/07/coffee-books-and-art-find-a-nook-near-the-navy-yard/"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.5/5 (22)"
+]
+}
+]

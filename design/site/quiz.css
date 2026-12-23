@@ -1,0 +1,101 @@
+/* The quiz. A line with five stops: the sign on top asks, the bars under it answer, and the map beside it (above it on a phone) puts its dots out.
+   Everything here starts with z-. Colours, durations and easings come from types.js; .bar, .ic and .sr from style.css. */
+.quiz { --side: clamp(400px, 34vw, 500px); --pad: 24px; --fill: var(--k, var(--ink)); --fill-on: var(--on, #fff); position: fixed; z-index: 12; pointer-events: none; inset: 0 auto 0 0; width: var(--side) }
+.z-sheet { height: 100%; display: flex; flex-direction: column; background: #fff; pointer-events: auto }
+.quiz.in .z-sheet { animation: z-open var(--arrive) var(--settle) backwards }
+.quiz.aside { display: none } .quiz.end .z-sheet { display: none } .quiz.end { width: auto }
+
+/* what lies under the quiz goes out of sight once it is covered, and the tools step back: one thing at a time */
+.quiz-on .list, .quiz-on .head { visibility: hidden; transition: visibility 0s var(--arrive) } .quizzing .tools { opacity: 0; visibility: hidden; transition: opacity var(--change), visibility 0s var(--change) }
+
+/* ---------------------------------------------------------------- the sign */
+.z-sign { position: relative; flex: none; padding: 14px var(--pad) 22px; background: var(--ink); color: #fff; transition: color var(--quick) }
+.quiz[class*=" t-"] .z-sign { color: var(--on) }
+.z-sign > * { position: relative }
+.z-sign .z-wash { position: absolute; inset: 0; background: var(--fill); clip-path: circle(0 at var(--x, 50%) var(--y, 100%)) }
+.quiz[class*=" t-"] .z-wash { clip-path: circle(var(--far, 150%) at var(--x, 50%) var(--y, 100%)); transition: clip-path var(--arrive) var(--settle) }
+.z-top { display: flex; align-items: center; gap: 10px; margin: 0 -12px 14px }
+.z-top button, .z-end .z-x { flex: none; width: 44px; height: 44px; display: grid; place-items: center; transition: transform var(--move) var(--spring) }
+.z-top button:active, .z-end .z-x:active { transform: scale(.88); transition-duration: var(--quick) }
+.z-sign :focus-visible { outline-color: currentColor; outline-offset: -4px }
+/* five stops: behind you solid, where you are a ring, ahead a small mark */
+.z-line { flex: 1; display: flex; justify-content: space-between; align-items: center; height: 18px; position: relative; margin: 0 4px }
+.z-line::before, .z-line::after { content: ''; position: absolute; left: 4px; right: 4px; top: 7px; height: 4px; background: currentColor; opacity: .35 }
+.z-line::after { opacity: 1; transform: scaleX(var(--gone, 0)); transform-origin: 0 50%; transition: transform var(--arrive) var(--settle) }
+.z-line i { position: relative; z-index: 1; width: 18px; height: 18px; border-radius: 50%; background: currentColor; transform: scale(.56); transition: transform var(--move) var(--spring) }
+.z-line i::after { content: ''; position: absolute; inset: 4px; border-radius: 50%; background: var(--fill); transform: scale(0); transition: transform var(--move) var(--spring) }
+.z-line i.here { transform: none } .z-line i.here::after { transform: none }
+.z-sign h2 { font-size: 36px; line-height: 40px; letter-spacing: -.015em; text-wrap: balance; outline: none }
+.z-n { display: flex; align-items: baseline; gap: 7px; margin-top: 8px; font-size: 17px; line-height: 24px }
+.z-n b { font-size: 24px; font-variant-numeric: tabular-nums }
+
+/* ---------------------------------------------------------------- the answers: bars as wide as the panel */
+.z-body { flex: 1; min-height: 0; overflow: hidden auto; padding: 16px var(--pad) 24px }
+.z-answers { display: grid; grid-auto-rows: minmax(clamp(68px, 11.4vh, 108px), auto); gap: 8px }
+.z-answers button { position: relative; display: block; width: 100%; height: 100%; border-radius: var(--r, 4px); background: var(--mist); overflow: hidden; transition: transform var(--move) var(--spring), background var(--change) }
+.z-answers button:not([class*="t-"]) { --k: var(--mist); --under: var(--mist) }
+.z-answers button:active { transform: scale(.97); transition-duration: var(--quick) }
+.z-answers .face, .z-answers .over { display: grid; grid-template-columns: 52px 1fr; column-gap: 16px; align-items: center; min-height: 100%; height: 100%; padding: 12px 18px 10px 16px }
+.z-answers i { display: grid; place-items: center; width: 52px; height: 52px; margin-top: -2px } .z-answers i .ic { width: 34px; height: 34px }
+.z-answers [class*="t-"] .face i { border-radius: 50%; background: var(--k); color: var(--on) }
+.z-answers b { display: block; font-size: 21px; line-height: 25px; letter-spacing: -.005em } .z-answers small { display: block; font-size: 16px; line-height: 20px; color: var(--dim); padding-top: 1px }
+.z-answers .over { position: absolute; inset: 0; border-radius: 0; color: var(--fill-on); background: var(--fill); clip-path: circle(0 at var(--x, 50%) var(--y, 50%)); transition: none }
+.z-answers button:not([class*="t-"]) .over { --k: var(--fill); --under: var(--fill) } .z-answers [class*="t-"] .over { --fill: var(--k); --fill-on: var(--on) }
+.z-answers .over small { color: inherit }
+.z-answers [aria-pressed=true] > .over { clip-path: circle(120% at var(--x, 50%) var(--y, 50%)); transition: clip-path var(--move) var(--settle) }
+.z-answers [aria-busy] i { animation: wait var(--scene) var(--glide) infinite alternate }
+.z-where { grid-template-columns: 1fr 1fr } .z-where li:nth-child(-n+2) { grid-column: 1 / -1 }
+.z-answers .plain .face, .z-answers .plain .over { grid-template-columns: 1fr; justify-items: center; padding-inline: 8px }
+.z-say { padding-top: 12px; min-height: 36px; font-size: 16px; line-height: 22px }
+@media (hover: hover) { .z-answers button:hover { background: var(--pale) } .z-answers button:not([class*="t-"]):hover { --k: var(--pale); --under: var(--pale) } }
+
+/* one question leaves to the side, the next comes from the other; the text is there at once and only its last few pixels move */
+.leaving .z-answers li:not(:has([aria-pressed=true])) { opacity: 0; transition: opacity var(--quick) linear }
+.turn .z-sign h2 { animation: z-next var(--move) var(--settle) backwards }
+.turn .z-answers li { animation: z-next var(--move) var(--settle) calc(var(--i) * var(--stagger)) backwards }
+@keyframes z-next { from { opacity: 0; transform: translateX(calc(var(--dir) * 28px)) } }
+@keyframes z-open { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0) } }
+@keyframes z-up { from { transform: translateY(100%) } }
+@keyframes z-widen { from { transform: scaleX(.89) } }
+@keyframes z-read { from { opacity: 0; transform: translateY(8px) } }
+
+/* ---------------------------------------------------------------- the reason. First over the panel, then the first paragraph of the cafe's own page */
+.z-end { display: none }
+.end .z-end, .p-scroll > .z-end { display: block } .end .z-end { width: clamp(440px, 38vw, 560px) } .end .z-end.pics { width: clamp(520px, 48vw, 760px) }
+.z-end { position: relative; padding: 20px var(--g, 28px) 18px; background: #fff; color: var(--ink); pointer-events: auto }
+.p-scroll > .z-end { width: auto; --type: initial } .page .z-end :focus-visible { outline-color: var(--ink) } .z-end h2 { outline: none !important }
+.z-end .z-x { position: absolute; right: 12px; top: 10px }
+.z-asked { padding-right: 44px; font-size: 16px; line-height: 22px; color: var(--dim) }
+.z-why { padding-top: 4px; font-size: 20px; line-height: 27px; text-wrap: pretty } .z-asked + .z-why { padding-right: 12px }
+.z-catch { padding-top: 6px; font-size: 16px; line-height: 22px; font-weight: 700 }
+.z-acts { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px } .z-acts .bar { --k: var(--mist); min-height: 44px; padding: 3px 16px 0 } .z-acts i { display: grid }
+.z-next { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 18px; padding-top: 8px; font-size: 16px } .z-next span { color: var(--dim); padding-top: 3px }
+.z-next button { display: flex; align-items: center; gap: 9px; min-height: 44px; min-width: 0; text-align: left } .z-next button b { padding-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap } .z-next i { display: grid; flex: none }
+@media (hover: hover) { .z-next button:hover b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px } }
+.quiz.end > .z-end > * { animation: z-read var(--move) var(--settle) backwards }
+/* the page leaves room for the reason until it has it */
+.quiz-end:not(.quiz-in) .p-scroll::before { content: ''; display: block; height: var(--quiz-h, 0); background: #fff }
+/* while the last dot lands the panel is only the reason and a quiet ground */
+.quiz.end::before { content: ''; position: absolute; z-index: -1; inset: 0; background: #fff; transform-origin: 0 0; animation: z-widen var(--arrive) var(--settle) backwards } .quiz-end .quiz.end::before { display: none }
+
+@media (min-width: 900px) { body:not(.quiz-end) .quiz.end > .z-end { background: none } }
+@media (max-width: 1199px) and (min-width: 900px) { .z-sign h2 { font-size: 32px; line-height: 36px } }
+
+/* ---------------------------------------------------------------- phone and tablet: the map above, the questions under it */
+@media (max-width: 899px) {
+  .quiz { --side: 100%; --pad: 16px; inset: 0; width: auto }
+  .z-sheet { position: absolute; inset: auto 0 0; height: auto; max-height: 74%; padding-bottom: env(safe-area-inset-bottom) } .quiz.in .z-sheet { animation-name: z-up }
+  .z-sign { display: grid; grid-template-columns: 1fr auto; align-items: end; column-gap: 12px; padding: 6px var(--pad) 12px } .z-top { grid-column: 1 / -1; margin-bottom: 4px }
+  .z-sign h2 { font-size: 26px; line-height: 30px } .z-n { margin: 0; font-size: 15px; line-height: 20px; gap: 5px } .z-n b { font-size: 20px }
+  .z-body { flex: 0 1 auto; padding: 8px var(--pad) 12px } .z-answers { grid-auto-rows: minmax(58px, auto); gap: 6px }
+  .z-answers .face, .z-answers .over { grid-template-columns: 40px 1fr; column-gap: 12px; padding: 7px 12px 5px 10px } .z-answers i { width: 40px; height: 40px } .z-answers i .ic { width: 27px; height: 27px }
+  .z-answers b { font-size: 19px; line-height: 22px } .z-answers small { font-size: 15px; line-height: 18px } .z-say { min-height: 0; padding-top: 0 } .z-say:not(:empty) { padding-top: 8px }
+  .quiz-on .list, .quiz-on .head { transition: none } .quizzing .tools, .quizzing .peek, .quizzing .m-others { visibility: hidden } /* the map stays under the quiz until the cafe's page covers it */
+  .end .z-end, .end .z-end.pics { width: 100% } .z-end { padding: 12px 16px 10px } .z-end .z-x { right: 4px; top: 2px } .z-why { font-size: 18px; line-height: 24px } .z-asked { font-size: 15px; line-height: 20px }
+  .z-next { gap: 0 16px; padding-top: 4px } .z-next span { display: none } .z-next button { flex: 0 1 auto; max-width: 100% }
+  .quiz.end::before { display: none } .quiz.end .z-end { transition: transform var(--arrive) var(--settle) } .quiz.landing .z-end { transform: translateY(calc(100dvh - var(--quiz-h, 0px))); transition: none }
+}
+@media (max-width: 899px) and (max-height: 700px) { .z-answers { grid-auto-rows: minmax(50px, auto) } .z-answers .face, .z-answers .over { padding-block: 4px 2px } .z-top { margin-bottom: 0 } .z-sheet { max-height: 80% } }
+@media (min-width: 600px) and (max-width: 899px) { .z-answers { grid-template-columns: 1fr 1fr } .z-where li:nth-child(-n+2) { grid-column: auto } }
+@media (prefers-reduced-motion: reduce) { .quiz *, .quiz *::before, .quiz *::after { animation: none !important; transition: none !important } }
+@media (forced-colors: active) { .z-answers button, .z-sheet { border: 1px solid } .z-line i { background: CanvasText } }

@@ -6,3 +6,7 @@ tests/shots/
 node_modules/
 __pycache__/
 .DS_Store
+# pictures of work in progress: large, and they show other people's photos
+design/_shots/
+design/first-look/
+design/signs/*/shots/

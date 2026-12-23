@@ -1,0 +1,285 @@
+/* The page. White ground, ink lettering, and one colour at a time: --k is the type's colour and --on the lettering on it (types.js sets both
+   through .t-tea and so on). Discs are cafes; bars and plates are things you read or press. Green is for street signs only.
+   Durations and easings come from types.js too. */
+@property --panel { syntax: '<length>'; inherits: true; initial-value: 0px } /* a plain length, so app.js can read what it comes to */
+@property --head { syntax: '<length>'; inherits: false; initial-value: 190px } /* not inherited, or every row would be restyled with it */
+:root { --dim: #56616a; --mist: #eef2f4; --rule: #dde3e7; --pale: #e4eaed; --street: #00684a; --g: 28px; --r: 4px; --tools: 0px;
+  --w-list: clamp(440px, 42vw, 640px); --w-cafe: clamp(520px, 48vw, 760px); --w-plain: clamp(440px, 38vw, 560px); --w-play: clamp(400px, 34vw, 500px) }
+*, *::before, *::after { box-sizing: border-box; margin: 0 }
+[hidden] { display: none !important }
+html, body { height: 100%; overflow: hidden; background: #fff }
+body { font: 400 16px/1.4 Overpass, Arial, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; overscroll-behavior: none }
+button, input { font: inherit; color: inherit; background: none; border: 0; padding: 0; border-radius: 0; text-align: inherit; letter-spacing: inherit }
+button { cursor: pointer; touch-action: manipulation } button:disabled { cursor: default }
+a { color: inherit }
+h1, h2 { font-size: inherit; font-weight: 700; line-height: 1.2 }
+ol, ul { list-style: none; padding: 0 }
+b, mark { font-weight: 700 } mark { background: none; color: inherit; box-shadow: inset 0 -.14em 0 currentColor }
+.ic { width: 24px; height: 24px; flex: none }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+:focus { outline: none } :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px }
+
+/* ---------------------------------------------------------------- the panel is as wide as what it shows: this is the one place that says how wide.
+   Everything in it is laid out at its final width from the first frame; only the edge that uncovers it moves. The map lies underneath, at full width */
+.view-list { --panel: var(--w-list) } .view-cafe { --panel: var(--w-cafe) } .view-cafe-plain { --panel: var(--w-plain) } .view-play { --panel: var(--w-play) }
+.left { position: absolute; z-index: 2; inset: 0 auto 0 0; width: 760px; background: #fff; overflow: hidden; clip-path: inset(0 calc(760px - var(--panel)) 0 0); transition: clip-path var(--arrive) var(--settle) }
+.head, .list, .filter { width: var(--w-list) }
+.mapside { position: absolute; inset: 0; background: #fff } #map { position: absolute; inset: 0 }
+
+/* ---------------------------------------------------------------- the disc: a cafe */
+.disc { --d: 44px; width: var(--d); height: var(--d); border-radius: 50%; background: var(--k); color: var(--on); display: grid; place-items: center; flex: none; font-style: normal }
+.disc .ic { width: calc(var(--d) * .64); height: calc(var(--d) * .64) }
+.disc.plain { --k: var(--pale); --on: var(--ink) } .t-none { --k: var(--quiet); --on: #fff }
+
+/* ---------------------------------------------------------------- the small signs (signs.css) wear the family's one colour, the same as its discs and pins */
+.sf-coffee { --g: var(--coffee); --on: var(--coffee-on) } .sf-tea { --g: var(--tea) } .sf-sweet { --g: var(--sweet) } .sf-old { --g: var(--old); --on: var(--old-on) } .sf-world { --g: var(--world) } .sf-todo { --g: var(--todo) } .sf-cause { --g: var(--cause) } .sf-none { --g: var(--mist); --on: var(--ink) }
+.sf-old::before { border-color: #ffd9cf } .sf-todo { box-shadow: none } .sf .ic { width: 100%; height: 100% }
+
+/* ---------------------------------------------------------------- bars: things you press */
+.bar { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 3px 18px 0; background: var(--mist); --k: var(--mist); border-radius: var(--r); font-weight: 700; text-decoration: none; white-space: nowrap; transition: transform var(--move) var(--spring), background var(--change) }
+.bar .ic { width: 20px; height: 20px; margin-top: -3px } .bar small { font-size: 14px; font-weight: 400; color: var(--dim) }
+.bar.go { background: var(--ink); --k: var(--ink); color: #fff }
+.bar:active, .kind:active, .tools button:active, .opt:not(:disabled):active, .walk:active { transform: scale(.96); transition-duration: var(--quick) }
+@media (hover: hover) { .bar:hover { background: var(--pale) } .bar.go:hover { background: #2b343a } }
+
+/* ---------------------------------------------------------------- what you can press on the map */
+.tools { position: absolute; z-index: 3; left: 0; top: 12px; display: flex; gap: 2px; transform: translateX(calc(var(--panel) + 12px)); transition: transform var(--arrive) var(--settle) }
+.tools button, .m-side button { box-shadow: 0 0 0 1px var(--rule) } .tools button { --k: #fff; position: relative; display: flex; align-items: center; justify-content: center; gap: 9px; height: 52px; padding: 0 17px 0 14px; background: #fff; font-weight: 700; line-height: 1; white-space: nowrap; transition: transform var(--move) var(--spring), background var(--change) }
+.tools button:first-of-type { border-radius: var(--r) 0 0 var(--r) } #t-near { border-radius: var(--r) 0 0 var(--r) } #t-saved { border-radius: 0 var(--r) var(--r) 0 }
+#t-view, .short { display: none } .tools span { padding-top: 4px } .long { padding: 0 !important }
+.tools i { display: block; height: 24px; transition: transform var(--move) var(--spring), opacity var(--quick) } .tools .ic { width: 24px; height: 24px }
+.tools button[aria-pressed=true] { --k: var(--ink); background: var(--ink); color: #fff }
+.tools b { min-width: 20px; height: 20px; margin: 0 -4px 0 -2px; padding: 3px 5px 0; border-radius: 10px; background: var(--ink); color: #fff; font-size: 13px; line-height: 16px; text-align: center } .tools [aria-pressed=true] b { background: #fff; color: var(--ink) }
+.tools [aria-busy] i { animation: wait var(--scene) var(--glide) infinite alternate }
+.tools button { flex-shrink: 0 } .lucky #t-luck i { position: absolute } .tools .empty i, .lucky #t-luck i { transform: scale(.5); opacity: 0; transition-duration: 0s } /* the pigeon is out */
+@media (hover: hover) { .tools button:not([aria-pressed=true]):hover { background: var(--mist); --k: var(--mist) } }
+.map-tools { position: absolute; inset: 0; z-index: 3; pointer-events: none } .map-tools button { pointer-events: auto; background: #fff; font-weight: 700; transition: transform var(--move) var(--spring) } .map-tools button:active { transform: scale(.94); transition-duration: var(--quick) }
+.m-side { position: absolute; right: 12px; top: 12px; display: grid; gap: 2px } .m-side button { width: 44px; height: 44px; display: grid; place-items: center } .m-side .ic { width: 20px; height: 20px } .m-side [data-zoom="-1"] { margin-bottom: 6px } .m-side [aria-pressed=true] { background: var(--ink); --k: var(--ink); color: #fff }
+.mapless #map { visibility: hidden } .m-none { position: absolute; inset: 0 0 0 var(--panel); display: grid; place-content: center; justify-items: center; gap: 14px; padding: 24px; text-align: center; background: var(--mist); color: var(--dim) } .m-none .bar { color: var(--ink) }
+
+/* ---------------------------------------------------------------- the top: the name, search, filter, the seven types and the title */
+.head { position: absolute; inset: 0 auto auto 0; z-index: 3; pointer-events: none }
+.topline { position: relative; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 12px var(--g) 8px; background: #fff; pointer-events: auto }
+.mark { display: flex; align-items: center; gap: 7px; height: 48px; margin-right: 10px; color: var(--ink); text-decoration: none; flex: none }
+.m-bird { height: 25px; width: 25px; margin-top: 1px; overflow: visible } .m-word { height: 22px; width: 68px; overflow: visible } .m-wing { transform-origin: 9px 7.5px } .m-neck { transform-origin: 4.01px 10.04px } .nod .m-neck { animation: nod .6s linear .5s }
+.search { flex: 1; min-width: 0; display: flex; align-items: center; height: 48px; background: var(--mist); border-radius: var(--r) }
+.search:focus-within { box-shadow: inset 0 0 0 2px var(--ink) } .search label { padding: 0 10px 0 14px } .search label .ic { width: 20px; height: 20px; display: block }
+.search input { flex: 1; min-width: 0; height: 48px; padding-top: 3px; outline: none; text-overflow: ellipsis } .search input::placeholder { color: var(--dim); opacity: 1 } input::-webkit-search-cancel-button { display: none }
+.icon { width: 44px; height: 48px; display: grid; place-items: center } .icon .ic { width: 16px; height: 16px }
+#filter-open b { min-width: 20px; height: 20px; margin: -3px -4px 0 0; padding: 2px 5px 0; border-radius: 10px; background: var(--ink); color: #fff; font-size: 13px; line-height: 19px; text-align: center }
+#filter-open[aria-expanded=true] { background: var(--ink); --k: var(--ink); color: #fff } #filter-open[aria-expanded=true] b { background: #fff; color: var(--ink) }
+
+.tuck { background: #fff; pointer-events: auto; transition: transform var(--move) var(--glide); box-shadow: 0 1px 0 transparent } .scrolled .tuck { box-shadow: 0 1px 0 var(--rule) } .tucked .tuck { transform: translateY(-101%); visibility: hidden; transition: transform var(--change) var(--glide), visibility 0s var(--change) }
+.tucked .topline { box-shadow: 0 1px 0 var(--rule) }
+.types { display: flex; gap: 6px; padding: 2px var(--g) 0; scrollbar-width: none }
+.type { position: relative; flex: 1 1 0; min-width: 0; height: 84px; container-type: inline-size; transition: transform var(--move) var(--spring) } .type:active { transform: scale(.95); transition-duration: var(--quick) }
+.type .sf { position: absolute; inset: 0; flex-direction: column; gap: 5px; padding: 7px 1px calc(var(--c) + 5px); text-align: center; transition: background var(--change), color var(--change) } .type .cue { transition: opacity var(--change) }
+.type .sf-old { padding-top: 9px } .type .sf-sweet { clip-path: polygon(0 2%, 52% 0, 100% 3%, 98.5% 50%, 100% 98%, 46% 100%, 1% 97%, 1.5% 48%) } .type .sf-sym { width: 26px; height: 26px }
+/* once one is chosen the others step back: pale ground, ink words */
+.chosen .type[aria-pressed=false] .sf { background: color-mix(in oklab, var(--g) 20%, #fff); color: #333c42 } .chosen .type[aria-pressed=false] .cue { opacity: .35 } .chosen .type[aria-pressed=false] .sf-old::before { border-color: #e79a92 }
+@media (hover: hover) { .type:hover { transform: translateY(-2px) } }
+@container (max-width: 67px) { .type .sf .sf-w { font: 700 12.6px/1.1 Archivo; font-stretch: 62%; letter-spacing: -.012em; text-transform: uppercase } }
+/* the coloured face lies over the plain one and is let in from the point that was pressed */
+.over { position: absolute; inset: 0; background: var(--k); color: var(--on); border-radius: var(--r); clip-path: circle(0 at var(--x, 50%) var(--y, 50%)); transition: clip-path var(--change) var(--glide) }
+[aria-pressed=true] > .over { clip-path: circle(var(--far, 110%) at var(--x, 50%) var(--y, 50%)); transition: clip-path var(--move) var(--settle) }
+@media (hover: hover) { .opt:not(:disabled):hover > span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px } }
+
+.kinds { display: flex; gap: 6px; margin-top: 8px; padding: 0 var(--g) 4px; overflow-x: auto; scrollbar-width: none } .kinds::-webkit-scrollbar, .types::-webkit-scrollbar { display: none }
+.kind { position: relative; flex: none; border-radius: var(--r); background: var(--mist); font-size: 15px; font-weight: 700; white-space: nowrap; transition: transform var(--move) var(--spring); animation: rise var(--move) var(--settle) calc(var(--i) * var(--stagger)) backwards }
+.kind .face { display: flex; align-items: center; height: 44px; padding: 3px 14px 0 }
+
+/* the title line */
+.titleline { position: relative; padding: 8px var(--g) 6px }
+#title { --k: var(--ink); --on: #fff; font-size: 26px; line-height: 42px; letter-spacing: -.01em; text-wrap: pretty } #title:focus-visible { outline: none }
+#title.t-coffee { --k: var(--coffee); --on: var(--coffee-on) } #title.t-tea { --k: var(--tea); --on: var(--tea-on) } #title.t-sweet { --k: var(--sweet); --on: var(--sweet-on) } #title.t-old { --k: var(--old); --on: var(--old-on) }
+#title.t-world { --k: var(--world); --on: var(--world-on) } #title.t-todo { --k: var(--todo); --on: var(--todo-on) } #title.t-cause { --k: var(--cause); --on: var(--cause-on) }
+.word { display: inline-block; vertical-align: baseline; position: relative; max-width: 100%; font-weight: 700 }
+button.word { height: 44px; padding-top: 4px; line-height: 36px; background: linear-gradient(var(--k), var(--k)) 0 37px / 100% 4px no-repeat; transition: background-size var(--change) var(--glide) } button.word[aria-expanded=true] { background-size: 100% 6px }
+@media (hover: hover) { button.word:hover { background-size: 100% 6px } }
+.word.on .face { display: flex; align-items: center; height: 38px; margin: 2px 0; padding: 5px 11px 0; border-radius: var(--r) } .word.on .face > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap } .word.on .ic { width: 14px; height: 14px; margin: -4px 0 0 11px; stroke-width: 2 }
+.word.on .over { inset: 0; clip-path: inset(0) } .word.fresh .over { animation: ink var(--move) var(--settle) }
+.word.signed { display: inline-flex; align-items: center; vertical-align: middle; max-width: none } .word.signed > .ic { width: 15px; height: 15px; margin: 0 8px 0 10px } .word.on.signed button { inset: 0; z-index: 1 } .word.signed > .ic { pointer-events: none }
+.word.on button { position: absolute; inset: 0 38px 0 0; border-radius: var(--r) } .word.on .drop { inset: 0 0 0 auto; width: 38px }
+#title .n { font-weight: 400; color: var(--dim); padding-left: 4px } .tie { display: inline-block; max-width: 100% }
+
+.choice { position: absolute; z-index: 5; width: min(320px, 100%); max-height: min(440px, 56vh); overflow: hidden auto; padding: 8px; background: #fff; border: 2px solid var(--ink); border-radius: 6px; transform-origin: var(--from, 40px) 0; animation: drop var(--move) var(--settle) }
+.choice .opt .face-s { display: inline-flex; align-items: center; gap: 10px } .choice .opt .face-s svg { width: 22px; height: 22px; flex: none }
+.choice .opt.all { position: sticky; bottom: -8px; margin: 4px -8px -8px; width: calc(100% + 16px); padding-inline: 16px; border-radius: 0; background: #fff; border-top: 2px solid var(--ink) } @media (hover: hover) { .choice .opt.all:hover { background: var(--fill, #eef2f5) } }
+.choice h2 { padding: 16px 8px 6px; font-size: 14px; font-weight: 400; color: var(--dim) }
+.opt { position: relative; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 4px 10px 4px 8px; border-radius: var(--r); font-weight: 700; transition: transform var(--move) var(--spring) }
+.opt .disc { --d: 34px } .opt > span { flex: 1; padding-top: 3px } .opt small { font-size: 15px; font-weight: 400; color: var(--dim); padding-top: 3px } .opt:disabled { font-weight: 400; color: #6a747c } .opt:disabled small, .opt:disabled em { color: #6a747c }
+.opt[aria-pressed=true] { background: var(--ink); --k: var(--ink); color: #fff } .opt[aria-pressed=true] small, .opt[aria-pressed=true] em { color: #fff }
+@media (hover: hover) { .opt[aria-pressed=false]:not(:disabled):hover { background: var(--mist) } }
+
+/* ---------------------------------------------------------------- rows: the name shares its line with the score and the bookmark, the rest runs to the edge */
+.list { position: absolute; inset: 0 auto 0 0; overflow: hidden auto; overscroll-behavior: contain; padding: calc(var(--head) + 4px) 0 40px; scrollbar-width: thin; scrollbar-color: var(--rule) transparent; isolation: isolate }
+.row { position: relative; border-radius: var(--r); z-index: 0 }
+.row > a { display: grid; grid-template-columns: 52px minmax(0, 1fr); column-gap: 16px; align-items: start; padding: 10px var(--g); text-decoration: none; outline-offset: -4px }
+.row .disc { justify-self: center; margin-top: 1px }
+.nameline { display: flex; align-items: flex-start; gap: 12px; padding-right: 38px } .nameline h2 { flex: 1; min-width: 0; font-size: 18px; line-height: 24px; text-wrap: balance; overflow-wrap: break-word }
+.score { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; color: var(--ink) } .score .ic { width: 15px; height: 15px; margin-top: -4px } .nameline .score { flex: none; line-height: 24px }
+.where { font-size: 15px; line-height: 20px; color: var(--dim) } .where b { color: var(--ink) } .hook, .room, .proof { font-size: 15px; line-height: 20px; text-wrap: pretty }
+.row::before { content: ''; position: absolute; inset: 0 calc(var(--g) - 14px); border-radius: var(--r); background: var(--mist); opacity: 0; transition: opacity var(--quick); z-index: -1 } .row.hot::before { opacity: 1 }
+@media (hover: hover) { .row:hover::before { opacity: 1 } }
+.save { position: absolute; right: calc(var(--g) - 12px); top: 0; width: 44px; height: 44px; display: grid; place-items: center }
+.save .ic, .save .ic path { overflow: visible } .save[aria-pressed=false] .ic g, .save[aria-pressed=false] .ic path { fill: transparent } .save path { transition: fill var(--change) } .row .save[aria-pressed=false] .ic { color: var(--dim) }
+.lent .disc { opacity: 0 } .closed > a { opacity: .6 }
+.row:not(.big) { content-visibility: auto; contain-intrinsic-size: auto 86px } /* rows out of sight cost nothing */
+
+/* the first three: what the place is like, what to order, and at the right its picture with the corner it stands on */
+.row.big > a { padding-block: 12px } .big .disc { --d: 52px } .big .save { top: 3px }
+.big .text { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 18px; align-items: start } .big .nameline { grid-column: 1 / -1 } .big h2 { font-size: 22px; line-height: 28px; letter-spacing: -.005em } .big .nameline .score { font-size: 18px; line-height: 28px }
+.big .where { line-height: 21px } .big .room, .big .proof { font-size: 16px; line-height: 21px; padding-top: 6px } .big .hook { font-size: 17px; line-height: 22px; font-weight: 700; padding-top: 6px }
+.spot { position: relative; width: 132px; padding-top: 4px; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: end } .spot:not(.pictured), .spot.far { width: auto; grid-template-columns: auto } /* far: a long street name makes its own room, never over the words beside it */ .spot img { display: block; width: 132px; height: 98px; object-fit: cover; border-radius: 3px; background: var(--mist) }
+.spot .pl { font-size: 14.5px; gap: 2px; padding-bottom: 6px } .spot.pictured .pl { margin: -34px -6px 0 0 } .spot .pl b { box-shadow: inset 0 0 0 1px #00684a, inset 0 0 0 2px #ffffffe0, 0 0 0 1px #fff } .spot .pl::after { width: 5px }
+.word.on { max-width: min(100%, 420px) } .row.big + .row:not(.big) { margin-top: 10px }
+
+.ghost { position: absolute !important; left: 0; right: 0; pointer-events: none; z-index: -1 !important }
+.part { margin: 36px var(--g) 8px } .part h2 { font-size: 22px } .part .n { font-weight: 400; color: var(--dim) } .part p { color: var(--dim); padding-top: 2px } #more { min-height: 48px }
+.none { margin: 24px var(--g); display: grid; justify-items: start; gap: 6px } .none h2 { font-size: 24px; padding-top: 10px; text-wrap: balance } .none p { color: var(--dim); padding-bottom: 8px } .ways { display: flex; flex-wrap: wrap; gap: 8px } .bird svg { display: block }
+
+/* ---------------------------------------------------------------- the filter covers the list, never the search */
+.filter { position: absolute; inset: 68px auto 0 0; z-index: 4; background: #fff; display: flex; flex-direction: column }
+.f-scroll { flex: 1; overflow: hidden auto; padding: 0 calc(var(--g) - 8px) 20px } .f-scroll h2 { padding: 18px 8px 8px; font-size: 20px } .f-scroll h2:focus-visible { outline: none }
+.opts { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 2px 8px } .opts .ic { width: 22px; height: 22px } .opts .disc .ic { width: 22px; height: 22px } .opts > .opt > .ic { margin: 0 6px } .opt em { display: block; font-size: 14px; font-weight: 400; font-style: normal; color: var(--dim); line-height: 17px }
+.f-foot { display: flex; gap: 8px; padding: 12px var(--g) 16px; border-top: 1px solid var(--rule) } .f-foot .go { flex: 1 }
+
+/* ---------------------------------------------------------------- one cafe */
+.p-scroll:focus { outline: none } /* focused by the script so that arrow keys scroll it */
+.pages { position: absolute; inset: 0; z-index: 5; pointer-events: none }
+.page { --type: var(--k); isolation: isolate; position: absolute; inset: 0 auto 0 0; width: var(--w-cafe); background: #fff; pointer-events: auto; display: flex; flex-direction: column; overflow: hidden } .page.plain { width: var(--w-plain) }
+.p-scroll { flex: 1; overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: none } .p-scroll::-webkit-scrollbar { display: none }
+/* the sign hangs on white (signs.js draws it); the way back stands in the empty space beside its street plates */
+.sign { margin: 12px var(--g) 0 } .sign.bare { margin-top: 64px } .sign h1:focus-visible { outline: none }
+.board .sg-post { height: 60px } .board .sg-post .pl { position: absolute; right: 14px; bottom: 0; padding-bottom: 7px } .board .sg-post .pl::after { bottom: -12px }
+.b-face { position: relative; background: var(--mist); padding: 26px 22px 16px; border-bottom: 4px solid var(--rule) } .b-face h1 { font-size: 34px; line-height: 38px; letter-spacing: -.015em; text-wrap: balance; overflow-wrap: break-word } .b-face p { display: flex; align-items: center; gap: 11px; padding-top: 16px; font-size: 17px; line-height: 21px; font-weight: 700 } .b-face p > span:not(.score) { flex: 1; padding-top: 3px } .b-face .disc { --d: 34px } .b-face .score { font-size: 22px } .b-face .score .ic { width: 18px; height: 18px }
+/* once it has scrolled off, one line of it is left: the same sign, slim */
+.s-top { --k: #fff; position: sticky; top: 0; z-index: 3; display: flex; align-items: center; gap: 8px; height: 60px; margin-bottom: -60px; padding: 0 var(--g); pointer-events: none }
+.back { position: relative; display: flex; align-items: center; gap: 8px; height: 44px; min-width: 44px; font-weight: 700; pointer-events: auto } .back span { padding-top: 3px; max-width: 190px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap } .back .ic { width: 22px; height: 22px; flex: none } .back + .back { margin-left: 12px }
+.s-slim { --side: var(--g); /* a small sign calls its own colour --g */ position: absolute; inset: 0; pointer-events: auto; visibility: hidden; transform: translateY(-104%); transition: transform var(--change) var(--leave), visibility 0s var(--change) } .stuck .s-slim { visibility: visible; transform: none; transition: transform var(--move) var(--settle) }
+.s-slim .sf { --c: 7px; height: 60px; justify-content: flex-start; gap: 10px; padding: 0 var(--side) var(--c) calc(var(--side) + 40px) } .s-slim .sf-w { font-size: 21px !important; line-height: 1.3; font-stretch: 84%; overflow: hidden; text-overflow: ellipsis } .s-slim .sf-sym { width: 26px; height: 26px } .s-slim .sf-old, .s-slim .sf-sweet, .s-slim .sf-none { --c: 0px } .s-slim .sf-none .sf-w { font: 700 19px/1.3 Overpass; letter-spacing: 0; text-transform: none; padding-top: 3px }
+/* a sign this wide needs its edge repeated all the way */
+.s-slim .cue svg { display: none } .s-slim .sf-world .cue { background: #ffd23a } .s-slim .sf-cause .cue { background: #3b655e } .s-slim .sf-coffee .cue { background: radial-gradient(circle at 3.5px 2.5px, #e9f5f0 2.1px, #e9f5f000 2.7px) 0 0 / 7px 7px repeat-x } .s-slim .sf-tea .cue { background: conic-gradient(#16201a 25%, #fbf8ea 0 50%, #16201a 0 75%, #fbf8ea 0) 0 0 / 7px 7px } .s-slim .sf-todo .cue { background: radial-gradient(circle at 3.5px 3px, #fffbe6 1.7px, #9b7100 2.1px 2.4px, #9b710000 2.9px) 0 0 / 7px 7px repeat-x }
+.stuck .back { transition: color var(--change); top: -3px } :is(.t-old, .t-sweet, .t-none) .stuck .back { top: 0 } .stuck .back span { position: absolute; clip-path: inset(50%) } .stuck .back + .back { margin-left: auto } .stuck.two .s-slim .sf { padding-right: calc(var(--side) + 48px) }
+.stuck { color: var(--slim, var(--ink)) } .t-coffee .stuck { --slim: var(--coffee-on) } .t-old .stuck { --slim: var(--old-on) } .t-world .stuck { --slim: var(--world-on) }
+.back:hover span { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px } .page :focus-visible { outline-color: currentColor }
+
+.body { display: flow-root; background: #fff; --k: #fff; min-height: calc(100% - 180px); padding-bottom: 28px }
+.note, .credit, figcaption { font-size: 14px; color: var(--dim); line-height: 19px }
+.acts { display: flex; gap: 8px; padding: 20px var(--g) 0 } .page .save.bar { position: static; width: auto; height: auto; display: inline-flex } .p-foot { display: none } .acts .go { flex: 0 1 170px } .acts .bar { padding-inline: clamp(10px, 1.3vw, 18px) }
+.save.bar[aria-pressed=false] .ic g { fill: transparent }
+.warn { margin: 22px var(--g) 0; font-weight: 700 }
+.hours { margin: 6px var(--g) 0 } .hours summary, .said { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; list-style: none } .said { cursor: default } .hours summary::-webkit-details-marker { display: none } .hours summary span, .said span { padding-top: 3px } .hours .ic { width: 20px; height: 20px } .hours .ic:last-child { width: 14px; height: 14px; transition: transform var(--change) } .hours[open] .ic:last-child { transform: rotate(180deg) }
+.hours table { margin: 2px 0 8px 30px; border-spacing: 0 } .hours th { font-weight: 400; text-align: left; padding: 3px 28px 3px 0; color: var(--dim) } .hours td { padding: 3px 0 } .hours .today * { font-weight: 700; color: var(--ink) } .hours .note { margin-left: 30px }
+
+.lead { font-size: 26px; font-weight: 700; line-height: 32px; letter-spacing: -.01em; text-wrap: balance } .see { margin: 14px var(--g) 0 }
+/* the pictures: the first at full width, the others in a row under it; a tall first one shares its row */
+.photos { margin-top: 16px } .photos button { display: block; position: relative; overflow: hidden; background: var(--mist) } .photos img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform var(--arrive) var(--settle) } .photos button:focus-visible { outline: 3px solid var(--ink); outline-offset: -6px; box-shadow: inset 0 0 0 9px #fff }
+@media (hover: hover) { .photos button { cursor: zoom-in } .photos button:hover img { transform: scale(1.025) } }
+.photos .first { width: 100%; aspect-ratio: var(--r); max-height: 62vh } .photos .others { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); grid-auto-flow: column; gap: 4px; margin-top: 4px } .photos .others button { height: 158px }
+.photos.tall { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 0 4px } .photos.tall .first { max-height: none; width: 100% } .photos.tall .others { grid-auto-flow: row; grid-template-columns: 1fr; margin: 0 } .photos.tall .others button { height: auto; min-height: 0 } .photos.tall .others img { position: absolute; inset: 0 } .photos.tall figcaption { grid-column: 1 / -1 }
+.photos.tall.alone .beside { padding: 0 var(--g) 0 18px; align-self: center } .photos figcaption { padding: 9px var(--g) 0 } figcaption a { padding: 5px 0 }
+.photos.tall.alone:not(:has(.beside)) { display: block }
+.glance { display: flex; flex-wrap: wrap; gap: 12px 32px; padding-bottom: 10px } .glance dt { font-size: 14px; line-height: 18px; color: var(--dim) } .glance dd { margin: 0; font-weight: 700; font-size: 18px; line-height: 23px } .beside .glance { flex-direction: column; padding: 0 }
+
+.insta { margin: 26px var(--g) 0 } .insta h2, .group h2 { font-size: 18px; line-height: 24px; padding-bottom: 8px } .insta .frame { position: relative; container-type: inline-size; background: var(--mist); border-radius: var(--r); overflow: hidden } .insta .frame::before { content: ''; display: block; height: calc(156px + 66.67cqw) }
+.insta iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; opacity: 0; transition: opacity var(--move) } .insta.here iframe { opacity: 1 } .insta .frame p { position: absolute; inset: 50% 20px auto; text-align: center; color: var(--dim) } .insta.here .frame p { visibility: hidden } .insta figcaption { padding-top: 4px } .insta figcaption a { padding: 12px 0 }
+
+/* the line and its stops */
+.line { --c: var(--ink); position: relative; margin: 26px var(--g) 0; padding-left: 46px }
+.stop { position: relative; padding-bottom: 30px } .stop::before { content: ''; position: absolute; left: -46px; top: -2px; width: 26px; height: 26px; border: 5px solid var(--ink); border-radius: 50%; background: #fff; z-index: 1 }
+.stop:not(.last)::after { content: ''; position: absolute; left: -38px; top: 12px; bottom: -12px; width: 10px; background: var(--type) }
+.stop h2 { font-size: 16px; font-weight: 400; color: var(--dim); line-height: 24px; padding-bottom: 5px } .stop p, .stop li { max-width: 60ch; text-wrap: pretty } .stop p + p { padding-top: 7px } .stop .glance + p { padding-top: 4px } .skip { color: var(--dim) } .stop .lead { max-width: none; text-wrap: balance }
+.stop blockquote + blockquote { margin-top: 12px } .stop footer { font-size: 14px; color: var(--dim) } .stop footer a { display: inline-block; padding: 4px 0 6px } .also a { display: inline-block; padding: 10px 0 } .far-link { display: inline-flex; align-items: center; min-height: 44px }
+/* the station's black plate with its thin white line and its trains, the steps, the door */
+.walk { position: relative; display: grid; grid-template-columns: auto minmax(60px, 1fr) auto; align-items: center; column-gap: 12px; width: 100%; padding-bottom: 14px; transition: transform var(--move) var(--spring) }
+.plate { grid-area: 1 / 1; position: relative; max-width: 270px; padding: 17px 16px 9px 12px; background: var(--ink); color: #fff; border-radius: 3px; font-size: 18px; line-height: 22px } .plate::before { content: ''; position: absolute; inset: 7px 0 auto; height: 2px; background: #fff } .trains { display: flex; flex-wrap: wrap; gap: 0 10px; padding-top: 1px }
+.walk .disc { grid-area: 1 / 3 } .path { grid-area: 1 / 2; display: flex; justify-content: space-between; align-items: center } .path i { width: 7px; height: 7px; border-radius: 50%; background: var(--type) } .walk .mins { grid-area: 1 / 2; justify-self: center; align-self: center; margin-top: -44px; font-size: 15px; white-space: nowrap }
+
+/* after the line: what you may want to look up */
+.group { margin: 28px var(--g) 0 } .group small { display: block; font-size: 14px; color: var(--dim); line-height: 18px } .line + .group, .insta + .group { margin-top: 26px }
+.sources a, .next a, .facts a, .facts > li > span { display: flex; align-items: center; gap: 12px; min-height: 48px; text-decoration: none } .sources span, .next span { flex: 1 } .sources .ic { width: 15px; height: 15px; color: var(--dim) } .sources b { font-size: 18px }
+.facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); column-gap: 16px } .facts a span { text-decoration: underline; text-underline-offset: 4px } .facts > li > * > span { padding-top: 3px } .price { min-width: 24px; text-align: center; padding-top: 3px }
+.next a { min-height: 60px } .next .far { flex: none; color: var(--dim); font-size: 15px } .next .disc { --d: 40px } @media (hover: hover) { .next a:hover b, .sources a:hover span { text-decoration: underline; text-underline-offset: 4px } }
+.street { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px } .street img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--mist) } .street figcaption { padding-top: 2px; font-size: 13px; line-height: 17px; overflow-wrap: anywhere }
+.credit { margin: 26px var(--g) 0 }
+
+/* ---------------------------------------------------------------- a picture full screen */
+.viewer { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; padding: 0; border: 0; background: none; color: #fff; overflow: hidden } .viewer::backdrop { background: none } .viewer :focus-visible { outline-color: #fff }
+.v-ground { position: absolute; inset: 0; background: var(--ink) } .v-track { position: absolute; inset: 0; display: flex; overflow: auto hidden; scroll-snap-type: x mandatory; scrollbar-width: none; outline: none } .v-track::-webkit-scrollbar { display: none }
+.v-slide { flex: none; width: 100%; height: 100%; scroll-snap-align: center; scroll-snap-stop: always; padding: 64px 84px 56px } .v-slide img { display: block; width: 100%; height: 100%; object-fit: contain } .v-slide p { display: none } .v-slide.lost { display: grid; place-content: center } .v-slide.lost img { display: none } .v-slide.lost p { display: block }
+.v-top { position: absolute; inset: 0 0 auto; display: flex; align-items: center; gap: 14px; height: 64px; padding: 0 10px 0 24px } .v-top b, .v-top span { padding-top: 3px } .v-top b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap } .v-top span { flex: 1; white-space: nowrap } .v-top button, .v-side { width: 52px; height: 52px; display: grid; place-items: center; flex: none; transition: transform var(--move) var(--spring), opacity var(--change) }
+.v-side { position: absolute; left: 16px; top: calc(50% - 26px) } .v-side.next { left: auto; right: 16px } .v-side .ic { width: 28px; height: 28px } .v-side:disabled { opacity: .25 !important } .v-side:not(:disabled):active, .v-top button:active { transform: scale(.88) }
+.v-by { position: absolute; inset: auto 24px 18px; font-size: 14px; line-height: 20px } .v-by a { display: inline-block; padding: 8px 0 }
+
+/* ---------------------------------------------------------------- while the pigeon is out: the stops it makes */
+.deal { position: absolute; inset: 0 auto 0 0; width: calc(var(--w-play) + 2px); padding: 118px var(--g) 0; background: #fff; isolation: isolate /* its rings stay under the page that opens over it */ } .deal p { color: var(--dim); padding: 0 0 22px 46px }
+.deal li { position: relative; display: grid; padding: 0 0 34px 46px } .deal li b { font-size: 28px; line-height: 32px; letter-spacing: -.01em; text-wrap: balance } .deal li span { color: var(--dim) } .deal li:not(:last-child) b { color: var(--dim); font-weight: 400 }
+.deal i { position: absolute; z-index: 1; left: 0; top: 2px; width: 26px; height: 26px; border: 5px solid var(--ink); border-radius: 50%; background: #fff } .deal .last i { background: var(--k) } .deal li:not(:last-child)::after { content: ''; position: absolute; left: 8px; top: 15px; bottom: -15px; width: 10px; background: var(--pale) }
+
+/* ---------------------------------------------------------------- things that travel */
+.fly, .flag, .held { position: fixed; z-index: 30; pointer-events: none } .fly { will-change: transform } .fly.bare { background: none } .held { left: 0; top: 0 } .held .disc { --d: 56px }
+.notice { position: fixed; z-index: 20; left: 0; bottom: 24px; max-width: min(640px, calc(100vw - 2 * var(--g))); display: flex; align-items: center; gap: 8px; padding: 5px 8px 3px 18px; min-height: 52px; background: var(--ink); color: #fff; border-radius: var(--r); opacity: 0; transform: translate(var(--g), 12px); visibility: hidden; transition: opacity var(--change), transform var(--change) var(--leave), visibility 0s var(--change) }
+.notice.on { opacity: 1; transform: translate(var(--g), 0); visibility: visible; transition: opacity var(--change), transform var(--move) var(--settle) } .notice button { min-height: 44px; padding: 0 10px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; white-space: nowrap } .notice span { padding: 6px 6px 6px 0 } .notice :focus-visible { outline-color: #fff }
+.peek { display: none } .aiming #map { cursor: crosshair }
+
+/* ---------------------------------------------------------------- a smaller wide screen */
+@media (max-width: 1319px) {
+  :root { --g: 22px } .tools button { flex-direction: column; gap: 3px; height: 60px; padding: 2px 12px 0; font-size: 14px } .tools span { padding: 0 } .tools b { position: absolute; top: 4px; left: calc(50% + 8px); margin: 0 }
+}
+@media (min-width: 900px) and (max-width: 1239px) {
+  .st, .st .sf { height: 42px } .st .sf { gap: 7px; padding-inline: 11px } .st .sf .sf-w { font-size: 19px } .st .sf-world .sf-w { font-size: 17.5px } .word.signed > .ic { margin: 0 6px 0 7px }
+  .types { gap: 4px } #title { font-size: 23px } .mark { margin-right: 6px }
+  .big .text { column-gap: 14px } .spot:not(.far), .spot img { width: 118px } .spot img { height: 94px } .row > a { column-gap: 12px } #filter-open { padding: 3px 13px 0 }
+}
+
+/* ---------------------------------------------------------------- phone and tablet: one thing at a time, tools under the thumb */
+@media (max-width: 899px) {
+  :root { --g: 16px; --tools: calc(64px + env(safe-area-inset-bottom)); --w-list: 100%; --w-cafe: 100%; --w-plain: 100%; --w-play: 100% }
+  body[class] { --panel: 0px }
+  .left { width: 100%; bottom: var(--tools); z-index: 2; pointer-events: none; background: none; clip-path: none; transition: none } .mapside { inset: 0 0 var(--tools); z-index: 0 }
+  .list { background: #fff; pointer-events: auto; clip-path: inset(0); transition: transform var(--arrive) var(--settle), clip-path 0s var(--arrive), visibility 0s } /* on the move it leaves its blank top, which waits under the header, behind */
+  [data-view=map] .list { transform: translateY(100%); clip-path: inset(var(--head) 0 0); visibility: hidden; transition: transform var(--move) var(--glide), visibility 0s var(--move) }
+  .topline { padding: 10px var(--g) 6px } .mark { margin-right: 6px } #filter-open { width: 48px; padding: 0; position: relative; flex: none } #filter-open > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) } #filter-open .ic { width: 24px; height: 24px; margin: 0 } #filter-open b { position: absolute; top: 2px; right: 2px; margin: 0 }
+  .types { gap: 8px; padding: 4px var(--g) 6px; overflow-x: auto } .type { flex: 1 0 92px; height: 88px } .type .sf-w { font-size: 15.5px; font-stretch: 76% } .type .sf-world .sf-w, .type .sf-sweet .sf-w { font-size: 16px } .type .sf-sym { width: 28px; height: 28px }
+  .titleline { padding: 2px var(--g) 4px } [data-view=map] .titleline.rest { display: none } #title { font-size: 21px; line-height: 40px }
+  button.word { height: 44px; margin: -2px 0; line-height: 34px; background-position: 0 33px; background-size: 100% 3px }
+  .word.on { max-width: 62vw } .word.on .face { height: 40px; margin: 0; padding: 4px 0 0; background: linear-gradient(var(--k), var(--k)) 0 33px / 100% 3px no-repeat } .word.on .ic { margin: -3px 0 0 8px; width: 13px; height: 13px } .word.on.fresh .face { animation: ink var(--move) var(--settle) } .word.on button { inset: -2px 26px -2px 0 } .word.on .drop { inset: -2px -8px -2px auto; width: 40px }
+  .tools { inset: auto 0 0; z-index: 1; width: auto; height: var(--tools); gap: 0; padding: 0 4px env(safe-area-inset-bottom); background: #fff; border-top: 1px solid var(--rule); transform: none; transition: none } .tools button { box-shadow: none; flex: 1 1 auto; min-width: 0; height: 63px; padding: 0 4px; border-radius: 0 !important; flex-direction: column; gap: 4px; font-size: 14px } .tools button[aria-pressed=true] { --k: #fff; background: #fff; color: var(--ink) } .tools button[aria-pressed=true]::after { content: ''; position: absolute; inset: 0 14% auto; height: 4px; background: var(--ink) }
+  #t-view { display: flex } .short { display: inline } .long { display: none } .tools b { position: absolute; top: 5px; left: calc(50% + 7px); margin: 0 } .tools [aria-pressed=true] b { background: var(--ink); color: #fff }
+  .filter { inset: 64px 0 0; width: auto; pointer-events: auto } .pages { position: fixed; inset: 0; z-index: 10; transition: transform var(--move) var(--settle) }
+  .m-side { top: 12px } .map-tools { top: var(--head) } .m-side [data-zoom] { display: none } .m-none { inset: 0 }
+  .walking .pages { transform: translateY(100%); transition: transform var(--move) var(--glide) }
+  .notice, .notice.on { left: 10px; right: 10px; max-width: none; bottom: calc(var(--tools) + 10px); justify-content: space-between; flex-wrap: wrap; gap: 0 4px } .notice { transform: translateY(12px) } .notice.on { transform: none } body[data-page] .notice { bottom: 92px }
+  .p-foot { position: relative; display: flex; gap: 8px; padding: 10px var(--g) calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--rule) } .p-foot .bar { flex: 1 1 auto; padding: 3px 12px 0 } .p-foot .go { flex-grow: 2 } .body .acts { display: none }
+  .p-scroll { position: relative; z-index: 1 } .p-foot::before { content: ''; position: absolute; inset: auto 0 100%; height: 110%; background: #fff } /* no colour shows between the page and its buttons as they rise */
+  .peek { display: block; position: fixed; z-index: 1; /* over the map, under a cafe's page */ left: 10px; right: 10px; bottom: calc(var(--tools) + 10px); background: #fff; border-radius: 6px; border: 2px solid var(--ink) } .peek::before { display: none } .peek .proof { display: none }
+  .deal { inset: auto 10px calc(var(--tools) + 30px); /* clear of the map's credit */ width: auto; padding: 14px 16px 12px; border: 2px solid var(--ink); border-radius: 6px } .deal p, .deal li:not(:last-child) { display: none } .deal li { padding: 0 0 0 40px } .deal li b { font-size: 21px; line-height: 26px } .deal ol:empty { height: 48px }
+  .v-slide { padding: 64px 0 56px } .v-side { display: none } .v-top { padding: 0 6px 0 16px } .v-by { inset: auto 16px 10px }
+}
+@media (min-width: 600px) and (max-width: 899px) { :root { --g: 24px } }
+@media (max-width: 599px) {
+  .row > a { grid-template-columns: 44px minmax(0, 1fr); column-gap: 12px } .big .disc { --d: 44px } .big h2 { font-size: 21px; line-height: 27px } .big .text { column-gap: 12px } .spot:not(.far), .spot img { width: 112px } .spot img { height: 112px } .spot .pl { font-size: 14px }
+  .s-slim .sf .sf-w { font-size: 18.5px !important; font-stretch: 78% } .s-slim .sf-none .sf-w { font-size: 18px !important }
+  .b-face h1 { font-size: 29px; line-height: 33px } .b-face { padding: 22px 16px 14px } .two .back:not([data-again]) span { position: absolute; clip-path: inset(50%) } .back span { max-width: 130px }
+  .photos .first { max-height: none } .photos .others, .photos.tall .others { display: flex; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; padding: 0 var(--g); margin-top: 6px; gap: 6px } .photos .others::-webkit-scrollbar { display: none } .photos .others button, .photos.tall .others button { flex: none; height: 148px; aspect-ratio: var(--r); scroll-snap-align: center } .photos.tall .others img { position: static } .photos.tall { display: block } .photos.tall.alone .beside { padding: 16px var(--g) 0 } .beside .glance { flex-direction: row }
+  .lead { font-size: 23px; line-height: 28px } .line { padding-left: 40px } .stop::before { left: -40px } .stop:not(.last)::after { left: -32px } .plate { max-width: 190px; font-size: 16px; line-height: 20px } .opts { grid-template-columns: 1fr } .glance { column-gap: 24px }
+}
+
+/* ---------------------------------------------------------------- the small movements that need names */
+@keyframes rise { from { opacity: 0; transform: translateY(10px) } }
+@keyframes drop { from { opacity: 0; transform: scale(.92) translateY(-8px) } }
+@keyframes ink { from { clip-path: inset(0 100% 0 0) } }
+@keyframes wait { from { transform: scale(.8) } to { transform: scale(1.1) } }
+/* the logo under the mouse: once each time, never in a loop */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .mark:hover .m-bird { animation: m-hop .72s linear } .mark:hover .m-wing { animation: m-flap .72s linear } .mark:hover .m-neck { animation: nod .6s linear .06s }
+  .mark:hover .m-word path { animation: m-rise .46s cubic-bezier(.3, .1, .3, 1) calc(.1s + var(--i) * 55ms) backwards } .mark:hover .m-word path:last-child { animation: m-dot .62s linear .34s backwards }
+}
+@keyframes m-hop { 0%, 100% { transform: none } 10% { transform: translateY(1.5px) scale(1.06, .92) } 36% { transform: translateY(-7px) rotate(-5deg) } 66% { transform: translateY(0) scale(1.05, .94) } 82% { transform: translateY(-1.5px) } }
+@keyframes m-flap { 0%, 10%, 80%, 100% { transform: none } 22% { transform: rotate(34deg) } 34% { transform: rotate(-6deg) } 46% { transform: rotate(28deg) } 60% { transform: rotate(-4deg) } }
+@keyframes m-rise { 0%, 100% { transform: none } 40% { transform: translateY(-17px) } 78% { transform: translateY(3px) } }
+@keyframes m-dot { 0%, 100% { transform: none } 32% { transform: translateY(-46px) } 60% { transform: translateY(0) } 78% { transform: translateY(-13px) } 92% { transform: translateY(0) } }
+@keyframes nod { 0%, 100% { transform: none } 16% { transform: rotate(-9deg) } 42% { transform: rotate(15deg) } 72% { transform: rotate(-4deg) } }
+@media (max-width: 379px) { .spot .pl { font-size: 12.5px !important } .p-foot { gap: 6px } .p-foot .bar { padding: 3px 8px 0; font-size: 15px } .spot:not(.far), .spot img { width: 100px } .spot img { height: 100px } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important } }

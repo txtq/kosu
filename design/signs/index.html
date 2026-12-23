@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>New York cafes</title>
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-view="list">
+<header class="top">
+  <form class="search" role="search">
+    <label for="q" data-icon="search"><span class="sr">Search</span></label>
+    <input id="q" type="search" placeholder="Name, street or craving" autocomplete="off" spellcheck="false" enterkeyhint="search">
+    <button type="button" id="q-clear" class="ib" aria-label="Clear search" data-icon="x" hidden></button>
+  </form>
+  <button type="button" class="bar" id="open-filter" aria-expanded="false" aria-controls="filter"><i data-icon="filter"></i><span>Filter</span><b id="filter-n" hidden></b></button>
+</header>
+<nav class="tools" aria-label="Tools">
+  <button type="button" id="t-view"><i data-icon="map"></i><span>Map</span></button>
+  <button type="button" id="t-near" aria-pressed="false"><i data-icon="near"></i><span>Near me</span></button>
+  <button type="button" id="t-luck"><i data-icon="shuffle"></i><span>Surprise me</span></button>
+  <button type="button" id="t-saved" aria-pressed="false"><i data-icon="save"></i><span>Saved</span></button>
+</nav>
+<div class="stripe" id="stripe" aria-hidden="true"></div>
+<div class="vibes" id="vibes" role="group" aria-label="Pick a vibe"></div>
+<main>
+  <section class="board" id="board" aria-label="Cafes">
+    <div class="board-scroll" id="scroll">
+      <div id="vibes-list"></div>
+      <div class="board-head">
+        <div class="t"><h1 id="title" aria-live="polite"></h1><button type="button" class="ib" id="undo" data-icon="x" hidden></button></div>
+        <div class="active" id="active"></div>
+        <p class="cols"><span id="sort"></span><span id="of5">Score of 5</span></p>
+      </div>
+      <ol class="rows" id="rows"></ol>
+      <div id="after"></div>
+    </div>
+    <div class="filter" id="filter" role="dialog" aria-label="Filter" hidden></div>
+    <article class="stop-page" id="detail" aria-label="Cafe" tabindex="-1" hidden></article>
+  </section>
+  <section class="mapside" id="mapside" aria-label="Map">
+    <div id="vibes-map"></div>
+    <div class="mapbox">
+      <div id="map"></div>
+      <div class="key" id="key" role="group" aria-label="Map key. Press a line to show only that kind"></div>
+      <div class="mapbtns">
+        <button type="button" class="ib" id="m-in" aria-label="Zoom in" data-icon="plus"></button>
+        <button type="button" class="ib" id="m-out" aria-label="Zoom out" data-icon="minus"></button>
+        <button type="button" class="ib" id="m-pin" aria-label="Drop a pin and sort by distance from it" title="Drop a pin" data-icon="pin"></button>
+      </div>
+      <div class="notice" id="notice" role="status" hidden></div>
+      <div class="peek" id="peek" hidden></div>
+    </div>
+  </section>
+</main>
+<script src="../kit/data.js"></script>
+<script src="../kit/core.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Pigeon</title><meta name="viewport" content="width=device-width">
+<script src="../../../kit/data.js"></script><script src="../../../kit/core.js"></script><script src="../../types.js"></script><script src="../../pigeon.js"></script>
+<style>body{margin:30px;display:flex;flex-wrap:wrap;gap:60px 50px;align-items:end;font:14px Arial}</style><body></body>
+<script>
+  // every pose at a glance, then small sizes on real type colours
+  const P = Pigeon, add = (pose, size, t) => { const d = document.createElement('div'); d.className = 't-' + t; d.innerHTML = P.draw({ size }); document.body.append(d); if (pose) P.pose(d.firstChild, pose); return d.firstChild; };
+  add(null, 260, 'old'); add(P.at.peck(.42), 260, 'tea'); add(P.at.look(.3), 260, 'todo'); add(P.at.land(.2), 260, 'world');
+  for (const b of [0, 25, 50, 75, 100]) add({ open: 1, beat: b, feet: 0, lean: -8 }, 150, 'sweet');
+  for (const t of Site.TYPES) add(null, 52, t.id); add({ open: 1, beat: 20, feet: 0 }, 52, 'cause'); add({ open: 1, beat: 90, feet: 0 }, 52, 'cause');
+</script></html>

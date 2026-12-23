@@ -1,0 +1,3 @@
+#!/bin/sh
+export PLAYWRIGHT_BROWSERS_PATH=$WORK/browsers
+exec $WORK/venv/bin/python "$(dirname "$0")/shot.py" "$@"

@@ -1,0 +1,4 @@
+#!/bin/sh
+# quiz/walk [reasons 60] [thin] [never]
+D="$(cd "$(dirname "$0")" && pwd)"; J=/System/Library/Frameworks/JavaScriptCore.framework/Versions/Current/Helpers/jsc
+exec $J "$D/env.js" "$D/../../kit/data.js" "$D/../../kit/core.js" "$D/../../kit/more.js" "$D/../types.js" "$D/../quiz.js" "$D/walk.js" -- "$@"

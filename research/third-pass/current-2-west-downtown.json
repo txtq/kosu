@@ -1,0 +1,561 @@
+[
+{
+"id": "mee-sum-cafe",
+"name": "Mee Sum Cafe",
+"addr": "26 Pell St",
+"boro": "Manhattan",
+"hood": "Chinatown",
+"zip": "10013",
+"cats": [
+"chinese",
+"oldschool"
+],
+"feat": [
+"cashonly"
+],
+"known": "Tiny Pell Street coffee shop that has fed Chinatown regulars for more than fifty years, opening before dawn for congee, zongzi and cheap rice boxes.",
+"order": "Salted chicken rice box or a sticky-rice zongzi",
+"since": null,
+"web": null,
+"src": [
+"https://wanderlog.com/place/details/1098672/mee-sum-cafe",
+"https://theinfatuation.com/new-york/reviews/mee-sum-cafe",
+"https://www.nyctourism.com/places/mee-sum-cafe"
+],
+"chk": 1,
+"scores": [
+"Google 4.0/5 (158)"
+]
+},
+{
+"id": "kam-hing-coffee-shop",
+"name": "Kam Hing Coffee Shop",
+"addr": "118 Baxter St",
+"boro": "Manhattan",
+"hood": "Chinatown",
+"zip": "10013",
+"cats": [
+"chinese",
+"dessert",
+"oldschool"
+],
+"feat": [],
+"known": "No-frills Baxter Street counter famous for airy Hong Kong-style paper-wrapped sponge cakes, now in flavors like pandan, ube and black sesame, with milk tea.",
+"order": "Original sponge cake with a Hong Kong milk tea",
+"since": null,
+"web": null,
+"src": [
+"https://wanderlog.com/place/details/116337",
+"https://www.theinfatuation.com/new-york/reviews/kam-hing-coffee-shop",
+"https://welcometochinatown.com/guides/cafes-coffee-shops"
+],
+"chk": 1,
+"scores": [
+"Google 4.7/5 (785)"
+]
+},
+{
+"id": "mabu-cafe",
+"name": "Mabu Cafe",
+"addr": "18 Doyers St",
+"boro": "Manhattan",
+"hood": "Chinatown",
+"zip": "10013",
+"cats": [
+"chinese",
+"dessert"
+],
+"feat": [],
+"known": "Playful Hong Kong cha chaan teng on Doyers Street with mahjong-tile tables downstairs, stuffed French toast, baked macaroni and milk tea over bear-shaped ice.",
+"order": "Ovaltine French toast with Hong Kong milk tea",
+"since": null,
+"web": null,
+"src": [
+"https://theinfatuation.com/new-york/reviews/mabu-cafe",
+"https://frankiapp.com/business/mabu-cafe-99945.md",
+"https://www.timeout.com/newyork/restaurants/chinatown-restaurant-guide"
+],
+"chk": 1,
+"scores": [
+"Franki 5.0/5 (4)"
+]
+},
+{
+"id": "sorate",
+"name": "Sōrate",
+"addr": "103 Sullivan St",
+"boro": "Manhattan",
+"hood": "SoHo",
+"zip": "10012",
+"cats": [
+"tea",
+"japanese",
+"music"
+],
+"feat": [],
+"known": "Serene Japanese teahouse in SoHo built around matcha and hojicha, with tea ceremonies, tastings and occasional vinyl jazz-kissa evenings.",
+"order": "Whisked ceremonial matcha or a matcha flight",
+"since": null,
+"web": "https://sorate.co/",
+"src": [
+"https://sorate.co/",
+"https://resident.com/food-and-drink/2026/12/11/sorate-jazz-kissa-soho",
+"https://amny.com/lifestyle/eat-and-drink/sorate-teahouse-matcha-soho"
+],
+"chk": 1,
+"scores": [
+"Franki 4.7/5 (8)"
+]
+},
+{
+"id": "pi-bakerie",
+"name": "Pi Bakerie",
+"addr": "512 Broome St",
+"boro": "Manhattan",
+"hood": "SoHo",
+"zip": "10013",
+"cats": [
+"mediterranean"
+],
+"feat": [],
+"known": "Greek bakery-cafe in SoHo making traditional pites, bougatsa, koulouri and baklava since 2014, with homestyle moussaka and pastitsio at lunch.",
+"order": "Bougatsa custard pie or a slice of spanakopita",
+"since": 2014,
+"web": "https://www.pibakerie.com/",
+"src": [
+"https://www.pibakerie.com/",
+"https://wanderlog.com/place/details/1528290/pi-bakerie"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (973)",
+"Tripadvisor 4.5/5 (156)"
+]
+},
+{
+"id": "dominique-ansel-bakery",
+"name": "Dominique Ansel Bakery",
+"addr": "189 Spring St",
+"boro": "Manhattan",
+"hood": "SoHo",
+"zip": "10012",
+"cats": [
+"french",
+"dessert"
+],
+"feat": [],
+"known": "Chef Dominique Ansel's SoHo bakery, home of the trademarked Cronut, alongside DKA kouign amann, cookie shots, cannelés and other French pastry.",
+"order": "The Cronut or a DKA kouign amann",
+"since": null,
+"web": "https://www.dominiqueanselny.com/",
+"src": [
+"https://www.dominiqueanselny.com/",
+"https://www.nyctourism.com/places/dominique-ansel-bakery-soho",
+"https://timeout.com/newyork/restaurants/dominique-ansel-bakery"
+],
+"chk": 2,
+"scores": [
+"Google 4.3/5 (9388)",
+"Tripadvisor 4.0/5 (1504)"
+]
+},
+{
+"id": "cafe-patoro",
+"name": "Cafe Patoro",
+"addr": "223 Front St",
+"boro": "Manhattan",
+"hood": "South Street Seaport",
+"zip": "10038",
+"cats": [
+"latin"
+],
+"feat": [],
+"known": "Brazilian-style Seaport cafe built around warm pão de queijo cheese bread, with brigadeiro cake and dulce de leche lattes in a country-kitchen room.",
+"order": "Pão de queijo with a dulce de leche latte",
+"since": 2016,
+"web": "https://toast.app/r/cafe-patoro-223-front-st/order",
+"src": [
+"https://downtownny.com/news/cafe-patoro-seaport-brazilian/",
+"https://toast.app/r/cafe-patoro-223-front-st/order"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (None)"
+]
+},
+{
+"id": "black-fox-coffee",
+"name": "Black Fox Coffee",
+"addr": "70 Pine St",
+"boro": "Manhattan",
+"hood": "Financial District",
+"zip": "10005",
+"cats": [
+"aussie",
+"specialty"
+],
+"feat": [
+"outdoor"
+],
+"known": "Australian-owned cafe in a 1930s Art Deco tower that rotates beans from respected roasters and is known for a well-regarded flat white.",
+"order": "Flat white",
+"since": 2016,
+"web": "https://www.blackfoxcoffee.com/",
+"src": [
+"https://www.blackfoxcoffee.com/pages/locations",
+"https://www.storyhunt.io/en/articles/best-coffee-in-lower-manhattan"
+],
+"chk": 1,
+"scores": [
+"Google 4.5/5 (1209)",
+"Tripadvisor 4.5/5 (80)"
+]
+},
+{
+"id": "yu-me-books",
+"name": "Yu & Me Books",
+"addr": "44 Mulberry St",
+"boro": "Manhattan",
+"hood": "Chinatown",
+"zip": "10013",
+"cats": [
+"books",
+"community"
+],
+"feat": [
+"alcohol"
+],
+"known": "Independent Chinatown bookstore with a cafe-bar in the shop, pairing books with coffee and beer and a busy calendar of community events.",
+"order": "Coffee or a beer from the cafe-bar",
+"since": null,
+"web": "https://www.yuandmebooks.com/",
+"src": [
+"https://www.yuandmebooks.com/",
+"https://www.nyctourism.com/places/yu-me-books",
+"https://lithub.com/inside-yu-and-me-books-manhattans-first-asian-american-woman-owned-bookstore-cafe"
+],
+"chk": 1,
+"scores": [
+"Yelp 5.0/5 (48)"
+]
+},
+{
+"id": "rapha-new-york",
+"name": "Rapha New York",
+"addr": "159 Prince St",
+"boro": "Manhattan",
+"hood": "SoHo",
+"zip": "10012",
+"cats": [
+"hobby"
+],
+"feat": [],
+"known": "Cycling brand's clubhouse where a full cafe sits inside the shop and free group rides roll out before dawn most mornings.",
+"order": "An espresso after one of the open rides",
+"since": null,
+"web": "https://www.rapha.cc/us/en/clubhouses/new-york",
+"src": [
+"https://www.rapha.cc/us/en/clubhouses/new-york",
+"https://content.rapha.cc/us/en/clubhouses/new-york"
+],
+"chk": 1,
+"scores": []
+},
+{
+"id": "interlude",
+"name": "Interlude",
+"addr": "145 Hudson St",
+"boro": "Manhattan",
+"hood": "Tribeca",
+"zip": "10013",
+"cats": [
+"specialty",
+"tea"
+],
+"feat": [],
+"known": "Tribeca coffee bar with carefully made espresso and flash brew, ceremonial-grade matcha, loose-leaf tea and pastries baked in house.",
+"order": "Matcha tonic with a malted chocolate chip cookie",
+"since": null,
+"web": "https://www.interludenyc.com/",
+"src": [
+"https://www.interludenyc.com/visit",
+"https://theinfatuation.com/new-york/guides/best-coffee-nyc"
+],
+"chk": 1,
+"scores": [
+"Google 4.6/5 (288)"
+]
+},
+{
+"id": "laughing-man-coffee",
+"name": "Laughing Man Coffee",
+"addr": "184 Duane St",
+"boro": "Manhattan",
+"hood": "Tribeca",
+"zip": "10013",
+"cats": [
+"community"
+],
+"feat": [],
+"known": "Pocket-size Tribeca cafe co-founded by Hugh Jackman after meeting an Ethiopian farmer; its foundation backs health, housing and education in coffee-growing communities.",
+"order": "Flat white",
+"since": 2011,
+"web": "https://www.laughingmancoffee.com/",
+"src": [
+"https://www.laughingmancoffee.com/",
+"https://tribecacitizen.com/tag/laughing-man/",
+"https://www.storyhunt.io/en/articles/best-coffee-in-lower-manhattan"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.0/5 (330)"
+]
+},
+{
+"id": "caffe-reggio",
+"name": "Caffe Reggio",
+"addr": "119 MacDougal St",
+"boro": "Manhattan",
+"hood": "Greenwich Village",
+"zip": "10012",
+"cats": [
+"italian",
+"oldschool"
+],
+"feat": [
+"late"
+],
+"known": "Greenwich Village's 1927 Italian caffe, crowded with old paintings and an antique 1902 espresso machine, claiming America's first cappuccino and pouring into the small hours.",
+"order": "The original cappuccino",
+"since": 1927,
+"web": "https://www.caffereggio.com/",
+"src": [
+"https://www.caffereggio.com/",
+"https://www.nyctourism.com/places/caffe-reggio-greenwich-village"
+],
+"chk": 1,
+"scores": [
+"OpenTable 3.5/5 (7)"
+]
+},
+{
+"id": "pasticceria-rocco",
+"name": "Pasticceria Rocco",
+"addr": "243 Bleecker St",
+"boro": "Manhattan",
+"hood": "West Village",
+"zip": "10014",
+"cats": [
+"italian",
+"dessert",
+"oldschool"
+],
+"feat": [
+"late"
+],
+"known": "Old-school Bleecker Street pastry shop and cafe famous for cannoli piped to order, plus cheesecakes, biscotti and espresso served late into the evening.",
+"order": "Cannoli filled to order, plus an espresso",
+"since": null,
+"web": "https://roccos.nyc/",
+"src": [
+"https://roccos.nyc/"
+],
+"chk": 1,
+"scores": [
+"Google 4.4/5 (1610)",
+"Tripadvisor 4.5/5 (421)",
+"Yelp 3.5/5 (1217)"
+]
+},
+{
+"id": "bar-pisellino",
+"name": "Bar Pisellino",
+"addr": "52 Grove St",
+"boro": "Manhattan",
+"hood": "West Village",
+"zip": "10014",
+"cats": [
+"italian"
+],
+"feat": [
+"late",
+"outdoor",
+"alcohol"
+],
+"known": "Italian-style bar from the Via Carota team: a quick espresso at the counter by day, spritzes at sidewalk tables on a prime West Village corner by night.",
+"order": "Espresso at the bar; Aperol spritz later",
+"since": null,
+"web": "https://www.barpisellino.com/",
+"src": [
+"https://www.theinfatuation.com/new-york/reviews/bar-pisellino",
+"https://www.nyctourism.com/places/bar-pisellino"
+],
+"chk": 1,
+"scores": [
+"Google 4.1/5 (1027)",
+"Yelp 3.5/5 (234)"
+]
+},
+{
+"id": "te-company",
+"name": "Té Company",
+"addr": "163 W 10th St",
+"boro": "Manhattan",
+"hood": "West Village",
+"zip": "10014",
+"cats": [
+"tea",
+"chinese"
+],
+"feat": [],
+"known": "Quiet walk-in tearoom specializing in Taiwanese oolongs brewed for table service, with small sweet and savory snacks and a cult pineapple linzer cookie.",
+"order": "A pot of Taiwanese oolong and the pineapple linzer",
+"since": null,
+"web": "https://tecompanytea.com/",
+"src": [
+"https://tecompanytea.com/pages/west-village"
+],
+"chk": 1,
+"scores": [
+"Yelp 5.0/5 (221)"
+]
+},
+{
+"id": "tea-sympathy",
+"name": "Tea & Sympathy",
+"addr": "108 Greenwich Ave",
+"boro": "Manhattan",
+"hood": "West Village",
+"zip": "10011",
+"cats": [
+"tea",
+"oldschool"
+],
+"feat": [
+"late"
+],
+"known": "Snug British tearoom and shop pouring proper pots of loose-leaf tea with scones, finger sandwiches and comfort classics like Welsh rarebit and sticky toffee pudding.",
+"order": "Afternoon tea with scones and finger sandwiches",
+"since": null,
+"web": "https://www.teaandsympathy.com/",
+"src": [
+"https://www.teaandsympathy.com/",
+"https://www.amny.com/lifestyle/eat-and-drink/tea-and-sympathy-west-village-1-23418521/"
+],
+"chk": 1,
+"scores": [
+"Google 4.2/5 (1562)",
+"Tripadvisor 3.5/5 (277)",
+"OpenTable 4.4/5 (121)"
+]
+},
+{
+"id": "frenchette-bakery-at-the-whitney",
+"name": "Frenchette Bakery at the Whitney",
+"addr": "99 Gansevoort St",
+"boro": "Manhattan",
+"hood": "Meatpacking District",
+"zip": "10014",
+"cats": [
+"french",
+"art"
+],
+"feat": [
+"alcohol"
+],
+"known": "Bakery and cafe from the Frenchette team on the Whitney Museum's ground floor, open without a ticket for breads, pastries, pizzettes and wine.",
+"order": "Pastry and coffee, or a pizzette with wine",
+"since": 2023,
+"web": "https://whitney.org/visit/dining",
+"src": [
+"https://whitney.org/visit/dining",
+"https://www.theinfatuation.com/new-york/reviews/frenchette-bakery-whitney"
+],
+"chk": 1,
+"scores": [
+"Yelp 4.0/5 (17)"
+]
+},
+{
+"id": "do-not-feed-alligators",
+"name": "Do Not Feed Alligators",
+"addr": "337 Bleecker St",
+"boro": "Manhattan",
+"hood": "West Village",
+"zip": "10014",
+"cats": [
+"specialty"
+],
+"feat": [
+"nolaptop"
+],
+"known": "Minimalist Bleecker Street coffee shop with a no-laptop rule, rotating single-origin beans from guest roasters and its own line of books and apparel.",
+"order": "A pour-over from the rotating guest roasters",
+"since": null,
+"web": "https://www.donotfeedalligators.com/",
+"src": [
+"https://www.donotfeedalligators.com/",
+"https://www.theinfatuation.com/new-york/reviews/do-not-feed-alligators"
+],
+"chk": 2,
+"scores": [
+"Google 4.4/5 (1110)"
+]
+},
+{
+"id": "the-uncommons",
+"name": "The Uncommons",
+"addr": "230 Thompson St",
+"boro": "Manhattan",
+"hood": "Greenwich Village",
+"zip": "10012",
+"cats": [
+"games"
+],
+"feat": [
+"late",
+"alcohol"
+],
+"known": "Manhattan's first board game cafe: a large library of games to play at your table, Magic: The Gathering nights, and coffee, beer and cider.",
+"order": "Coffee or a cider with a table game",
+"since": 2013,
+"web": "https://uncommonsnyc.com/",
+"src": [
+"https://en.wikipedia.org/wiki/The_Uncommons",
+"https://www.timeout.com/newyork/things-to-do/the-uncommons",
+"https://uncommonsnyc.com/"
+],
+"chk": 2,
+"scores": [
+"Google 4.6/5 (1628)",
+"Yelp 4.0/5 (440)"
+]
+},
+{
+"id": "rosecrans",
+"name": "Rosecrans Florist & Café",
+"addr": "7 Greenwich Ave",
+"boro": "Manhattan",
+"hood": "West Village",
+"zip": "10014",
+"cats": [
+"plants"
+],
+"feat": [
+"late"
+],
+"known": "Half florist, half cafe: order coffee or loose-leaf tea and sit among buckets of flowers and plants while arrangements are made beside you.",
+"order": "Coffee or loose-leaf tea among the flowers",
+"since": null,
+"web": "https://rosecransnyc.com/",
+"src": [
+"https://resy.com/cities/new-york-ny/venues/cafe-rosecrans",
+"https://joe.coffee/locations/ny/new-york/rosecrans-cafe-and-wine-bar-new-york/",
+"https://theshopkeepers.com/shops/rosecrans"
+],
+"chk": 2,
+"scores": [
+"Google 4.3/5 (306)"
+]
+}
+]

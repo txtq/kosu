@@ -1,0 +1,48 @@
+/* The calm page the signs stand on: white, ink, one family of letters. */
+:root { --ink: #14181b; --dim: #56616a; --mist: #eef2f4; --rule: #dde3e7; --g: 28px; --panel: clamp(440px, 42vw, 640px); --settle: cubic-bezier(.16,1,.3,1); --spring: cubic-bezier(.34,1.4,.64,1) }
+[data-view=cafe] { --panel: clamp(520px, 48vw, 760px) }
+*, *::before, *::after { box-sizing: border-box } [hidden] { display: none !important }
+html, body { height: 100%; margin: 0; overflow: hidden; background: #fff; color: var(--ink) } body { font: 400 16px/1.4 Overpass, Arial, sans-serif; -webkit-font-smoothing: antialiased }
+button, input { font: inherit; color: inherit; border: 0; background: none; padding: 0; margin: 0 } button { cursor: pointer } :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px } ol { list-style: none; margin: 0; padding: 0 }
+.panel { position: absolute; inset: 0 auto 0 0; width: var(--panel); background: #fff; z-index: 2; overflow: hidden auto; scrollbar-width: none } .panel::-webkit-scrollbar { display: none }
+
+.top { display: flex; gap: 5px; padding: 16px var(--g) 0 } .search { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 12px; background: var(--mist); border-radius: 4px } .search svg { width: 20px; flex: none } .search input { width: 100%; min-width: 0; outline: none; padding-top: 3px } .search input::placeholder { color: var(--dim); opacity: 1 }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; height: 46px; padding: 3px 12px 0; border-radius: 4px; background: var(--mist); font-weight: 700; white-space: nowrap; transition: transform 320ms var(--spring) } .btn:active { transform: scale(.96) } .btn.go { background: var(--ink); color: #fff } .btn svg { width: 20px; margin-top: -3px }
+
+/* the seven: a piece of each sign, its name in plain letters under it */
+.types { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; padding: 14px calc(var(--g) - 6px) 0 }
+.type { position: relative; display: grid; justify-items: center; align-content: start; gap: 8px; padding: 8px 0 10px; font-weight: 700; font-size: 13.500px; line-height: 16px; letter-spacing: -.012em; text-align: center }
+.type .tok { --d: 60px; transition: transform 320ms var(--spring) } .type:hover .tok { transform: translateY(-3px) rotate(-3deg) } .type:active .tok { transform: scale(.92) } .type[aria-pressed=true] .tok { transform: scale(1.1) } .type span:last-child { max-width: 78px }
+.type::after { content: ''; position: absolute; left: 14px; right: 14px; bottom: 0; height: 4px; background: var(--ink); transform: scaleX(0); transition: transform 320ms var(--settle) } .type[aria-pressed=true]::after { transform: none }
+
+/* the title line. A chosen type is a strip of its own sign, and one strip rolls out as the next rolls in */
+.title { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; margin: 16px var(--g) 4px; min-height: 58px; font-size: 28px; line-height: 1; font-weight: 700; letter-spacing: -.01em } .title > span { padding-top: 6px; white-space: nowrap } .title .tie .n { margin-left: 4px } .title .n { font-weight: 400; color: var(--dim) } .title u { text-decoration-thickness: 4px; text-underline-offset: 8px }
+.slot { position: relative; height: 58px; overflow: hidden; margin: 0 -6px; padding: 6px; display: block } .title > .slot { padding-top: 6px } .slot .strip { display: flex; width: max-content } .slot .gone { position: absolute; left: 6px; top: 6px }
+
+.row { position: relative; border-bottom: 2px solid var(--ink); margin: 0 var(--g) } .row > button { display: block; min-height: 120px; width: 100%; text-align: left; padding: 14px 0 13px } .row .w, .row .r { padding-right: var(--room, 0px); text-wrap: pretty } .row h2 { margin: 0; font-size: 23px; line-height: 28px; letter-spacing: -.005em; text-wrap: balance } .row h2 b { font-size: 17px; margin-left: 8px; white-space: nowrap } .row h2 svg, .cafe .sc svg { width: .85em; height: .85em; vertical-align: -.04em; margin-right: 3px }
+.row p { margin: 0; line-height: 22px } .row .w { color: var(--dim) } .row .r { margin-top: 5px; font-size: 17px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden } .row .blades { right: 0; bottom: 12px } .row:hover h2 span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px }
+.row.sm { border-bottom: 1px solid var(--rule) } .row.sm > button { min-height: 0; padding: 11px 60px 9px 0 } .row.sm h2 { font-size: 18px; line-height: 24px } .row.sm h2 b { position: absolute; right: 0; font-size: 16px } .row.sm .w, .row.sm .r { display: block; font-size: 16px; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+
+/* one cafe */
+.cafe { padding: 0 20px 90px } .back { display: flex; justify-content: space-between; align-items: center; height: 56px } .back button { display: flex; align-items: center; gap: 8px; height: 44px; font-weight: 700; padding: 0 8px } .back span { padding-top: 3px } .back svg { width: 22px }
+.acts { display: flex; gap: 8px; margin: 18px 0 0; padding: 0 8px } .acts .btn { height: 52px; padding-inline: 22px; font-size: 17px }
+.cafe section { padding: 0 8px; margin-top: 24px } .cafe h2 { margin: 0 0 4px; font-size: 16px; color: var(--dim); font-weight: 400 } .cafe .big { margin: 0; font-size: 25px; line-height: 32px; font-weight: 700; letter-spacing: -.008em; text-wrap: pretty } .cafe .more { margin: 8px 0 0; font-size: 17px; line-height: 25px; max-width: 54ch } .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px } .get { display: flex; align-items: center; gap: 18px; margin-top: 6px }
+
+/* the ground: drawn, quiet, and it takes a pale wash of the chosen sign */
+.map { position: absolute; inset: 0; left: var(--panel); overflow: hidden; background: #fff } .map svg.g { position: absolute; inset: 0; width: 100%; height: 100% } .sea { transition: opacity 480ms } .lay { position: absolute; inset: 0; transition: opacity 320ms, transform 800ms var(--settle) } .lay.off { opacity: 0; pointer-events: none }
+.map text { font-family: Overpass, Arial, sans-serif }
+.pin { position: absolute; display: flex; align-items: center; transform: translate(-50%, -50%) } .pin .tok { --d: 48px; filter: drop-shadow(0 2px 3px rgb(0 0 0 / .3)) } .pin b { position: absolute; left: 40px; white-space: nowrap; padding: 7px 11px 4px 14px; background: #fff; border-radius: 3px; font-size: 16px; line-height: 18px; z-index: -1; box-shadow: 0 1px 4px rgb(0 0 0 / .22) } .pin.left b { left: auto; right: 40px; padding: 7px 14px 4px 11px }
+.map .station { position: absolute; transform: translate(14px, -50%); white-space: nowrap; font-size: 15px } .stop { position: absolute; width: 16px; height: 16px; margin: -8px; background: #14181b; border: 3px solid #fff; box-shadow: 0 0 0 2px #14181b } .map > .lay > .blades { right: auto; bottom: auto; --b: .8 }
+.credit { position: absolute; right: 0; bottom: 0; padding: 4px 8px 1px; background: rgb(255 255 255 / .85); font-size: 12.500px; color: var(--dim) }
+.phone { display: none }
+
+@media (max-width: 899px) {
+  :root, [data-view=cafe] { --g: 16px; --panel: 100% } .map { left: 0; visibility: hidden } .panel { padding-bottom: 80px }
+  .top .btn:nth-of-type(n+2) { display: none } .top { gap: 8px; padding-top: 12px }
+  .types { display: flex; overflow-x: auto; scrollbar-width: none; gap: 0; padding: 10px 8px 0 } .types::-webkit-scrollbar { display: none } .type { flex: 0 0 88px; padding-top: 10px } .type .tok { --d: 64px }
+  .title { font-size: 24px; margin-top: 12px; gap: 0 8px } .row .blades { --b: .76 !important } .row h2 { font-size: 21px; line-height: 26px } .row .r { font-size: 16px }
+  .cafe { padding: 0 10px 100px } .back { height: 52px } .acts { padding: 0 6px } .acts .btn { flex: 1; padding-inline: 8px } .cafe section { padding: 0 6px; margin-top: 20px } .cafe .big { font-size: 22px; line-height: 28px } .two { grid-template-columns: 1fr }
+  .get { flex-wrap: wrap; gap: 8px 16px } .station { white-space: nowrap }
+  .phone { position: absolute; z-index: 3; inset: auto 0 0; display: grid; grid-template-columns: repeat(4, 1fr); background: #fff; border-top: 1px solid var(--rule); padding-bottom: env(safe-area-inset-bottom) } .phone button { height: 58px; font-weight: 700; font-size: 14px; padding-top: 3px }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
