@@ -1,46 +1,17 @@
 #!/usr/bin/env python3
-"""Smoke test. Needs: pip install playwright && playwright install chromium
+"""Smoke test of dist/. Needs: pip install playwright && playwright install chromium
 
-  python3 build.py && python3 tests/smoke.py          city data and photos are faked, so failures are ours
-  python3 build.py && python3 tests/smoke.py --live   nothing is faked: checks the real services too
+  python3 build.py && python3 tests/smoke.py                                  the built site, served from here
+  python3 tests/smoke.py https://txtq.github.io/kosu/                         the published one
 """
-import functools, http.server, json, os, pathlib, sys, threading
+import functools, http.server, json, pathlib, sys, threading
 from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHOTS = ROOT / 'tests' / 'shots'
-LIVE = '--live' in sys.argv
-CITY = [{'camis': '1', 'dba': 'MEE SUM CAFE', 'boro': 'Manhattan', 'building': '26', 'street': 'PELL STREET', 'zipcode': '10013',
-         'latitude': '40.714860', 'longitude': '-73.998199', 'last': '2026-07-13T00:00:00.000'},
-        {'camis': '2', 'dba': 'STARBUCKS COFFEE #14090', 'boro': 'Manhattan', 'building': '1', 'street': 'BROADWAY', 'zipcode': '10004', 'latitude': '40.7050', 'longitude': '-74.0140'},
-        {'camis': '3', 'dba': "DUNKIN' / BASKIN ROBBINS", 'boro': 'Manhattan', 'building': '1', 'street': 'BROADWAY', 'zipcode': '10004', 'latitude': '40.7050', 'longitude': '-74.0140'},
-        {'camis': '4', 'dba': 'KUNG FU TEA', 'boro': 'Manhattan', 'building': '1', 'street': 'BROADWAY', 'zipcode': '10004', 'latitude': '40.7050', 'longitude': '-74.0140'}] + [
-        {'camis': str(100 + i), 'dba': f'TEST CAFE {i}', 'boro': 'Brooklyn', 'building': str(i), 'street': 'BEDFORD AVENUE', 'zipcode': '11211',
-         'latitude': str(40.70 + i * 4e-5), 'longitude': str(-73.96 + i * 3e-5), 'last': '2026-03-02T00:00:00.000'} for i in range(700)]
-GRADES = [{'camis': '1', 'grade': 'A', 'grade_date': '2026-07-13T00:00:00.000'}]
-
-
-def fake(route):
-    u = route.request.url
-    if 'data.cityofnewyork' in u:
-        return route.fulfill(content_type='application/json', body=json.dumps(GRADES if 'grade_date' in u else CITY))
-    if 'commons.wikimedia' in u:
-        return route.fulfill(content_type='application/json', body='{"batchcomplete":""}')
-    if 'jsdelivr' in u and os.environ.get('LEAFLET_DIR'):  # for machines that cannot reach the CDN
-        lib = os.path.join(os.environ['LEAFLET_DIR'], u.rsplit('/', 1)[-1])
-        return route.fulfill(path=lib, headers={'access-control-allow-origin': '*'}) if os.path.exists(lib) else route.abort()
-    if 'localhost' in u or 'jsdelivr' in u:
-        return route.continue_()
-    return route.abort()
-
-
-def check_live(pg):
-    # a map service can answer 200 with a blank or watermarked picture, so ask the map what it is really showing
-    pg.wait_for_function("document.getElementById('map').dataset.base", timeout=30000)
-    base = pg.evaluate("document.getElementById('map').dataset.base")
-    assert base == 'streets', f'street map did not load, showing "{base}" tiles instead'
-    pg.evaluate("location.hash = 'caffe-reggio'")
-    pg.wait_for_function("(document.querySelector('.shot img') || {}).naturalWidth > 0", timeout=30000)
+PICKS = json.loads((ROOT / 'data/cafes.json').read_text(encoding='utf-8'))
+# what a visitor of the first version may have on their device: a pick, a city shop that has become a pick since, one that is gone
+OLD = ['te-company', 'nyc-50186933', 'nyc-1']
 
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
@@ -48,45 +19,74 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
         pass
 
 
+def visit(b, url, name, w, h):
+    errors, missing = [], []
+    pg = b.new_page(viewport={'width': w, 'height': h}, has_touch=name == 'phone', is_mobile=name == 'phone')
+    pg.on('pageerror', lambda e: errors.append(str(e)))
+    pg.on('response', lambda r: missing.append(f'{r.status} {r.url}') if r.status >= 400 and (r.url.startswith(url) or 'jsdelivr' in r.url) else None)
+    pg.goto(url)
+    pg.evaluate("ids => { localStorage.setItem('nycCafes.saved.v1', JSON.stringify(ids)); }", OLD)
+    pg.reload()
+    pg.wait_for_selector('#rows li', timeout=30000)
+    count = lambda: int(pg.locator('#title .n .sr').inner_text().split()[0].replace(',', ''))
+    assert pg.evaluate('CAFES.length') == len(PICKS), 'picks missing'
+    everything = count()
+    assert everything > 1500, f'only {everything} cafes in the list'
+
+    assert pg.locator('#saved-n').inner_text() == '2', 'saved cafes of the first version did not carry over'
+    pg.locator('#rows [data-save]').nth(3).click()
+    kept = json.loads(pg.evaluate("localStorage.getItem('nycCafes.saved.v1')"))
+    assert len(kept) == 4 and {'te-company', 'hancock-cafe', 'nyc-1'} <= set(kept), kept
+
+    pg.fill('#q', 'starbucks')
+    pg.wait_for_timeout(500)
+    assert not pg.locator('#rows li', has_text='Starbucks').count(), 'corporate chains are left out'
+    pg.fill('#q', 'mee sum')
+    pg.wait_for_timeout(700)
+    assert 'Mee Sum' in pg.locator('#rows li').first.inner_text(), 'search does not find a pick'
+    pg.fill('#q', '')
+    pg.wait_for_timeout(500)
+    assert count() == everything, 'clearing the search does not bring every cafe back'
+
+    pg.goto(url + '#villabate-alba')
+    pg.wait_for_timeout(2500)
+    text = pg.locator('#pages').inner_text()
+    assert 'cannol' in text.lower() and 'null' not in text and 'undefined' not in text, text[:300]
+    pg.wait_for_function("[...document.querySelectorAll('#pages img')].some(i => i.naturalWidth > 0)", timeout=30000)
+    assert pg.evaluate("document.fonts.check('16px Overpass')"), 'the font did not load'
+    SHOTS.mkdir(exist_ok=True)
+    pg.screenshot(path=str(SHOTS / f'{name}-cafe.png'))
+
+    pg.goto('about:blank')
+    pg.goto(url + '#nyc-50186933')  # a link from before it was a pick
+    pg.wait_for_timeout(2000)
+    assert 'Hancock' in pg.locator('#pages').inner_text(), 'an old link no longer opens its cafe'
+    pg.goto('about:blank')
+    pg.goto(url)
+    if name == 'phone':
+        pg.locator('#t-view').click()
+    pg.wait_for_selector('#map canvas', timeout=30000)
+    pg.wait_for_timeout(6000)
+    pg.screenshot(path=str(SHOTS / f'{name}-map.png'))
+    assert not errors, errors
+    assert not missing, missing
+    print(name, everything, 'cafes, ok')
+
+
 def main():
-    handler = functools.partial(Quiet, directory=str(ROOT / 'dist'))
-    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), handler)
-    threading.Thread(target=srv.serve_forever, daemon=True).start()
-    total = len(json.loads((ROOT / 'data/cafes.json').read_text(encoding='utf-8')))
+    given = [a for a in sys.argv[1:] if a.startswith('http')]
+    if given:
+        url = given[0]
+    else:
+        srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(ROOT / 'dist')))
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+        url = f'http://localhost:{srv.server_port}/'
     with sync_playwright() as p:
-        b = p.chromium.launch(channel=os.environ.get('PW_CHANNEL') or None)
+        exe = pathlib.Path('/opt/pw-browsers/chromium')  # the cloud machine brings its own browser
+        b = p.chromium.launch(executable_path=str(exe) if exe.exists() else None,
+                              args=['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'])
         for name, w, h in (('desktop', 1360, 860), ('phone', 390, 820)):
-            errors = []
-            pg = b.new_page(viewport={'width': w, 'height': h})
-            pg.on('pageerror', lambda e: errors.append(str(e)))
-            if not LIVE:
-                pg.route('**/*', fake)
-            pg.goto(f'http://localhost:{srv.server_port}/index.html')
-            pg.wait_for_selector('.cityrow', state='attached', timeout=60000)
-            assert pg.locator('.row:not(.cityrow)').count() == total, 'hand-picked cafes missing from the list'
-            assert pg.locator('.star').count() == total, 'pins missing from the map'
-            print(name, pg.locator('#count').inner_text())
-            for q, some in (('starbucks', False), ('dunkin', False), ('kung fu tea', True)):
-                pg.fill('#q', q)
-                assert (pg.locator('.cityrow').count() > 0) == some, f'{q}: corporate chains are left out, smaller chains stay'
-            pg.fill('#q', 'mee sum')
-            assert pg.locator('.row').count() == 1, 'a hand-picked cafe should absorb its own city record'
-            pg.locator('.row h2 button').first.click()
-            text = pg.locator('#detail').inner_text()
-            assert 'Mee Sum' in text and 'You will like it if'.lower() in text.lower() and '\nnull' not in text, text[:300]
-            hidden = pg.evaluate("document.getElementById('detail-title').getBoundingClientRect().top < document.querySelector('.panel').getBoundingClientRect().top")
-            assert not hidden, 'the cafe name is scrolled out of view when a cafe is opened'
-            pg.locator('.btn.save').click()
-            assert pg.locator('#n-saved').inner_text() == '1', 'saving did not work'
-            pg.locator('.back').click()
-            pg.fill('#q', '')
-            pg.locator('.mood').first.click()
-            assert pg.locator('.match').count() > 0, 'vibe matching did not work'
-            if LIVE:
-                check_live(pg)
-            assert not errors, errors
-            SHOTS.mkdir(exist_ok=True)
-            pg.screenshot(path=str(SHOTS / f"{name}{'-live' if LIVE else ''}.png"))
+            visit(b, url, name, w, h)
         b.close()
     print('ok')
 

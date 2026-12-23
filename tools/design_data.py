@@ -39,6 +39,8 @@ OUT = {'Staten Island'}; P, C = ([c for c in L if c['boro'] not in OUT] for L in
 # a note to ourselves must never be shown as if a reviewer had said it
 odd = [(c['name'], k) for c in P + A for k in ('known', 'why', 'room', 'order', 'says') for t in ([p.get('says') for p in c.get('praise') or []] if k == 'says' else [c.get(k)]) if re.search(r'search results?|snippet|according to (the )?listing|unverified|\bTODO\b', t or '', re.I)]
 if odd: sys.exit(f'research notes left in the text: {odd}')
+for c in P + C: # our own working notes stay in data/
+    for k in ('asked', 'open_proof', 'chk'): c.pop(k, None)
 dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
-open(sys.argv[2], 'w').write(f'// Generated from data/ by tools/design_data.py. Real data, do not edit.\nwindow.CAFES={dump(P)};\nwindow.CITY={dump(C)};\nwindow.STATIONS={dump(stations)};\n')
+open(sys.argv[2], 'w').write(f'// Generated from data/ by tools/design_data.py. Real data, do not edit.\nwindow.CAFES={dump(P)};\nwindow.CITY={dump(C)};\nwindow.STATIONS={dump(stations)};\nwindow.MOVED={dump(load("moved-ids.json"))};\n')
 print(len(P), 'picks,', len(C), 'others,', len(gone), 'city entries joined to a written-up cafe'); print(gone)

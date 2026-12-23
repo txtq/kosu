@@ -70,4 +70,4 @@ for f, k in (('walks.json', 'walk'), ('menus.json', 'card')):
         for i, v in json.loads((ROOT / 'data' / f).read_text()).items(): more.setdefault(i, {})[k] = v
 live = {c['id'] for c in P + C}; more = {i: v for i, v in more.items() if i in live}
 dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
-i = js.index('window.STATIONS='); open(KIT, 'w').write(js[:i] + f'window.STATIONS={dump(ST)};\n'); open(OUT, 'w').write('window.MORE=' + dump(more) + ';\n')
+i = js.index('window.STATIONS='); j = js.index('\n', i) + 1; open(KIT, 'w').write(js[:i] + f'window.STATIONS={dump(ST)};\n' + js[j:]); open(OUT, 'w').write('window.MORE=' + dump(more) + ';\n')

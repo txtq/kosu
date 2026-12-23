@@ -1,14 +1,14 @@
 # Handover, Dec 23, 2026
 
-Work moved from Edan's Mac to the cloud on branch `kosu-design`. The live site (https://txtq.github.io/kosu/, branch `gh-pages`) still shows the old design. **Do not publish until Edan says so.** The project was renamed from `nyc-cafe-finder` to `kosu` on Dec 23; the old web address no longer works.
+The new design is live since Dec 23, 2026, on Edan's word (https://txtq.github.io/kosu/). Work is on branch `kosu-design-91ovtn`; `main` still holds the old one. **Publish again only when Edan says so.** The project was renamed from `nyc-cafe-finder` to `kosu` on Dec 23; the old web address no longer works.
 
 ## Where things are
 - `design/site/` the new design, working. Rules and the owner's words: `design/site/SPEC.md` (newest near the top). See it: `python3 -m http.server 8771 -d design`, then `/site/`
 - `design/kit/data.js`, `more.js` its data, built from `data/`:
-  `python3 tools/design_data.py design/kit/data.js /tmp/d.js && python3 tools/corners.py /tmp/d.js data/work/more-base.json /tmp/m.js`, then copy both into `design/kit/`
+  `bash tools/data.sh`. Build, test and publish: see CLAUDE.md
 - `design/kit/shot`, `film`, `checks/` the picture, film and click-through checks (need Playwright with Chromium and WebKit; paths in `checks/` take an output folder)
 - `design/logo/README.md` all logos. `chosen/` is in use; keep the others
-- `design/site/review-first-joined.json` a review not yet acted on. Two more (a first-time visitor; someone trying to break it) were stopped by the move and should be run again
+- `design/site/review-first-joined.json` the first review, dealt with
 
 ## Done on Dec 23 after the review
 The x on a chosen type works; the map marks the 14 best cafes (9 on a phone) at normal size and never changes on scroll, only the cafe the mouse rests on gets its name; the logo hops when pointed at; "All cafes" is underlined and opens a filter menu; Devoción, Clockface, Porto Rico and Coffee Spot Cafe are picks.
@@ -28,8 +28,7 @@ The x on a chosen type works; the map marks the 14 best cafes (9 on a phone) at 
 ## To do
 1. More hours, scores and photos for the picks that have none. Many of those have no website, or one that shuts out automatic reading.
 2. Test on a real phone and in Safari. The cloud machine only has Chromium.
-3. When porting: saved cafes in the new design use the key `nycCafesDesign.saved` (`design/kit/core.js`). The live site's key must be read instead, so nobody loses their saved cafes.
-4. Show Edan pictures, then wait for the word to port it into `src/` and publish.
+3. Bring `main` up to date with this branch (Edan has not been asked yet).
 
 ## Limits on photos and reviews
 Edan asked to download photos from Instagram and elsewhere. Copying other people's photos onto a public site needs their permission, and Instagram, Google and Yelp forbid automated collection. So: show Instagram through its official embeds, show a cafe's own website photos from its own address with credit, use Commons and openly licensed pictures, and write reviews in our own words with a link. Scores may be read where a page allows it. If Edan gets a cafe's permission, its pictures can be stored.

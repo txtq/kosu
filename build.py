@@ -1,22 +1,21 @@
 #!/usr/bin/env python3
-"""Build dist/index.html (one self-contained page) from src/ and data/. Standard library only.
+"""Put the site together in dist/ from design/site/ and design/kit/. Standard library only.
 
   python3 build.py           build
   python3 build.py --serve   build, then serve dist/ at http://localhost:8770
+
+design/kit/data.js and more.js come from data/: run `bash tools/data.sh` after changing anything there.
 """
-import functools, http.server, json, pathlib, sys
+import functools, hashlib, http.server, json, pathlib, re, shutil, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
+SITE, KIT, DIST = ROOT / 'design/site', ROOT / 'design/kit', ROOT / 'dist'
 MIN_REVIEWS = 10  # a score from fewer reviews than this is not shown
 SOURCES = {'google', 'yelp', 'tripadvisor', 'foursquare', 'opentable', 'facebook', 'restaurant guru', 'the infatuation',
            'infatuation', 'time out', 'happycow', 'wanderlog', 'beli'}
 
 
-def read(p):
-    return (ROOT / p).read_text(encoding='utf-8')
-
-
-def usable(r):
+def usable(r):  # tools/design_data.py asks this too
     count, rating = r.get('count'), r.get('rating')
     return (str(r.get('source', '')).strip().lower() in SOURCES
             and isinstance(rating, (int, float))
@@ -24,36 +23,51 @@ def usable(r):
             and not (isinstance(count, (int, float)) and count < MIN_REVIEWS))
 
 
+def check():
+    load = lambda p: json.loads((ROOT / 'data' / p).read_text(encoding='utf-8'))
+    ids = [c['id'] for c in load('cafes.json')]
+    known = ids + [c['id'] for c in load('also.json')]
+    assert len(known) == len(set(known)), 'duplicate cafe ids'
+    assert {r['id'] for r in load('ratings.json')} <= set(known), 'ratings for unknown cafes'
+    assert set(load('moved-ids.json').values()) <= set(known), 'an old id points to a cafe that is gone'
+    assert 'window.MOVED={' in (KIT / 'data.js').read_text(encoding='utf-8'), 'data.js lost the list of changed ids'
+    built = set(re.findall(r'"id":"([^"]+)"', (KIT / 'data.js').read_text(encoding='utf-8')))
+    missing = [i for i in ids if i not in built]
+    assert not missing, f'design/kit/data.js is older than data/, run tools/data.sh: {missing}'
+    return len(ids)
+
+
 def build():
-    cafes = json.loads(read('data/cafes.json'))
-    ids = [c['id'] for c in cafes]
-    also = [c['id'] for c in json.loads(read('data/also.json'))]  # written up, but not picks
-    assert len(ids + also) == len(set(ids + also)), 'duplicate cafe ids'
-    ratings = {r['id']: r['ratings'] for r in json.loads(read('data/ratings.json'))}
-    assert set(ratings) <= set(ids + also), 'ratings for unknown cafes'
-    for c in cafes:
-        c['ratings'] = [{'source': r['source'].strip(), 'rating': r['rating'], 'scale': r.get('scale') or 5,
-                         'count': r.get('count'), 'url': r['url']} for r in ratings.get(c['id'], []) if usable(r)]
-    photos = json.loads(read('data/photos.json'))
-    assert set(photos) <= set(ids + also), 'photos for unknown cafes'
-    photos = {i: p for i, p in photos.items() if i in ids}
-    js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
-    data = f"<script>window.CAFES={js(cafes)};window.STATIONS={js(json.loads(read('data/stations.json')))};window.PHOTOS={js(photos)};window.CORPORATE={js(json.loads(read('data/corporate.json')))};</script>"
-    page = read('src/index.html')
-    for mark, text in (('CSS', f"<style>\n{read('src/styles.css')}</style>"), ('DATA', data),
-                       ('SCRIPTS', f"<script>\n{read('src/map.js')}</script>\n<script>\n{read('src/app.js')}</script>")):
-        assert page.count(f'<!--BUILD:{mark}-->') == 1, f'missing placeholder {mark}'
-        page = page.replace(f'<!--BUILD:{mark}-->', text)
-    out = ROOT / 'dist' / 'index.html'
-    out.parent.mkdir(exist_ok=True)
-    out.write_text(page, encoding='utf-8')
-    rated = sum(bool(c['ratings']) for c in cafes)
-    print(f'{out.relative_to(ROOT)}: {len(cafes)} cafes, {rated} with a rating, {len(page) // 1024} KB')
+    picks = check()
+    if DIST.exists():
+        shutil.rmtree(DIST)
+    DIST.mkdir()
+    page = (SITE / 'index.html').read_text(encoding='utf-8')
+
+    def place(m):  # each file sits beside the page, and its address changes when it does, so nobody is shown a stale mix
+        attr, path = m.group(1), m.group(2)
+        src = (SITE / path).resolve()
+        assert src.is_relative_to(ROOT / 'design'), path
+        name = path if path.startswith('fonts/') else src.name
+        (DIST / name).parent.mkdir(exist_ok=True)
+        shutil.copyfile(src, DIST / name)
+        mark = '' if name.startswith('fonts/') else '?v=' + hashlib.sha256(src.read_bytes()).hexdigest()[:10]
+        return f'{attr}="{name}{mark}"'
+
+    page = re.sub(r'\b(href|src)="((?!https?:|\./"|#)[^"]+)"', place, page)
+    assert '../' not in page, 'a path still points outside the site'
+    (DIST / 'fonts').mkdir(exist_ok=True)
+    for f in (SITE / 'fonts').iterdir():  # with their licences
+        shutil.copyfile(f, DIST / 'fonts' / f.name)
+    (DIST / 'index.html').write_text(page, encoding='utf-8')
+    (DIST / '.nojekyll').touch()
+    files = [f for f in DIST.rglob('*') if f.is_file()]
+    print(f'dist/: {picks} picks, {len(files)} files, {sum(f.stat().st_size for f in files) // 1024} KB')
 
 
 if __name__ == '__main__':
     build()
     if '--serve' in sys.argv:
-        handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(ROOT / 'dist'))
+        handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(DIST))
         print('http://localhost:8770')
         http.server.ThreadingHTTPServer(('127.0.0.1', 8770), handler).serve_forever()

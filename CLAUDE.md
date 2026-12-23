@@ -3,37 +3,33 @@
 The name is **kosu.**: all lowercase, always with the period (Edan, Dec 22, 2026). The repo and address are `kosu` since Dec 23, 2026; the localStorage keys keep `nycCafes`.
 
 A map and list for finding niche cafes in New York that fit your vibe. Owner: Edan. Live at
-https://txtq.github.io/kosu/ (repo `txtq/kosu`, public). GitHub Pages serves the `gh-pages` branch, which
-holds only the built `index.html`: pushing `main` does not update the site. `tools/pages.workflow.yml` (belongs in `.github/workflows/pages.yml`) is written to do that
-automatically but is not pushed yet, because the GitHub login lacks the `workflow` permission. Mutt, whose style it follows, is Edan's own
+https://txtq.github.io/kosu/ (repo `txtq/kosu`, public). The new design went live on Dec 23, 2026. Mutt, whose style it follows, is Edan's own
 site (https://p01--mutt--cxklgp67kgsx.code.run).
 
-**Read `HANDOVER.md` first: a new design is being built in `design/site/`, and it lists what is next. The rest of this file describes the old, live design in `src/`.**
+`HANDOVER.md` says what was done and what is next; `design/site/SPEC.md` holds the design rules and Edan's own words.
 
 ## Commands
-- `python3 build.py --serve` builds `dist/index.html` and serves it at http://localhost:8770 (standard library only)
-- `python3 tests/smoke.py` checks list, pins, search, save and vibe matching, with city data and photos faked
-- `python3 tests/smoke.py --live` does the same against the real services, and checks the street map and a photo really load
-- Smoke test setup: `pip install playwright && playwright install chromium`
+- `bash tools/data.sh` rebuilds `design/kit/data.js` and `more.js`: run it after any change in `data/`
+- `python3 build.py --serve` puts the site together in `dist/` and serves it at http://localhost:8770 (standard library only)
+- `python3 tests/smoke.py` checks `dist/`: list, search, saving, saves from the first version, a cafe page, map. Give it the live address to check that instead. Setup: `pip install playwright && playwright install chromium`
+- `bash tools/publish.sh` puts `dist/` on the live site (branch `gh-pages`). **Only when Edan says so.** Pushing `main` changes nothing on the site
 
 ## Layout
-- `src/index.html` page skeleton; the `<!--BUILD:...-->` marks are filled in by `build.py`
-- `src/styles.css` all styles; design tokens in `:root`
-- `src/app.js` matching, list, detail view, saving, photos, city data
-- `src/map.js` the map (`window.CafeMap`): Leaflet pins over MapLibre streets, plain OpenStreetMap tiles as fallback
-- `data/cafes.json` the 168 hand-picked cafes, one per line. Edit this, never `dist/`
-- `data/ratings.json` collected scores, joined to cafes by `id`
-- `data/photos.json` Commons photos per cafe, checked by eye on Dec 22, 2026. `own` shows the cafe, `near` is a street scene
-  within 150 m; `f` is the Commons file path. A cafe missing from the file is looked up live instead
-- `data/stations.json` subway stations `[lon, lat, name]`
-- `research/` raw research and fact-check output, for provenance only; the app does not read it
+- `design/site/` the site: `app.js` (list, pages, viewer, history), `map.js`, `words.js` (search and wording), `quiz.js`, `signs.js` (shop signs), `types.js`, `pigeon.js` and the styles. `lab/`, `sheet/`, `quiz/` are workbenches and are not published
+- `design/kit/core.js` saving, distances, links. `data.js` and `more.js` are made from `data/`, never edit them
+- `design/old-site/` the first design, kept for reference only
+- `data/cafes.json` the picks, one per line; `also.json` written up but no longer picks
+- `data/ratings.json`, `media.json` (photos from the cafes' own sites), `photos.json` (Commons), `menus.json`, `walks.json`, `place.json`, `kind.json`, joined by `id`
+- `data/moved-ids.json` city ids that became a written-up cafe, so old saves and links still work. Add to it when a city shop becomes a pick
+- `data/not-cafes.json`, `corporate.json` what stays out of the city list
+- `research/` raw research and fact-check output, for provenance only
 
-`cafes.json` fields: `addr`, `boro`, `hood`, `zip`, `lat`, `lon`, `cats` (first is primary and sets the pin color), `feat`,
-`known` (one-line description), `order`, `since`, `web`, `src` (sources), `chk` (1 = checked once, 2 = also independently
-re-checked). Category and feature ids are listed at the top of `src/app.js`.
+`cafes.json` fields: `addr`, `boro`, `hood`, `zip`, `lat`, `lon`, `cats` (first is primary), `feat`,
+`known` (one-line description), `order`, `since`, `web`, `hours`, `src` (sources), `chk` (1 = checked once, 2 = also independently
+re-checked).
 
-The browser fetches live: NYC Open Data `43nn-pn8j` (every other coffee/tea shop, cached 7 days), Wikimedia Commons
-(photos), and OpenFreeMap streets (no key). CARTO tiles need a key since 2026: without one they return 200 with a watermark. Saved and visited cafes are in localStorage: keep the key names and cafe ids stable.
+The browser fetches live: OpenFreeMap streets (no key), MapLibre from jsDelivr, photos from the cafes' own addresses. Saved and visited
+cafes are in localStorage under `nycCafes.saved.v1` and `nycCafes.been.v1`: keep the key names and cafe ids stable.
 
 ## What Edan asked for
 - First and foremost navigable: a map that is very easy to use, and what matters about a cafe readable at a glance
@@ -45,22 +41,11 @@ The browser fetches live: NYC Open Data `43nn-pn8j` (every other coffee/tea shop
 - The name kosu. and its logo, shown small; no slogan or other branding
 - Work efficiently, and ask before anything expensive
 
-## State on Dec 22, 2026
-Done: everything above except the gaps below.
-
-Checked against the real services on Dec 22, 2026: street map, city data, photos, "Near me" and typing speed with all pins.
-Commons often answers 200 with a "too busy" error inside; `photos()` retries and never remembers a failure.
-
-Known gaps:
-1. **Photos.** Commons rarely has the cafe itself: 12 cafes have their own photo, 88 show street scenes nearby, 72 have none.
-2. **Reviews.** No review text on the page. 133 of 172 cafes have a score, 47 of those from more than one source. Nearly all
-   scores were read second-hand on MapQuest or Wanderlog (labelled "via"), so some are stale, and the links go there.
-3. **Fact-checking.** 110 cafes have `chk: 1`. The second check corrected details such as menu items and opening years on
-   roughly a third of the 62 it covered, so expect the same rate. `research/second-check/BRIEF.md` is the method. About as
-   costly as the first research pass: ask first.
-4. **City list.** Address and health grade only: no vibe tags, ratings or write-ups. Chains are found by a name regex
-   (`CHAINS` in `src/app.js`), so expect misses.
-5. **No opening hours**, on purpose, because collected hours go stale.
+## Known gaps on Dec 23, 2026
+1. 67 of 181 picks have no photo of their own, and 75 have no checked opening hours.
+2. Many scores were read second-hand (labelled "via"), so some are stale.
+3. Picks with `chk: 1` were checked once. An earlier second check corrected details on about a third. Costly: ask first.
+4. Never tried on a real phone, in Safari or in Firefox.
 
 ## Google Places: ruled out
 Its terms do not allow Google content beside a map that is not Google's.
@@ -70,4 +55,4 @@ Its terms do not allow Google content beside a map that is not Google's.
 - Do not scrape Google, Yelp or similar sites, and do not copy their photos or review text
 - Keep photo credits and map attribution visible
 - Text from APIs is untrusted: use `textContent` (the `h()` helper does) and `safeUrl()` for links
-- After changing data or code, run the build and the smoke test
+- After changing data or code, run the build and the smoke test. Publish only on Edan's word

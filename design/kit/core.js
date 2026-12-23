@@ -47,6 +47,9 @@ window.Core = (() => {
   for (const c of CAFES) c.hay = fold([c.name, c.hood, c.boro, c.addr, c.zip, c.known, c.order, ...c.cats.map(LABEL), ...c.feat.map(LABEL)].join(' '));
   for (const c of CITY) { c.city = true; c.cats = []; c.feat = []; c.hay = fold([c.name, c.addr, c.boro, c.zip].join(' ')); }
   const byId = Object.fromEntries([...CAFES, ...CITY].map(c => [c.id, c]));
+  try { // a link shared before the cafe became a pick still opens it
+    const old = decodeURIComponent(location.hash.slice(1)), now = (window.MOVED || {})[old]; if (!byId[old] && byId[now]) history.replaceState(history.state, '', '#' + now);
+  } catch (e) { /* a broken address asks for nothing */ }
   // sort strength: scores with few votes are pulled toward a typical 4.2, so a 5.0 from a dozen people does not lead
   const rank = c => c.score ? (c.score * c.votes + 4.2 * 40) / (c.votes + 40) : 4;
   // picks = category and feature ids. level 2 = great match, 1 = match, 0 = outside
@@ -64,7 +67,10 @@ window.Core = (() => {
   const nearby = (c, n = 4) => CAFES.filter(o => o !== c).map(o => [miles(c, o), o]).sort((a, b) => a[0] - b[0]).slice(0, n).map(([d, o]) => ({ cafe: o, miles: d }));
   const place = c => c.name + ', ' + c.addr + ', ' + (c.boro === 'Manhattan' ? 'New York' : c.boro) + ', NY ' + (c.zip || '');
   const links = c => ({ google: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(place(c)), directions: 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(place(c)) });
-  const set = key => { let s; try { s = new Set(JSON.parse(localStorage.getItem(key) || '[]')); } catch (e) { s = new Set(); } let kept = true;
-    return { has: id => s.has(id), all: s, kept: () => kept, toggle(id) { s.has(id) ? s.delete(id) : s.add(id); try { localStorage.setItem(key, JSON.stringify([...s])); kept = true; } catch (e) { kept = false; /* in memory only */ } return s.has(id); } }; };
-  return { GROUPS, FEATS, MOODS, BOROUGHS, CAT, CAT_GROUP, FEAT, LABEL, byId, rank, match, find, likes, skips, station, nearby, miles, fmtMiles, place, links, saved: set('nycCafesDesign.saved'), been: set('nycCafesDesign.been') };
+  /* What is saved stays on this device, under the names the first version of the site used, so nobody loses anything.
+     A cafe that has become a pick since got a new id (window.MOVED). Ids nobody knows now are kept in storage but not shown */
+  const set = key => { const lost = []; let s = new Set(), kept = true;
+    try { for (const id of JSON.parse(localStorage.getItem(key) || '[]')) { const now = byId[id] ? id : (window.MOVED || {})[id]; if (byId[now]) s.add(now); else lost.push(id); } } catch (e) { s = new Set(); }
+    return { has: id => s.has(id), all: s, kept: () => kept, toggle(id) { s.has(id) ? s.delete(id) : s.add(id); try { localStorage.setItem(key, JSON.stringify([...s, ...lost])); kept = true; } catch (e) { kept = false; /* in memory only */ } return s.has(id); } }; };
+  return { GROUPS, FEATS, MOODS, BOROUGHS, CAT, CAT_GROUP, FEAT, LABEL, byId, rank, match, find, likes, skips, station, nearby, miles, fmtMiles, place, links, saved: set('nycCafes.saved.v1'), been: set('nycCafes.been.v1') };
 })();
