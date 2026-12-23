@@ -349,7 +349,8 @@ const dayOf = s => { const d = new Date(s + 'T12:00'); return isNaN(d) ? '' : d.
 // hours checked on the cafe's own site win; when such a line cannot be read into days it is shown as it was written
 function hoursHtml(c) {
   const h = W.hoursOf(c), o = W.openNow(c); if (!h || (!o && !h.text)) return '';
-  const from = h.from === 'site' ? `${h.url ? `<a href="${esc(h.url)}" ${NEW_TAB}>From its website</a>` : 'From its website'}${h.seen ? ', checked ' + esc(dayOf(h.seen) || h.seen) : ''}` : h.from === 'osm' ? 'From OpenStreetMap, may be out of date' : 'Check before you go';
+  const of = host(h.url) && host(h.url) !== host(W.website(c)) ? host(h.url) : 'its website';
+  const from = h.from === 'site' ? `${h.url ? `<a href="${esc(h.url)}" ${NEW_TAB}>From ${esc(of)}</a>` : 'From its website'}${h.seen ? ', checked ' + esc(dayOf(h.seen) || h.seen) : ''}` : h.from === 'osm' ? 'From OpenStreetMap, may be out of date' : 'Check before you go';
   if (!o) return `<div class="hours"><p class="said">${icon('clock')}<span>${esc(h.text)}</span></p><p class="note">${from}.</p></div>`;
   return `<details class="hours"><summary>${icon('clock')}<span><b>${o.open ? 'Open now' : 'Closed now'}</b>, ${esc(o.text)}</span>${icon('down')}</summary><table>${W.week(c).map(d => `<tr${d.today ? ' class="today"' : ''}><th scope="row">${d.day}</th><td>${esc(d.text)}</td></tr>`).join('')}</table><p class="note">${from}.</p></details>`;
 }

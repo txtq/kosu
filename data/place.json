@@ -151,5 +151,5 @@
 "clockface-coffee": {"size": "tiny", "seats": "bench and tables outside", "setting": "blue corrugated metal front, old tile floor, walk-up window", "line": "Tiny blue metal-fronted shop with a bench and tables outside"},
 "devocion-williamsburg": {"size": "large", "seats": "sofas, tables and a counter", "sound": "lively", "stay": "linger", "setting": "skylight, brick, plant wall, leather sofas", "line": "Big skylit brick room with leather sofas and a wall of plants"},
 "porto-rico-importing-co": {"size": "counter", "seats": "a bench or two outside", "stay": "quick", "setting": "sacks of beans, tea jars, tin ceiling", "line": "Old bean and tea shop with a to-go counter, no seats inside"},
-"hancock-cafe": {"size": "small", "seats": "tables and booths at the back", "light": "soft", "stay": "linger", "setting": "rough plaster, dark wood, purple and black floor", "line": "Small laptop-free room below the street, with books and records"}
+"hancock-cafe": {"size": "small", "seats": "booths at the back", "light": "soft", "stay": "linger", "setting": "rough plaster, dark wood, purple and black floor", "line": "Small laptop-free room below the street, with books and records"}
 }
