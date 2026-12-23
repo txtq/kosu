@@ -60,14 +60,14 @@ a link back to the first view. A drawn logo is being made in `design/logo/` (the
 
 ## Photos and words (the owner: "i want to have good quality nice photos for as many of the cafes as possible. same for reviews and descriptions, instagram")
 In `MORE[id]`, for picks and city cafes alike, all optional:
-- `photos` [{url, w, h}], best first, at most 4, chosen by eye from the cafe's own website; `shows` (front | room | counter | outside | drink | food | detail) and `alt` describe the first; `from` is the site. They load from the cafe's own address (`loading="lazy"`,
+- `photos` [{url, w, h}], the place first, then the food, at most 8, each with its own `shows` and `alt`, chosen by eye from the cafe's own website; `shows` (front | room | counter | outside | drink | food | detail) and `alt` describe the first; `from` is the site. They load from the cafe's own address (`loading="lazy"`,
   `referrerpolicy="no-referrer"`, `decoding="async"`), never copied. One that fails disappears without a gap and the next takes its place. Under them, small and always there: "Photos: papadamourny.com", linked. When `shops` is over 1 add "may show another branch".
 - `ig` the account for the Instagram frame. `known`, `order`, `since` in our own words; `kind` an id from data/kind.json (names in `kinds`), `cats`, `place`, `cross`, `hours`, `phone`, `web`, `menu`.
 **On the page:** the photos come first, right under the buttons: the first one large and full width at its own shape (cropped at most to 4:3 or 4:5), the others in a row that slides with a finger or arrows and opens full screen on a press. The Instagram frame follows lower down as "Latest from ..."; with no website photos it comes first.
 Load the frame only when it is about to be seen. **On the list:** the first three rows show the first photo, about 120 x 120, where the drawn drinks used to stand; no photo, no box. **On the map:** the preview card shows it too. Photos are the only pictures of food there are.
 **Reviews:** `praise` on a pick: who, a line in our words when there is one, the year, a link. Entries without `says` show as a name and a link ("Also in The Infatuation").
 
-## Seen in the first joined version (Dec 23), to fix in the coming round
+## Seen in the first joined version (Dec 23). Gone through on Dec 23
 - 1440 x 900, a cafe open: a broken sliver 1 to 2 px wide (dark, green and pale dashes, like the edge of another cafe's sign) shows at the map's left edge, right beside the panel. Seen on Bird & Branch, Brooklyn Tea, Kora and Book Club Bar, and after Surprise me. Nothing may show there.
 - Surprise me, Kam Hing: 3 s after pressing, the corner's green plates on the map had only their pole, the station had no name or walk. They must be there when the bird lands.
 - A cafe with neither photos nor an answer from Instagram shows a tall grey box. It should stay small until there is something to show, and never be the biggest thing on the page.
