@@ -1,0 +1,119 @@
+{
+ "claims": [
+  {
+   "claim": "(1) Opened in early summer 2026 (about late June or July)",
+   "verdict": "confirmed",
+   "source": "https://evgrieve.com/2026/08/a-dream-task-inside-nico-lous-new-mutt.html (read directly); NYC Open Data 43nn-pn8j camis 50186933 (read directly); https://coffeeklats.ch/event/grand-opening-hancock-cafe-lower-east-side/ (search result only)",
+   "why": "EV Grieve, Aug 19 2026: 'opened earlier this summer', and Grieve's own comment that day says 'they've only been open for 6-plus weeks', which points to about early July. The city's pre-permit inspection of Jun 29 2026 is marked 'Non-operational', so it was probably not open yet that day. coffeeklats.ch lists the grand opening for Friday Jul 3 2026, 8am-4:30pm (but gives the address as 172 Rivington). The Conde Nast Traveler piece says founded July 2026. 'July 2026' is better supported than 'late June'."
+  },
+  {
+   "claim": "(2) Run by Elene Makharashvili, Nini Nebieridze and Jack Doyle Smith, who also run the Hancock Foundation, an arts and event space in a Bed-Stuy mansion",
+   "verdict": "confirmed",
+   "source": "https://evgrieve.com/2026/08/a-dream-task-inside-nico-lous-new-mutt.html (read directly); https://travel.yahoo.com/guides/united-states/new-york/articles/best-places-read-oh-noisy-224540859.html (search result only)",
+   "why": "EV Grieve: 'an outgrowth of the Hancock Foundation, the arts and event space tucked inside a 19th-century Bed-Stuy mansion. Elene Makharashvili, Nini Nebieridze and Jack Doyle Smith are behind both projects.' The Conde Nast Traveler piece, as relayed by search, names the same three founders and the Foundation. Rolling Stone's earlier feature, via search, has Makharashvili and Nebieridze running the mansion and names Smith as a musician and collaborator."
+  },
+  {
+   "claim": "(3) It is laptop-free",
+   "verdict": "confirmed",
+   "source": "https://evgrieve.com/2026/08/a-dream-task-inside-nico-lous-new-mutt.html (read directly); https://www.hancockcafe.com/ (quoted in a search result, page not opened)",
+   "why": "EV Grieve: 'a laptop-free cafe designed to encourage conversation, readings and other gatherings'. The cafe's own site, as quoted by search: 'open daily - no computers allowed - bring friends'. The corner.inc listing agrees."
+  },
+  {
+   "claim": "(4a) Open daily from 8am, closing 4:30pm on weekdays",
+   "verdict": "confirmed",
+   "source": "https://evgrieve.com/2026/08/a-dream-task-inside-nico-lous-new-mutt.html (read directly); Apple Maps and Roadtrippers listings (search results only)",
+   "why": "All three agree on weekdays 8am-4:30pm. The information dates from about August 2026; no dated December hours were found. The cafe's site says 'open daily' but search showed no times from it."
+  },
+  {
+   "claim": "(4b) Closes at 6pm on Saturday and Sunday",
+   "verdict": "unverified",
+   "source": "https://evgrieve.com/2026/08/a-dream-task-inside-nico-lous-new-mutt.html (supports, read directly); https://maps.apple.com/place?place-id=I43509977997D3062 and https://maps.roadtrippers.com/us/new-york-ny/food-drink/hancock-cafe-new-york-ny--0 (conflict, search results only)",
+   "why": "EV Grieve said this in August 2026, so it is sourced, but other listings disagree: Apple Maps has Saturday to 5pm, and Roadtrippers has Saturday and Sunday 8:30am-4:30pm (page about four months old). None is dated December. Weekend closing time is unsettled; do not state 6pm as current without a check."
+  },
+  {
+   "claim": "(5) It serves La Cabra coffee",
+   "verdict": "confirmed",
+   "source": "https://www.hancockcafe.com/ (quoted in a search result); https://coffeeklats.ch/event/grand-opening-hancock-cafe-lower-east-side/ (search result); not mentioned by EV Grieve",
+   "why": "Search quotes the cafe's own site: 'COFFEE SUPPLIED BY DANISH COFFEE PROGRAM ENTITLED LA CABRA'. coffeeklats.ch, corner.inc and The Infatuation's blurb say the same in search results. I did not open any of those pages."
+  },
+  {
+   "claim": "(6a) Shelf of secondhand books for sale: Mutt Library, curated by Nico Lou Monheim Carrasquillo, launched August 2026",
+   "verdict": "confirmed",
+   "source": "https://evgrieve.com/2026/08/a-dream-task-inside-nico-lous-new-mutt.html (read directly)",
+   "why": "'a handpicked selection of secondhand books available to browse and purchase'. The Aug 19 post says the launch was 'this past Saturday', which is Aug 15 2026, matching the photo dates. This is the only source for the library's details. Nothing later says whether it is still there."
+  },
+  {
+   "claim": "(6b) It has records",
+   "verdict": "confirmed",
+   "source": "https://www.corner.inc/place/pM6MEVPJ1WfV and https://travel.yahoo.com/guides/united-states/new-york/articles/best-places-read-oh-noisy-224540859.html (search results only)",
+   "why": "The corner.inc listing mentions bookshelves, vinyl and DVDs; the Conde Nast Traveler piece calls it part bookshop, cafe and listening space with vinyls to browse. EV Grieve does not mention records. No source says whether the records are for sale."
+  },
+  {
+   "claim": "(7) Light bites",
+   "verdict": "confirmed",
+   "source": "https://www.hancockcafe.com/ (quoted or paraphrased in search results, page not opened)",
+   "why": "Search relays a daily menu from the cafe's own site: croissant, pain au chocolat, baguettes, a chocolate chip cookie and a vegetarian sandwich. The corner.inc listing adds baguette sandwiches and soft-boiled eggs. The phrase 'light bites' itself is The Infatuation's, whose writer had not visited."
+  },
+  {
+   "claim": "(8) Still open in December 2026",
+   "verdict": "unverified",
+   "source": "NYC Open Data 43nn-pn8j camis 50186933 (read directly); https://lhrt.news/2026/12/12/the-best-places-to-read-in-oh-so-noisy-new-york-city-kat-chen-conde-naste-traveler/ (search result only)",
+   "why": "Good signs but no direct proof. Conde Nast Traveler's 'best places to read' piece, which recommends the cafe, was picked up by an aggregator with a Dec 12 2026 date in its URL. The city record is still in the dataset (record_date Dec 22 2026, which is only the refresh date; the last inspection was Jun 29 2026). I found no closing report. No source I read shows it trading on a given December day."
+  },
+  {
+   "claim": "(9) The corner is Rivington and Attorney",
+   "verdict": "confirmed",
+   "source": "https://evgrieve.com/2026/08/a-dream-task-inside-nico-lous-new-mutt.html and NYC street centerline data https://data.cityofnewyork.us/resource/inkn-q76z.json (both read directly)",
+   "why": "EV Grieve: 'on Rivington at Attorney'. City street data puts even numbers 164-178 Rivington between Clinton and Attorney, so 176 is at the Attorney end of the block. The city's inspection record gives 40.71889, -73.98444."
+  }
+ ],
+ "instagram": "hancockcafe (https://www.instagram.com/hancockcafe/), linked from the EV Grieve post of Aug 19 2026. I did not open the Instagram page.",
+ "closed_signs": "None found. No closing report in WebSearch, and an EV Grieve search by date shows no Hancock Cafe post after August 2026. That absence is weak evidence. The latest positive sign is the Conde Nast Traveler recommendation picked up by an aggregator with a Dec 12 2026 date in its URL.",
+ "extra": [
+  {
+   "fact": "Website: https://www.hancockcafe.com/",
+   "source": "Linked from https://evgrieve.com/2026/08/a-dream-task-inside-nico-lous-new-mutt.html (read directly); site not opened"
+  },
+  {
+   "fact": "What to order: no named critic picks a dish in anything I read. The corner.inc listing points to the cold brew or an iced Americano, and a cookie. The cafe's own site lists croissant, pain au chocolat, baguettes, a chocolate chip cookie and a vegetarian sandwich.",
+   "source": "https://www.corner.inc/place/pM6MEVPJ1WfV and https://www.hancockcafe.com/ (search results only)"
+  },
+  {
+   "fact": "The room: a few steps below street level, small, rough plaster walls, dark wood, purple-and-black checkerboard floor, and the building's original signage kept",
+   "source": "Caption of https://www.tiktok.com/@visitor.nyc/video/7666171466563570974 (full caption shown as a search result title)"
+  },
+  {
+   "fact": "The room: softly lit, back booths, bookshelves, vinyl and DVDs. No seat count found anywhere.",
+   "source": "https://www.corner.inc/place/pM6MEVPJ1WfV (search result only)"
+  },
+  {
+   "fact": "Coverage: 'A Dream Task: Inside Nico Lou's new Mutt Library at Hancock Cafe', EV Grieve (posted by Grieve, photos by Stacie Joy), Aug 19 2026",
+   "source": "https://evgrieve.com/2026/08/a-dream-task-inside-nico-lous-new-mutt.html (read directly)"
+  },
+  {
+   "fact": "Coverage: 'The Best Places to Read in Oh-So-Noisy New York City', Conde Nast Traveler, 2026, credited to Kat Chen by an aggregator and one NewsBreak copy (another copy says 'Editor recommendations'). The Hancock Cafe entry is recommended by editorial assistant Skyli Alvarez, and calls it part bookshop, cafe and listening space. I did not see the original Conde Nast URL.",
+   "source": "https://travel.yahoo.com/guides/united-states/new-york/articles/best-places-read-oh-noisy-224540859.html (search result only)"
+  },
+  {
+   "fact": "Coverage of the parent venue, not the cafe: 'The Bed-Stuy Mansion Fueling New York's Underground Scene', Rolling Stone; author and date not found",
+   "source": "https://www.rollingstone.com/music/music-features/the-hancock-new-york-venue-bed-stuy-1235094149/ (search result only)"
+  },
+  {
+   "fact": "The Infatuation has a blurb, but search says its writer had not visited yet, so it is not a review. Not opened, as instructed.",
+   "source": "WebSearch results"
+  },
+  {
+   "fact": "City record: HANCOCK CAFE, 176 Rivington Street, 10002, Coffee/Tea. Only inspection date is Jun 29 2026 (pre-permit, non-operational), score 42, grade 'N' (not yet graded). There is no letter grade to show.",
+   "source": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?camis=50186933 (read directly)"
+  },
+  {
+   "fact": "The same dataset also still lists another business, BABYSIPS (camis 50164893), at 176 Rivington Street, so a city-data list could show two cafes at this address",
+   "source": "https://data.cityofnewyork.us/resource/43nn-pn8j.json (read directly)"
+  },
+  {
+   "fact": "One customer comment on corner.inc complains of a small iced latte with oat milk at almost $9",
+   "source": "https://www.corner.inc/place/pM6MEVPJ1WfV (search result only)"
+  }
+ ],
+ "notes": "Read directly: the EV Grieve post, EV Grieve search and label pages, and NYC Open Data (inspections and street centerlines). Everything marked 'search result only' comes from WebSearch summaries of pages I did not open, so exact wording there should be treated with care; those summaries sometimes missed or contradicted each other on small points. Yelp and The Infatuation appeared in some general search results; I did not open them, and no claim rests on them alone. Two address oddities: coffeeklats.ch gives 172 Rivington, which another listing gives as Black Cat Coffee; EV Grieve, the city and the cafe's own site all say 176. Weekend hours are the one claim with real disagreement. No project files were changed; working files are in /tmp/claude-0/s/912207872876/scratchpad/hancock."
+}

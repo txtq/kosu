@@ -32,6 +32,8 @@ C = A + [c for c in city if c['id'].startswith('nyc-') and not any(same(p, c) fo
 # Edan, Dec 22, 2026: "remove cafes like starbucks and dunkin. corporate chains like that ... other chains are allowed"
 BIG = load('corporate.json'); plain = lambda t: ' ' + re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode().replace("'", '')).strip() + ' '
 out = [c['name'] for c in C if any(f' {b} ' in plain(c['name']) for b in BIG)]; C = [c for c in C if c['name'] not in set(out)]; print(len(out), 'corporate chain shops left out')
+# places nobody can walk into (staff canteens, closed campuses, boats) and second copies, each looked up twice: id, name and reason in data/not-cafes.json
+NOT = load('not-cafes.json'); C = [c for c in C if c['id'] not in NOT]
 # Edan, Dec 22, 2026: no Staten Island in the app. Its cafes stay in data/, so this one line brings them back
 OUT = {'Staten Island'}; P, C = ([c for c in L if c['boro'] not in OUT] for L in (P, C)); stations = [x for x in stations if not (x[0] < -74.05 and x[1] < 40.65)]
 # a note to ourselves must never be shown as if a reviewer had said it

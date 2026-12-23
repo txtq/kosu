@@ -1,0 +1,690 @@
+{
+ "proposed": [
+  {
+   "id": "nyc-50163305",
+   "name": "Accenture Water St.",
+   "addr": "55 Water Street",
+   "why": "Company office cafe",
+   "evidence": "The city licence is in the consulting firm's own name. A web search found no public cafe by this name at 55 Water Street. It also did not confirm an Accenture office there, so this rests on the licence name and the task's own example."
+  },
+  {
+   "id": "nyc-50163793",
+   "name": "Ernst & Young - 8th Floor",
+   "addr": "1 Manhattan West",
+   "why": "Company office cafe on an upper floor",
+   "evidence": "City inspection data (43nn-pn8j) also lists 'ERNST & YOUNG - 10TH FLOOR' at this address. The name gives the firm and an office floor. Not checked against a second source."
+  },
+  {
+   "id": "nyc-50116702",
+   "name": "Ernst And Young",
+   "addr": "401 9 Avenue",
+   "why": "Company office cafe",
+   "evidence": "City inspection data lists four separate Ernst & Young food licences at 401 9 Avenue, which fits in-house staff dining. Not checked against a second source."
+  },
+  {
+   "id": "nyc-50188583",
+   "name": "Wells Fargo Coffee Bar",
+   "addr": "20 Hudson Yards",
+   "why": "Bank staff coffee bar",
+   "evidence": "KPF and ConnectCRE describe Wells Fargo's own offices at 20 Hudson Yards with an employee food hall and an all-day coffee bar (kpf.com/news/wells-fargo-announces-new-office-space-at-20-hudson-yards). City data also lists 'WELLS FARGO FOOD HALL' there."
+  },
+  {
+   "id": "nyc-50079833",
+   "name": "Amazon Cafeteria",
+   "addr": "450 West 33 Street",
+   "why": "Staff cafeteria",
+   "evidence": "The building is 5 Manhattan West, where Amazon leases about 360,000 sq ft of offices (commercialobserver.com, Sept 2017). A state WARN filing lists the address as Amazon site JFK19, and city data has a second licence there called 'JFK19 FL 12'."
+  },
+  {
+   "id": "nyc-50143415",
+   "name": "Mezze Barista Bar @ Pfizer",
+   "addr": "66 Hudson Blvd East",
+   "why": "Staff coffee bar inside Pfizer's offices",
+   "evidence": "City data shows the same phone for this, 'PFIZER CAFE' and 'EXECUTIVE DINING ROOM 9TH FL' at the same address. CoStar names Pfizer as a tenant of the tower."
+  },
+  {
+   "id": "nyc-50143432",
+   "name": "Cafe Connect 8th Floor",
+   "addr": "66 Hudson Blvd East",
+   "why": "Pfizer staff cafe on the 8th floor",
+   "evidence": "City data gives it the same phone as 'PFIZER CAFE', 'MEZZE BARISTA BAR @ PFIZER' and 'EXECUTIVE DINING ROOM 9TH FL' at the same address."
+  },
+  {
+   "id": "nyc-50131267",
+   "name": "D & P 44th Floor Coffee Bar/Market",
+   "addr": "66 Hudson Blvd East",
+   "why": "Law firm staff cafe on the 44th floor",
+   "evidence": "D & P matches Debevoise & Plimpton, whose headquarters is at 66 Hudson Boulevard, reported on floors 40 to 52 (debevoise.com, Jan 2023). City data also lists D & P licences for the 51st and 52nd floors. The phone is shared with licences such as 'GOOGLE EMPLOYEE CAFETERIA/CAFE'."
+  },
+  {
+   "id": "nyc-50130302",
+   "name": "Moody's 52nd Floor Coffee Bar",
+   "addr": "250 Greenwich Street",
+   "why": "Company office cafe on the 52nd floor",
+   "evidence": "7 World Trade Center is an office tower where Moody's leased 15 floors (Wikipedia, 7 World Trade Center). City data also lists 'MOODY'S CAFETERIA' at the address."
+  },
+  {
+   "id": "nyc-50181699",
+   "name": "Aon",
+   "addr": "165 Broadway",
+   "why": "Company office cafe",
+   "evidence": "165 Broadway is One Liberty Plaza, where Aon has its New York office. A design write-up describes a client and employee arrival lounge with a barista area (officesnapshots.com/2019/10/21/aon-offices-new-york-city)."
+  },
+  {
+   "id": "nyc-50170257",
+   "name": "The Fitch Coffee Bar",
+   "addr": "33 Whitehall Street",
+   "why": "Company office cafe",
+   "evidence": "Fitch Ratings leases about 180,500 sq ft at 33 Whitehall (globest.com, July 2012). In city data its phone is shared with more than 60 licences, including JPMorgan's canteens at 270 Park, Standard Chartered and Kirkland & Ellis, which points to a contract caterer."
+  },
+  {
+   "id": "nyc-50072096",
+   "name": "Ny Life 34th Floor Coffee Shop",
+   "addr": "51 Madison Avenue",
+   "why": "Company office cafe on the 34th floor",
+   "evidence": "51 Madison is New York Life's headquarters. City data gives it the same phone as 'N.Y. LIFE EXECUTIVE DINING ROOM', and Aramark runs a New York Life 'Home Office' cafe site (newyorklife.aramarkcafe.com)."
+  },
+  {
+   "id": "nyc-40483729",
+   "name": "Cafe Madison",
+   "addr": "51 Madison Avenue",
+   "why": "New York Life staff cafe",
+   "evidence": "City data gives it the same address and phone as 'N.Y. LIFE EXECUTIVE DINING ROOM' and 'NY LIFE 34th FLOOR COFFEE SHOP'. Aramark's New York Life home-office cafe page lists 51 Madison, suite 2B. A search found no public cafe of this name there."
+  },
+  {
+   "id": "nyc-50159467",
+   "name": "5th Avenue Terrace (2nd Floor)",
+   "addr": "114 5 Avenue",
+   "why": "Office amenity inside Capital One's workplace",
+   "evidence": "Capital One occupies floors 2 to 7 (nyrej.com, 2022). Its architect describes a 2nd-floor staff amenity space with a barista bar (hlw.com/project/capital-one-114-5th). No source uses the name '5th Avenue Terrace'; the match is by floor and address."
+  },
+  {
+   "id": "nyc-50163201",
+   "name": "Mastercard",
+   "addr": "150 5 Avenue",
+   "why": "Company office cafe",
+   "evidence": "Mastercard leased all of 150 Fifth Avenue as its tech hub (globest.com, 30 Nov 2017). The licence is in the company's name."
+  },
+  {
+   "id": "nyc-50060759",
+   "name": "Metlife Coffee Bar",
+   "addr": "200 Park Avenue",
+   "why": "MetLife staff dining",
+   "evidence": "City data gives it the same phone as 'MARKET PLACE (METLIFE)' at the address. The sister 'MET LIFE JUICE & SMOOTHIE BAR' shares a phone with 'GOOGLE EMPLOYEE CAFETERIA/CAFE' and Bloomberg's canteens. Listings of the building's public food options name Jack's and Black Seed Bagels, not this. No source states the access rule directly."
+  },
+  {
+   "id": "nyc-50172003",
+   "name": "Coffee Bar",
+   "addr": "270 Park Avenue",
+   "why": "JPMorgan headquarters staff food hall",
+   "evidence": "270 Park is JPMorgan's headquarters, with a 19-restaurant food hall for its staff (finance.yahoo.com, 'What's on the menu at JPMorgan's new headquarters'). City data shows it inspected on 1 Apr 2026 with the hall's other counters, under the same phone."
+  },
+  {
+   "id": "nyc-50171994",
+   "name": "The Corner",
+   "addr": "270 Park Avenue",
+   "why": "JPMorgan headquarters staff food hall",
+   "evidence": "Same building and phone as the other JPMorgan food hall counters in city data, inspected together on 1 Apr 2026. The hall is reported as an employee amenity (finance.yahoo.com, 'What's on the menu at JPMorgan's new headquarters')."
+  },
+  {
+   "id": "nyc-50172022",
+   "name": "Grace Farms Kiosk",
+   "addr": "270 Park Avenue",
+   "why": "Kiosk inside JPMorgan's headquarters",
+   "evidence": "City data gives it the same phone as 'MORGAN'S' (the staff pub) and 'Client Center' at 270 Park. Press reports describe the building's food outlets as staff amenities. No source mentions this kiosk by name."
+  },
+  {
+   "id": "nyc-50078668",
+   "name": "Brooklyn Roasting Coffee Bar (Pwc)",
+   "addr": "300 Madison Avenue",
+   "why": "Company office cafe",
+   "evidence": "The licence name says PwC, and city data also lists 'PRICE WATERHOUSE CAFETERIA' at 300 Madison Avenue."
+  },
+  {
+   "id": "nyc-50115682",
+   "name": "Deutsche Bank Trader Cafe",
+   "addr": "10 Columbus Circle",
+   "why": "Bank staff cafe for traders",
+   "evidence": "Deutsche Bank's US headquarters fills 15 floors of the tower (stobuildinggroup.com). City data gives this licence the same phone as '10TH FL CATERING' at the address."
+  },
+  {
+   "id": "nyc-50115683",
+   "name": "Deutsche Trader Cafe",
+   "addr": "10 Columbus Circle",
+   "why": "Bank staff cafe for traders, and a near-duplicate of the entry above",
+   "evidence": "City data shows the same address, phone and inspection date (17 Oct 2025) as 'DEUTSCHE BANK TRADER CAFE'."
+  },
+  {
+   "id": "nyc-50117510",
+   "name": "Bnp Paribas Coffee Bar",
+   "addr": "787 7 Avenue",
+   "why": "Bank staff coffee bar",
+   "evidence": "BNP Paribas's own release on its redesigned headquarters at 787 Seventh lists a coffee bar and dining areas for the workplace (usa.bnpparibas, June 2022). City data gives it the same phone as 'BNPP EXECUTIVE DINING'."
+  },
+  {
+   "id": "nyc-50158686",
+   "name": "Cafe @ The Terrace",
+   "addr": "40 West 57 Street",
+   "why": "Tenant-only building amenity",
+   "evidence": "The owner, LeFrak, turned the second floor into a tenants' amenity centre with a cafe and a terrace over 57th Street (nyrej.com/print/51633 and connectcre.com, 2024)."
+  },
+  {
+   "id": "nyc-50122285",
+   "name": "Moelis & Company Kitchen",
+   "addr": "399 Park Avenue",
+   "why": "Company office kitchen",
+   "evidence": "The licence is for the investment bank's own kitchen, by name. City data lists a similar in-house licence at the address, 'BLUE OWL CAFE'. Not checked against a second source."
+  },
+  {
+   "id": "nyc-50160272",
+   "name": "Aramark Services (Chubb)",
+   "addr": "550 Madison Avenue",
+   "why": "Contract caterer running an insurer's staff dining",
+   "evidence": "Chubb is the building's anchor tenant with 10 floors (therealdeal.com, 18 Nov 2021). The licence names the caterer Aramark and the client Chubb."
+  },
+  {
+   "id": "nyc-50188040",
+   "name": "Morgan Broadway Coffee Bar",
+   "addr": "1585 Broadway",
+   "why": "Morgan Stanley staff coffee bar",
+   "evidence": "City data lists five Morgan Stanley licences at 1585 Broadway, including '8TH FLOOR CAFE' and '2ND FLOOR BISTRO'. This one is classed as a cafeteria in the app's own data. Not checked against a second source."
+  },
+  {
+   "id": "nyc-50122366",
+   "name": "The Hub @ Sheppard Mullin",
+   "addr": "30 Rockefeller Plaza",
+   "why": "Law firm office cafe",
+   "evidence": "The licence name places it inside the law firm Sheppard Mullin at 30 Rockefeller Plaza. Not checked against a second source."
+  },
+  {
+   "id": "nyc-50121348",
+   "name": "Royal Bank Of Canada: For The World",
+   "addr": "200 Vesey Street",
+   "why": "Bank staff cafe",
+   "evidence": "RBC leases about 400,000 sq ft of offices at 200 Vesey (commercialobserver.com, Feb 2017). The licence is in the bank's name, and no public cafe of this name was found."
+  },
+  {
+   "id": "nyc-50062503",
+   "name": "3rd Floor Coffee Bar",
+   "addr": "200 West Street",
+   "why": "Goldman Sachs staff coffee bar",
+   "evidence": "200 West Street is Goldman Sachs's headquarters. Bloomberg (13 Mar 2017) reported a redesign of its third floor with a coffee bar. City data lists two 'GOLDMAN SACHS' licences at the address."
+  },
+  {
+   "id": "nyc-50150010",
+   "name": "Blue Bar",
+   "addr": "1 Madison Avenue",
+   "why": "Bar inside IBM's office",
+   "evidence": "The Blue Bar is on the second floor of IBM's flagship office, a coffee bar by day, and one article says it is mainly for IBM's clients and partners (commercialobserver.com, Sept 2024; design-milk.com)."
+  },
+  {
+   "id": "nyc-50157737",
+   "name": "Revive",
+   "addr": "711 5 Avenue",
+   "why": "Private members' club",
+   "evidence": "CORE club's page lists 'Revive Bar' on floor 16, 'Leo's Speakeasy' on 17 and 'Restaurant 555' on 18 (thecoreclub.com/nyc). City data has Revive, Leo's and Restaurant 555 at 711 5 Avenue under one phone."
+  },
+  {
+   "id": "nyc-40639261",
+   "name": "104-01 Foster Avenue Coffee Shop(Ups)",
+   "addr": "10401 Foster Avenue",
+   "why": "Staff canteen at a UPS depot",
+   "evidence": "The licence name says UPS. Documented (Aug 2022) and News 12 describe the UPS warehouse on Foster Avenue in Canarsie, with 596 workers. No source mentions the coffee shop itself."
+  },
+  {
+   "id": "nyc-50081739",
+   "name": "Joe Coffee Company",
+   "addr": "2950 Broadway",
+   "why": "On Columbia's closed campus, ID needed",
+   "evidence": "Joe's own page for Pulitzer Hall says a valid Columbia University ID is required to visit (joecoffeecompany.com/pages/columbia-pulitzer-hall, read through search). Joe at 645 West 130 Street is open to the public and stays."
+  },
+  {
+   "id": "nyc-50054967",
+   "name": "Joe Coffee",
+   "addr": "2960 Broadway",
+   "why": "On Columbia's closed campus, ID needed",
+   "evidence": "Joe's own page for Dodge Hall says a valid Columbia University ID is required (joecoffeecompany.com/pages/columbia-dodge-hall, read through search)."
+  },
+  {
+   "id": "nyc-41556791",
+   "name": "Joe Coffee",
+   "addr": "550 West 120 Street",
+   "why": "Inside a Columbia building, ID needed",
+   "evidence": "Joe's own page for the Northwest Corner Building says a valid Columbia University ID is required to visit (joecoffeecompany.com/pages/columbia-northwest-corner-building, read through search)."
+  },
+  {
+   "id": "nyc-50071449",
+   "name": "Uris Blue Java (Columbia University)",
+   "addr": "3022 Broadway",
+   "why": "On Columbia's closed campus",
+   "evidence": "Columbia Public Safety lists the Morningside campus as 'ID Only', open to ID holders and registered guests (publicsafety.columbia.edu/node/1072, Fall 2026). Uris is on that campus. Neighbours can register for a pass, but nobody can just walk in."
+  },
+  {
+   "id": "nyc-40991543",
+   "name": "Blue Java Coffee Bar - Butler Library",
+   "addr": "535 West 114 Street",
+   "why": "Library cafe on Columbia's closed campus",
+   "evidence": "Same 'ID Only' campus rule (publicsafety.columbia.edu/node/1072, Fall 2026). Butler is Columbia's main library on that campus. No page gives a separate rule for the cafe."
+  },
+  {
+   "id": "nyc-50009442",
+   "name": "Nous Espresso Bar - Columbia University",
+   "addr": "1150 Amsterdam Avenue",
+   "why": "Inside a Columbia graduate student centre, ID needed",
+   "evidence": "Columbia's graduate school says Nous is in the Graduate Student Center, 301 Philosophy Hall, which is entered with a Columbia ID card (gsas.columbia.edu/content/graduate-student-center, Summer 2026 hours)."
+  },
+  {
+   "id": "nyc-40710951",
+   "name": "Lenfest Cafe - Jerome Green Hall",
+   "addr": "435 West 116 Street",
+   "why": "Inside Columbia Law School, guest list only",
+   "evidence": "The Law School says people from outside must be put on a guest list by a member of the school to enter Jerome Greene Hall (finance-admin.law.columbia.edu/content/guest-access). The page does not mention the cafe itself."
+  },
+  {
+   "id": "nyc-50137347",
+   "name": "Everett Cafe - Columbia University",
+   "addr": "501 West 121 Street",
+   "why": "Inside Teachers College, not open to the public",
+   "evidence": "Teachers College says its academic buildings are generally not open to the public, except for public events or as a guest (tc.columbia.edu/publicsafety/services/visitor-access-to-the-tc-campus). The cafe is on the first floor of Zankel."
+  },
+  {
+   "id": "nyc-50050878",
+   "name": "Columbia University Baker Athletics Complex, Stand #3",
+   "addr": "533 West 218 Street",
+   "why": "Snack stand at a sports ground, not a cafe",
+   "evidence": "City data lists Stands #1, #2 and #3 at the athletics complex. This one was last inspected on 28 Sept 2019, and its inspections all fall between late September and mid November."
+  },
+  {
+   "id": "nyc-50093239",
+   "name": "Barnard College - Liz's Place",
+   "addr": "3009 Broadway",
+   "why": "On a campus closed to the public",
+   "evidence": "Barnard says its campus is restricted to people with a valid Barnard ID and visitors who have been granted access (barnard.edu/campus-access, undated). The spring 2026 campus map puts Liz's Place in the Diana Center."
+  },
+  {
+   "id": "nyc-50169166",
+   "name": "Mbj Food Services",
+   "addr": "500 Grand Concourse",
+   "why": "College canteen run by a catering contractor",
+   "evidence": "This is Hostos Community College. MBJ publishes its student menu and catering list there. The college catalog limits building access to staff, students and visitors on official college business, with ID turnstiles (hostos.catalog.cuny.edu, policies on use of facilities)."
+  },
+  {
+   "id": "nyc-50175825",
+   "name": "Bk Campus Eats",
+   "addr": "2900 Bedford Avenue",
+   "why": "Canteen on Brooklyn College's gated campus",
+   "evidence": "A college notice says that from 12 May 2025 the campus is open only to staff and students with a Brooklyn College ID (employees.brooklyn.edu/2025/05/11). Other pages describe visitor passes for people with ID and a legitimate reason to be there, so the exact rule today is not certain. Either way it is not walk-in."
+  },
+  {
+   "id": "nyc-50128068",
+   "name": "Kingsbrew Coffee Company (Kingsbourgh Community College)",
+   "addr": "2001 Oriental Boulevard",
+   "why": "Coffee bar on a controlled college campus",
+   "evidence": "Kingsborough's access policy admits visitors on official business with photo ID, and only to the areas they were cleared for (kingsborough.edu/campus_security/college-access-id-policy.html). Kingsbrew is in the MAC building on campus."
+  },
+  {
+   "id": "nyc-50071847",
+   "name": "Circle Line Liberty (Sat And Sun In Fall)",
+   "addr": "83 W 42nd St",
+   "why": "Snack bar on a sightseeing cruise, not a cafe",
+   "evidence": "Circle Line sells a Liberty Midtown cruise from Pier 83 with a snack bar on board during the trip (circleline.com/about/onboard-dining; tripster.com). Last inspected 30 July 2024. You need a cruise ticket."
+  },
+  {
+   "id": "nyc-50071845",
+   "name": "Circle Line Staten Island",
+   "addr": "83 W 42nd St @ Hudson River",
+   "why": "Snack bar on a sightseeing boat, not a cafe",
+   "evidence": "City data lists it with the same operator phone as 'CIRCLE LINE LIBERTY' and next to 'CIRCLE LINE: BRONX' at Pier 83. Circle Line's food service is on board its cruises (circleline.com/about/onboard-dining). No source describes this boat by name."
+  },
+  {
+   "id": "nyc-41383227",
+   "name": "La Nazionale Soccer Club",
+   "addr": "80-13 Myrtle Avenue",
+   "why": "A soccer club's premises, not a public cafe",
+   "evidence": "The app's own map data classes it as a soccer club. A US Attorney release from Aug 2022 names it as a club where a gambling room was alleged to run (justice.gov/usao-edny). No listing of a public cafe was found. Whether it is members-only is not confirmed."
+  },
+  {
+   "id": "nyc-50059783",
+   "name": "Sports Club Of Glendale",
+   "addr": "74-03 Myrtle Avenue",
+   "why": "A sports club's premises, not a public cafe",
+   "evidence": "The same Aug 2022 US Attorney case names the Glendale Sports Club at 74-03 Myrtle Avenue as a place where a gambling room was alleged to run (justice.gov/usao-edny; qns.com). No listing of a public cafe was found. Whether it is members-only is not confirmed."
+  },
+  {
+   "id": "nyc-41487602",
+   "name": "The Cafe At Bob",
+   "addr": "517 East 117 Street",
+   "why": "Free snack corner in a furniture shop, not a real cafe",
+   "evidence": "517 East 117 Street is Bob's Discount Furniture in East River Plaza (mybobs.com/store/new-york/manhattan). Listings say its stores offer shoppers free coffee, cookies, ice cream and candy. The link between 'Bob' and the shop is by name and address."
+  },
+  {
+   "id": "nyc-50178341",
+   "name": "Vivi Bubble Tea",
+   "addr": "5002 5 Avenue",
+   "why": "Duplicate of nyc-50043236",
+   "evidence": "Same name, address and phone in the app's data; two city licences for one shop. This is the newer one, with no grade yet. The one kept has grade A and was inspected later, on 23 Apr 2026."
+  },
+  {
+   "id": "nyc-50109387",
+   "name": "Chun Yang Tea",
+   "addr": "6016 8 Avenue",
+   "why": "Duplicate of nyc-50182217",
+   "evidence": "Same name, address and phone in the app's data. This older licence was last inspected on 4 Aug 2025. The newer one had its opening inspection on 18 Nov 2026, so that one is kept."
+  },
+  {
+   "id": "nyc-50072658",
+   "name": "Coco",
+   "addr": "40-24 College Point Boulevard",
+   "why": "Duplicate of nyc-50192844 (Coco Bubble Tea)",
+   "evidence": "Same brand, same mall address and same shop phone in the app's data. This older licence was last inspected on 8 Nov 2025. The newer one had its opening inspection on 28 Oct 2026. The two licences list different owner phones, which fits a change of owner."
+  },
+  {
+   "id": "nyc-50130506",
+   "name": "Sweetea",
+   "addr": "167 Madison Avenue",
+   "why": "Duplicate of nyc-50180815 (Sweetea, 28 East 33 Street)",
+   "evidence": "Same name, website and phone in the app's data, on the same corner about 24 m apart. The city closed this licence on 28 Jan 2026, and the 28 East 33 Street licence passed its pre-opening re-inspection on 13 Feb 2026."
+  },
+  {
+   "id": "nyc-50107164",
+   "name": "Blu Real Estate Cafe",
+   "addr": "120 Riverside Boulevard",
+   "why": "Duplicate of nyc-50193658 (Blu Cafe)",
+   "evidence": "One small cafe shares a room with the Blu real estate office at this address (westsiderag.com, 12 Apr 2012). The newer 'BLU CAFE' licence had a pre-opening inspection on 23 Oct 2026, two weeks after this one's last inspection, so that one is kept."
+  },
+  {
+   "id": "nyc-50088869",
+   "name": "3 Coffee",
+   "addr": "30-27 Steinway Street",
+   "why": "Duplicate of the hand-picked entry 3coffee-roasters",
+   "evidence": "The hand-picked ':3Coffee Roasters' is at the same address, 30-27 Steinway St in Astoria. City data has only one coffee licence at that address."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "nyc-50163305",
+   "remove": true,
+   "why": "Holds. Licence is in Accenture's name; no public cafe of this name found. City data shows it inspected the same day (20 Oct 2026) as Cafe 55 in the same tower, which listings describe as tenants only. An Accenture office there was not confirmed."
+  },
+  {
+   "id": "nyc-50163793",
+   "remove": true,
+   "why": "Holds. City data has matching EY licences for the 8th and 10th floors at 1 Manhattan West, both inspected 5 Nov 2026. An upper-floor firm cafe, not walk-in."
+  },
+  {
+   "id": "nyc-50116702",
+   "remove": true,
+   "why": "Holds. City data lists four Ernst & Young licences at 401 9 Avenue, two sharing a caterer-style phone. Nothing suggests a public cafe."
+  },
+  {
+   "id": "nyc-50188583",
+   "remove": true,
+   "why": "Holds. City data shows it with the same phone and inspection date (29 Jul 2026) as Wells Fargo Food Hall, plus a WF 20HY Catering licence. Staff dining."
+  },
+  {
+   "id": "nyc-50079833",
+   "remove": true,
+   "why": "Holds. Named as Amazon's cafeteria, with a second licence, JFK19 FL 12, at the same address. No sign of public access."
+  },
+  {
+   "id": "nyc-50143415",
+   "remove": true,
+   "why": "Holds. Same phone as Pfizer Cafe and the 9th-floor Executive Dining Room in city data; inside Pfizer's offices."
+  },
+  {
+   "id": "nyc-50143432",
+   "remove": true,
+   "why": "Holds. 8th floor, and the same phone as Pfizer Cafe and the 9th-floor Executive Dining Room in city data."
+  },
+  {
+   "id": "nyc-50131267",
+   "remove": true,
+   "why": "Holds. 44th floor of an office tower, with sister D & P licences on floors 51 and 52. Not walk-in."
+  },
+  {
+   "id": "nyc-50130302",
+   "remove": true,
+   "why": "Holds. 52nd-floor Moody's office coffee bar; Moody's Cafeteria is licensed at the same address."
+  },
+  {
+   "id": "nyc-50181699",
+   "remove": true,
+   "why": "Holds. Licence is in Aon's own name at its office building; no public cafe of that name found in the city data."
+  },
+  {
+   "id": "nyc-50170257",
+   "remove": true,
+   "why": "Holds. Named for Fitch at its office address, with the same phone as Wells Fargo's and JPMorgan's in-house catering licences in city data."
+  },
+  {
+   "id": "nyc-50072096",
+   "remove": true,
+   "why": "Holds. 34th floor of New York Life's headquarters, same phone as its Executive Dining Room."
+  },
+  {
+   "id": "nyc-40483729",
+   "remove": true,
+   "why": "Holds. Same phone as New York Life's Executive Dining Room and 34th-floor shop. Search found only Aramark's New York Life home-office page (Suite 2B), no public Cafe Madison there."
+  },
+  {
+   "id": "nyc-50159467",
+   "remove": true,
+   "why": "Holds on balance. A second-floor licence in an office building; the proposer's sources put a Capital One staff barista bar on that floor. No public listing found, though the name match is by floor and address only."
+  },
+  {
+   "id": "nyc-50163201",
+   "remove": true,
+   "why": "Holds. Licence is in Mastercard's name at a building it leases whole; nothing suggests public access."
+  },
+  {
+   "id": "nyc-50060759",
+   "remove": true,
+   "why": "Holds on balance. Same phone as Market Place (MetLife) in city data, and Compass runs MetLife staff cafes with a 200 Park tab. Reports on the building's public food name Jack's and Black Seed, not this. No source states the access rule."
+  },
+  {
+   "id": "nyc-50172003",
+   "remove": true,
+   "why": "Holds. Same phone and inspection date (1 Apr 2026) as the counters of JPMorgan's in-house food hall. The public outlet at 270 Park is the separate Grace Farms cafe on the plaza."
+  },
+  {
+   "id": "nyc-50171994",
+   "remove": true,
+   "why": "Holds. Press coverage puts The Corner on the 14th floor of JPMorgan's headquarters, so it is not walk-in."
+  },
+  {
+   "id": "nyc-50172022",
+   "remove": false,
+   "why": "Refuted. Grace Farms and Restaurant Associates announced their cafe is open to the public in the public plaza at the base of 270 Park (48th St and Madison), Mon-Fri 7am-4pm (designforfreedom.org). JPMorgan's dining site has a matching Madison Ave Kiosk page serving Grace Farms coffee. Keep; that page listed hours as coming soon."
+  },
+  {
+   "id": "nyc-50078668",
+   "remove": true,
+   "why": "Holds. Licence name says PwC and the firm's cafeteria is licensed at the same address."
+  },
+  {
+   "id": "nyc-50115682",
+   "remove": true,
+   "why": "Holds. Trader cafe inside Deutsche Bank's offices; same phone as the 10th-floor catering licence."
+  },
+  {
+   "id": "nyc-50115683",
+   "remove": true,
+   "why": "Holds. Same phone and dates as the other Deutsche trader cafe; inside the bank's offices."
+  },
+  {
+   "id": "nyc-50117510",
+   "remove": true,
+   "why": "Holds. Same phone as BNPP Executive Dining at the bank's headquarters."
+  },
+  {
+   "id": "nyc-50158686",
+   "remove": true,
+   "why": "Holds. ConnectCRE and NYREJ describe the second floor of 40 West 57th as a tenants' amenity centre with a cafe and terrace over 57th Street. No source shows public access."
+  },
+  {
+   "id": "nyc-50122285",
+   "remove": true,
+   "why": "Holds. The investment bank's own office kitchen, by name; nothing suggests a public cafe."
+  },
+  {
+   "id": "nyc-50160272",
+   "remove": true,
+   "why": "Holds. A contract caterer's licence naming its client, Chubb. The building's public coffee shop is Black Fox, licensed separately."
+  },
+  {
+   "id": "nyc-50188040",
+   "remove": true,
+   "why": "Holds. Same phone as Morgan Stanley's 2nd Floor Bistro, EDR and Meeting Rooms licences at 1585 Broadway."
+  },
+  {
+   "id": "nyc-50122366",
+   "remove": true,
+   "why": "Holds. Name places it inside the law firm Sheppard Mullin's offices; no public listing seen."
+  },
+  {
+   "id": "nyc-50121348",
+   "remove": true,
+   "why": "Holds. Licence is in RBC's name at the building where it leases about 400,000 sq ft. Search found no public cafe of this name."
+  },
+  {
+   "id": "nyc-50062503",
+   "remove": true,
+   "why": "Holds. Third floor of Goldman Sachs's headquarters, alongside two Goldman Sachs licences."
+  },
+  {
+   "id": "nyc-50150010",
+   "remove": true,
+   "why": "Holds. Commercial Observer describes the Blue Bar inside IBM's office at One Madison, and city data gives it the same phone as the in-house Cafeteria. No source says the public can enter."
+  },
+  {
+   "id": "nyc-50157737",
+   "remove": true,
+   "why": "Holds. Same phone as Leo's and Restaurant 555 at 711 5 Avenue, which the proposer's source lists as CORE members' club venues."
+  },
+  {
+   "id": "nyc-40639261",
+   "remove": true,
+   "why": "Holds. Licence name says UPS at a depot address; no public listing. The shop itself is not described anywhere."
+  },
+  {
+   "id": "nyc-50081739",
+   "remove": true,
+   "why": "Holds. Pulitzer Hall is on Columbia's Morningside campus, listed as ID holders and approved guests only in autumn 2026. My search did not confirm the ID line on Joe's own Pulitzer page, but the campus rule is enough."
+  },
+  {
+   "id": "nyc-50054967",
+   "remove": true,
+   "why": "Holds. Joe's own Dodge Hall page says a valid Columbia University ID is required to visit."
+  },
+  {
+   "id": "nyc-41556791",
+   "remove": true,
+   "why": "Holds. A listing also says a Columbia ID is needed, and Columbia names Northwest Corner among entrances needing card access."
+  },
+  {
+   "id": "nyc-50071449",
+   "remove": true,
+   "why": "Holds. Uris is on the ID-only Morningside campus. Guest access was widened on 8 Sept 2026, but only for approved, registered guests."
+  },
+  {
+   "id": "nyc-40991543",
+   "remove": true,
+   "why": "Holds. Inside Butler Library on the ID-only campus; Columbia says libraries also need card access."
+  },
+  {
+   "id": "nyc-50009442",
+   "remove": true,
+   "why": "Holds. Columbia's graduate school says the centre that houses Nous is entered with a Columbia ID card."
+  },
+  {
+   "id": "nyc-40710951",
+   "remove": true,
+   "why": "Holds. The cafe is on the third floor of Jerome Greene Hall, and outside guests must be put on a Law School guest list to enter."
+  },
+  {
+   "id": "nyc-50137347",
+   "remove": true,
+   "why": "Holds. Teachers College says its academic buildings and dining hall are generally not open to the public except for events or as a guest. No page gives the cafe a separate rule."
+  },
+  {
+   "id": "nyc-50050878",
+   "remove": true,
+   "why": "Holds. A stadium stand; Stands #1 and #2 are classed as hot dogs, and none has been inspected since 28 Sept 2019."
+  },
+  {
+   "id": "nyc-50093239",
+   "remove": true,
+   "why": "Holds. Barnard says campus is restricted to Barnard ID holders and visitors granted guest access through a sponsor."
+  },
+  {
+   "id": "nyc-50169166",
+   "remove": true,
+   "why": "Holds. Hostos limits its buildings to staff, students and visitors on official college business, with ID turnstiles. A campus canteen, not walk-in."
+  },
+  {
+   "id": "nyc-50175825",
+   "remove": true,
+   "why": "Holds. Brooklyn College pages disagree on whether visitors can enter at all, but even the looser one needs photo ID and a business or educational purpose."
+  },
+  {
+   "id": "nyc-50128068",
+   "remove": true,
+   "why": "Holds. A Starbucks-serving bar inside Kingsborough's MAC building; the proposer's cited policy admits visitors only on official business. I found nothing saying the public can use it."
+  },
+  {
+   "id": "nyc-50071847",
+   "remove": true,
+   "why": "Holds. A snack bar aboard a sightseeing boat, reached only with a cruise ticket."
+  },
+  {
+   "id": "nyc-50071845",
+   "remove": true,
+   "why": "Holds. Named as a Circle Line boat licence at the pier; food service is on board cruises, not a cafe."
+  },
+  {
+   "id": "nyc-41383227",
+   "remove": false,
+   "why": "Not proven. Nobody confirms it is members-only, and the 2022 gambling case does not settle public access. City data classes it as coffee/tea. The app's map data does mark it permanently closed (last inspected 8 Aug 2025), so check it as a possible closure instead."
+  },
+  {
+   "id": "nyc-50059783",
+   "remove": false,
+   "why": "Not proven. No source says it is members-only or that the public is turned away; the 2022 gambling case does not show that. Licensed as coffee/tea and graded A on 2 Jun 2026, so still operating. No public cafe listing found either."
+  },
+  {
+   "id": "nyc-41487602",
+   "remove": true,
+   "why": "Holds. 517 East 117 Street is Bob's Discount Furniture, whose store page lists complimentary cookies, coffee, candy and ice cream. A shopper perk, not a real cafe, though shoppers can walk in."
+  },
+  {
+   "id": "nyc-50178341",
+   "remove": true,
+   "why": "Holds. Same name, address, coordinates and listed phone as nyc-50043236, which stays. Owner phones on the two licences differ, but nothing suggests two shops."
+  },
+  {
+   "id": "nyc-50109387",
+   "remove": true,
+   "why": "Holds. Same name, address and listed phone as nyc-50182217, whose opening inspection (18 Nov 2026) came after this one's last (4 Aug 2025)."
+  },
+  {
+   "id": "nyc-50072658",
+   "remove": true,
+   "why": "Holds. Listings show one CoCo at this mall address, and nyc-50192844 is the newer licence (28 Oct 2026)."
+  },
+  {
+   "id": "nyc-50130506",
+   "remove": true,
+   "why": "Holds. Listings show Sweetea at 28 East 33 Street, the same corner, with the same site and phone in the app's data. nyc-50180815 is the newer licence and stays."
+  },
+  {
+   "id": "nyc-50107164",
+   "remove": true,
+   "why": "Holds. Several sources describe one Blu cafe sharing a space with the Blu real estate office at 120 Riverside Boulevard. nyc-50193658 is the newer licence and stays."
+  },
+  {
+   "id": "nyc-50088869",
+   "remove": true,
+   "why": "Holds. Listings put :3Coffee at 30-27 Steinway St, the same address as the hand-picked 3coffee-roasters, and city data has only one coffee licence there."
+  }
+ ]
+}
