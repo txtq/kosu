@@ -313,6 +313,7 @@ window.Quiz = (() => {
       el('header', { class: 'z-sign' }, el('div', { class: 'z-wash', 'aria-hidden': 'true' }), el('div', { class: 'z-top' }, el('button', { type: 'button', class: 'z-back', onclick: back, html: icon('back') }), el('div', { class: 'z-line', 'aria-hidden': 'true' }, ASK.map(() => el('i'))), el('button', { type: 'button', class: 'z-x', 'aria-label': 'Close the quiz', onclick: () => close(), html: icon('close') })), el('p', { class: 'z-n', 'aria-hidden': 'true' }, el('b', {}, String(K.length)), ' ', el('span', {}, 'cafes'))),
       el('div', { class: 'z-body' })), end = el('section', { class: 'z-end', 'aria-label': 'Why this cafe' }), status);
     box.addEventListener('keydown', keys);
+    if (window.ResizeObserver) { let was = 0; new ResizeObserver(() => { const h = sheet.offsetHeight; if (on && !ended && h && h !== was) { was = h; clear(); } }).observe(sheet); } // a longer question makes the sheet taller
   }
   // up and down through the answers, a number picks one, Escape goes back
   function keys(e) {

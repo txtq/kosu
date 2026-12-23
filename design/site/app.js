@@ -252,7 +252,7 @@ function whyOf(c) {
 /* One row. The name shares its line with the score and the bookmark; everything under it runs to the edge and is never cut.
    big: the first three, which also show the place: its photo, what it is like inside and its corner */
 function rowHtml(c, big) {
-  const words = wordsOf(S.q), area = W.areaOf(c), kind = W.kindOf(c), order = W.orderOf(c), room = big ? W.room(c) : '', seen = [c.name, kind, area, order, room, c.city ? c.addr : ''].join(' ');
+  const words = wordsOf(lookedFor()), area = W.areaOf(c), kind = W.kindOf(c), order = W.orderOf(c), room = big ? W.room(c) : '', seen = [c.name, kind, area, order, room, c.city ? c.addr : ''].join(' ');
   const proof = words.length ? W.proof(c, words, seen) : {}, about = order || (c.city ? W.knownOf(c) : '');
   const where = `<p class="where">${whyOf(c)}${bold(kind, words)} ${W.inn(area)}${bold(W.the(area), words)}${c.city && !(big && about) ? ', ' + bold(c.addr, words) : ''}${proof.place ? ', ' + bold(proof.place, words) : ''}</p>`;
   const say = (room ? `<p class="room">${bold(room, words)}</p>` : '') + (proof.line ? `<p class="proof">${bold(proof.line, words)}</p>` : '') + (about && !(proof.line && !order) ? `<p class="hook">${bold(order ? about : W.around(about, words), words)}</p>` : '');

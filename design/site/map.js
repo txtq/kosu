@@ -592,7 +592,7 @@ window.Atlas = (() => {
     // the plate goes left or right of the station, over it or under it: where it hides the least. Chosen once, and kept
     choose(taken) {
       taken ||= [...avoid(), ...walk.steps().slice(1), ...[...bodies.values()].filter(b => b.id === S.open || S.near.has(b.id)).map(b => { const p = onScreen(b); return b.id === S.open ? [p.x + b.to.x - 26, p.y + b.to.y - 26, p.x + 26, p.y + 8] : around(p.x, p.y, 15); }), ...(walk.b.name.aim ? [nameBox(walk.b, walk.b.side, walk.b.sx + walk.b.to.x, walk.b.sy + walk.b.to.y, 25)] : [])];
-      const away = onScreen(walk.to).x <= onScreen(walk.from).x ? 'r' : 'l', cost = s => { const q = walk.plateBox(s), out = Math.max(0, cover.left + 6 - q[0], q[2] - g.W + cover.right + 6, cover.top + 6 - q[1], q[3] - g.H + cover.bottom + 6); return out * 1.5 + taken.filter(o => cross(q, o)).length * 6 + ({ [away]: 0, t: 3, b: 3 }[s] ?? 2); };
+      const away = onScreen(walk.to).x <= onScreen(walk.from).x ? 'r' : 'l', cost = s => { const q = walk.plateBox(s), out = Math.max(0, cover.left + 12 - q[0], q[2] - g.W + cover.right + 12, cover.top + 12 - q[1], q[3] - g.H + cover.bottom + 12); return out * 1.5 + taken.filter(o => cross(q, o)).length * 6 + ({ [away]: 0, t: 3, b: 3 }[s] ?? 2); };
       walk.side = ['l', 'r', 't', 'b'].reduce((m, s) => cost(s) < cost(m) ? s : m);
     },
     paint() {

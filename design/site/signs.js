@@ -291,9 +291,9 @@ window.Signs = (() => {
   let hung = false; const here = () => faces.then(() => coming); here().then(() => { hung = true; }); // hung: faces and symbols are here, so a sign can stand in the same frame
   faces.then(() => (window.requestIdleCallback || setTimeout)(hire)); // the tile setter is at work before the first tile sign
   let uid = 0; const tall = W => Math.round(cl(188, 126 + W * .2, 280));
-  function draw(el, o) {
+  function draw(el, o, deep = false) {
     const W = Math.round(el.clientWidth); if (!W) return 0;
-    const u = cl(.72, W / 605, 1.200), v = cl(.84, W / 605, 1.100), H = tall(W), L = Math.round(24 * u), SB = Math.round(14 * u), SH = Math.round(cl(34, 42 * u, 46)), Z = H - SB - SH - 3 * u, id = 'g' + ++uid;
+    const u = cl(.72, W / 605, 1.200), v = cl(.84, W / 605, 1.100), H = tall(W), L = Math.round(24 * u), SB = deep ? Math.round(4 * cl(4.400, 5.600 * u, 6.600)) + 1 : Math.round(14 * u), SH = Math.round(cl(34, 42 * u, 46)), Z = H - SB - SH - 3 * u, id = 'g' + ++uid;
     const has = o.score != null && o.score !== '', q = MAKE[o.type]({ W, H, u, L, SB, SH, Z, v, id, rnd: dice(o.name), name: o.name, score: has }), T = o.tag || 'h2';
     const nm = `<${T} class="sg-name" aria-label="${esc(o.name)}">${set(q.F, q.wrap)}</${T}>`, sym = icon(o.symbol, q.cut) || icon('type-' + o.type, q.cut);
     const kind = `<span class="sg-kind">${sym ? `<span class="sg-sym">${sym}</span>` : ''}<span class="sg-line">${esc(o.line || '')}</span></span>`, score = has ? `<b class="sg-score" role="img" aria-label="Rated ${(+o.score).toFixed(1)} of 5">${STAR}<span>${(+o.score).toFixed(1)}</span></b>` : '';
@@ -302,10 +302,10 @@ window.Signs = (() => {
     if (o.type === 'todo') { const Q = [...el.querySelectorAll('.l')], k = Math.min(1, (W - 2 * L) / Math.max(...Q.map(l => l.offsetWidth))); for (const l of Q) { if (k < 1) { const z = parseFloat(l.style.fontSize), b = q.F.m.base; l.style.top = px(parseFloat(l.style.top) + z * (1 - k) * (b - q.F.m.cap / 2)); l.style.fontSize = z * k + 'px'; } l.style.left = px((W - l.offsetWidth) / 2); } }
     // a long line first gets a little smaller, then takes two lines. It never leaves its strip
     const ln = el.querySelector('.sg-line'), par = ln.closest('.sg-strip'), room = () => par.clientWidth - (score && par.querySelector('.sg-score') ? par.querySelector('.sg-score').offsetWidth + 12 * u : 0) - 1, kd = ln.parentNode, wide = () => { kd.style.flexShrink = 0; const w = kd.offsetWidth; kd.style.flexShrink = ''; return w; };
-    const a = wide(), b = room(); if (a > b) { const s = parseFloat(getComputedStyle(ln).fontSize), text = ln.offsetWidth, z = s * (b - (a - text)) / text; if (z >= (W < 480 ? 14.500 : 15.500)) ln.style.fontSize = z - .1 + 'px'; else { ln.classList.add('two'); kd.style.maxWidth = b + 'px'; const g = document.createRange(); g.selectNodeContents(ln); ln.style.width = Math.ceil(g.getBoundingClientRect().width / (o.type === 'cause' ? .995 : 1)) + 2 + 'px'; } }
+    const a = wide(), b = room(); if (a > b) { const s = parseFloat(getComputedStyle(ln).fontSize), text = ln.offsetWidth, z = s * (b - (a - text)) / text; if (z >= (W < 480 ? 14.500 : 15.500)) ln.style.fontSize = z - .1 + 'px'; else { if (o.type === 'tea' && !deep) return draw(el, o, true); /* two lines stand clear of the tile border */ ln.classList.add('two'); kd.style.maxWidth = b + 'px'; const g = document.createRange(); g.selectNodeContents(ln); ln.style.width = Math.ceil(g.getBoundingClientRect().width / (o.type === 'cause' ? .995 : 1)) + 2 + 'px'; } }
     el._anim = null; el._tiles = null; // a sign set again leaves an entrance that was under way
     const run = el._run = {}; let set1 = Promise.resolve();
-    if (o.type === 'tea') { const key = [W, H, o.name, devicePixelRatio].join('|'), body = el.querySelector('.laid'); if (!kept.has(key)) { if (kept.size > 6) kept.clear(); kept.set(key, lay(W, H, q.F, q.tb, [Z - 1 * u])); } set1 = kept.get(key).then(r => { if (el._run !== run) return; el._tiles = r; body.replaceChildren(r.flat); }); }
+    if (o.type === 'tea') { const key = [W, H, o.name, devicePixelRatio, deep].join('|'), body = el.querySelector('.laid'); if (!kept.has(key)) { if (kept.size > 6) kept.clear(); kept.set(key, lay(W, H, q.F, q.tb, [Z - 1 * u])); } set1 = kept.get(key).then(r => { if (el._run !== run) return; el._tiles = r; body.replaceChildren(r.flat); }); }
     return { W, set: set1 };
   }
   function sign(el, o) {
