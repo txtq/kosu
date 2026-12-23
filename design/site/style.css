@@ -138,7 +138,7 @@ button.word { height: 44px; padding-top: 4px; line-height: 36px; background: lin
 
 .ghost { position: absolute !important; left: 0; right: 0; pointer-events: none; z-index: -1 !important }
 .part { margin: 36px var(--g) 8px } .part h2 { font-size: 22px } .part .n { font-weight: 400; color: var(--dim) } .part p { color: var(--dim); padding-top: 2px } #more { min-height: 48px }
-.none { margin: 24px var(--g); display: grid; justify-items: start; gap: 6px } .none h2 { font-size: 24px; padding-top: 10px; text-wrap: balance } .none p { color: var(--dim); padding-bottom: 8px } .ways { display: flex; flex-wrap: wrap; gap: 8px } .bird svg { display: block }
+.none { margin: 24px var(--g); display: grid; justify-items: start; gap: 6px } .none h2 { overflow-wrap: anywhere; font-size: 24px; padding-top: 10px; text-wrap: balance } .none p { color: var(--dim); padding-bottom: 8px } .ways { display: flex; flex-wrap: wrap; gap: 8px } .bird svg { display: block }
 
 /* ---------------------------------------------------------------- the filter covers the list, never the search */
 .filter { position: absolute; inset: 68px auto 0 0; z-index: 4; background: #fff; display: flex; flex-direction: column }
@@ -289,3 +289,4 @@ button.word { height: 44px; padding-top: 4px; line-height: 36px; background: lin
 @keyframes nod { 0%, 100% { transform: none } 16% { transform: rotate(-9deg) } 42% { transform: rotate(15deg) } 72% { transform: rotate(-4deg) } }
 @media (max-width: 379px) { .spot .pl { font-size: 12.5px !important } .p-foot { gap: 6px } .p-foot .bar { padding: 3px 8px 0; font-size: 15px } .spot:not(.far), .spot img { width: 100px } .spot img { height: 100px } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important } }
+@media (max-width: 899px) { body.walking .atlas-up { display: none } } /* the walk needs the little room there is, and uptown is up already */

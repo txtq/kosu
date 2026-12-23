@@ -195,7 +195,10 @@
 "el-cafe-at-ora": "cafe",
 "la-gran-uruguaya": "bakery",
 "letys-bakery": "pastry",
-"kunst-coffee-haus": "cafe"
+"kunst-coffee-haus": "cafe",
+"city-league-coffee": "roastery",
+"villabate-alba": "pastry",
+"nostrand-donut-shop": "doughnut"
 },
 "fallback": {
 "specialty": "espresso",

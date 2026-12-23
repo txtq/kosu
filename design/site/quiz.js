@@ -123,7 +123,7 @@ window.Quiz = (() => {
     if (!moment || t.day !== moment.day || Math.abs(t.min - moment.min) > 14) { moment = t; CLUES.when.now = clockClues(t); points.when.now = tally('when', 'now'); lean = even(); }
   }
   // more proof of the same thing counts up to a limit; a cafe with nothing at all to do with what you came for steps back
-  const tally = (q, a) => Float64Array.from(K, k => { const x = CLUES[q][a].reduce((s, [n, has]) => s + (n && has(k) ? n : 0), 0); return WEIGHT[q] * (q === 'want' ? x < 1 ? -1.5 : Math.min(3.2, x) : Math.min(3.6, x)); }), all = q => Object.keys(points[q]);
+  const tally = (q, a) => Float64Array.from(K, k => { const x = CLUES[q][a].reduce((s, [n, has]) => s + (n && has(k) ? n : 0), 0); return WEIGHT[q] * (q === 'want' ? x < 1 ? -1.5 : x < 2 ? x - 1.4 : Math.min(3.2, x) : Math.min(3.6, x)); }), all = q => Object.keys(points[q]);
   const who = a => (a.room === 'quick' ? points.dash : points.who)[a.who];
   function sums(a) { const n = K.length, out = new Float64Array(n), A = points.want[a.want], B = who(a), C = points.room[a.room], D = points.when[a.when]; for (let i = 0; i < n; i++) out[i] = A[i] + B[i] + C[i] + D[i] + base[i]; return out; }
   const every = (a, then) => { for (const want of a.want ? [a.want] : all('want')) for (const w of a.who ? [a.who] : all('who')) for (const room of a.room ? [a.room] : all('room')) for (const when of a.when ? [a.when] : all('when')) then({ want, who: w, room, when }); };

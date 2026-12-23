@@ -160,5 +160,8 @@
 "el-cafe-at-ora": {"setting": "working flower shop", "line": "Coffee bar with seats among the flowers in a florist's shop"},
 "la-gran-uruguaya": {"sound": "lively", "setting": "football keepsakes, mate cups, flags and televisions", "line": "Busy Uruguayan bakery cafe with football on the screens"},
 "letys-bakery": {"line": "Neighborhood Italian pastry shop and cafe with loyal regulars"},
-"kunst-coffee-haus": {"seats": "two levels, small tables, outside", "setting": "plants everywhere, up to the ceiling", "line": "Two-level Bayside coffee house overgrown with plants"}
+"kunst-coffee-haus": {"seats": "two levels, small tables, outside", "setting": "plants everywhere, up to the ceiling", "line": "Two-level Bayside coffee house overgrown with plants"},
+"city-league-coffee": {"seats": "plenty, inside and out", "stay": "work", "setting": "Shea Stadium seats, bleachers, basketball planters", "line": "Basketball-themed roaster cafe with old stadium seats"},
+"villabate-alba": {"seats": "high tables outside", "stay": "quick", "setting": "ceiling painted like the Sistine Chapel", "line": "Family Sicilian pastry shop with a painted ceiling"},
+"nostrand-donut-shop": {"size": "counter", "line": "Old breakfast counter with cheap, classic doughnuts"}
 }

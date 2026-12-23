@@ -64,7 +64,7 @@ window.Core = (() => {
   const nearby = (c, n = 4) => CAFES.filter(o => o !== c).map(o => [miles(c, o), o]).sort((a, b) => a[0] - b[0]).slice(0, n).map(([d, o]) => ({ cafe: o, miles: d }));
   const place = c => c.name + ', ' + c.addr + ', ' + (c.boro === 'Manhattan' ? 'New York' : c.boro) + ', NY ' + (c.zip || '');
   const links = c => ({ google: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(place(c)), directions: 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(place(c)) });
-  const set = key => { let s; try { s = new Set(JSON.parse(localStorage.getItem(key) || '[]')); } catch (e) { s = new Set(); }
-    return { has: id => s.has(id), all: s, toggle(id) { s.has(id) ? s.delete(id) : s.add(id); try { localStorage.setItem(key, JSON.stringify([...s])); } catch (e) { /* kept in memory */ } return s.has(id); } }; };
+  const set = key => { let s; try { s = new Set(JSON.parse(localStorage.getItem(key) || '[]')); } catch (e) { s = new Set(); } let kept = true;
+    return { has: id => s.has(id), all: s, kept: () => kept, toggle(id) { s.has(id) ? s.delete(id) : s.add(id); try { localStorage.setItem(key, JSON.stringify([...s])); kept = true; } catch (e) { kept = false; /* in memory only */ } return s.has(id); } }; };
   return { GROUPS, FEATS, MOODS, BOROUGHS, CAT, CAT_GROUP, FEAT, LABEL, byId, rank, match, find, likes, skips, station, nearby, miles, fmtMiles, place, links, saved: set('nycCafesDesign.saved'), been: set('nycCafesDesign.been') };
 })();

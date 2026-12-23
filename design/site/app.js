@@ -61,7 +61,7 @@ function level(c, o) {
   return want.includes(c.cats[0]) ? 2 : c.cats.some(k => want.includes(k)) ? 1 : 0;
 }
 const inPlace = (c, where) => !where || (W.isBoro(where) ? c.boro === where : W.hoodOf(c) === where);
-const fits = (c, o, m = W.meant(o.q)) => (!o.saved || Core.saved.has(c.id)) && (!o.only || o.only.includes(c.id)) && level(c, o) > 0 && inPlace(c, o.where) && found(c.hay, m.words) && o.feats.every(f => W.has(c, f)) && m.feats.every(f => W.has(c, f));
+const fits = (c, o, m = W.meant(o.q)) => (!o.saved || Core.saved.has(c.id)) && (!o.only || o.only.includes(c.id)) && level(c, o) > 0 && inPlace(c, o.where) && W.hit(c, m) && o.feats.every(f => W.has(c, f)) && m.feats.every(f => W.has(c, f));
 // how many cafes a choice would leave, all of the city's included
 const count = change => { const o = { ...S, ...change }, w = W.meant(o.q); let n = 0; for (const list of [CAFES, CITY]) for (const c of list) if (fits(c, o, w)) n++; return n; };
 const written = c => !!(W.orderOf(c) || W.knownOf(c)), pictured = c => W.photosOf(c).list.length > 0;
@@ -174,7 +174,7 @@ function padMap() {
 /* ================================================================ the title: one sentence that is also the control */
 let filled = new Set(); const hung = document.createElement('span'); let carried = null; // hung: the family's small sign in the sentence, carried there from its button the first time; the next one rolls in
 // what is left to look for once the wishes in a search are understood: "quiet tea" looks for tea
-const lookedFor = () => { const m = W.meant(S.q); return m.bits.length ? m.words.join(' ') : S.q; };
+const lookedFor = () => { const m = W.meant(S.q); return m.bits.length || m.loose ? m.words.join(' ') : S.q; };
 // what is chosen, in words
 function phrase() {
   if (S.say) return S.say; const look_ = lookedFor(), what = S.kind ? KIND[S.kind][2] : S.type ? typeById[S.type].label : '', bits = [S.saved ? 'Saved' : '', what, look_ ? `“${look_}”` : '', S.from ? S.from.title : '', S.where ? W.inn(S.where) + W.the(S.where) : ''].filter(Boolean);
@@ -252,7 +252,7 @@ function whyOf(c) {
 /* One row. The name shares its line with the score and the bookmark; everything under it runs to the edge and is never cut.
    big: the first three, which also show the place: its photo, what it is like inside and its corner */
 function rowHtml(c, big) {
-  const words = wordsOf(lookedFor()), area = W.areaOf(c), kind = W.kindOf(c), order = W.orderOf(c), room = big ? W.room(c) : '', seen = [c.name, kind, area, order, room, c.city ? c.addr : ''].join(' ');
+  const { words } = W.meant(S.q), area = W.areaOf(c), kind = W.kindOf(c), order = W.orderOf(c), room = big ? W.room(c) : '', seen = [c.name, kind, area, order, room, c.city ? c.addr : ''].join(' ');
   const proof = words.length ? W.proof(c, words, seen) : {}, about = order || (c.city ? W.knownOf(c) : '');
   const where = `<p class="where">${whyOf(c)}${bold(kind, words)} ${W.inn(area)}${bold(W.the(area), words)}${c.city && !(big && about) ? ', ' + bold(c.addr, words) : ''}${proof.place ? ', ' + bold(proof.place, words) : ''}</p>`;
   const say = (room ? `<p class="room">${bold(room, words)}</p>` : '') + (proof.line ? `<p class="proof">${bold(proof.line, words)}</p>` : '') + (about && !(proof.line && !order) ? `<p class="hook">${bold(order ? about : W.around(about, words), words)}</p>` : '');
@@ -281,7 +281,8 @@ function moreCity() {
 function nothing() {
   if (S.saved && !Core.saved.all.size) return `<div class="none"><h2>Nothing saved yet</h2><p>Press the bookmark on a cafe and it waits for you here.</p><button type="button" class="bar go" data-drop="saved">See all cafes</button></div>`;
   const bird = `<span class="bird">${window.Pigeon ? Pigeon.draw({ size: 96 }) : ''}</span>`, t = S.type ? ' t-' + S.type : '';
-  if (S.q && !S.type && !S.where && !S.feats.length && !S.saved && !S.from) return `<div class="none">${bird}<h2>Nobody has “${esc(S.q)}”</h2><p>Check the spelling, or try one of these.</p><div class="ways">${['Cannoli', 'Chai', 'Matcha', 'Garden'].filter(x => count({ q: x })).map(x => `<button type="button" class="bar" data-try="${x}">${x}</button>`).join('')}<button type="button" class="bar go" data-reset>See all cafes</button></div></div>`;
+  const some = S.q ? [...W.parts(S.q).map(cap), ...(m => m.words.length && m.bits.length ? m.bits.map(b => cap(b[1])) : [])(W.meant(S.q))].filter(x => count({ ...{ type: '', kind: '', where: '', feats: [], saved: false, from: null }, q: x })) : [];
+  if (S.q && !S.type && !S.where && !S.feats.length && !S.saved && !S.from) return `<div class="none">${bird}<h2>Nobody has “${esc(S.q)}”</h2><p>${some.length ? 'No cafe has all of that. Some have part of it.' : 'Check the spelling, or try one of these.'}</p><div class="ways">${(some.length ? some : ['Cannoli', 'Chai', 'Matcha', 'Garden'].filter(x => count({ q: x }))).map(x => `<button type="button" class="bar" data-try="${x}">${x}</button>`).join('')}<button type="button" class="bar go" data-reset>See all cafes</button></div></div>`;
   const ways = []; const way = (key, text, patch) => { const n = count(patch); if (n) ways.push(`<button type="button" class="bar" data-drop="${esc(key)}">${esc(text)}<small>${num(n)}</small></button>`); };
   if (S.q) way('q', 'Without “' + S.q + '”', { q: '' }); S.feats.forEach(f => way('feat:' + f, 'Without ' + FEAT[f][0].toLowerCase(), { feats: S.feats.filter(x => x !== f) }));
   if (S.where) way('where', 'All of New York', { where: '' }); if (S.kind) way('kind', 'Any ' + typeById[S.type].label.toLowerCase(), { kind: '' }); else if (S.type) way('type', 'Any type', { type: '' }); if (S.saved) way('saved', 'Not only saved', { saved: false });
@@ -460,9 +461,9 @@ function instaOpen(f, on) {
 
 /* ---------------------------------------------------------------- pictures full screen. The one you pressed grows out of its place and goes back to it.
    Swipe, arrows and keys move between them; Escape and the browser's Back close it */
-const viewer = $('#viewer'); let look = null;
+const viewer = $('#viewer'); let look = null, shutting = false; const shut = () => { if (shutting || !look) return; shutting = true; history.back(); }; // once: a second press would leave the cafe too
 function lookAt(btn) {
-  const c = byId[btn.closest('.page').dataset.id], { list, site, host, branch } = W.photosOf(c), i = +btn.dataset.photo; if (!list[i]) return; look = { list, i, c, btn };
+  const c = byId[btn.closest('.page').dataset.id], { list, site, host, branch } = W.photosOf(c), i = +btn.dataset.photo; if (!list[i]) return; look = { list, i, c, btn }; shutting = false;
   viewer.innerHTML = `<div class="v-ground"></div><div class="v-track" tabindex="-1">${list.map((p, n) => `<div class="v-slide">${picture(p, Math.abs(n - i) > 1 ? 'loading="lazy"' : '')}<p>This picture did not load.</p></div>`).join('')}</div>
     <div class="v-top"><b>${esc(c.name)}</b><span class="v-n" role="status"></span><button type="button" data-v="0" aria-label="Close">${icon('close')}</button></div>
     ${list.length > 1 ? `<button type="button" class="v-side" data-v="-1" aria-label="Previous picture">${icon('back')}</button><button type="button" class="v-side next" data-v="1" aria-label="Next picture">${icon('next')}</button>` : ''}<p class="v-by"></p>`;
@@ -483,9 +484,9 @@ function grow(way) {
 }
 async function lookAway() { if (!look) return; const { i } = look; await grow(-1); look = null; viewer.close(); viewer.replaceChildren(); page?.querySelector(`[data-photo="${i}"]`)?.focus({ preventScroll: true }); }
 function leaf(by) { const track = viewer.querySelector('.v-track'); track.scrollTo({ left: Math.max(0, Math.min(look.list.length - 1, look.i + by)) * track.clientWidth, behavior: still() ? 'auto' : 'smooth' }); }
-viewer.addEventListener('cancel', e => { e.preventDefault(); history.back(); });
+viewer.addEventListener('cancel', e => { e.preventDefault(); shut(); });
 viewer.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); leaf(e.key === 'ArrowRight' ? 1 : -1); } });
-viewer.addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) return +b.dataset.v ? leaf(+b.dataset.v) : history.back(); if (e.target.matches('.v-slide')) history.back(); });
+viewer.addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) return +b.dataset.v ? leaf(+b.dataset.v) : shut(); if (e.target.matches('.v-slide')) shut(); });
 
 /* ---------------------------------------------------------------- opening and closing
    The page turns white in one breath, its sign goes up the way the real thing does, and the disc you pressed travels to its own symbol on that sign while
@@ -538,7 +539,8 @@ async function showPage(c, from, instant) {
   if (!(await done(run))) return; run.end(); run = null; lend(null); settle(); stepOut(p);
 }
 async function hidePage(back) { // back: the cafe to return to, when one was opened from another
-  const p = page; if (!p) return; page = null; p.inert = true; const id = p.dataset.id; let target = null;
+  const p = page; if (!p) return; page = null; p.inert = true; if (run && run.p !== p) { run.end(); if (!run.opening) run.p.remove(); run = null; } // the page before it was still on its way out
+  const id = p.dataset.id; let target = null;
   if (back) { page = buildPage(back); pagesEl.prepend(page); page.sign.hang(true); page.querySelector('.p-scroll').scrollTop = back._y || 0; target = page.querySelector(`[data-near="${CSS.escape(id)}"] .disc`);  setTimeout(frameIn, T.arrive, page, walked); panel(viewOf(back)); nameTab(); }
   else {
     delete body.dataset.page; if (!window.Quiz?.isOpen()) panel('list'); reach(); padMap(); nameTab(); const li = rows.get(id); target = $('#peek .disc') || li?.querySelector('.disc');
@@ -563,6 +565,7 @@ function stepOut(p) {
 }
 
 /* ---------------------------------------------------------------- the address: #cafe-id opens it, back always returns you */
+const asks = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch (e) { return ''; } }; // a broken address asks for nothing
 let depth = 0, walked = Promise.resolve(), press = null; // walked: when the walk on the map is over. press: where the next page grows from
 function open(id, { from = null, extra = {} } = {}) {
   if (!byId[id] || S.id === id) return; press = from; const st = history.state || {}, was = S.id && byId[S.id]; if (was && page) was._y = page.querySelector('.p-scroll').scrollTop;
@@ -571,9 +574,9 @@ function open(id, { from = null, extra = {} } = {}) {
   history[was && extra.luck && st.luck ? 'replaceState' : 'pushState'](next, '', location.pathname + location.search + '#' + encodeURIComponent(id)); route(next.depth);
 }
 function route(now = history.state?.depth || 0, instant = false) {
-  if (look && !history.state?.photo) { lookAway(); if (decodeURIComponent(location.hash.slice(1)) === S.id) { depth = now; return; } }
-  const id = decodeURIComponent(location.hash.slice(1)), c = byId[id] || null, back = now < depth; depth = now; const same = (c ? c.id : null) === S.id; const walk = !!(c && history.state?.walk) && !wide.matches, walking = body.classList.contains('walking');
-  if (same) { setView(history.state?.map || walk ? 'map' : 'list', true); if (walk !== walking) walkView(walk); press = null; return; }
+  if (look && !history.state?.photo) { lookAway(); if (asks() === S.id) { depth = now; return; } }
+  const id = asks(), c = byId[id] || null, back = now < depth; depth = now; const same = (c ? c.id : null) === S.id; const walk = !!(c && history.state?.walk) && !wide.matches, walking = body.classList.contains('walking');
+  if (same) { setView(history.state?.map || walk ? 'map' : 'list', true); if (walk !== walking) walkView(walk); press = null; if (!c && !window.Quiz?.isOpen() && address() !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', address()); return; }
   if (!c && walking) { page?.remove(); page = null; delete body.dataset.page; } // its page was already out of the way
   if (walking) walkView(false); setView(history.state?.map ? 'map' : 'list', true);
   S.id = c ? c.id : null; choice(null); if (!$('#filter').hidden) openFilter(false);
@@ -582,16 +585,18 @@ function route(now = history.state?.depth || 0, instant = false) {
   } else { due.open = false; hidePage(null); reach(); Atlas.close(); catchUp(); }
   press = null;
 }
-const goBack = () => { if (history.state?.depth) history.back(); else leave(); };
+let going = 0; const goBack = () => { if (!history.state?.depth) return leave(); if (performance.now() < going) return; going = performance.now() + 400; history.back(); }; // one step at a time, however fast it is pressed
 // straight to the list from however deep, for the buttons that ask for something new
 function leave() { if (!S.id) return; history.replaceState({ map: history.state?.map }, '', location.pathname + location.search); route(0); }
-addEventListener('popstate', () => route());
+addEventListener('popstate', () => { going = 0; route(); });
 addEventListener('hashchange', () => route());
 
 /* ================================================================ phone: the map, and one cafe at the bottom of it */
 function setView(v, quiet) {
   if (body.dataset.view === v) return; body.dataset.view = v; $('#t-view').innerHTML = `<i>${icon(v === 'map' ? 'list' : 'map')}</i><span>${v === 'map' ? 'List' : 'Map'}</span>`; if (v === 'list') peek(null); untuck(); measure();
-  if (!quiet) history.replaceState({ ...history.state, map: v === 'map' }, ''); reach(); choice(null); padMap(); Atlas.resize(); catchUp();
+  if (!quiet) { // on a phone the map is a step: Back returns to the list
+    if (v === 'map' && !wide.matches) history.pushState({ ...history.state, map: true, mapped: true }, ''); else if (v === 'list' && history.state?.mapped) history.back(); else history.replaceState({ ...history.state, map: v === 'map' }, ''); }
+  reach(); choice(null); padMap(); Atlas.resize(); catchUp();
 }
 function peek(c) {
   const p = $('#peek'); if ((S.peek || null) === (c || null)) return; S.peek = c; body.classList.toggle('peeking', !!c); if (c) { p.className = 'peek row big ' + tone(c); p.innerHTML = rowHtml(c, true); if (S.id) p.querySelector('a').setAttribute('aria-label', 'Back to ' + c.name); p.hidden = false; if (!still()) p.animate([{ transform: 'translateY(110%)' }, { transform: 'none' }], { duration: T.move, easing: E.settle }); } else { p.hidden = true; p.innerHTML = ''; }
@@ -611,6 +616,7 @@ function save(id, btn) {
   Atlas.flag(id, on);
   if (on && btn && !still()) { Site.go(btn.querySelector('svg')); flagTo(btn.querySelector('svg')).then(drawSavedCount); } else drawSavedCount();
   if (S.saved) drawTitle();
+  if (on && !Core.saved.kept() && !save.told) { save.told = true; notice('Saved for now. This browser does not let kosu. keep it after you leave.', '', 7000); }
   if (!on) notice(`Removed ${esc(c.name)} from Saved`, `<button type="button" data-undo="${esc(id)}">Undo</button>`, 5000);
 }
 // a small flag flies to Saved, and the count ticks when it lands
@@ -685,6 +691,11 @@ $('#t-luck').addEventListener('pointerdown', e => {
 /* ================================================================ wiring */
 function search(q, opts) { if (S.id) leave(); change({ q: q.trim().slice(0, 60), saved: false }, opts); }
 const at = e => e.clientX ? { x: e.clientX, y: e.clientY } : null;
+let pressed = { t: -1e9 };
+addEventListener('click', e => { // a double click: the second one must not land on what the first one brought up
+  if (!e.detail) return; const now = performance.now(), here = [S.id, !!look].join(), again = now - pressed.t < 450 && Math.hypot(e.clientX - pressed.x, e.clientY - pressed.y) < 24 && here !== pressed.here;
+  if (again) { e.preventDefault(); e.stopPropagation(); return; } pressed = { t: now, x: e.clientX, y: e.clientY, here };
+}, true);
 document.addEventListener('click', e => {
   if (lucky && !e.target.closest('#t-luck') && !$('#t-luck')._thrown) { e.preventDefault(); return Atlas.skip(); }
   const t = q => e.target.closest(q); let b;
@@ -744,7 +755,7 @@ addEventListener('keydown', e => {
   if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return; const down = e.key === 'ArrowDown', el = document.activeElement; // up and down through a menu or the list
   const all = el.closest('#choice') ? $$('#choice .opt') : el.closest('.row a, #q') ? $$('#rows .row > a, #city .row > a') : null; if (!all) return; e.preventDefault(); const next = all[Math.max(0, Math.min(all.length - 1, all.indexOf(el) + (down ? 1 : -1)))]; if (el.id === 'q' && !down) return; next?.focus({ preventScroll: true }); next?.scrollIntoView({ block: 'nearest' });
 });
-wide.addEventListener('change', () => { peek(null); reach(); drawTitle(); covered = ''; measure(); Atlas.resize(); }); addEventListener('resize', measure);
+wide.addEventListener('change', () => { peek(null); reach(); drawTitle(); measure(); Atlas.resize(); }); addEventListener('resize', measure);
 
 // on the map: closer, further, and a pin of your own
 $('#map-tools').innerHTML = `<div class="m-side"><button type="button" data-zoom="1" aria-label="Zoom in">${icon('plus')}</button><button type="button" data-zoom="-1" aria-label="Zoom out">${icon('minus')}</button><button type="button" id="m-pin" aria-label="Drop a pin: see what is close to it" title="Drop a pin" aria-pressed="false">${icon('pin')}</button></div>`;

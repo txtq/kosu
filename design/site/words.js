@@ -92,7 +92,8 @@ window.Words = (() => {
   function room(c) { const p = placeOf(c); if (p.line) return p.line; const bits = [SIZE[p.size], SOUND[p.sound]?.toLowerCase(), p.setting].filter(Boolean); return bits.length ? cap(bits.join(', ')) : ''; }
 
   // everything a search may look through, as words with a space before each
-  const plain = s => ' ' + fold(s).replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+  // "Union Sq" and "Union Square" are one, and so are "Lenox Av", "Ave" and "Avenue", "9th St" and "9th Street"
+  const plain = s => (' ' + fold(s).replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim() + ' ').replace(/ sq(?= )/g, ' square').replace(/ ave?(?= )/g, ' avenue').replace(/( \d+(?:st|nd|rd|th)) st(?= )/g, '$1 street').replace(/ st $/, ' street ');
   // what a text says is NOT there must not be found: "no laptops or calls", "without wifi", "laptops discouraged"
   const there = t => t.replace(/ (?:no|not|without|never|none) \w+(?: (?:or|and) \w+(?= ))?/g, ' ').replace(/ \w+ (?:discouraged|banned|not allowed)(?= )/g, ' ');
   for (const c of CITY) { const had = c.had || {}; c.cats = had.cats?.length ? had.cats : more(c).cats || []; c.feat = had.feat || []; }
@@ -109,17 +110,36 @@ window.Words = (() => {
   const wordsOf = q => plain(q).trim().split(' ').filter(Boolean);
   /* Plain wishes in a search are the filter's own choices, not words to look for: "laptop" is a cafe that welcomes one, not one whose text says "no laptops".
      meant: {words: what is left to look for, feats: the wishes, bits: [[wish, the words it was said in]]} */
-  const WISH = [['nolaptop', '(?:no|without) (?:laptops?|computers?)|laptop free'], ['laptop', '(?:laptops?|computers?)(?: friendly| ok| allowed)?|work friendly'], ['open', 'open (?:right )?now|open'], ['late', 'open (?:at )?(?:late|night)|late night|open evenings?|late'],
+  const WISH = [['nolaptop', '(?:no|without) (?:laptops?|computers?)|laptop free'], ['laptop', '(?:laptops?|computers?)(?: friendly| ok| allowed)?|work friendly'], ['open', 'open (?:right )?now|open'], ['late', 'open (?:at )?(?:late|night)|late night|open evenings?|tonight|at night|late'],
     ['quiet', 'quiet|calm'], ['wifi', '(?:free )?(?:wifi|wi fi|internet)'], ['outdoor', 'outdoors?(?: seat(?:s|ing))?|outside(?: seat(?:s|ing))?|patio'], ['alcohol', 'wine(?: bar)?|beer|cocktails?'], ['cashonly', 'cash only'], ['step', 'step free|wheelchair(?: accessible)?|accessible'], ['roasts', 'roasts? (?:its|their) own(?: beans)?']]
     .sort((a, b) => ['nolaptop', 'late'].includes(b[0]) - ['nolaptop', 'late'].includes(a[0])).map(([f, re]) => [f, new RegExp(' (?:' + re + ')(?= )')]);
   let last = { q: null };
   function meant(q) {
-    if (last.q === q) return last.is; let left = plain(q); const bits = [];
-    // a name that says all of it is a name: "Laptop Cafe" would be looked for as one
-    if (!/^ \S+ $/.test(left) && [...CAFES, ...CITY].some(c => plain(c.name).includes(left.trimEnd()))) left = left; else for (const [f, re] of WISH) { const m = re.exec(left); if (m) { bits.push([f, m[0].trim()]); left = left.replace(m[0], ''); } }
-    const words = left.trim().split(' ').filter(w => w && !(bits.length && /^(cafes?|coffee ?shops?|places?|with|and|a|an|the|for|that|is|are|seats?|spots?|my)$/.test(w)));
-    last = { q, is: { words, bits, feats: bits.map(b => b[0]) } }; return last.is;
+    if (last.q === q) return last.is; let loose = false, left = plain(String(q || '').replace(/\p{Extended_Pictographic}/gu, x => { const t = DRAWN[x]; loose ||= !!t; return t ? ' ' + t + ' ' : x; })); const bits = [];
+    if (left.trim() === '' && String(q || '').trim()) return (last = { q, is: { words: ['\0'], bits, feats: [], phrase: '', loose } }).is; // only signs nobody can look for: that finds nothing, not everything
+    let named = false; // a name that says all of it is a name: "Laptop Cafe" would be looked for as one
+    if (!/^ \S+ $/.test(left) && [...CAFES, ...CITY].some(c => plain(c.name).includes(left.trimEnd()))) named = left.trim().includes(' '); else for (const [f, re] of WISH) { const m = re.exec(left); if (m) { bits.push([f, m[0].trim()]); left = left.replace(m[0], ''); } }
+    let all = left.trim().split(' ').filter(Boolean), words = named ? all : all.filter(w => !SMALL.has(w)); if (!words.length && !bits.length) words = all; loose ||= words.length < all.length;
+    words = words.map(w => { const t = nearest(w); loose ||= t !== w; return t; });
+    // "union square" is one place: a cafe that has "Cooper Union" and "Cooper Square" somewhere in its text is not there
+    let phrase = ''; for (let n = words.length; n > 1 && !phrase; n--) for (let i = 0; i + n <= words.length && !phrase; i++) { const p = ' ' + words.slice(i, i + n).join(' '); if (everyone.filter(c => c.fields.some(([k, t]) => (k === 5 || k === 2) && t.includes(p))).length > 1) phrase = p; }
+    last = { q, is: { words, bits, feats: bits.map(b => b[0]), phrase, loose } }; return last.is;
   }
+  // small words say how, not what
+  const SMALL = new Set('cafe cafes coffeeshop coffeeshops shop shops place places somewhere anywhere spot spots seat seats with and a an the for that is are my me i im to in on at of by near nearby around close go find want good best great nice some nyc new york'.split(' '));
+  const DRAWN = { '🍵': 'tea', '🫖': 'tea', '☕': 'coffee', '🧋': 'boba', '🍩': 'doughnut', '🥐': 'croissant', '🍰': 'cake', '🎂': 'cake', '🥧': 'pie', '🍪': 'cookie', '🥯': 'bagel', '🍞': 'bread', '🍨': 'gelato', '🍦': 'ice cream', '📚': 'books', '📖': 'books', '🎲': 'games', '🎵': 'music', '🌿': 'plants', '🌱': 'plants', '🐈': 'cat', '🐱': 'cat', '💻': 'laptop', '🍷': 'wine' };
+  const everyone = [...CAFES, ...CITY]; let known = null;
+  // a word nobody has is probably a slip of the finger: "chinatwon". One letter wrong, missing, extra or swapped, two in a long word. The word most cafes have wins
+  function nearest(w) {
+    if (w.length < 5 || /\d/.test(w)) return w; if (!known) { known = new Map(); for (const c of everyone) for (const x of new Set(c.hay.split(' '))) if (x.length > 3) known.set(x, (known.get(x) || 0) + 1); }
+    for (const x of known.keys()) if (x.startsWith(w)) return w; let best = w, bd = 9, bn = 0; const most = w.length > 7 ? 2 : 1;
+    for (const [x, n] of known) { if (Math.abs(x.length - w.length) > most || x[0] !== w[0]) continue; const d = apart(w, x); if (d <= most && (d < bd || (d === bd && n > bn))) { best = x; bd = d; bn = n; } } return best;
+  }
+  function apart(a, b) { let p = [], o = Array.from({ length: b.length + 1 }, (_, j) => j); for (let i = 1; i <= a.length; i++) { const r = [i]; for (let j = 1; j <= b.length; j++) { r[j] = Math.min(o[j] + 1, r[j - 1] + 1, o[j - 1] + (a[i - 1] !== b[j - 1])); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) r[j] = Math.min(r[j], p[j - 2] + 1); } p = o; o = r; } return o[b.length]; }
+  // does this cafe answer a search that was understood as m
+  const hit = (c, m) => (!m.phrase || c.hay.includes(m.phrase)) && found(c.hay, m.words);
+  // parts of a search that do find something, the longest first
+  function parts(q) { const w = meant(q).words, out = []; for (let n = w.length - (meant(q).bits.length ? 0 : 1); n > 0; n--) for (let i = 0; i + n <= w.length; i++) { const run = w.slice(i, i + n); if (out.some(x => run.every(y => x.split(' ').includes(y)))) continue; const text = run.join(' '), m = meant(text); if (everyone.some(c => hit(c, m))) out.push(text); } return out.slice(0, 3); }
   const found = (hay, words) => words.every(w => hay.includes(' ' + w));
   // how well a cafe answers a search: each word counts as much as the best place it was found in, and a name that starts with it counts most
   const answers = (c, words) => words.reduce((n, w) => n + (c.fields.find(f => f[1].includes(' ' + w))?.[0] || 0), 0) + (words.length && plain(c.name).startsWith(' ' + words.join(' ')) ? 6 : 0);
@@ -242,5 +262,5 @@ window.Words = (() => {
     return { list: out.filter(p => !lost.has(p.url)), site, host: site ? new URL(site).hostname.replace(/^www\./, '') : '', branch: +m.shops > 1 };
   }
 
-  return { BOROUGHS, more, fold, plain, cap, num, many, KIND, kindOf, cuisineOf, street, corner, near, placeOf, glance, room, orderOf, knownOf, sinceOf, tidy, wordsOf, meant, found, answers, proof, around, trainOf, SORT_IDS, TRAITS, hoursOf, hoodOf, areaOf, isBoro, the, inn, minutes, far, stationOf, openNow, week, FEAT, has, safe, instagram, website, closed, photosOf, lost };
+  return { BOROUGHS, more, fold, plain, cap, num, many, KIND, kindOf, cuisineOf, street, corner, near, placeOf, glance, room, orderOf, knownOf, sinceOf, tidy, wordsOf, meant, found, hit, parts, answers, proof, around, trainOf, SORT_IDS, TRAITS, hoursOf, hoodOf, areaOf, isBoro, the, inn, minutes, far, stationOf, openNow, week, FEAT, has, safe, instagram, website, closed, photosOf, lost };
 })();

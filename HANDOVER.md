@@ -21,12 +21,15 @@ The x on a chosen type works; the map marks the 14 best cafes (9 on a phone) at 
 - **Walks**: `tools/walks.py` measures the real way along the streets to the closest station into `data/walks.json`. Run it after adding a cafe (it says at the top what it needs), then rebuild.
 - `data/not-cafes.json`: staff canteens, closed campuses, boats and duplicates that stay out of the city list.
 - **Instagram** opens inside the page on request, with the official embed, and can be hidden again.
+- A visitor-and-breaker test found twelve more faults (fast Back presses, crossing the phone width, broken addresses, double clicks, searches for places, typos, small words, the walk map on phones, blocked storage). All are fixed. On a phone, Back now returns from the map to the list.
+- Left out after the Brooklyn check: Daytime, Safir (not enough support), Like Cafe, Paneantico (borderline).
 - All twelve findings in `design/site/review-first-joined.json` were gone through.
 
 ## To do
 1. More hours, scores and photos for the picks that have none. Many of those have no website, or one that shuts out automatic reading.
 2. Test on a real phone and in Safari. The cloud machine only has Chromium.
-3. Show Edan pictures, then wait for the word to port it into `src/` and publish.
+3. When porting: saved cafes in the new design use the key `nycCafesDesign.saved` (`design/kit/core.js`). The live site's key must be read instead, so nobody loses their saved cafes.
+4. Show Edan pictures, then wait for the word to port it into `src/` and publish.
 
 ## Limits on photos and reviews
 Edan asked to download photos from Instagram and elsewhere. Copying other people's photos onto a public site needs their permission, and Instagram, Google and Yelp forbid automated collection. So: show Instagram through its official embeds, show a cafe's own website photos from its own address with credit, use Commons and openly licensed pictures, and write reviews in our own words with a link. Scores may be read where a page allows it. If Edan gets a cafe's permission, its pictures can be stored.
