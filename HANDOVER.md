@@ -1,6 +1,6 @@
 # Handover, Dec 23, 2026
 
-The new design is live since Dec 23, 2026, on Edan's word (https://txtq.github.io/kosu/). Work is on branch `kosu-design-91ovtn`; `main` still holds the old one. **Publish again only when Edan says so.** The project was renamed from `nyc-cafe-finder` to `kosu` on Dec 23; the old web address no longer works.
+The new design is live since Dec 23, 2026, on Edan's word (https://txtq.github.io/kosu/). `main` holds it too since the same day; work goes on in branch `kosu-design-91ovtn`. **Publish again only when Edan says so.** The project was renamed from `nyc-cafe-finder` to `kosu` on Dec 23; the old web address no longer works.
 
 ## Where things are
 - `design/site/` the new design, working. Rules and the owner's words: `design/site/SPEC.md` (newest near the top). See it: `python3 -m http.server 8771 -d design`, then `/site/`
@@ -28,7 +28,6 @@ The x on a chosen type works; the map marks the 14 best cafes (9 on a phone) at 
 ## To do
 1. More hours, scores and photos for the picks that have none. Many of those have no website, or one that shuts out automatic reading.
 2. Test on a real phone and in Safari. The cloud machine only has Chromium.
-3. Bring `main` up to date with this branch (Edan has not been asked yet).
 
 ## Limits on photos and reviews
 Edan asked to download photos from Instagram and elsewhere. Copying other people's photos onto a public site needs their permission, and Instagram, Google and Yelp forbid automated collection. So: show Instagram through its official embeds, show a cafe's own website photos from its own address with credit, use Commons and openly licensed pictures, and write reviews in our own words with a link. Scores may be read where a page allows it. If Edan gets a cafe's permission, its pictures can be stored.
