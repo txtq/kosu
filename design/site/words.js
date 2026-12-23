@@ -93,18 +93,33 @@ window.Words = (() => {
 
   // everything a search may look through, as words with a space before each
   const plain = s => ' ' + fold(s).replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+  // what a text says is NOT there must not be found: "no laptops or calls", "without wifi", "laptops discouraged"
+  const there = t => t.replace(/ (?:no|not|without|never|none) \w+(?: (?:or|and) \w+(?= ))?/g, ' ').replace(/ \w+ (?:discouraged|banned|not allowed)(?= )/g, ' ');
   for (const c of CITY) { const had = c.had || {}; c.cats = had.cats?.length ? had.cats : more(c).cats || []; c.feat = had.feat || []; }
   /* What is known in fields, best first: words found in its name count most, then its street, its order, what sort of place it is, its neighborhood, then the rest */
   const said = p => [SIZE[p.size], SOUND[p.sound], STAY[p.stay], p.line, p.setting, /^\d/.test(p.seats) ? '' : p.seats, p.sound === 'quiet' ? 'quiet calm' : '', p.size === 'tiny' || p.size === 'small' ? 'cozy' : ''].join(' ');
   for (const c of [...CAFES, ...CITY]) {
     const m = more(c), hood = [c.hood, m.hood, ALSO[areaOf(c)]].join(' ');
-    c.fields = [[8, c.name], [5, [c.addr, ...corner(c).map(street)].join(' ')], [4, c.order || m.order], [3, [kindOf(c), ...c.cats.map(k => KIND[k]?.[1]), said(placeOf(c)), c.room].join(' ')], [2, [hood, c.boro, c.zip].join(' ')], [1, [c.known || m.known, c.why, ...(m.cuisine || [])].join(' ')]].map(([w, t]) => [w, plain(t)]);
+    c.fields = [[8, c.name], [5, [c.addr, ...corner(c).map(street)].join(' ')], [4, c.order || m.order], [3, [kindOf(c), ...c.cats.map(k => KIND[k]?.[1]), said(placeOf(c)), c.room].join(' ')], [2, [hood, c.boro, c.zip].join(' ')], [1, [c.known || m.known, c.why, ...(m.cuisine || [])].join(' ')]].map(([w, t]) => [w, w === 8 || w === 5 || w === 2 ? plain(t) : there(plain(t))]);
     c.hay = c.fields.map(f => f[1]).join(' ');
   }
   const orderOf = c => c.order || more(c).order || '', knownOf = c => tidy(c.known || more(c).known), sinceOf = c => c.since || more(c).since || '';
   // a sentence that quotes the public score is left out: the score itself stands beside the name and is newer
   const tidy = s => String(s || '').split(/(?<=[.!?])\s+/).filter(x => !/\bpublic score\b/i.test(x)).join(' ');
   const wordsOf = q => plain(q).trim().split(' ').filter(Boolean);
+  /* Plain wishes in a search are the filter's own choices, not words to look for: "laptop" is a cafe that welcomes one, not one whose text says "no laptops".
+     meant: {words: what is left to look for, feats: the wishes, bits: [[wish, the words it was said in]]} */
+  const WISH = [['nolaptop', '(?:no|without) (?:laptops?|computers?)|laptop free'], ['laptop', '(?:laptops?|computers?)(?: friendly| ok| allowed)?|work friendly'], ['open', 'open (?:right )?now|open'], ['late', 'open (?:at )?(?:late|night)|late night|open evenings?|late'],
+    ['quiet', 'quiet|calm'], ['wifi', '(?:free )?(?:wifi|wi fi|internet)'], ['outdoor', 'outdoors?(?: seat(?:s|ing))?|outside(?: seat(?:s|ing))?|patio'], ['alcohol', 'wine(?: bar)?|beer|cocktails?'], ['cashonly', 'cash only'], ['step', 'step free|wheelchair(?: accessible)?|accessible'], ['roasts', 'roasts? (?:its|their) own(?: beans)?']]
+    .sort((a, b) => ['nolaptop', 'late'].includes(b[0]) - ['nolaptop', 'late'].includes(a[0])).map(([f, re]) => [f, new RegExp(' (?:' + re + ')(?= )')]);
+  let last = { q: null };
+  function meant(q) {
+    if (last.q === q) return last.is; let left = plain(q); const bits = [];
+    // a name that says all of it is a name: "Laptop Cafe" would be looked for as one
+    if (!/^ \S+ $/.test(left) && [...CAFES, ...CITY].some(c => plain(c.name).includes(left.trimEnd()))) left = left; else for (const [f, re] of WISH) { const m = re.exec(left); if (m) { bits.push([f, m[0].trim()]); left = left.replace(m[0], ''); } }
+    const words = left.trim().split(' ').filter(w => w && !(bits.length && /^(cafes?|coffee ?shops?|places?|with|and|a|an|the|for|that|is|are|seats?|spots?|my)$/.test(w)));
+    last = { q, is: { words, bits, feats: bits.map(b => b[0]) } }; return last.is;
+  }
   const found = (hay, words) => words.every(w => hay.includes(' ' + w));
   // how well a cafe answers a search: each word counts as much as the best place it was found in, and a name that starts with it counts most
   const answers = (c, words) => words.reduce((n, w) => n + (c.fields.find(f => f[1].includes(' ' + w))?.[0] || 0), 0) + (words.length && plain(c.name).startsWith(' ' + words.join(' ')) ? 6 : 0);
@@ -123,9 +138,12 @@ window.Words = (() => {
   }
 
   /* ---------------------------------------------------------------- distance: minutes on foot while anyone would walk it */
-  const minutes = miles => Math.max(1, Math.round(miles * 20));
+  /* A walk follows the streets, and those are about a third longer than the straight line. To the station the real way is known (data/walks.json, made by
+     tools/walks.py) and wins; everywhere else this is it, never rounded down. Everything on the site that says minutes uses these two */
+  const minutes = miles => Math.max(1, Math.ceil(miles * 26)), afoot = metres => Math.max(1, Math.ceil(metres / 80));
   const far = miles => minutes(miles) <= 25 ? minutes(miles) + ' min walk' : (miles < 10 ? miles.toFixed(1) : Math.round(miles)) + ' miles';
   function stationOf(c) {
+    const real = more(c).walk; if (real) { const s = STATIONS.find(x => x[0] === real[0] && x[1] === real[1]); if (s) return { name: s[2], lines: s[3] || '', lon: s[0], lat: s[1], minutes: afoot(real[2]) }; }
     let best = null, d = .9;
     for (const [lon, lat, name, lines = ''] of STATIONS) { const m = Core.miles(c, { lon, lat }); if (m < d) { d = m; best = { name, lines, lon, lat }; } }
     return best && { ...best, minutes: minutes(d) };
@@ -218,10 +236,10 @@ window.Words = (() => {
   const lost = new Set();
   function photosOf(c) {
     const m = more(c), site = safe(m.from) || website(c), name = c.name, out = [];
-    (m.photos || []).forEach((p, i) => { const u = safe(p.url); if (u) out.push({ url: u, r: p.w / p.h || 1.5, alt: i ? `${name}, picture ${i + 1}` : m.alt || name, by: 'site' }); });
+    (m.photos || []).forEach((p, i) => { const u = safe(p.url); if (u) out.push({ url: u, r: p.w / p.h || 1.5, alt: p.alt || (i ? `${name}, picture ${i + 1}` : m.alt || name), shows: p.shows || (i ? '' : m.shows || ''), by: 'site' }); });
     for (const p of c.photos?.own || []) { const u = safe(p.src); if (u) out.push({ url: u, r: 1.5, alt: name, by: { text: p.credit, link: safe(p.page) } }); }
     return { list: out.filter(p => !lost.has(p.url)), site, host: site ? new URL(site).hostname.replace(/^www\./, '') : '', branch: +m.shops > 1 };
   }
 
-  return { BOROUGHS, more, fold, plain, cap, num, many, KIND, kindOf, cuisineOf, street, corner, near, placeOf, glance, room, orderOf, knownOf, sinceOf, tidy, wordsOf, found, answers, proof, around, trainOf, SORT_IDS, TRAITS, hoursOf, hoodOf, areaOf, isBoro, the, inn, minutes, far, stationOf, openNow, week, FEAT, has, safe, instagram, website, closed, photosOf, lost };
+  return { BOROUGHS, more, fold, plain, cap, num, many, KIND, kindOf, cuisineOf, street, corner, near, placeOf, glance, room, orderOf, knownOf, sinceOf, tidy, wordsOf, meant, found, answers, proof, around, trainOf, SORT_IDS, TRAITS, hoursOf, hoodOf, areaOf, isBoro, the, inn, minutes, far, stationOf, openNow, week, FEAT, has, safe, instagram, website, closed, photosOf, lost };
 })();

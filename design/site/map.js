@@ -239,7 +239,7 @@ window.Atlas = (() => {
     else if (all.length > 8) { const cut = (k, p) => { const v = all.map(b => b[k]).sort((a, b) => a - b); return v[Math.round((v.length - 1) * p)]; }, q = all.length > 100 ? .07 : .12, x0 = cut('x', q), x1 = cut('x', 1 - q), y0 = cut('y', q), y1 = cut('y', 1 - q); pts = all.filter(b => b.x >= x0 && b.x <= x1 && b.y >= y0 && b.y <= y1); }
     else pts = all.length ? all : [...S.found].slice(0, 20).map(body).filter(Boolean);
     if (!pts.length) return null; let cam = holding(pts, { maxZoom: 14.6 }); S.beyond.clear();
-    if (!me.at) for (const b of top) { const wider = holding([...pts, b], { maxZoom: 14.6 }); if (cam.zoom - wider.zoom <= .9) { pts = [...pts, b]; cam = wider; } } // one answer far from all the rest does not zoom the city out
+    if (!me.at) for (const b of top) { const wider = holding([...pts, b], { maxZoom: 14.6 }); if (cam.zoom - wider.zoom <= 2.2) { pts = [...pts, b]; cam = wider; } } // one answer far from all the rest does not zoom the city out
     return cam;
   }
 
@@ -379,8 +379,8 @@ window.Atlas = (() => {
     const free = (b, slack = 0) => !taken.some(o => cross(b, o, slack)), named = [];
     if (z > 13.9) for (const w of words) if (w.kind === 'stop') {
       const p = onScreen(w.at[0]); let on = inView(p, 20) && !(walk.on && walk.name === w.name) && !named.some(q => q.n === w.name && Math.hypot(q.x - p.x, q.y - p.y) < 260), said = -1; if (flying && !w.a.aim) on = false;
-      if (on) { const b = stopBox(w, p); on = free(b, 1); if (on) { taken.push(b); named.push({ n: w.name, x: p.x, y: p.y });
-        if (z > 15.2) { const s = lettered(w.name, WORD.stop), x = p.x - s.w / 2, tries = [[x, b[3] + 6], [x, b[1] - 6 - s.h], [b[2] + 7, p.y - s.h / 2], [b[0] - 7 - s.w, p.y - s.h / 2]]; for (const i of w.pick >= 0 ? [w.pick, 0, 1, 2, 3] : [0, 1, 2, 3]) { const [l, t] = tries[i], o = [l - 3, t - 4, l + s.w + 3, t + s.h + 4]; if (free(o)) { taken.push(o); said = i; w.dx = l - p.x; w.dy = t - p.y; break; } } } } }
+      if (on) { const b = stopBox(w, p); on = free(b, 1) && b[0] > cover.left + 4 && b[2] < g.W - cover.right - 4; /* whole or not at all: never a slice of one beside the panel */ if (on) { taken.push(b); named.push({ n: w.name, x: p.x, y: p.y });
+        if (z > 15.2) { const s = lettered(w.name, WORD.stop), x = p.x - s.w / 2, tries = [[x, b[3] + 6], [x, b[1] - 6 - s.h], [b[2] + 7, p.y - s.h / 2], [b[0] - 7 - s.w, p.y - s.h / 2]]; for (const i of w.pick >= 0 ? [w.pick, 0, 1, 2, 3] : [0, 1, 2, 3]) { const [l, t] = tries[i], o = [l - 3, t - 4, l + s.w + 3, t + s.h + 4]; if (o[0] > cover.left + 2 && free(o)) { taken.push(o); said = i; w.dx = l - p.x; w.dy = t - p.y; break; } } } } }
       w.pick = said; w.a.go(on ? 1 : 0); w.n.go(said >= 0 ? 1 : 0);
     }
     if (z <= 13.9) for (const w of words) if (w.kind === 'stop') { w.a.go(0); w.n.go(0); }
@@ -815,7 +815,7 @@ window.Atlas = (() => {
   async function openCafe(id, { station, minutes, near = [], instant = false } = {}) {
     const mine = openCafe.turn = (openCafe.turn || 0) + 1; await up; const b = body(id); if (failed || !b || mine !== openCafe.turn) return; resize(); measure();
     S.before ||= stand(); if (bird.on && bird.on !== b) bird.leave(); S.star = null; S.peek = null; S.open = id; S.near = new Set(near.filter(n => n !== id)); S.near.forEach(body); S.lift = 0; hover(null); walk.clear(); wash(b.t); door.set(b);
-    let st = stationFor(b.c, station); const mins = minutes ?? st?.walk ?? (st ? Math.max(1, Math.round(Core.miles(b.c, st) * 20)) : 0); if (mins > 40) st = null; const there = () => holdDoor(b, st); S.lift = there().zoom > 14.6 ? 56 : 0;
+    let st = stationFor(b.c, station); const mins = minutes ?? st?.walk ?? (st ? Words.minutes(Core.miles(b.c, st)) : 0); if (mins > 40) st = null; const there = () => holdDoor(b, st); S.lift = there().zoom > 14.6 ? 56 : 0;
     if (st) walk.set(st, b, mins); if (instant || still()) { jump(there()); b.name.set(1); lay(); finishDoor(id); return; }
     const go = travel(there, T.scene, b); b.squash.kick(4); if (st) return void await Promise.all([go, walk.go(T.scene)]);
     await go; for (let tries = 20; openCafe.turn === mine && S.open === id && tries--;) { measure(); if (!map.isMoving() && door.look()) break; await tween(door.streets && !door.seen ? 1 : 80, () => {}).done; } if (openCafe.turn === mine && S.open === id) { if (!door.seen) { measure(); door.last(); } actor.play(b); }
@@ -828,9 +828,11 @@ window.Atlas = (() => {
   /* ---- the quiz: only the cafes that still fit stay lit. The others go out one after another, the furthest first, and come back the same way.
      ids: who stays lit, or null when the quiz is over. near: {lat, lon}, where you are. type: whose colour takes the stage */
   async function lit(ids, { near = null, type, frame = true } = {}) {
-    const mine = lit.turn = (lit.turn || 0) + 1; await up; if (failed || mine !== lit.turn || (!ids && !S.lit)) return; resize(); if (!g.W) return; measure();
+    const mine = lit.turn = (lit.turn || 0) + 1; await up; if (failed || mine !== lit.turn || (!ids && !S.lit)) return; if (!ids && !g.W) resize();
+    if (!ids && !box.clientWidth) { S.lit = null; S.star = null; S.before = null; S.refit = true; quiz.set(0); for (const b of bodies.values()) b.lit.set(S.results.has(b.id) ? 1 : 0); wash(TYPES.find(t => t.id === S.type) || null); return; } // over, and the list already covers the map: it is framed again when it is next seen
+    resize(); if (!g.W) return; measure();
     const over_ = !ids; let trip_ = null; if (type !== undefined && !S.open) wash(TYPES.find(t => t.id === type) || null, T.quick);
-    if (over_) { S.lit = null; S.star = null; quiz.go(0, T.change); findRoom(); if (!S.open) { wash(TYPES.find(t => t.id === S.type) || null); if (S.before) { const was = S.before; S.before = null; trip_ = travel(() => back(was)); } } }
+    if (over_) { S.lit = null; S.star = null; quiz.go(0, T.change); findRoom(); if (!S.open) { wash(TYPES.find(t => t.id === S.type) || null); if (S.before) { const was = S.before; S.before = null; trip_ = travel(g.W < 600 ? frameResults : () => back(was)); } } }
     const now = over_ ? S.results : new Set(ids), all = [...bodies.values()].filter(b => !b.c.city || now.has(b.id)), stay = [...now].map(body).filter(Boolean), at = near ? spot(near) : stay.length ? { x: stay.reduce((s, b) => s + b.x, 0) / stay.length, y: stay.reduce((s, b) => s + b.y, 0) / stay.length } : { x: 0, y: 0 };
     const change = all.filter(b => now.has(b.id) !== (b.lit.aim > .5)).map(b => ({ b, on: now.has(b.id), d: Math.hypot(b.x - at.x, b.y - at.y) })).sort((a, b) => a.on ? a.d - b.d : b.d - a.d); change.forEach(({ b }, i) => { b.wait = i / Math.max(8, change.length) * T.arrive * .8; });
     if (!over_) {

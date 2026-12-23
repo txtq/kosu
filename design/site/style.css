@@ -5,6 +5,8 @@
 @property --head { syntax: '<length>'; inherits: false; initial-value: 190px } /* not inherited, or every row would be restyled with it */
 :root { --dim: #56616a; --mist: #eef2f4; --rule: #dde3e7; --pale: #e4eaed; --street: #00684a; --g: 28px; --r: 4px; --tools: 0px;
   --w-list: clamp(440px, 42vw, 640px); --w-cafe: clamp(520px, 48vw, 760px); --w-plain: clamp(440px, 38vw, 560px); --w-play: clamp(400px, 34vw, 500px) }
+/* whole pixels only: half a pixel lets the map show through beside the panel as a thin broken line */
+@supports (width: round(1px, 1px)) { :root { --w-list: round(down, clamp(440px, 42vw, 640px), 1px); --w-cafe: round(down, clamp(520px, 48vw, 760px), 1px); --w-plain: round(down, clamp(440px, 38vw, 560px), 1px); --w-play: round(down, clamp(400px, 34vw, 500px), 1px) } }
 *, *::before, *::after { box-sizing: border-box; margin: 0 }
 [hidden] { display: none !important }
 html, body { height: 100%; overflow: hidden; background: #fff }
@@ -131,7 +133,7 @@ button.word { height: 44px; padding-top: 4px; line-height: 36px; background: lin
 .big .text { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 18px; align-items: start } .big .nameline { grid-column: 1 / -1 } .big h2 { font-size: 22px; line-height: 28px; letter-spacing: -.005em } .big .nameline .score { font-size: 18px; line-height: 28px }
 .big .where { line-height: 21px } .big .room, .big .proof { font-size: 16px; line-height: 21px; padding-top: 6px } .big .hook { font-size: 17px; line-height: 22px; font-weight: 700; padding-top: 6px }
 .spot { position: relative; width: 132px; padding-top: 4px; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: end } .spot:not(.pictured), .spot.far { width: auto; grid-template-columns: auto } /* far: a long street name makes its own room, never over the words beside it */ .spot img { display: block; width: 132px; height: 98px; object-fit: cover; border-radius: 3px; background: var(--mist) }
-.spot .pl { font-size: 14.5px; gap: 2px; padding-bottom: 6px } .spot.pictured .pl { margin: -34px -6px 0 0 } .spot .pl b { box-shadow: inset 0 0 0 1px #00684a, inset 0 0 0 2px #ffffffe0, 0 0 0 1px #fff } .spot .pl::after { width: 5px }
+.spot .pl { font-size: 14.5px; gap: 2px; padding-bottom: 6px } .spot.pictured .pl { margin: 3px 0 0 } .spot .pl b { box-shadow: inset 0 0 0 1px #00684a, inset 0 0 0 2px #ffffffe0, 0 0 0 1px #fff } .spot .pl::after { width: 5px }
 .word.on { max-width: min(100%, 420px) } .row.big + .row:not(.big) { margin-top: 10px }
 
 .ghost { position: absolute !important; left: 0; right: 0; pointer-events: none; z-index: -1 !important }
@@ -178,12 +180,16 @@ button.word { height: 44px; padding-top: 4px; line-height: 36px; background: lin
 @media (hover: hover) { .photos button { cursor: zoom-in } .photos button:hover img { transform: scale(1.025) } }
 .photos .first { width: 100%; aspect-ratio: var(--r); max-height: 62vh } .photos .others { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); grid-auto-flow: column; gap: 4px; margin-top: 4px } .photos .others button { height: 158px }
 .photos.tall { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 0 4px } .photos.tall .first { max-height: none; width: 100% } .photos.tall .others { grid-auto-flow: row; grid-template-columns: 1fr; margin: 0 } .photos.tall .others button { height: auto; min-height: 0 } .photos.tall .others img { position: absolute; inset: 0 } .photos.tall figcaption { grid-column: 1 / -1 }
+.photos .slide { display: flex; gap: 4px; margin-top: 4px; overflow: auto hidden; scroll-snap-type: x proximity; scrollbar-width: none; overscroll-behavior-x: contain; grid-column: 1 / -1 } .photos .slide::-webkit-scrollbar { display: none } .photos .slide button { flex: none; height: 172px; aspect-ratio: var(--r); scroll-snap-align: start }
 .photos.tall.alone .beside { padding: 0 var(--g) 0 18px; align-self: center } .photos figcaption { padding: 9px var(--g) 0 } figcaption a { padding: 5px 0 }
 .photos.tall.alone:not(:has(.beside)) { display: block }
 .glance { display: flex; flex-wrap: wrap; gap: 12px 32px; padding-bottom: 10px } .glance dt { font-size: 14px; line-height: 18px; color: var(--dim) } .glance dd { margin: 0; font-weight: 700; font-size: 18px; line-height: 23px } .beside .glance { flex-direction: column; padding: 0 }
 
-.insta { margin: 26px var(--g) 0 } .insta h2, .group h2 { font-size: 18px; line-height: 24px; padding-bottom: 8px } .insta .frame { position: relative; container-type: inline-size; background: var(--mist); border-radius: var(--r); overflow: hidden } .insta .frame::before { content: ''; display: block; height: calc(156px + 66.67cqw) }
-.insta iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; opacity: 0; transition: opacity var(--move) } .insta.here iframe { opacity: 1 } .insta .frame p { position: absolute; inset: 50% 20px auto; text-align: center; color: var(--dim) } .insta.here .frame p { visibility: hidden } .insta figcaption { padding-top: 4px } .insta figcaption a { padding: 12px 0 }
+.insta { margin: 26px var(--g) 0 } .insta h2, .group h2 { font-size: 18px; line-height: 24px; padding-bottom: 8px } .i-line { display: flex; align-items: center; gap: 12px; min-height: 48px } .insta h2 { flex: 1; min-width: 0; padding: 3px 0 0 } .insta h2 a { display: block; font-size: 16px; font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 2px 0 6px } .insta .bar { --k: var(--mist); flex: none; padding-inline: 16px } .insta .bar:disabled { opacity: .7 }
+.insta .frame { position: relative; container-type: inline-size; height: 0; overflow: hidden; border-radius: var(--r) } .insta.open .frame { height: auto; margin-top: 10px } .insta .frame::before { content: ''; display: block; height: calc(156px + 66.67cqw) } .insta iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0 } .insta.open iframe { animation: show var(--move) } @keyframes show { from { opacity: 0 } }
+/* a few lines from the menu: the name, a quiet rule, the price */
+.menu h3 { font-size: 16px; line-height: 22px; padding: 10px 0 2px } .menu > h3:first-child { padding-top: 0 } .menu li { display: flex; align-items: baseline; gap: 14px; max-width: 460px; padding: 7px 0 5px; border-bottom: 1px solid var(--rule) } .menu li span { flex: 1 } .menu li b { flex: none; font-variant-numeric: tabular-nums } .menu .note { padding-top: 8px }
+.menu summary { display: flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; cursor: pointer; list-style: none } .menu summary::-webkit-details-marker { display: none } .menu summary span { padding-top: 3px } .menu summary .ic { width: 14px; height: 14px; transition: transform var(--change) } .menu [open] summary .ic { transform: rotate(180deg) }
 
 /* the line and its stops */
 .line { --c: var(--ink); position: relative; margin: 26px var(--g) 0; padding-left: 46px }

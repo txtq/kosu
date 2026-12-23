@@ -7,7 +7,7 @@ window.Quiz = (() => {
      Every answer is a short list of clues: [points, does this cafe have it?, how to say so]. The same clue that earns the points gives the
      reason, so a reason cannot be claimed that the data does not hold. Nothing known earns nothing and costs nothing. */
   const MORE = window.MORE || {}, DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
-  const miles = Core.miles, minutes = m => Math.max(1, Math.round(m * 20)); // on foot, as the page counts it
+  const miles = Core.miles, minutes = window.Words.minutes; // on foot, as the page counts it
 
   /* ---------------------------------------------------------------- hours. The checked line on a pick wins; OpenStreetMap's only stand in when there is none.
      A week is seven lists of [from, to] in minutes, Sunday first; to runs past 1440 after midnight. null: not known */
@@ -50,8 +50,7 @@ window.Quiz = (() => {
       shut: week ? week.flatMap((d, i) => d.length ? [] : [i]) : [], at: station(c) };
   };
   function station(c) {
-    let best = null, d = .9; for (const [lon, lat, name, lines] of STATIONS) { const x = miles(c, { lon, lat }); if (x < d) { d = x; best = { name, lines: String(lines || '').split(' ').filter(Boolean), minutes: minutes(x) }; } }
-    return best;
+    const st = window.Words.stationOf(c); return st && { name: st.name, lines: st.lines.split(' ').filter(Boolean), minutes: st.minutes };
   }
   const DAY = ['Sundays', 'Mondays', 'Tuesdays', 'Wednesdays', 'Thursdays', 'Fridays', 'Saturdays'];
   const closedOn = k => k.shut.length && k.shut.length < 3 ? ', closed ' + k.shut.map(d => DAY[d]).join(' and ') : '';
@@ -140,7 +139,7 @@ window.Quiz = (() => {
     return b;
   }
   const inside = (where, me) => { if (where !== 'near' || !me) return K.filter(k => !BORO[where] || k.c.boro === BORO[where]);
-    const by = K.map(k => [miles(k.c, me), k]).sort((a, b) => a[0] - b[0]), close = by.filter(x => x[0] <= 1.25); return (close.length > 2 ? close : by.slice(0, 5)).map(x => x[1]); };
+    const by = K.map(k => [miles(k.c, me), k]).sort((a, b) => a[0] - b[0]), close = by.filter(x => x[0] <= 25 / 26); return (close.length > 2 ? close : by.slice(0, 5)).map(x => x[1]); };
   // best first, for a full set of answers {want, who, room, when, where}. Near you, every few minutes on foot weigh a little too
   const ranked = (a, me) => { const s = sums(a); return inside(a.where, me).map(k => [s[k.i] + lean[k.i] - (a.where === 'near' && me ? miles(k.c, me) * .8 : 0), k]).sort((x, y) => y[0] - x[0] || x[1].c.name.localeCompare(y[1].c.name)).map(x => x[1]); };
   // the cafes the remaining answers can still lead to: the dots that stay lit
@@ -221,7 +220,7 @@ window.Quiz = (() => {
   const TINT = { coffee: 'coffee', tea: 'tea', sweet: 'sweet', plate: 'world', story: 'todo' }; // the colour that takes the stage with each wish
 
   /* ---------------------------------------------------------------- where we are: the answers live in the address, ?quiz=tea.solo.quiet, and the cafe in its #id. Your location never does */
-  let on = false, a = {}, me = null, list = [], ended = null, busy = 0, box, sheet, end, status, before = null, deep = 0; const offered = new Set(); // deep: how many steps of the browser's history are ours
+  let on = false, a = {}, me = null, list = [], ended = null, busy = 0, box, sheet, end, tail = null, status, before = null, deep = 0; const offered = new Set(); // deep: how many steps of the browser's history are ours
   const count = x => ASK.findIndex(q => !x[q.q]) < 0 ? 5 : ASK.findIndex(q => !x[q.q]);
   const read = (p = new URLSearchParams(location.search).get('quiz')) => { if (p == null) return null; const x = {}; for (const [i, v] of p.split('.').entries()) { if (!ASK[i] || !Object.hasOwn(ASK[i].a, v)) break; x[ASK[i].q] = v; } return x; };
   function url(x, hash) { const p = new URLSearchParams(location.search); if (x) p.set('quiz', ASK.map(q => x[q.q]).filter(Boolean).join('.')); else p.delete('quiz'); const t = p.toString(); return location.pathname + (t ? '?' + t : '') + (hash == null ? location.hash : hash && '#' + hash); }
@@ -285,15 +284,15 @@ window.Quiz = (() => {
   async function reveal(k, first) {
     const from = first ? 'Quiz' : ended?.c.name; ended = k; offered.add(k); const x = a, id = k.c.id, mine = () => on && ended === k && a === x; busy = performance.now() + 260; write(k); box.classList.toggle('landing', first && !wide.matches); if (first) { clear(end); if (wide.matches) page().panel?.('cafe', id); /* the panel widens now, with the reason, and only once */ light([id], { frame: true, last: true }); }
     await wait(first ? (wide.matches ? T.arrive : T.scene + T.change) : 0); if (!mine()) return;
-    document.body.classList.add('quiz-end'); mark(false); box.classList.remove('landing'); if (cafeInHash() !== k) { const going = openCafe(id, from); fit(); await going; deep++; } if (!mine()) return;
+    document.body.classList.add('quiz-end'); mark(false); box.classList.remove('landing'); if (cafeInHash() !== k) { const going = openCafe(id, from); settle(k); await going; deep++; } if (!mine()) return;
     if (cafeInHash() === k) swap({ ...history.state, quiz: deep }, '', url(a)); await wait(T.scene); if (mine()) { settle(k); $('h2', end).focus({ preventScroll: true }); }
   }
   function write(k) {
     const r = reason(k, a, me), i = list.indexOf(k), others = list.slice(i + 1, i + 3); home();
     box.classList.add('end'); tint(end, Site.typeOf(k.c)?.id); end.classList.toggle('pics', !!(k.m.photos?.length || k.c.photos?.own?.length));
     end.replaceChildren(el('h2', { class: 'sr', tabindex: '-1' }, 'Your cafe: ' + k.c.name), el('button', { type: 'button', class: 'z-x', 'aria-label': 'Close the quiz and keep this cafe', onclick: () => close(true), html: icon('close') }),
-      el('p', { class: 'z-asked' }, r.asked), el('p', { class: 'z-why' }, el('b', {}, k.c.name), r.text.replace(/^This/, '')), r.catch ? el('p', { class: 'z-catch' }, r.catch) : '',
-      el('div', { class: 'z-acts' }, others.length ? el('button', { type: 'button', class: 'bar', onclick: () => again(others[0]) }, 'Not this one') : '', el('button', { type: 'button', class: 'bar', onclick: restart }, el('i', { html: icon('again') }), 'Start again')),
+      el('p', { class: 'z-asked' }, r.asked), el('p', { class: 'z-why' }, el('b', {}, k.c.name), r.text.replace(/^This/, '')), r.catch ? el('p', { class: 'z-catch' }, r.catch) : '');
+    tail = el('section', { class: 'z-tail', 'aria-label': 'Other answers' }, el('div', { class: 'z-acts' }, others.length ? el('button', { type: 'button', class: 'bar', onclick: () => again(others[0]) }, 'Not this one') : '', el('button', { type: 'button', class: 'bar', onclick: restart }, el('i', { html: icon('again') }), 'Start again')),
       others.length ? el('div', { class: 'z-next' }, el('span', {}, 'Close behind'), others.map(o => { const t = Site.typeOf(o.c); return el('button', { type: 'button', onclick: () => again(o) }, el('i', { html: Site.disc(Site.kindOf(o.c) || 'cafe', { size: 30, edge: 0, color: t?.color, on: t?.on }) }), el('b', {}, o.c.name)); })) : '');
     lift(); tell(`Your cafe: ${k.c.name}. ${r.asked} ${r.text.replace(/^This/, 'It')} ${r.catch}`);
   }
@@ -302,8 +301,9 @@ window.Quiz = (() => {
   const lift = () => { if (end.parentNode === box) document.documentElement.style.setProperty('--quiz-h', end.offsetHeight + 'px'); }; // the cafe's page begins where the reason ends
   const fit = () => { const v = document.body.className; if (/view-cafe/.test(v)) end.classList.toggle('pics', !/view-cafe-plain/.test(v)); lift(); }; // as wide as the page under it
   // once the page stands still the reason becomes its first paragraph, and scrolls away with it. home: back over the page, where it can move by itself
-  function settle(k) { const s = $(`.page[data-id="${CSS.escape(k.c.id)}"] .p-scroll`); if (!s) return; const f = end.contains(document.activeElement) && document.activeElement; s.prepend(end); document.body.classList.add('quiz-in'); f && f.focus({ preventScroll: true }); }
-  function home() { document.body.classList.remove('quiz-in'); if (end.parentNode !== box) box.insertBefore(end, status); }
+  function settle(k) { const s = $(`.page[data-id="${CSS.escape(k.c.id)}"] .p-scroll`); if (!s || s.contains(end)) return; const f = end.contains(document.activeElement) && document.activeElement, sign = s.querySelector('.sign'); sign ? sign.after(end) : s.prepend(end);
+    if (tail) { const line = s.querySelector('.line'); line ? line.before(tail) : end.after(tail); } document.body.classList.add('quiz-in'); f && f.focus({ preventScroll: true }); }
+  function home() { document.body.classList.remove('quiz-in'); tail?.remove(); if (end.parentNode !== box) box.insertBefore(end, status); }
   function restart() { me = null; step(url({}, '')); dispatchEvent(new PopStateEvent('popstate', { state: history.state })); } // the page sees its cafe gone from the address and closes it
 
   /* ---------------------------------------------------------------- opening, closing, and following the address */

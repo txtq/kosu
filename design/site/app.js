@@ -61,19 +61,19 @@ function level(c, o) {
   return want.includes(c.cats[0]) ? 2 : c.cats.some(k => want.includes(k)) ? 1 : 0;
 }
 const inPlace = (c, where) => !where || (W.isBoro(where) ? c.boro === where : W.hoodOf(c) === where);
-const fits = (c, o, words = wordsOf(o.q)) => (!o.saved || Core.saved.has(c.id)) && (!o.only || o.only.includes(c.id)) && level(c, o) > 0 && inPlace(c, o.where) && found(c.hay, words) && o.feats.every(f => W.has(c, f));
+const fits = (c, o, m = W.meant(o.q)) => (!o.saved || Core.saved.has(c.id)) && (!o.only || o.only.includes(c.id)) && level(c, o) > 0 && inPlace(c, o.where) && found(c.hay, m.words) && o.feats.every(f => W.has(c, f)) && m.feats.every(f => W.has(c, f));
 // how many cafes a choice would leave, all of the city's included
-const count = change => { const o = { ...S, ...change }, w = wordsOf(o.q); let n = 0; for (const list of [CAFES, CITY]) for (const c of list) if (fits(c, o, w)) n++; return n; };
+const count = change => { const o = { ...S, ...change }, w = W.meant(o.q); let n = 0; for (const list of [CAFES, CITY]) for (const c of list) if (fits(c, o, w)) n++; return n; };
 const written = c => !!(W.orderOf(c) || W.knownOf(c)), pictured = c => W.photosOf(c).list.length > 0;
 
 function solve() {
-  const words = wordsOf(S.q), keep = c => S.saved && held.has(c.id) && fits(c, { ...S, saved: false }, words), miles = S.from ? c => Core.miles(c, S.from) : null;
+  const wish = W.meant(S.q), { words } = wish, keep = c => S.saved && held.has(c.id) && fits(c, { ...S, saved: false }, wish), miles = S.from ? c => Core.miles(c, S.from) : null;
   const score = new Map(), said = c => { if (!words.length) return 0; let n = score.get(c); if (n == null) score.set(c, n = answers(c, words)); return n; };
   const best = (a, b) => said(b) - said(a) || (miles ? miles(a) - miles(b) : level(b, S) - level(a, S) || Core.rank(b) - Core.rank(a)) || a.name.localeCompare(b.name);
-  picks = CAFES.filter(c => fits(c, S, words) || keep(c)).sort(S.only ? (a, b) => S.only.indexOf(a.id) - S.only.indexOf(b.id) : best);
+  picks = CAFES.filter(c => fits(c, S, wish) || keep(c)).sort(S.only ? (a, b) => S.only.indexOf(a.id) - S.only.indexOf(b.id) : best);
   // nothing asked for yet: open with three different sorts of place, in three neighborhoods, that you can see before you go. Best first
   if (!S.type && !S.q && !S.saved && !S.from && !S.only) { const three = []; for (const see of [true, false]) for (const c of picks) if (three.length < 3 && !three.includes(c) && (!see || pictured(c)) && !three.some(o => typeOf(o) === typeOf(c) || (o.hood === c.hood && !S.where))) three.push(c); picks = [...three, ...picks.filter(c => !three.includes(c))]; }
-  const rest = CITY.filter(c => fits(c, S, words) || keep(c)); if (S.saved || S.only) { picks.push(...rest.sort(best)); city = []; return; }
+  const rest = CITY.filter(c => fits(c, S, wish) || keep(c)); if (S.saved || S.only) { picks.push(...rest.sort(best)); city = []; return; }
   // the rest of the city: the independent ones first, and among them those there is something to say about
   city = rest.sort((a, b) => W.closed(a) - W.closed(b) || said(b) - said(a) || (miles ? miles(a) - miles(b) : a.chain - b.chain || written(b) - written(a) || a.name.localeCompare(b.name, 'en', { numeric: true })));
 }
@@ -165,19 +165,20 @@ function measure() {
   const room = $('#search').offsetWidth; $('#q').placeholder = room < 215 ? 'Search' : 'Cafe, street, craving'; padMap();
 }
 // what covers the map: the panel and the row of buttons on a wide screen; the top, the card and any notice on a phone
-let covered = '';
 function padMap() {
   const note = $('#notice').classList.contains('on') ? $('#notice').offsetHeight + 12 : 0;
   const p = wide.matches ? { top: 76, right: 0, bottom: 0, left: Math.round(panelWidth()) } : { top: view === 'play' ? 0 : $('#head').offsetHeight, right: 0, bottom: Math.max($('#peek').hidden ? 0 : $('#peek').offsetHeight + 12, note), left: 0 };
-  const now = JSON.stringify(p); if (now === covered || window.Quiz?.isOpen() && !wide.matches && !S.id) return; covered = now; Atlas.padding(p);
+  if (window.Quiz?.isOpen() && !wide.matches && !S.id) return; Atlas.padding(p); // the quiz sets its own on a phone. Atlas knows when nothing has changed
 }
 
 /* ================================================================ the title: one sentence that is also the control */
 let filled = new Set(); const hung = document.createElement('span'); let carried = null; // hung: the family's small sign in the sentence, carried there from its button the first time; the next one rolls in
+// what is left to look for once the wishes in a search are understood: "quiet tea" looks for tea
+const lookedFor = () => { const m = W.meant(S.q); return m.bits.length ? m.words.join(' ') : S.q; };
 // what is chosen, in words
 function phrase() {
-  if (S.say) return S.say; const what = S.kind ? KIND[S.kind][2] : S.type ? typeById[S.type].label : '', bits = [S.saved ? 'Saved' : '', what, S.q ? `“${S.q}”` : '', S.from ? S.from.title : '', S.where ? W.inn(S.where) + W.the(S.where) : ''].filter(Boolean);
-  return cap([bits.join(' '), S.feats.map(f => FEAT[f][1]).join(' and ')].filter(Boolean).join(', '));
+  if (S.say) return S.say; const look_ = lookedFor(), what = S.kind ? KIND[S.kind][2] : S.type ? typeById[S.type].label : '', bits = [S.saved ? 'Saved' : '', what, look_ ? `“${look_}”` : '', S.from ? S.from.title : '', S.where ? W.inn(S.where) + W.the(S.where) : ''].filter(Boolean);
+  return cap([bits.join(' '), [...S.feats, ...W.meant(S.q).feats].map(f => FEAT[f][1]).join(' and ')].filter(Boolean).join(', '));
 }
 const nameTab = () => { const c = S.id && byId[S.id]; document.title = 'kosu.' + (c ? ' ' + c.name : phrase() ? ' ' + phrase() : ''); };
 function drawTitle() {
@@ -193,10 +194,12 @@ function drawTitle() {
   if (S.say) parts.push(esc(S.say)); else {
     if (S.saved) parts.push(word('Saved', '', true, 'saved'));
     if (small) parts.push(`<span class="sr">${esc(what)}</span>`); else if (what) parts.push(signed(what)); else if (!S.saved && !(slim && S.q)) parts.push(word(S.q || S.from || S.feats.length ? 'Cafes' : 'All cafes', 'what'));
-    if (S.q) parts.push(slim ? '' : 'with', word('“' + S.q + '”', '', true, 'q'));
+    const q = lookedFor(); if (q) parts.push(slim ? '' : 'with', word('“' + q + '”', '', true, 'q'));
     if (S.from) parts.push(word(S.from.title, '', true, 'from'));
-    const lead = W.inn(S.where || 'New York'); if (S.where) parts.push((small && !S.q && !S.saved && !S.from ? cap(lead) : lead) + (W.the(S.where) !== S.where ? 'the ' : '') + word(S.where, 'where', true, 'where')); else if (!S.from) parts.push((small && !S.q && !S.saved ? 'In ' : 'in ') + word('New York', 'where'));
+    const lead = W.inn(S.where || 'New York'), bare = slim && (small || S.q) && !q && !S.saved && !S.from; // nothing stands before it on a phone
+    if (S.where) parts.push((bare ? cap(lead) : lead) + (W.the(S.where) !== S.where ? 'the ' : '') + word(S.where, 'where', true, 'where')); else if (!S.from) parts.push((bare ? 'In ' : 'in ') + word('New York', 'where'));
     S.feats.forEach((f, i) => parts.push((i ? 'and ' : '') + word(FEAT[f][1], '', true, 'feat:' + f)));
+    W.meant(S.q).bits.forEach(([f, said], i) => parts.push((i || S.feats.length ? 'and ' : '') + word(FEAT[f][1], '', true, 'said:' + said)));
   }
   title.className = type ? 't-' + type.id : ''; $('.titleline').classList.toggle('rest', !asked()); const n = total();
   // the count stays with the last words, so it never starts a line alone
@@ -207,6 +210,7 @@ function drawTitle() {
 const DROP = { type: { type: '' }, kind: { kind: '' }, where: { where: '' }, q: { q: '' }, saved: { saved: false }, from: { from: null } };
 function drop(key, opts) {
   if (key === 'from') Atlas.you(null);
+  const m = W.meant(S.q); if (key.startsWith('said:')) return change({ q: plain(S.q).replace(' ' + key.slice(5) + ' ', ' ').trim() }, opts); if (key === 'q' && m.bits.length) return change({ q: m.bits.map(b => b[1]).join(' ') }, opts);
   change(key.startsWith('feat:') ? { feats: S.feats.filter(f => 'feat:' + f !== key) } : { ...DROP[key] }, opts);
 }
 
@@ -371,7 +375,9 @@ function walkHtml(c, st) {
   if (!st) return ''; const steps = Math.max(5, Math.min(12, 3 + st.minutes));
   return `<button type="button" class="walk" data-walk aria-label="${esc(st.name)} station, ${st.minutes} minutes on foot. Show the walk"><span class="plate"><b>${esc(st.name)}</b>${st.lines ? `<span class="trains">${st.lines.split(' ').map(x => `<b>${esc(x)}</b>`).join('')}</span>` : ''}</span><span class="path" aria-hidden="true">${'<i></i>'.repeat(steps)}</span>${disc(c)}<span class="mins" aria-hidden="true"><b data-mins="${st.minutes}">${st.minutes}</b> min walk</span></button>`;
 }
-const instagramHtml = name => `<figure class="insta" data-insta="${esc(name)}"><h2>Latest from ${esc(name)}</h2><div class="frame"><p>Its latest pictures come from Instagram</p></div><figcaption><a href="https://www.instagram.com/${esc(name)}/" ${NEW_TAB}>${esc(name)} on Instagram</a></figcaption></figure>`;
+/* Instagram, never an empty box: one line with its name, and the official frame opens under it. With no photos of its own the frame comes by itself once it has
+   something to show; otherwise it waits to be asked, and nothing is requested from Instagram before that */
+const instagramHtml = (name, eager) => `<section class="insta${eager ? ' eager' : ''}" data-insta="${esc(name)}"><div class="i-line"><h2>On Instagram<a href="https://www.instagram.com/${esc(name)}/" ${NEW_TAB}>@${esc(name)}</a></h2><button type="button" class="bar" data-insta-open aria-expanded="false"><span>Show latest</span></button></div><div class="frame"></div></section>`;
 
 /* The pictures: the first one large and whole, the others in a row under it, every one of them opens full screen. A tall first picture on a wide screen
    shares its row: with the other pictures, or, when it is the only one, with what is known about the room */
@@ -380,7 +386,15 @@ function photosHtml(c, beside) {
   const { list, site, host, branch } = W.photosOf(c); if (!list.length) return ''; const [a, ...rest] = list, tall = a.r < 1.05;
   const one = (p, i, cls, style = '') => `<button type="button" class="${cls}" data-photo="${i}" aria-label="Open picture ${i + 1} of ${list.length}" style="${style}">${picture(p, i ? 'loading="lazy"' : 'fetchpriority="high"')}</button>`;
   const by = list.some(p => p.by === 'site') ? `${list.length > 1 ? 'Photos' : 'Photo'}: <a href="${esc(site)}" ${NEW_TAB}>${esc(host)}</a>${branch ? ', may show another branch' : ''}` : `Photo: ${a.by.link ? `<a href="${esc(a.by.link)}" ${NEW_TAB}>${esc(a.by.text)}</a>` : esc(a.by.text)}`;
-  return `<figure class="photos${tall ? ' tall' : ''}${rest.length ? '' : ' alone'}" data-n="${list.length}">${one(a, 0, 'first', `--r:${SHAPE(a.r).toFixed(3)}`)}${rest.length ? `<div class="others">${rest.map((p, i) => one(p, i + 1, '', `--r:${SHAPE(p.r).toFixed(3)}`)).join('')}</div>` : tall && beside ? `<div class="beside">${beside}</div>` : ''}<figcaption>${by}</figcaption></figure>`;
+  // up to three more stand beside or under the first; when there are more they become a row that slides, with the next one always showing
+  const still_ = rest.length <= 3 ? rest : tall ? rest.slice(0, 2) : [], row = rest.slice(still_.length), each = (list_, from) => list_.map((p, i) => one(p, i + from, '', `--r:${SHAPE(p.r).toFixed(3)}`)).join('');
+  return `<figure class="photos${tall ? ' tall' : ''}${rest.length ? '' : ' alone'}" data-n="${list.length}">${one(a, 0, 'first', `--r:${SHAPE(a.r).toFixed(3)}`)}${still_.length ? `<div class="others">${each(still_, 1)}</div>` : !rest.length && tall && beside ? `<div class="beside">${beside}</div>` : ''}${row.length ? `<div class="slide" tabindex="-1">${each(row, 1 + still_.length)}</div>` : ''}<figcaption>${by}</figcaption></figure>`;
+}
+// a few things from its own menu, with the prices it prints and the day they were read. The first six, the rest folded
+function menuHtml(c) {
+  const m = more(c).card; if (!m) return ''; let left = 6; const line = x => `<li><span>${esc(x.name)}</span>${x.price ? `<b>${esc(x.price)}</b>` : ''}</li>`, part = (g, items) => items.length ? `${g.name && m.groups.length > 1 ? `<h3>${esc(g.name)}</h3>` : ''}<ul>${items.map(line).join('')}</ul>` : '';
+  const shown = [], folded = []; for (const g of m.groups) { const n = Math.min(left, g.items.length); left -= n; shown.push(part(g, g.items.slice(0, n))); folded.push(part(n && n < g.items.length ? { name: '' } : g, g.items.slice(n))); }
+  const rest = folded.join(''); return `<div class="menu">${shown.join('')}${rest ? `<details><summary><span>More from the menu</span>${icon('down')}</summary>${rest}</details>` : ''}<p class="note">From <a href="${url(m.url)}" ${NEW_TAB}>its menu</a>, read ${esc(dayOf(m.seen) || m.seen)}. Prices change.</p></div>`;
 }
 const glanceHtml = c => { const g = W.glance(c); return g.length ? `<dl class="glance">${g.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''; };
 
@@ -394,19 +408,19 @@ function pageHtml(c) {
   const acts = `<a class="bar go" href="${L.directions}" ${NEW_TAB}>${icon('directions')}<span>Directions</span></a>${saveBtn(c, true)}${web ? `<a class="bar" href="${esc(web)}" ${NEW_TAB}>${icon('web')}<span>Website</span></a>` : ''}`;
   const lead = W.room(c), room = W.tidy(c.room), glance = glanceHtml(c), photos = photosHtml(c, wide.matches && W.glance(c).length > 2 ? glance : ''), aside = photos.includes('class="beside"'), order = W.orderOf(c), known = W.knownOf(c), why = W.tidy(c.why), cross = W.near(c);
   const place = (aside ? '' : glance) + (room && plain(room) !== plain(lead) ? `<p>${esc(room)}</p>` : '') + (c.best_time ? `<p><b>Best time</b> ${esc(c.best_time[0].toLowerCase() + c.best_time.slice(1))}</p>` : '');
-  const go = (why ? `<p>${esc(why)}</p>` : '') + (known ? `<p>${esc(known)}</p>` : '') + (skips.length ? `<p class="skip">Skip it if ${esc(skips.join(', or if '))}.</p>` : ''), insta = name ? instagramHtml(name) : '';
+  const go = (why ? `<p>${esc(why)}</p>` : '') + (known ? `<p>${esc(known)}</p>` : '') + (skips.length ? `<p class="skip">Skip it if ${esc(skips.join(', or if '))}.</p>` : ''), insta = name ? instagramHtml(name, !photos) : '';
   return `<div class="p-scroll" tabindex="-1">
     <div class="s-top${lucky ? ' two' : ''}">${slimOf(c)}<button type="button" class="back" data-back>${icon('back')}<span>${esc(history.state?.from || 'All cafes')}</span></button>${lucky ? `<button type="button" class="back" data-again>${icon('again')}<span>Another</span></button>` : ''}</div>
     <div class="body">
       ${W.closed(c) ? '<p class="warn">This one may have closed for good. Check before you go.</p>' : ''}
       <div class="acts">${acts}</div>${hoursHtml(c)}
       ${lead ? `<p class="lead see">${esc(lead)}</p>` : ''}
-      ${photos || insta}
+      ${photos}
       <div class="line">
-      ${stop('The place', place)}${stop('Why go', go)}${stop('Order', order ? `<p class="lead">${esc(order)}</p>` : '', 'order')}${stop('What people say', praiseHtml(c))}
+      ${stop('The place', place)}${stop('Why go', go)}${stop('Order', order ? `<p class="lead">${esc(order)}</p>` : '', 'order')}${stop('From the menu', menuHtml(c))}${stop('What people say', praiseHtml(c))}
       ${stop('Get there', `${walkHtml(c, st)}<p>${st ? `<b>${st.minutes} min</b> from ${esc(W.trainOf(st))}` : 'No subway station close enough to walk from'}.</p><p>${esc(c.addr)}${cross ? ' near ' + esc(cross) : ''}, ${W.hoodOf(c) ? esc(W.hoodOf(c)) + ', ' : ''}${esc(c.boro)} ${esc(c.zip)}</p><p><a class="far-link" href="${L.google}" ${NEW_TAB}>Open in Google Maps</a></p>`, 'there last')}
       </div>
-      ${photos && insta ? insta : ''}
+      ${insta}
       ${group('Score', scoreHtml(c))}${group('Good to know', factsHtml(c) || (written(c) ? '' : '<p>Only the address is known so far.</p>'))}
       ${street.length ? group('The street nearby, not the cafe', `<div class="street">${street.slice(0, 3).map(p => `<figure><img loading="lazy" src="${url(p.small)}" alt="A street near ${esc(c.name)}"><figcaption><a href="${url(p.page)}" ${NEW_TAB}>${esc(p.credit)}</a></figcaption></figure>`).join('')}</div>`) : ''}
       ${group('Close by', `<ol class="next">${near.map(({ cafe: o, miles }) => `<li><a href="#${esc(o.id)}" data-near="${esc(o.id)}">${disc(o)}<span><b>${esc(o.name)}</b><small>${esc(W.kindOf(o))}</small></span><span class="far">${W.far(miles)}</span></a></li>`).join('')}</ol>`)}
@@ -426,13 +440,19 @@ document.addEventListener('error', e => {
   else if (i.closest('.street')) { const f = i.closest('figure'), box = f.closest('.street'); f.remove(); if (!box.children.length) box.closest('.group').remove(); }
   else if (i.closest('.viewer')) i.closest('.v-slide').classList.add('lost');
 }, true);
-/* Instagram's own frame: 146 px of heading, then two rows of three squares. Asked for only when its place is about to be seen, and never
-   while the walk still runs on the map, which it would make stutter */
+/* Instagram's own frame: 146 px of heading, then two rows of three squares. It stays shut until it has answered, then opens. By itself only on a page
+   with no photos, when its place is about to be seen, and never while the walk still runs on the map, which it would make stutter */
 function frameIn(p, calm) {
-  const f = p.querySelector('.insta'); if (!f || f._seer) return; f._seer = new IntersectionObserver(async es => {
+  const f = p.querySelector('.insta.eager'); if (!f || f._seer) return; f._seer = new IntersectionObserver(async es => {
     if (!es.some(e => e.isIntersecting)) return; f._seer.disconnect(); await calm; await (window.requestIdleCallback ? new Promise(ok => requestIdleCallback(ok, { timeout: T.grand })) : wait(T.change)); if (page !== p) { f._seer = null; return; }
-    const box = f.querySelector('.frame'), i = document.createElement('iframe'); i.title = `Latest pictures from ${f.dataset.insta} on Instagram`; i.onload = () => f.classList.add('here'); i.src = `https://www.instagram.com/${encodeURIComponent(f.dataset.insta)}/embed/`; box.append(i);
+    instaOpen(f, true);
   }, { root: p.querySelector('.p-scroll'), rootMargin: '240px' }); f._seer.observe(f);
+}
+function instaOpen(f, on) {
+  const b = f.querySelector('[data-insta-open]'), box = f.querySelector('.frame'), say = t => { b.firstElementChild.textContent = t; }; if (on === f.classList.contains('open') || (on && f.classList.contains('asking'))) return;
+  const show = v => { f.classList.toggle('open', v); b.setAttribute('aria-expanded', v); say(v ? 'Hide' : 'Show latest'); }; if (!on || box.firstChild) return show(on);
+  const i = document.createElement('iframe'), give = setTimeout(() => { f.classList.remove('asking'); b.disabled = false; i.remove(); say('Try again'); }, 9000); f.classList.add('asking'); b.disabled = true; say('Asking Instagram');
+  i.title = `Latest pictures from ${f.dataset.insta} on Instagram`; i.onload = () => { clearTimeout(give); f.classList.remove('asking'); b.disabled = false; show(true); }; i.src = `https://www.instagram.com/${encodeURIComponent(f.dataset.insta)}/embed/`; box.append(i);
 }
 
 /* ---------------------------------------------------------------- pictures full screen. The one you pressed grows out of its place and goes back to it.
@@ -666,6 +686,7 @@ document.addEventListener('click', e => {
   if (lucky && !e.target.closest('#t-luck') && !$('#t-luck')._thrown) { e.preventDefault(); return Atlas.skip(); }
   const t = q => e.target.closest(q); let b;
   if ((b = t('[data-save]'))) return save(b.dataset.save, b);
+  if ((b = t('[data-insta-open]'))) { const f = b.closest('.insta'); return instaOpen(f, !f.classList.contains('open')); }
   if ((b = t('a[href^="#"]'))) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); if (body.classList.contains('walking')) return history.back(); const li = b.closest('#rows .row, #after .row'); open(decodeURIComponent(b.getAttribute('href').slice(1)), { from: rectOf(b.querySelector('.disc')) }); if (li) lend(li); return; }
   if ((b = t('[data-type]'))) { carried = b.querySelector('.sf').getBoundingClientRect(); Site.go(b.querySelector('.sf-sym svg')); return change({ type: S.type === b.dataset.type ? '' : b.dataset.type }, { at: at(e) }); }
   if ((b = t('[data-kind]'))) { pour(b, e); return change({ kind: S.kind === b.dataset.kind ? '' : b.dataset.kind }, { at: at(e) }); }

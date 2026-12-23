@@ -64,6 +64,10 @@ for g, L in (('picks', P), ('others', C)):
         cat = (c.get('cats') or m.get('cats') or [None])[0]
         kind = K['of'].get(c['id']) or o.get('kind') or K['fallback'].get(cat)
         if kind: m['kind'] = kind
+# the real way on foot to the nearest station (tools/walks.py) and a few lines from the cafe's own menu
+for f, k in (('walks.json', 'walk'), ('menus.json', 'card')):
+    if (ROOT / 'data' / f).exists():
+        for i, v in json.loads((ROOT / 'data' / f).read_text()).items(): more.setdefault(i, {})[k] = v
 live = {c['id'] for c in P + C}; more = {i: v for i, v in more.items() if i in live}
 dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 i = js.index('window.STATIONS='); open(KIT, 'w').write(js[:i] + f'window.STATIONS={dump(ST)};\n'); open(OUT, 'w').write('window.MORE=' + dump(more) + ';\n')

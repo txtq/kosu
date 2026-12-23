@@ -75,6 +75,7 @@
 .quiz.end > .z-end > * { animation: z-read var(--move) var(--settle) backwards }
 /* the page leaves room for the reason until it has it */
 .quiz-end:not(.quiz-in) .p-scroll::before { content: ''; display: block; height: var(--quiz-h, 0); background: #fff }
+.z-tail { margin: 14px var(--g) 0 } .z-tail .z-acts { padding-top: 0 }
 /* while the last dot lands the panel is only the reason and a quiet ground */
 .quiz.end::before { content: ''; position: absolute; z-index: -1; inset: 0; background: #fff; transform-origin: 0 0; animation: z-widen var(--arrive) var(--settle) backwards } .quiz-end .quiz.end::before { display: none }
 
